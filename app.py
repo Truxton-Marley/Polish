@@ -204,6 +204,13 @@ REFERENCE_TEMPLATES = {
     "locative,verbs":        "references/locative_verbs.html",
     "locative,prepositions": "references/locative_prepositions.html",
     "locative,plural":       "references/locative_plural.html",
+    "dative":                "references/dative_all.html",
+    "dative,feminine":       "references/dative_feminine.html",
+    "dative,masculine":      "references/dative_masculine.html",
+    "dative,neuter":         "references/dative_neuter.html",
+    "dative,verbs":          "references/dative_verbs.html",
+    "dative,prepositions":   "references/dative_prepositions.html",
+    "dative,plural":         "references/dative_plural.html",
 }
 
 # English and Polish names for every case the drill page might be

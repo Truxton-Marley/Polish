@@ -1,7 +1,7 @@
 # Polish Grammar Drills
 
 A Flask web app for drilling Polish grammatical cases — started with the
-genitive, now also covering the locative. Built as a learning project:
+genitive, now also covering the locative and the dative. Built as a learning project:
 every piece (routing, quiz engine, semantic-fit system) is intentionally
 plain and readable.
 

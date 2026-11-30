@@ -8,12 +8,14 @@
   :root { font-family: Inter, system-ui, sans-serif; color: #111827; background: #f8fafc; }
   * { box-sizing: border-box; }
   body { margin: 0; padding: 24px; }
-  .wrap { max-width: 560px; margin: 0 auto; }
+  .wrap { max-width: 1160px; margin: 0 auto; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+           gap: 20px; align-items: start; }
   h1 { font-size: 1.4rem; margin: 0 0 4px; text-align: center; }
   h2 { font-size: 1.1rem; margin: 18px 0 8px; }
   h2:first-child { margin-top: 0; }
   .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px;
-          padding: 28px; box-shadow: 0 1px 3px rgba(0,0,0,.06); margin-bottom: 20px; }
+          padding: 28px; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
   .page-subtitle { color: #6b7280; margin: 0 0 20px; font-size: .95rem; text-align: center; }
   table { border-collapse: collapse; width: 100%; margin: 10px 0 18px; }
   th, td { border: 1px solid #e2e8f0; padding: 8px 10px; text-align: left; }
@@ -31,8 +33,9 @@
 <body>
 <main class="wrap">
   <h1>Polish Grammar <span class="tag">gramatyka</span></h1>
-  <p class="page-subtitle">Case drills built on 200 common nouns with full declensions.</p>
+  <p class="page-subtitle">Case drills built on 300 common nouns with full declensions.</p>
 
+  <div class="cards">
   <section class="card">
     <h2>Genitive (dopełniacz) — singular reference</h2>
     <table>
@@ -75,6 +78,28 @@
       <a href="/drill?tags=locative,plural">Plural nouns <small>w dwóch domach, o wielu podróżach…</small></a>
     </div>
   </section>
+
+  <section class="card">
+    <h2>Dative (celownik) — singular reference</h2>
+    <table>
+      <tr><th></th><th>Singular</th><th>Example</th></tr>
+      <tr><th>Masculine</th><td>-owi / -u</td><td>lekarz → <b>lekarzowi</b>, brat → <b>bratu</b></td></tr>
+      <tr><th>Feminine</th><td>-e / -y / -i</td><td>siostra → <b>siostrze</b>, miłość → <b>miłości</b></td></tr>
+      <tr><th>Neuter</th><td>-u</td><td>dziecko → <b>dziecku</b></td></tr>
+    </table>
+
+    <h2>Dative drills</h2>
+    <div class="drills">
+      <a href="/drill?tags=dative">All nouns <small>komu? to whom</small></a>
+      <a href="/drill?tags=dative,feminine">Feminine nouns <small>siostra, babcia…</small></a>
+      <a href="/drill?tags=dative,masculine">Masculine nouns <small>brat, lekarz…</small></a>
+      <a href="/drill?tags=dative,neuter">Neuter nouns <small>dziecko, zwierzę…</small></a>
+      <a href="/drill?tags=dative,verbs">Dative verbs <small>dawać, pomagać, dziękować…</small></a>
+      <a href="/drill?tags=dative,prepositions">Prepositions <small>dzięki, wbrew…</small></a>
+      <a href="/drill?tags=dative,plural">Plural nouns <small>dziękuję braciom, pomagam dziadkom…</small></a>
+    </div>
+  </section>
+  </div>
 </main>
 </body>
 </html>

@@ -148,6 +148,43 @@ FRAMES = [
      "noun_ids": [79, 91, 133, 134, 135, 160, 197],
      "label": "preposition: przy ___ (ulica, morze, park, las, droga, jezioro)"},
 
+    # --- dative (celownik) ---
+    # The dative answers "komu?" (to whom): the recipient or
+    # beneficiary of an action. It appears as the indirect object
+    # of verbs of giving, telling and helping (dawać komuś,
+    # dziękować komuś), and after a small closed set of
+    # prepositions (dzięki, wbrew, przeciw). Recipients are
+    # usually persons or animals, so these frames are noun_tags-
+    # driven; wbrew is curated because only a few abstracts fit.
+    {"id": "daje", "before": "Daję obiad", "after": ".",
+     "case": "dative", "tags": ["verbs"], "noun_tags": ["person", "animal"],
+     "label": "verb: dawać komuś ___"},
+    {"id": "kupuje", "before": "Kupuję kwiaty", "after": ".",
+     "case": "dative", "tags": ["verbs"], "noun_tags": ["person"],
+     "label": "verb: kupować komuś ___"},
+    {"id": "pomagam", "before": "Pomagam", "after": ".",
+     "case": "dative", "tags": ["verbs"], "noun_tags": ["person"],
+     "label": "verb: pomagać ___"},
+    {"id": "dziekuje", "before": "Dziękuję", "after": "za pomoc.",
+     "case": "dative", "tags": ["verbs"], "noun_tags": ["person"],
+     "label": "verb: dziękować ___"},
+    {"id": "tlumacze", "before": "Tłumaczę zadanie", "after": ".",
+     "case": "dative", "tags": ["verbs"], "noun_tags": ["person"],
+     "label": "verb: tłumaczyć komuś ___"},
+    {"id": "wierze", "before": "Wierzę", "after": ".",
+     "case": "dative", "tags": ["verbs"], "noun_tags": ["person"],
+     "label": "verb: wierzyć ___"},
+    {"id": "radze", "before": "Radzę", "after": ".",
+     "case": "dative", "tags": ["verbs"], "noun_tags": ["person"],
+     "label": "verb: radzić ___"},
+    {"id": "dzieki", "before": "Dzięki", "after": "wszystko się udało.",
+     "case": "dative", "tags": ["prepositions"], "noun_tags": ["person"],
+     "label": "preposition: dzięki ___"},
+    {"id": "wbrew", "before": "Wbrew", "after": "poszliśmy na spacer.",
+     "case": "dative", "tags": ["prepositions"], "noun_tags": [],
+     "noun_ids": [84, 166],
+     "label": "preposition: wbrew ___ (decyzja, pogoda)"},
+
     # --- plural drills (liczba mnoga) ---
     # Frames marked "number": "plural" ask for the PLURAL cell of the
     # declension table (build_question reads the frame's number). The
@@ -197,4 +234,15 @@ FRAMES = [
      "case": "locative", "tags": ["prepositions"], "number": "plural",
      "noun_ids": [71, 192, 193],
      "label": "plural: po ___ (lekcjach, ćwiczeniach, spotkaniach)"},
+
+    # Dative plural: rare in speech, but dziękować / pomagać with
+    # groups of people (braciom, dziadkom, kolegom) are natural.
+    {"id": "pl-dziekuje", "before": "Dziękuję", "after": "za wszystko.",
+     "case": "dative", "tags": ["verbs"], "number": "plural",
+     "noun_tags": ["person"],
+     "label": "plural: dziękować ___ (braciom, lekarzom...)"},
+    {"id": "pl-pomagam", "before": "Pomagam", "after": "w domu.",
+     "case": "dative", "tags": ["verbs"], "number": "plural",
+     "noun_tags": ["person"],
+     "label": "plural: pomagać ___ (dziadkom, kolegom...)"},
 ]
