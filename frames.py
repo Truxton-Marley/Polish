@@ -8,6 +8,9 @@ for which nouns make sense in it:
   - noun_tags:  coarse semantic classes accepted in the blank
   - noun_ids:   curated allowlist; when non-empty, the list IS the rule
   - exclude_ids: nouns that clash with the words already in the sentence
+  - locative_prep: for w/na frames, only place nouns whose own
+                  locative_prep field (in the data) matches are accepted
+  - number:     "plural" for plural-only frames (singular is the default)
 
 Content lives here (not in app.py) so that adding a new case section
 is a content change, and so diffs stay one-purpose per commit.
@@ -95,15 +98,17 @@ FRAMES = [
      "label": "preposition: znad ___ (miasto, morze, ulica...)"},
     # --- locative (miejscownik) ---
     # The locative lives almost entirely inside prepositions:
-    # w, na, o, po, przy. Excluded ids are place nouns that need a
-    # DIFFERENT preposition than the frame uses (na wsi, na ulicy...).
+    # w, na, o, po, przy. Which of w/na a noun takes is a property of
+    # the noun (the locative_prep field in the data: w mieście, na
+    # wsi, na korytarzu), so these frames consult that field instead
+    # of maintaining exclude lists by hand.
     {"id": "w-mieszkam", "before": "Mieszkam w", "after": ".",
      "case": "locative", "tags": ["prepositions"], "noun_tags": ["place"],
-     "exclude_ids": [79, 91, 97, 131, 159, 160, 182, 196, 197],
+     "locative_prep": "w",
      "label": "preposition: w ___ (mieszkam)"},
     {"id": "w-jestem", "before": "Teraz jestem w", "after": ".",
      "case": "locative", "tags": ["prepositions"], "noun_tags": ["place"],
-     "exclude_ids": [79, 91, 97, 131, 159, 160, 182, 196, 197],
+     "locative_prep": "w",
      "label": "preposition: w ___ (jestem)"},
     {"id": "na-lezy", "before": "Książka leży na", "after": ".",
      "case": "locative", "tags": ["prepositions"], "noun_tags": [],
@@ -142,4 +147,54 @@ FRAMES = [
      "case": "locative", "tags": ["prepositions"], "noun_tags": [],
      "noun_ids": [79, 91, 133, 134, 135, 160, 197],
      "label": "preposition: przy ___ (ulica, morze, park, las, droga, jezioro)"},
+
+    # --- plural drills (liczba mnoga) ---
+    # Frames marked "number": "plural" ask for the PLURAL cell of the
+    # declension table (build_question reads the frame's number). The
+    # sections above stay singular by default: a plain ?tags=genitive
+    # drill never mixes in a plural frame, and ?tags=genitive,plural
+    # sees only these.
+
+    # Genitive plural: quantity words (kilo, dużo, wiele) and negation
+    # take the genitive plural with countable nouns.
+    {"id": "pl-nie-ma", "before": "Nie ma", "after": "w sklepie.",
+     "case": "genitive", "tags": ["negation"], "number": "plural",
+     "noun_ids": [189, 190, 51, 53, 191],
+     "label": "plural: nie ma ___ (jajek, jabłek...)"},
+    {"id": "pl-kilo", "before": "Kupiłem kilo", "after": "na targu.",
+     "case": "genitive", "tags": [], "number": "plural",
+     "noun_ids": [189, 190],
+     "label": "plural: kilo ___ (jajek, jabłek)"},
+    {"id": "pl-duzo", "before": "Zjadłem dużo", "after": ".",
+     "case": "genitive", "tags": [], "number": "plural",
+     "noun_ids": [189, 190, 75, 98],
+     "label": "plural: dużo ___ (jajek, zup, ciast...)"},
+    {"id": "pl-szukam", "before": "Szukam", "after": "od rana.",
+     "case": "genitive", "tags": ["verbs"], "number": "plural",
+     "noun_ids": [42, 43, 44, 41, 121, 127],
+     "label": "plural: szukać ___ (kluczy, noży, biletów...)"},
+    {"id": "pl-wiele", "before": "Widziałem dziś wiele", "after": "na ulicy.",
+     "case": "genitive", "tags": [], "number": "plural",
+     "noun_ids": [33, 34, 37, 183],
+     "label": "plural: wiele ___ (samochodów, autobusów...)"},
+
+    # Locative plural: numbers and quantity words force the plural
+    # reading (w dwóch domach, o wielu podróżach), and po keeps its
+    # temporal sense (po lekcjach).
+    {"id": "pl-w-mieszkamy", "before": "Mieszkamy w dwóch", "after": ".",
+     "case": "locative", "tags": ["prepositions"], "number": "plural",
+     "noun_ids": [32, 55, 87, 88, 136],
+     "label": "plural: w dwóch ___ (domach, miastach...)"},
+    {"id": "pl-w-bylismy", "before": "Byliśmy w trzech", "after": ".",
+     "case": "locative", "tags": ["prepositions"], "number": "plural",
+     "noun_tags": ["place"], "locative_prep": "w", "exclude_ids": [68],
+     "label": "plural: w trzech ___ (muzeach, kinach...)"},
+    {"id": "pl-o-opowiadal", "before": "Opowiadał o wielu", "after": ".",
+     "case": "locative", "tags": ["verbs"], "number": "plural",
+     "noun_tags": ["activity"],
+     "label": "plural: o wielu ___ (podróżach, spotkaniach...)"},
+    {"id": "pl-po", "before": "Po", "after": "idziemy do domu.",
+     "case": "locative", "tags": ["prepositions"], "number": "plural",
+     "noun_ids": [71, 192, 193],
+     "label": "plural: po ___ (lekcjach, ćwiczeniach, spotkaniach)"},
 ]

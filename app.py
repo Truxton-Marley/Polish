@@ -34,8 +34,10 @@ def normalize(s):
     return unicodedata.normalize("NFC", s)
 
 
-def forms_for(noun, case):
-    return noun["declensions"]["singular"].get(case) or []
+def forms_for(noun, case, number="singular"):
+    # number is "singular" (the default) or "plural": which half of
+    # the declension table the frame drills
+    return noun["declensions"][number].get(case) or []
 
 
 def sentence_for(frame, answer):
@@ -52,6 +54,9 @@ def frame_accepts(frame, noun):
 
     exclude_ids: never use (clashes with the frame's own sentence).
     noun_ids: hand-curated allowlist for when tags are too coarse.
+    locative_prep: for w/na frames, the noun's own locative_prep
+    field (in the data) must match -- which preposition a place takes
+    is a property of the noun (w mieście, na wsi), not of the frame.
     noun_tags: coarse semantic classes. Accepted if tags match OR
     the noun is explicitly allowed.
     """
@@ -61,6 +66,9 @@ def frame_accepts(frame, noun):
         return True
     if frame.get("noun_ids"):
         return False            # curated-only frame: the list IS the rule
+    want = frame.get("locative_prep")
+    if want and noun.get("locative_prep") != want:
+        return False
     required = frame.get("noun_tags")
     if not required:
         return True             # unconstrained frame accepts any noun
@@ -69,7 +77,8 @@ def frame_accepts(frame, noun):
 
 def build_question(noun, frame, qtype):
     case = frame["case"]
-    forms = forms_for(noun, case)
+    number = frame.get("number", "singular")
+    forms = forms_for(noun, case, number)
     if not forms:
         return None
     answer = forms[0]
@@ -91,7 +100,7 @@ def build_question(noun, frame, qtype):
         if len(pool) < 3:
             pool = [n for n in NOUNS if n["id"] != noun["id"]]
         others = random.sample(pool, min(3, len(pool)))
-        wrong = [forms_for(n, case)[0] for n in others if forms_for(n, case)]
+        wrong = [forms_for(n, case, number)[0] for n in others if forms_for(n, case, number)]
         q["options"] = random.sample([answer] + wrong, len([answer] + wrong))
     return q, {
         "accepted": forms,
@@ -106,6 +115,8 @@ def api_quiz():
 
     Tag rules:
       - a case name selects the case
+      - "plural" selects the plural frames (and plural answer forms);
+        without it only singular frames are served
       - a gender tag filters nouns
       - anything else filters frames (verbs, prepositions, negation)
     A noun is only ever paired with a frame it makes sense in.
@@ -115,11 +126,14 @@ def api_quiz():
     case = next((t for t in tags if t in
                  ("nominative", "genitive", "dative", "accusative",
                   "instrumental", "locative", "vocative")), "genitive")
+    plural = "plural" in tags
     gender_tags = [t for t in tags if t in GENDER_TAGS]
-    frame_tags = [t for t in tags if t not in GENDER_TAGS and t != case]
+    frame_tags = [t for t in tags if t not in GENDER_TAGS
+                  and t != case and t != "plural"]
 
     frames = [f for f in FRAMES
               if f["case"] == case
+              and f.get("number", "singular") == ("plural" if plural else "singular")
               and all(t in f["tags"] for t in frame_tags)]
     if not frames:
         return jsonify({"error": "no frames match those tags"}), 400
@@ -182,12 +196,14 @@ REFERENCE_TEMPLATES = {
     "genitive,neuter":       "references/genitive_neuter.html",
     "genitive,verbs":        "references/genitive_verbs.html",
     "genitive,prepositions": "references/genitive_prepositions.html",
+    "genitive,plural":       "references/genitive_plural.html",
     "locative":              "references/locative_all.html",
     "locative,feminine":     "references/locative_feminine.html",
     "locative,masculine":    "references/locative_masculine.html",
     "locative,neuter":       "references/locative_neuter.html",
     "locative,verbs":        "references/locative_verbs.html",
     "locative,prepositions": "references/locative_prepositions.html",
+    "locative,plural":       "references/locative_plural.html",
 }
 
 # English and Polish names for every case the drill page might be

@@ -21,6 +21,8 @@ grammar.
 
 - **Fill-in-the-blank drills** in two formats: multiple-choice and
   type-in (diacritics optional — the server normalizes answers).
+- **Plural drills**: quantity words and prepositions with plural
+  nouns (`kilo jabłek`, `w dwóch miastach`, `o wielu podróżach`).
 - **Semantic fit**: every question pairs a noun with a sentence frame it
   actually makes sense in (you will never see "bez studentki"). Frames
   filter nouns by semantic tags, a curated allowlist, or exclusions.
@@ -58,16 +60,16 @@ templates/references/       one reference panel per drill (TODO placeholders)
 
 ### Noun record schema
 
-* Note: still working out how to label the levels as A1, A2, B1 etc as this
-is a bit trickier than it seemed at first glance. Relying more on the
-frequency rank for now than the A/B/C levels.
+* Note: nouns are not labeled with CEFR levels (no official CEFR word
+list exists for Polish). `frequency_band`, derived from an OpenSubtitles
+corpus frequency rank, is used instead as the working measure of how
+common a word is.
 
 ```json
 {
   "id": 1,
   "noun": "pies",
   "gender": "masculine_animate",
-  "level": "B1",
   "english": "dog",
   "genitive_sg": "psa",
   "declensions": { "singular": { "genitive": ["psa"], "...": [] },
@@ -83,16 +85,23 @@ Declensions come from pl.wiktionary.org; the frequency fields are based
 on the OpenSubtitles corpus 50k word list (corpus frequency, not an
 official CEFR label).
 
+Place nouns also carry `locative_prep` (`"w"` / `"na"`): the locative
+preposition they take (`w mieście`, but `na wsi`, `na korytarzu`).
+The `w`/`na` sentence frames consult this field, so every new place
+noun needs it set — the frames then stay correct without edits.
+
 ## API
 
 - `GET /api/quiz?tags=case,gender,frame-tag` — 10 questions, no answers.
+  Add `plural` to the tags for plural drills (`tags=genitive,plural`).
 - `POST /api/answer` — `{quiz_id, question_id, response}` →
   `{correct, answer, sentence}`.
 
 ## Adding a new case section
 
 1. Add frames to `FRAMES` in `frames.py` (with `case`, sentence template,
-   and noun selection: `noun_tags` / `noun_ids` / `exclude_ids`).
+   and noun selection: `noun_tags` / `noun_ids` / `exclude_ids` /
+   `locative_prep`).
 2. Add a card to `templates/home.html` with drill links.
 3. Add reference files in `templates/references/` plus entries in
    `REFERENCE_TEMPLATES` (in `app.py`).

@@ -30,3 +30,6 @@ data/*.bak
 # Reference drafts (AI drafts kept locally for comparison; the real references
 # are written by hand one by one)
 templates/references/drafts/
+
+# Local prompt/TODO scratchpad
+notes
