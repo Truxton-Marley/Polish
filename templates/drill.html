@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>{{ case_en }} Drill</title>
+<style>
+  :root { font-family: Inter, system-ui, sans-serif; color: #111827; background: #f8fafc; }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px; }
+  .card { max-width: 560px; margin: 0 auto; background: #fff; border: 1px solid #e2e8f0;
+          border-radius: 12px; padding: 28px; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  h1 { font-size: 1.4rem; margin: 0 0 4px; }
+  .subtitle { color: #6b7280; margin: 0 0 18px; font-size: .95rem; }
+  .progress { height: 6px; background: #e5e7eb; border-radius: 3px; margin-bottom: 20px; }
+  .progress-bar { height: 100%; background: #dc2626; border-radius: 3px; transition: width .3s; }
+  .prompt { font-size: 1.15rem; margin-bottom: 6px; }
+  .hint { color: #6b7280; font-style: italic; margin-bottom: 16px; }
+  .blank { display: inline-block; min-width: 90px; border-bottom: 2px solid #111827;
+           text-align: center; font-weight: 600; padding: 0 6px; }
+  .options { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 8px 0 16px; }
+  button.option { padding: 12px; font-size: 1.05rem; border: 1px solid #d1d5db; border-radius: 8px;
+                  background: #fff; cursor: pointer; }
+  button.option:hover { background: #f3f4f6; }
+  button.option.correct { background: #dcfce7; border-color: #16a34a; }
+  button.option.wrong   { background: #fee2e2; border-color: #dc2626; }
+  button.option:disabled { cursor: default; opacity: .9; }
+  input[type=text] { width: 100%; padding: 12px; font-size: 1.05rem; border: 1px solid #d1d5db;
+                     border-radius: 8px; margin-bottom: 12px; }
+  input[type=text].correct { background: #dcfce7; border-color: #16a34a; }
+  input[type=text].wrong   { background: #fee2e2; border-color: #dc2626; }
+  .btn { padding: 12px 24px; font-size: 1rem; border: none; border-radius: 8px; cursor: pointer;
+         background: #dc2626; color: #fff; }
+  .btn:disabled { background: #d1d5db; }
+  .listen { display: inline-flex; align-items: center; margin-left: 10px; padding: 3px 10px;
+            font-size: .85rem; border: 1px solid #fecaca; border-radius: 999px;
+            background: #fef2f2; color: #b91c1c; cursor: pointer; vertical-align: middle; }
+  .chip { display: inline-flex; align-items: center; margin-left: 10px; padding: 3px 10px;
+          font-size: .8rem; border: 1px solid #fecaca; border-radius: 999px;
+          background: #fef2f2; color: #b91c1c; cursor: pointer; vertical-align: middle; }
+  .chip:hover { background: #fee2e2; }
+  #refPanel { border: 1px solid #e2e8f0; border-radius: 10px; background: #fbfbfd;
+              padding: 14px 16px; margin: 0 0 18px; font-size: .92rem; line-height: 1.45; }
+  #refPanel h2 { font-size: 1.05rem; margin: .2rem 0 .5rem; }
+  #refPanel h3 { font-size: .95rem; margin: 1rem 0 .3rem; color: #b91c1c; }
+  #refPanel table { border-collapse: collapse; width: 100%; margin: 6px 0 10px; }
+  #refPanel th, #refPanel td { border: 1px solid #e2e8f0; padding: 4px 8px;
+                               text-align: left; font-size: .84rem; }
+  #refPanel th { background: #f1f5f9; }
+  #refPanel td b { color: #b91c1c; }
+  #refPanel ul { margin: .3rem 0 .6rem; padding-left: 1.2rem; }
+  #refPanel li { margin-bottom: .25rem; }
+  .feedback { min-height: 28px; margin: 4px 0 14px; font-weight: 600; }
+  .feedback.ok  { color: #16a34a; }
+  .feedback.bad { color: #dc2626; }
+  .result { text-align: center; }
+  .result .score { font-size: 3rem; font-weight: 700; }
+  .tag { display: inline-block; background: #fef2f2; color: #b91c1c; border-radius: 999px;
+         padding: 2px 10px; font-size: .8rem; margin-left: 8px; vertical-align: middle; }
+</style>
+</head>
+<body>
+<main class="card" id="app">
+  <p style="margin:0 0 10px;"><a href="/" style="color:#b91c1c;text-decoration:none;">&larr; Home</a></p>
+  <h1>{{ case_en }} Drill <span class="tag">{{ case_pl }}</span>
+      <button class="chip" id="refToggle" aria-expanded="false">📖 Reference</button></h1>
+  <div id="refPanel" hidden>
+    {% include ref_template %}
+  </div>
+  <p class="subtitle">Fill in the {{ case_en|lower }}. 10 questions, two formats.</p>
+  <div class="progress"><div class="progress-bar" id="bar" style="width:0%"></div></div>
+  <p class="hint" id="counter" style="margin:0 0 14px;"></p>
+  <div id="stage">Loading…</div>
+</main>
+
+<script>
+// ---------------------------------------------------------------
+// 1. QUIZ FETCH
+//    The page contains NO data and NO answers. It asks the server
+//    for questions; only /api/answer can tell right from wrong.
+//    The tags come from the URL (?tags=genitive,feminine), so the
+//    same page serves every drill: home just links here with
+//    different tags. No tags in the URL = plain genitive.
+// ---------------------------------------------------------------
+const QUIZ_TAGS = new URLSearchParams(location.search).get("tags") || "genitive";
+
+// The server told us which case this page drills (genitive,
+// locative, ...), so the subtitle and prompts stay in sync with it.
+const CASE_EN = "{{ case_en }}";
+
+async function fetchQuiz() {
+  const res = await fetch(`/api/quiz?tags=${QUIZ_TAGS}`);
+  if (!res.ok) throw new Error(`quiz request failed: ${res.status}`);
+  return res.json();
+}
+
+// POST an answer, get the verdict — and, only now, the answer itself.
+async function checkAnswer(quizId, questionId, response) {
+  const res = await fetch("/api/answer", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ quiz_id: quizId, question_id: questionId, response }),
+  });
+  if (!res.ok) throw new Error(`answer request failed: ${res.status}`);
+  return res.json();
+}
+
+// ---------------------------------------------------------------
+// 2. HELPERS
+// ---------------------------------------------------------------
+// Speak Polish text with the browser's built-in TTS. We explicitly
+// look for a Polish voice so the system doesn't read Polish with
+// an English one (the default on many machines).
+function speak(text) {
+  if (!("speechSynthesis" in window)) return;
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = "pl-PL";
+  const plVoice = speechSynthesis.getVoices().find(v => v.lang.startsWith("pl"));
+  if (plVoice) u.voice = plVoice;
+  speechSynthesis.cancel();   // stop anything still playing
+  speechSynthesis.speak(u);
+}
+
+// ---------------------------------------------------------------
+// 3. GAME STATE
+//    The round is a QUEUE, not an index. A correct answer leaves
+//    the queue; a wrong answer goes to the back and returns until
+//    you get it right. `q.answer` is UNDEFINED until the server has
+//    revealed it (after your first attempt on this question).
+// ---------------------------------------------------------------
+const stage = document.getElementById("stage");
+const bar = document.getElementById("bar");
+let score = 0;      // answers correct on the FIRST attempt
+let quizLength = 0;
+let quizId = null;
+let queue = [];
+
+function renderQuestion() {
+  const q = queue[0];
+  const nounCell = `<span class="blank" id="blank">___</span>`;
+  const prompt = `${q.before} ${nounCell}${q.after ? " " + q.after : ""}`;
+  const hint = `(${q.english}: <b>${q.noun}</b>) · ${q.label}`;
+
+  bar.style.width = ((quizLength - queue.length) / quizLength * 100) + "%";
+  document.getElementById("counter").textContent =
+    `Question ${quizLength - queue.length + 1} of ${quizLength}` + (q.attempted ? " · repeat" : "");
+
+  if (q.type === "choice") {
+    stage.innerHTML = `
+      <p class="prompt">${prompt}</p>
+      <p class="hint">${hint}</p>
+      <div class="options">
+        ${q.options.map((o, i) =>
+          `<button class="option" data-value="${o}">${i + 1}. ${o}</button>`).join("")}
+      </div>
+      <p class="feedback" id="feedback"></p>
+      <button class="btn" id="next" disabled>Next</button>`;
+    stage.querySelectorAll("button.option").forEach(btn =>
+      btn.addEventListener("click", async () => {
+        // Lock the buttons immediately so nothing double-submits
+        // while the round-trip to the server is in flight.
+        stage.querySelectorAll("button.option").forEach(b => b.disabled = true);
+        const picked = btn.dataset.value;
+        const result = await checkAnswer(quizId, q.id, picked);
+        revealAnswer(result, picked);
+      })
+    );
+  } else {
+    stage.innerHTML = `
+      <p class="prompt">${prompt}</p>
+      <p class="hint">${hint}</p>
+      <input type="text" id="answer" placeholder="type the {{ case_en|lower }}…" autocomplete="off" />
+      <p class="feedback" id="feedback"></p>
+      <button class="btn" id="next" disabled>Next</button>`;
+    const input = document.getElementById("answer");
+    input.focus();
+    let inFlight = false;   // guards against Enter + blur double submit
+    const submit = async () => {
+      if (input.disabled || inFlight) return;
+      inFlight = true;
+      input.disabled = true;
+      const result = await checkAnswer(quizId, q.id, input.value);
+      revealAnswer(result, input.value);
+    };
+    input.addEventListener("keydown", e => { if (e.key === "Enter") submit(); });
+    input.addEventListener("blur", submit);
+    // Live check ONLY on repeats: after a first attempt the server
+    // has told us the answer, so this question's answer is no
+    // longer a secret. On first sight of a question we can't do
+    // this — the answer is on the server, not here.
+    if (q.answer !== undefined) {
+      input.addEventListener("input", () => {
+        if (!input.disabled && input.value === q.answer) submit();
+      });
+    }
+  }
+}
+
+// One function for both formats: apply the server's verdict.
+function revealAnswer(result, picked) {
+  const q = queue[0];
+  q.answer = result.answer;       // cache for the repeat's live check
+  q.sentence = result.sentence;
+  const ok = result.correct;
+  if (ok && !q.attempted) score++;
+
+  if (q.type === "choice") {
+    stage.querySelectorAll("button.option").forEach(b => {
+      if (b.dataset.value === result.answer) b.classList.add("correct");
+      else if (b.dataset.value === picked && !ok) b.classList.add("wrong");
+    });
+  } else {
+    const input = document.getElementById("answer");
+    input.classList.add(ok ? "correct" : "wrong");
+  }
+
+  const fb = document.getElementById("feedback");
+  fb.textContent = ok ? "Dobrze! ✓" : `Not quite — it's “${result.answer}”.`;
+  fb.className = "feedback " + (ok ? "ok" : "bad");
+
+  // Fill the correct form into the sentence itself — wrong or right,
+  // you end the question looking at the full, correct sentence.
+  const blank = document.getElementById("blank");
+  if (blank) blank.textContent = result.answer;
+
+  const next = document.getElementById("next");
+  next.disabled = false;
+
+  // Audio: read the completed sentence aloud once, and attach a
+  // small replay chip to the sentence itself, so it sits right
+  // next to the words you're listening to. The button row below
+  // stays reserved for Next.
+  speak(result.sentence);
+  const replay = document.createElement("button");
+  replay.className = "listen";
+  replay.textContent = "🔊";
+  replay.title = "Listen again";
+  replay.setAttribute("aria-label", "Listen again");
+  replay.addEventListener("click", () => speak(result.sentence));
+  blank.closest("p.prompt").appendChild(replay);
+
+  // Enter after reviewing: advances to the next question.
+  const enterToAdvance = (e) => {
+    if (e.key !== "Enter" || e.target.tagName === "INPUT" || e.target.tagName === "BUTTON") return;
+    advance();
+  };
+
+  // Exactly once per question, however it's triggered.
+  let advanced = false;
+  const advance = () => {
+    if (advanced) return;
+    advanced = true;
+    document.removeEventListener("keydown", enterToAdvance);
+    const answered = queue.shift();
+    if (!ok) {                      // wrong: mark and requeue at the back
+      answered.attempted = true;
+      queue.push(answered);
+    }
+    queue.length ? renderQuestion() : renderResults();
+  };
+  next.addEventListener("click", advance);
+
+  // Type-in: do NOT focus the Next button, so the Enter that
+  // submits can't also advance. A later Enter — after reading — does.
+  if (q.type !== "type") next.focus();
+
+  document.addEventListener("keydown", enterToAdvance);
+}
+
+// ---------------------------------------------------------------
+// 4. RESULTS
+// ---------------------------------------------------------------
+function renderResults() {
+  bar.style.width = "100%";
+  stage.innerHTML = `
+    <div class="result">
+      <p class="score">${score} / ${quizLength}</p>
+      <p>${score === quizLength ? "Perfekcyjnie!" : score >= 7 ? "Dobra robota!" : "Jeszcze raz!"}</p>
+      <button class="btn" id="restart">Again</button>
+    </div>`;
+  document.getElementById("restart").addEventListener("click", () => location.reload());
+
+  speak(score === quizLength ? "Gratulacje! Wszystkie odpowiedzi są poprawne."
+                              : "Dobra robota. Tak do następnego razu.");
+}
+
+// Keyboard shortcuts: pressing 1–4 answers a multiple-choice question.
+document.addEventListener("keydown", (e) => {
+  const q = queue[0];
+  if (!q || q.type !== "choice") return;
+  const btns = stage.querySelectorAll("button.option");
+  const idx = parseInt(e.key, 10) - 1;
+  if (idx >= 0 && idx < btns.length && !btns[idx].disabled) btns[idx].click();
+});
+
+// ---------------------------------------------------------------
+// 4b. REFERENCE PANEL — one chip toggles this drill's cheat sheet.
+//     The content itself was rendered server-side, matched to the
+//     same ?tags= as the quiz.
+// ---------------------------------------------------------------
+const refToggle = document.getElementById("refToggle");
+const refPanel = document.getElementById("refPanel");
+refToggle.addEventListener("click", () => {
+  refPanel.hidden = !refPanel.hidden;
+  refToggle.setAttribute("aria-expanded", String(!refPanel.hidden));
+  refToggle.textContent = refPanel.hidden ? "📖 Reference" : "📖 Hide reference";
+});
+
+// ---------------------------------------------------------------
+// 5. BOOTSTRAP — everything starts from one fetch.
+// ---------------------------------------------------------------
+fetchQuiz().then(data => {
+  quizId = data.quiz_id;
+  quizLength = data.questions.length;
+  // Show which drill this is, e.g. "genitive, feminine".
+  document.querySelector(".subtitle").textContent =
+    `Fill in the ${CASE_EN.toLowerCase()} · drill: ${QUIZ_TAGS.split(",").join(", ")}.`;
+  queue = data.questions.map(q => ({ ...q, attempted: false }));
+  renderQuestion();
+}).catch(err => {
+  stage.innerHTML = `<p class="feedback bad">Could not load the quiz: ${err.message}</p>`;
+});
+</script>
+</body>
+</html>

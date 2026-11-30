@@ -1,0 +1,608 @@
+{
+  "1": [
+    "animal"
+  ],
+  "2": [
+    "animal"
+  ],
+  "3": [
+    "animal"
+  ],
+  "4": [
+    "person"
+  ],
+  "5": [
+    "person"
+  ],
+  "6": [
+    "person"
+  ],
+  "7": [
+    "person"
+  ],
+  "8": [
+    "person"
+  ],
+  "9": [
+    "person"
+  ],
+  "10": [
+    "person"
+  ],
+  "11": [
+    "person"
+  ],
+  "12": [
+    "person"
+  ],
+  "13": [
+    "person"
+  ],
+  "14": [
+    "person"
+  ],
+  "15": [
+    "person"
+  ],
+  "16": [
+    "person"
+  ],
+  "17": [
+    "person"
+  ],
+  "18": [
+    "person"
+  ],
+  "19": [
+    "person"
+  ],
+  "20": [
+    "person"
+  ],
+  "21": [
+    "person"
+  ],
+  "22": [
+    "person"
+  ],
+  "23": [
+    "person"
+  ],
+  "24": [
+    "person"
+  ],
+  "25": [
+    "person"
+  ],
+  "26": [
+    "person"
+  ],
+  "27": [
+    "person"
+  ],
+  "28": [
+    "person"
+  ],
+  "29": [
+    "person"
+  ],
+  "30": [
+    "person"
+  ],
+  "31": [
+    "object"
+  ],
+  "32": [
+    "place"
+  ],
+  "33": [
+    "vehicle"
+  ],
+  "34": [
+    "vehicle"
+  ],
+  "35": [
+    "vehicle"
+  ],
+  "36": [
+    "vehicle"
+  ],
+  "37": [
+    "vehicle"
+  ],
+  "38": [
+    "object"
+  ],
+  "39": [
+    "object"
+  ],
+  "40": [
+    "object"
+  ],
+  "41": [
+    "object"
+  ],
+  "42": [
+    "object"
+  ],
+  "43": [
+    "object"
+  ],
+  "44": [
+    "object"
+  ],
+  "45": [
+    "object"
+  ],
+  "46": [
+    "object"
+  ],
+  "47": [
+    "object"
+  ],
+  "48": [
+    "object"
+  ],
+  "49": [
+    "food",
+    "activity"
+  ],
+  "50": [
+    "food"
+  ],
+  "51": [
+    "food"
+  ],
+  "52": [
+    "food"
+  ],
+  "53": [
+    "drink"
+  ],
+  "54": [
+    "abstract"
+  ],
+  "55": [
+    "place"
+  ],
+  "56": [
+    "time"
+  ],
+  "57": [
+    "time"
+  ],
+  "58": [
+    "time"
+  ],
+  "59": [
+    "time"
+  ],
+  "60": [
+    "abstract",
+    "time"
+  ],
+  "61": [
+    "person"
+  ],
+  "62": [
+    "person"
+  ],
+  "63": [
+    "person"
+  ],
+  "64": [
+    "person"
+  ],
+  "65": [
+    "person"
+  ],
+  "66": [
+    "person"
+  ],
+  "67": [
+    "person"
+  ],
+  "68": [
+    "activity",
+    "place"
+  ],
+  "69": [
+    "place",
+    "activity"
+  ],
+  "70": [
+    "object"
+  ],
+  "71": [
+    "activity"
+  ],
+  "72": [
+    "drink"
+  ],
+  "73": [
+    "drink"
+  ],
+  "74": [
+    "drink"
+  ],
+  "75": [
+    "food"
+  ],
+  "76": [
+    "object"
+  ],
+  "77": [
+    "object"
+  ],
+  "78": [
+    "object"
+  ],
+  "79": [
+    "place"
+  ],
+  "80": [
+    "activity"
+  ],
+  "81": [
+    "abstract"
+  ],
+  "82": [
+    "abstract"
+  ],
+  "83": [
+    "activity"
+  ],
+  "84": [
+    "abstract"
+  ],
+  "85": [
+    "time"
+  ],
+  "86": [
+    "person"
+  ],
+  "87": [
+    "place"
+  ],
+  "88": [
+    "place"
+  ],
+  "89": [
+    "abstract"
+  ],
+  "90": [
+    "animal"
+  ],
+  "91": [
+    "place"
+  ],
+  "92": [
+    "abstract"
+  ],
+  "93": [
+    "abstract"
+  ],
+  "94": [
+    "abstract"
+  ],
+  "95": [
+    "abstract"
+  ],
+  "96": [
+    "abstract"
+  ],
+  "97": [
+    "place"
+  ],
+  "98": [
+    "food"
+  ],
+  "99": [
+    "drink"
+  ],
+  "100": [
+    "food"
+  ],
+  "101": [
+    "person"
+  ],
+  "102": [
+    "person"
+  ],
+  "103": [
+    "person"
+  ],
+  "104": [
+    "person"
+  ],
+  "105": [
+    "person"
+  ],
+  "106": [
+    "person"
+  ],
+  "107": [
+    "person"
+  ],
+  "108": [
+    "person"
+  ],
+  "109": [
+    "person"
+  ],
+  "110": [
+    "person"
+  ],
+  "111": [
+    "person"
+  ],
+  "112": [
+    "person"
+  ],
+  "113": [
+    "person"
+  ],
+  "114": [
+    "person"
+  ],
+  "115": [
+    "person"
+  ],
+  "116": [
+    "person"
+  ],
+  "117": [
+    "person"
+  ],
+  "118": [
+    "person"
+  ],
+  "119": [
+    "person"
+  ],
+  "120": [
+    "person"
+  ],
+  "121": [
+    "object"
+  ],
+  "122": [
+    "object"
+  ],
+  "123": [
+    "object"
+  ],
+  "124": [
+    "object",
+    "time"
+  ],
+  "125": [
+    "object"
+  ],
+  "126": [
+    "object"
+  ],
+  "127": [
+    "object"
+  ],
+  "128": [
+    "object"
+  ],
+  "129": [
+    "object"
+  ],
+  "130": [
+    "object"
+  ],
+  "131": [
+    "place"
+  ],
+  "132": [
+    "place"
+  ],
+  "133": [
+    "place"
+  ],
+  "134": [
+    "place"
+  ],
+  "135": [
+    "place"
+  ],
+  "136": [
+    "place"
+  ],
+  "137": [
+    "place"
+  ],
+  "138": [
+    "object"
+  ],
+  "139": [
+    "object"
+  ],
+  "140": [
+    "object"
+  ],
+  "141": [
+    "object"
+  ],
+  "142": [
+    "object"
+  ],
+  "143": [
+    "object"
+  ],
+  "144": [
+    "object"
+  ],
+  "145": [
+    "place"
+  ],
+  "146": [
+    "abstract"
+  ],
+  "147": [
+    "abstract"
+  ],
+  "148": [
+    "abstract"
+  ],
+  "149": [
+    "abstract"
+  ],
+  "150": [
+    "time"
+  ],
+  "151": [
+    "person"
+  ],
+  "152": [
+    "person"
+  ],
+  "153": [
+    "person"
+  ],
+  "154": [
+    "person"
+  ],
+  "155": [
+    "person"
+  ],
+  "156": [
+    "place"
+  ],
+  "157": [
+    "place"
+  ],
+  "158": [
+    "place"
+  ],
+  "159": [
+    "place"
+  ],
+  "160": [
+    "place"
+  ],
+  "161": [
+    "time"
+  ],
+  "162": [
+    "time"
+  ],
+  "163": [
+    "time"
+  ],
+  "164": [
+    "time"
+  ],
+  "165": [
+    "time"
+  ],
+  "166": [
+    "abstract"
+  ],
+  "167": [
+    "object",
+    "drink"
+  ],
+  "168": [
+    "object"
+  ],
+  "169": [
+    "object"
+  ],
+  "170": [
+    "object"
+  ],
+  "171": [
+    "object"
+  ],
+  "172": [
+    "object"
+  ],
+  "173": [
+    "object"
+  ],
+  "174": [
+    "object"
+  ],
+  "175": [
+    "person"
+  ],
+  "176": [
+    "body"
+  ],
+  "177": [
+    "body"
+  ],
+  "178": [
+    "body"
+  ],
+  "179": [
+    "body"
+  ],
+  "180": [
+    "abstract"
+  ],
+  "181": [
+    "object"
+  ],
+  "182": [
+    "place"
+  ],
+  "183": [
+    "vehicle"
+  ],
+  "184": [
+    "object"
+  ],
+  "185": [
+    "place"
+  ],
+  "186": [
+    "place"
+  ],
+  "187": [
+    "body"
+  ],
+  "188": [
+    "body"
+  ],
+  "189": [
+    "food"
+  ],
+  "190": [
+    "food"
+  ],
+  "191": [
+    "drink"
+  ],
+  "192": [
+    "activity"
+  ],
+  "193": [
+    "activity"
+  ],
+  "194": [
+    "abstract"
+  ],
+  "195": [
+    "abstract"
+  ],
+  "196": [
+    "place"
+  ],
+  "197": [
+    "place"
+  ],
+  "198": [
+    "time"
+  ],
+  "199": [
+    "body"
+  ],
+  "200": [
+    "body"
+  ]
+}

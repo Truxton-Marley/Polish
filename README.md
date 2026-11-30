@@ -1,0 +1,112 @@
+# Polish Grammar Drills
+
+A Flask web app for drilling Polish grammatical cases — started with the
+genitive, now also covering the locative. Built as a learning project:
+every piece (routing, quiz engine, semantic-fit system) is intentionally
+plain and readable.
+
+
+AI assisted build. Some of the sample questions are a bit akward for now, but
+I'll be trying to fix this.
+
+
+Intending to add more sections for grammar and diverse content beyond just
+grammar.
+
+
+**Code: MIT** (see [LICENSE](LICENSE)) · **Data: CC BY-SA 3.0** (see
+[Data sources & attribution](#data-sources--attribution))
+
+## What it does
+
+- **Fill-in-the-blank drills** in two formats: multiple-choice and
+  type-in (diacritics optional — the server normalizes answers).
+- **Semantic fit**: every question pairs a noun with a sentence frame it
+  actually makes sense in (you will never see "bez studentki"). Frames
+  filter nouns by semantic tags, a curated allowlist, or exclusions.
+- **Server-side answer checking**: `/api/quiz` serves questions without
+  answers; only `POST /api/answer` ever says right or wrong. One scoring
+  truth, ready to move into SQLite.
+- **Case-aware pages**: one drill page serves every case; the home page
+  links into it (`/drill?tags=locative,feminine`).
+- **Reference panels**: each drill has a "📖 Reference" chip with an
+  explanations panel matched to that drill.
+- **Audio**: sentences are read aloud with the browser's built-in
+  `speechSynthesis` (pl-PL voice), with a replay chip on each sentence.
+
+## Quickstart
+
+```bash
+pip install flask
+python3 app.py
+```
+
+Then open http://127.0.0.1:5001
+
+## Project structure
+
+```
+app.py                      Flask app: routes, quiz API, answer checking
+frames.py                   FRAMES: sentence frames per case (content layer)
+data/nouns_mvp_sample.json   200 nouns with full declensions (MVP sample,
+                            a larger set is planned)
+data/noun_tags.json         id → semantic tags, human-editable
+templates/home.html         landing page (one card per case)
+templates/drill.html        the drill page (fetches /api/quiz client-side)
+templates/references/       one reference panel per drill (TODO placeholders)
+```
+
+### Noun record schema
+
+* Note: still working out how to label the levels as A1, A2, B1 etc as this
+is a bit trickier than it seemed at first glance. Relying more on the
+frequency rank for now than the A/B/C levels.
+
+```json
+{
+  "id": 1,
+  "noun": "pies",
+  "gender": "masculine_animate",
+  "level": "B1",
+  "english": "dog",
+  "genitive_sg": "psa",
+  "declensions": { "singular": { "genitive": ["psa"], "...": [] },
+                   "plural":   { "genitive": ["psów"], "...": [] } },
+  "tags": ["animal"],
+  "frequency_rank": 1321,
+  "frequency_form": "pies",
+  "frequency_band": "common"
+}
+```
+
+Declensions come from pl.wiktionary.org; the frequency fields are based
+on the OpenSubtitles corpus 50k word list (corpus frequency, not an
+official CEFR label).
+
+## API
+
+- `GET /api/quiz?tags=case,gender,frame-tag` — 10 questions, no answers.
+- `POST /api/answer` — `{quiz_id, question_id, response}` →
+  `{correct, answer, sentence}`.
+
+## Adding a new case section
+
+1. Add frames to `FRAMES` in `frames.py` (with `case`, sentence template,
+   and noun selection: `noun_tags` / `noun_ids` / `exclude_ids`).
+2. Add a card to `templates/home.html` with drill links.
+3. Add reference files in `templates/references/` plus entries in
+   `REFERENCE_TEMPLATES` (in `app.py`).
+
+The data already carries all 7 cases, so no data changes are needed.
+
+## Data sources & attribution
+
+- **Declensions**: all paradigm data was extracted from
+  [pl.wiktionary.org](https://pl.wiktionary.org), whose text is licensed
+  under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+  This project's derived data files (`data/*.json`) carry that license
+  along with this attribution.
+- **Frequency bands**: based on the
+  [FrequencyWords](https://github.com/hermitdave/FrequencyWords) Polish
+  50k list (OpenSubtitles corpus, 2018).
+

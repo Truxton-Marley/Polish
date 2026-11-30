@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+
+# Environment / secrets
+.env
+instance/
+
+# Local databases (when SQLite lands, keep data out of the repo)
+*.sqlite
+*.sqlite3
+flask_session/
+
+# macOS
+.DS_Store
+
+# One-time backups (git history replaces these)
+data/*.bak
+*.bak
+
+# Editors
+.vscode/
+.idea/
+
+# Reference drafts (AI drafts kept locally for comparison; the real references
+# are written by hand one by one)
+templates/references/drafts/
