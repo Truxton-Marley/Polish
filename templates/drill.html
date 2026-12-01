@@ -63,7 +63,8 @@
 <main class="card" id="app">
   <p style="margin:0 0 10px;"><a href="/" style="color:#b91c1c;text-decoration:none;">&larr; Home</a></p>
   <h1>{{ case_en }} Drill <span class="tag">{{ case_pl }}</span>
-      <button class="chip" id="refToggle" aria-expanded="false">📖 Reference</button></h1>
+      <button class="chip" id="refToggle" aria-expanded="false">📖 Reference</button>
+      <span class="chip" id="todayChip" style="cursor: default;">today: —</span></h1>
   <div id="refPanel" hidden>
     {% include ref_template %}
   </div>
@@ -134,6 +135,15 @@ let score = 0;      // answers correct on the FIRST attempt
 let quizLength = 0;
 let quizId = null;
 let queue = [];
+// Today's running total, across ALL drills (primed from
+// /api/progress on load, then incremented locally per answer:
+// the server already told us `correct`, so no refetch needed).
+let todayAnswered = 0, todayCorrect = 0;
+
+function updateTodayChip() {
+  document.getElementById("todayChip").textContent =
+    `today: ${todayCorrect}/${todayAnswered}`;
+}
 
 function renderQuestion() {
   const q = queue[0];
@@ -203,6 +213,8 @@ function revealAnswer(result, picked) {
   q.sentence = result.sentence;
   const ok = result.correct;
   if (ok && !q.attempted) score++;
+  todayAnswered++; if (ok) todayCorrect++;
+  updateTodayChip();
 
   if (q.type === "choice") {
     stage.querySelectorAll("button.option").forEach(b => {
@@ -309,6 +321,14 @@ refToggle.addEventListener("click", () => {
 // ---------------------------------------------------------------
 // 5. BOOTSTRAP — everything starts from one fetch.
 // ---------------------------------------------------------------
+// Prime the today chip from the server so it starts where earlier
+// sessions left off, then let local increments take over.
+fetch("/api/progress").then(r => r.json()).then(pr => {
+  todayAnswered = pr.today.answered;
+  todayCorrect = pr.today.correct;
+  updateTodayChip();
+}).catch(() => {});   // chip just stays "—" if this fails
+
 fetchQuiz().then(data => {
   quizId = data.quiz_id;
   quizLength = data.questions.length;

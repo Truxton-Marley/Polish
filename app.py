@@ -1,12 +1,20 @@
-from flask import Flask, render_template, jsonify, request
+from datetime import date, datetime
+from flask import Flask, render_template, jsonify, redirect, request, session
+import os
 import json
 import random
 import unicodedata
 import uuid
 
+import db
+import progress
+import settings
 from frames import FRAMES
 
 app = Flask(__name__)
+app.secret_key = os.environ.get("SECRET_KEY", "dev-only-secret")
+app.config["DATABASE"] = os.path.join(app.instance_path, "polish.sqlite3")
+app.teardown_appcontext(db.close_db)
 
 with open("data/nouns_mvp_sample.json", encoding="utf-8") as f:
     NOUNS = json.load(f)
@@ -103,11 +111,18 @@ def build_question(noun, frame, qtype):
         wrong = [forms_for(n, case, number)[0] for n in others if forms_for(n, case, number)]
         q["options"] = random.sample([answer] + wrong, len([answer] + wrong))
     return q, {
+        "noun_id": noun["id"],
         "accepted": forms,
         "answer": answer,
         "sentence": sentence_for(frame, answer),
     }
 
+
+@app.before_request
+def ensure_user():
+    """Give every browser a stable anonymous id."""
+    if "user_id" not in session:
+        session["user_id"] = uuid.uuid4().hex
 
 @app.get("/api/quiz")
 def api_quiz():
@@ -143,6 +158,15 @@ def api_quiz():
         allowed = set().union(*(GENDER_TAGS[t] for t in gender_tags))
         nouns = [n for n in NOUNS if n["gender"] in allowed]
 
+    # The user's level is a frequency-rank ceiling: only words at
+    # least this common may appear. A word with no rank can't prove
+    # it qualifies, so it's out while any level is set.
+    level = settings.get_settings(db.get_db(), session["user_id"])["level"]
+    if level:
+        nouns = [n for n in nouns
+                 if n.get("frequency_rank") is not None
+                 and n["frequency_rank"] <= level]
+
     usable = [n for n in nouns if any(frame_accepts(f, n) for f in frames)]
     if not usable:
         return jsonify({"error": "no noun fits these frames"}), 400
@@ -177,12 +201,63 @@ def api_answer():
     entry = quiz[question_id]
     response = data.get("response", "")
     correct = normalize(response) in (normalize(f) for f in entry["accepted"])
+    user_id = session["user_id"]
+    conn = db.get_db()
+    now = datetime.now().isoformat(timespec="seconds")
+    today = date.today().isoformat()
+
+    # Fact 1: this word was answered.
+    row = conn.execute(
+        "SELECT seen, correct, streak, status FROM word_progress"
+        " WHERE user_id = ? AND noun_id = ?",
+        (user_id, entry["noun_id"]),
+    ).fetchone()
+
+    if row is None:
+        seen, correct_count, streak = 1, int(correct), int(correct)
+        status = "learning"                    # first answer: new -> learning
+    else:
+        seen = row["seen"] + 1
+        correct_count = row["correct"] + int(correct)
+        streak = row["streak"] + 1 if correct else 0
+        status = row["status"]
+        if correct and status == "learning" and streak >= 3:
+            status = "known"                    # streak of 3: learned
+        elif not correct and status == "known":
+            status = "learning"                 # a miss undoes mastery
+
+    conn.execute(
+        "INSERT INTO word_progress"
+        " (user_id, noun_id, status, seen, correct, streak, last_seen)"
+        " VALUES (?, ?, ?, ?, ?, ?, ?)"
+        " ON CONFLICT(user_id, noun_id) DO UPDATE SET"
+        "  status=excluded.status, seen=excluded.seen,"
+        "  correct=excluded.correct, streak=excluded.streak,"
+        "  last_seen=excluded.last_seen",
+        (user_id, entry["noun_id"], status, seen, correct_count, streak, now),
+    )
+
+    # Fact 2: something was answered today.
+    conn.execute(
+        "INSERT INTO daily_activity (user_id, day, answered, correct)"
+        " VALUES (?, ?, 1, ?)"
+        " ON CONFLICT(user_id, day) DO UPDATE SET"
+        "  answered = answered + 1, correct = correct + excluded.correct",
+        (user_id, today, int(correct)),
+    )
+
+    conn.commit()   # both facts become visible together, or not at all
     return jsonify({
         "correct": correct,
         "answer": entry["answer"],
         "sentence": entry["sentence"],
     })
 
+
+@app.get("/api/progress")
+def api_progress():
+    return jsonify(progress.get_progress(
+        db.get_db(), session["user_id"], len(NOUNS)))
 
 # Reference material for the drill page, matched on the same ?tags=
 # that selects the quiz, so a drill and its cheat sheet can never
@@ -242,10 +317,54 @@ def drill():
                            case_en=case_en, case_pl=case_pl)
 
 
+@app.get("/settings")
+def settings_page():
+    """The one form-driven page: no fetch, a classic form POST.
+    Settings are stored facts (the user's own choices), so they go
+    straight into user_settings."""
+    s = settings.get_settings(db.get_db(), session["user_id"])
+    return render_template("settings.html", s=s,
+                           total_words=len(NOUNS),
+                           saved=request.args.get("saved") == "1")
+
+
+@app.post("/settings")
+def settings_save():
+    """POST /settings — validate lightly, store, redirect. PRG
+    (Post-Redirect-Get): the redirect makes refreshing the page
+    re-GET instead of silently re-submitting the form."""
+    form = request.form
+
+    level_raw = (form.get("level") or "").strip()
+    level = int(level_raw) if level_raw.isdigit() else None
+
+    def positive_int(name, fallback):
+        # Bad or empty goal fields fall back to their default
+        # rather than crashing the save.
+        try:
+            v = int(form.get(name))
+        except (TypeError, ValueError):
+            return fallback
+        return v if v > 0 else fallback
+
+    settings.save_settings(
+        db.get_db(), session["user_id"], level,
+        positive_int("daily_goal", settings.DEFAULTS["daily_goal"]),
+        positive_int("weekly_goal", settings.DEFAULTS["weekly_goal"]),
+        positive_int("monthly_goal", settings.DEFAULTS["monthly_goal"]),
+    )
+    return redirect("/settings?saved=1")
+
+
 @app.get("/")
 def home():
-    return render_template("home.html")
+    p = progress.get_progress(db.get_db(), session["user_id"], len(NOUNS))
+    s = settings.get_settings(db.get_db(), session["user_id"])
+    return render_template("home.html", p=p, s=s)
 
 
 if __name__ == "__main__":
+    os.makedirs(app.instance_path, exist_ok=True)
+    with app.app_context():
+        db.init_db()
     app.run(debug=True, port=5001)

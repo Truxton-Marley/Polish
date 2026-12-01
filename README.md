@@ -27,14 +27,18 @@ grammar.
   actually makes sense in (you will never see "bez studentki"). Frames
   filter nouns by semantic tags, a curated allowlist, or exclusions.
 - **Server-side answer checking**: `/api/quiz` serves questions without
-  answers; only `POST /api/answer` ever says right or wrong. One scoring
-  truth, ready to move into SQLite.
+  answers; only `POST /api/answer` ever says right or wrong, and records
+  the result in SQLite as facts (per-word progress and daily activity).
 - **Case-aware pages**: one drill page serves every case; the home page
   links into it (`/drill?tags=locative,feminine`).
 - **Reference panels**: each drill has a "📖 Reference" chip with an
   explanations panel matched to that drill.
 - **Audio**: sentences are read aloud with the browser's built-in
   `speechSynthesis` (pl-PL voice), with a replay chip on each sentence.
+- **Progress tracking**: every answer is stored in SQLite as facts
+  (word progress, daily activity); mastery, streak and points are
+  derived at read time. A settings page sets a word-rarity level
+  (frequency-rank ceiling) and answer-count goals.
 
 ## Quickstart
 
@@ -45,16 +49,24 @@ python3 app.py
 
 Then open http://127.0.0.1:5001
 
+Sessions are signed with a `SECRET_KEY` read from the environment; the
+hardcoded fallback exists only so a fresh clone boots. Set a real one in
+production.
+
 ## Project structure
 
 ```
 app.py                      Flask app: routes, quiz API, answer checking
 frames.py                   FRAMES: sentence frames per case (content layer)
-data/nouns_mvp_sample.json   200 nouns with full declensions (MVP sample,
+db.py                       SQLite connection layer (one per request)
+progress.py                 derived numbers: mastery, streak, points
+settings.py                 stored settings: level ceiling, answer goals
+schema.sql                  word_progress / daily_activity / user_settings
+data/nouns_mvp_sample.json   300 nouns with full declensions (MVP sample,
                             a larger set is planned)
-data/noun_tags.json         id → semantic tags, human-editable
-templates/home.html         landing page (one card per case)
+templates/home.html         landing page (case cards + progress scoreboard)
 templates/drill.html        the drill page (fetches /api/quiz client-side)
+templates/settings.html     level + goals form (classic POST + redirect)
 templates/references/       one reference panel per drill (TODO placeholders)
 ```
 

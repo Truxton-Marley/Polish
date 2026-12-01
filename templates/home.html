@@ -28,12 +28,31 @@
   .drills a small { display: block; color: #6b7280; font-weight: 400; margin-top: 2px; }
   .tag { display: inline-block; background: #fef2f2; color: #b91c1c; border-radius: 999px;
          padding: 2px 10px; font-size: .8rem; margin-left: 8px; vertical-align: middle; }
+  /* Scoreboard stats reuse the drill-card look; the big number is
+     the fact, the small label says what it measures. */
+  .stat b { display: block; font-size: 1.3rem; margin-bottom: 2px; }
 </style>
 </head>
 <body>
 <main class="wrap">
   <h1>Polish Grammar <span class="tag">gramatyka</span></h1>
   <p class="page-subtitle">Case drills built on 300 common nouns with full declensions.</p>
+
+  <!-- Scoreboard: every number here is DERIVED at read time from
+       the facts in SQLite. Nothing below is stored as a number. -->
+  <section class="card" style="margin-bottom: 20px;">
+    <h2 style="margin-top: 0;">Your progress
+      <span class="tag" style="margin-left: 6px;">🔥 {{ p.streak }} day{{ "s" if p.streak != 1 }} streak</span>
+      <a href="/settings" class="tag" style="text-decoration: none;" title="Level and goals">⚙</a></h2>
+    <div class="drills" style="grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));">
+      <a class="stat"><b>{{ p.today.correct }} / {{ p.today.answered }}</b>
+        <small>{% if p.today.answered >= s.daily_goal %}today · goal met ✓{% else %}today · goal {{ s.daily_goal }} answers{% endif %}</small></a>
+      <a class="stat"><b>{{ p.words.known }} / {{ p.words.known + p.words.learning + p.words.new }}</b><small>words known</small></a>
+      <a class="stat"><b>{{ p.avg_mastery }}%</b><small>average mastery</small></a>
+      <a class="stat"><b>{{ p.week.correct }} / {{ p.week.answered }}</b><small>this week · goal {{ s.weekly_goal }} answers</small></a>
+      <a class="stat"><b>{{ p.points }}</b><small>points · 10 per correct</small></a>
+    </div>
+  </section>
 
   <div class="cards">
   <section class="card">
