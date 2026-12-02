@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "verb": "być",
+    "aspect": "imperfective",
+    "perfective": null,
+    "english": "to be",
+    "class": "irregular",
+    "present": {
+      "ja": "jestem", "ty": "jesteś", "on": "jest",
+      "my": "jesteśmy", "wy": "jesteście", "oni": "są"
+    }
+  },
+  {
+    "id": 2,
+    "verb": "mieć",
+    "aspect": "imperfective",
+    "perfective": null,
+    "english": "to have",
+    "class": "irregular",
+    "present": {
+      "ja": "mam", "ty": "masz", "on": "ma",
+      "my": "mamy", "wy": "macie", "oni": "mają"
+    }
+  },
+  {
+    "id": 3,
+    "verb": "móc",
+    "aspect": "imperfective",
+    "perfective": null,
+    "english": "can, to be able to",
+    "class": "irregular",
+    "present": {
+      "ja": "mogę", "ty": "możesz", "on": "może",
+      "my": "możemy", "wy": "możecie", "oni": "mogą"
+    }
+  },
+  {
+    "id": 4,
+    "verb": "musieć",
+    "aspect": "imperfective",
+    "perfective": null,
+    "english": "to have to, must",
+    "class": "regular",
+    "present": {
+      "ja": "muszę", "ty": "musisz", "on": "musi",
+      "my": "musimy", "wy": "musicie", "oni": "muszą"
+    }
+  },
+  {
+    "id": 5,
+    "verb": "chcieć",
+    "aspect": "imperfective",
+    "perfective": null,
+    "english": "to want",
+    "class": "irregular",
+    "present": {
+      "ja": "chcę", "ty": "chcesz", "on": "chce",
+      "my": "chcemy", "wy": "chcecie", "oni": "chcą"
+    }
+  },
+  {
+    "id": 6,
+    "verb": "robić",
+    "aspect": "imperfective",
+    "perfective": "zrobić",
+    "english": "to do, to make",
+    "class": "regular",
+    "present": {
+      "ja": "robię", "ty": "robisz", "on": "robi",
+      "my": "robimy", "wy": "robicie", "oni": "robią"
+    }
+  },
+  {
+    "id": 7,
+    "verb": "mówić",
+    "aspect": "imperfective",
+    "perfective": "powiedzieć",
+    "english": "to speak, to say",
+    "class": "regular",
+    "present": {
+      "ja": "mówię", "ty": "mówisz", "on": "mówi",
+      "my": "mówimy", "wy": "mówicie", "oni": "mówią"
+    }
+  },
+  {
+    "id": 8,
+    "verb": "widzieć",
+    "aspect": "imperfective",
+    "perfective": "zobaczyć",
+    "english": "to see",
+    "class": "regular",
+    "present": {
+      "ja": "widzę", "ty": "widzisz", "on": "widzi",
+      "my": "widzimy", "wy": "widzicie", "oni": "widzą"
+    }
+  },
+  {
+    "id": 9,
+    "verb": "czytać",
+    "aspect": "imperfective",
+    "perfective": "przeczytać",
+    "english": "to read",
+    "class": "regular",
+    "present": {
+      "ja": "czytam", "ty": "czytasz", "on": "czyta",
+      "my": "czytamy", "wy": "czytacie", "oni": "czytają"
+    }
+  },
+  {
+    "id": 10,
+    "verb": "pisać",
+    "aspect": "imperfective",
+    "perfective": "napisać",
+    "english": "to write",
+    "class": "regular",
+    "present": {
+      "ja": "piszę", "ty": "piszesz", "on": "pisze",
+      "my": "piszemy", "wy": "piszecie", "oni": "piszą"
+    }
+  },
+  {
+    "id": 11,
+    "verb": "kupować",
+    "aspect": "imperfective",
+    "perfective": "kupić",
+    "english": "to buy",
+    "class": "regular",
+    "present": {
+      "ja": "kupuję", "ty": "kupujesz", "on": "kupuje",
+      "my": "kupujemy", "wy": "kupujecie", "oni": "kupują"
+    }
+  },
+  {
+    "id": 12,
+    "verb": "dawać",
+    "aspect": "imperfective",
+    "perfective": "dać",
+    "english": "to give",
+    "class": "regular",
+    "present": {
+      "ja": "daję", "ty": "dajesz", "on": "daje",
+      "my": "dajemy", "wy": "dajecie", "oni": "dają"
+    }
+  },
+  {
+    "id": 13,
+    "verb": "iść",
+    "aspect": "imperfective",
+    "perfective": "pójść",
+    "english": "to go",
+    "class": "irregular",
+    "present": {
+      "ja": "idę", "ty": "idziesz", "on": "idzie",
+      "my": "idziemy", "wy": "idziecie", "oni": "idą"
+    }
+  },
+  {
+    "id": 14,
+    "verb": "jeść",
+    "aspect": "imperfective",
+    "perfective": "zjeść",
+    "english": "to eat",
+    "class": "irregular",
+    "present": {
+      "ja": "jem", "ty": "jesz", "on": "je",
+      "my": "jemy", "wy": "jecie", "oni": "jedzą"
+    }
+  },
+  {
+    "id": 15,
+    "verb": "pić",
+    "aspect": "imperfective",
+    "perfective": "wypić",
+    "english": "to drink",
+    "class": "regular",
+    "present": {
+      "ja": "piję", "ty": "pijesz", "on": "pije",
+      "my": "pijemy", "wy": "pijecie", "oni": "piją"
+    }
+  }
+]

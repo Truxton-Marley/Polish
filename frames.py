@@ -131,7 +131,8 @@ FRAMES = [
      "noun_tags": ["person", "place", "activity", "abstract"],
      "label": "verb: opowiadać o ___"},
     # bać się o / martwić się o take o + ACCUSATIVE (o babcię, o pracę),
-    # not the locative. Parked here for the future accusative section.
+    # not the locative. Kept here next to the locative o-frames for
+    # the contrast; the rest of the accusative section lives below.
     {"id": "o-martwie", "before": "Martwię się o", "after": ".",
      "case": "accusative", "tags": ["verbs"],
      "noun_tags": ["person", "activity", "abstract"],
@@ -184,6 +185,108 @@ FRAMES = [
      "case": "dative", "tags": ["prepositions"], "noun_tags": [],
      "noun_ids": [84, 166],
      "label": "preposition: wbrew ___ (decyzja, pogoda)"},
+
+    # --- instrumental (narzędnik) ---
+    # The instrumental answers "kim? czym?": the tool or companion
+    # (idę z bratem, kawa z mlekiem), the location relative to
+    # something (nad rzeką, pod stołem, za domem), and the PREDICATE
+    # of być/zostać (on jest lekarzem). Note the contrast with the
+    # genitive "z" frame above: wracam z pracy is origin (genitive),
+    # idę z bratem is companionship (instrumental).
+    {"id": "jest", "before": "On jest", "after": ".",
+     "case": "instrumental", "tags": ["verbs"], "noun_tags": [],
+     "noun_ids": [11, 12, 13, 19, 22, 104, 105, 106, 107, 116, 117,
+                  118, 119, 201, 202, 206, 215, 303],
+     "label": "verb: być ___ (lekarzem, programistą...)"},
+    {"id": "zostac", "before": "Chcę zostać", "after": ".",
+     "case": "instrumental", "tags": ["verbs"], "noun_tags": [],
+     "noun_ids": [11, 12, 13, 19, 22, 104, 105, 106, 107, 116, 117,
+                  118, 119, 201, 202, 206, 215, 303],
+     "label": "verb: zostać ___ (chcę zostać lekarzem)"},
+    {"id": "interesuje", "before": "Interesuję się", "after": ".",
+     "case": "instrumental", "tags": ["verbs"], "noun_tags": [],
+     "noun_ids": [39, 353, 354, 356, 397, 398],
+     "label": "verb: interesować się ___ (muzyką, historią...)"},
+    {"id": "z-ide", "before": "Idę z", "after": ".",
+     "case": "instrumental", "tags": ["prepositions"],
+     "noun_tags": ["person", "animal"],
+     "label": "preposition: z ___ (idę z bratem, z psem)"},
+    {"id": "z-herbata", "before": "Piję herbatę z", "after": ".",
+     "case": "instrumental", "tags": ["prepositions"], "noun_tags": [],
+     "noun_ids": [52, 99, 242],
+     "label": "preposition: z ___ (herbata z mlekiem, z cytryną)"},
+    {"id": "nad", "before": "Samolot leci nad", "after": ".",
+     "case": "instrumental", "tags": ["prepositions"], "noun_tags": [],
+     "noun_ids": [55, 79, 87, 91, 197, 337, 338],
+     "label": "preposition: nad ___ (nad rzeką, nad morzem...)"},
+    {"id": "pod", "before": "Kot siedzi pod", "after": ".",
+     "case": "instrumental", "tags": ["prepositions"], "noun_tags": [],
+     "noun_ids": [31, 139, 140, 169, 181, 285, 286, 288, 289],
+     "label": "preposition: pod ___ (pod stołem, pod łóżkiem...)"},
+    {"id": "przed", "before": "Stoję przed", "after": ".",
+     "case": "instrumental", "tags": ["prepositions"],
+     "noun_tags": ["place"], "exclude_ids": [68],
+     "label": "preposition: przed ___ (przed domem, przed szkołą)"},
+    {"id": "za", "before": "Ogród jest za", "after": ".",
+     "case": "instrumental", "tags": ["prepositions"],
+     "noun_tags": ["place"], "exclude_ids": [68, 218],
+     "label": "preposition: za ___ (za domem, za miastem)"},
+
+    # --- accusative (biernik) ---
+    # The accusative answers "kogo? co?": the DIRECT OBJECT of most
+    # verbs (widzę psa, jem chleb, mam plan) and movement through/
+    # to a destination (idę przez park, na plażę). The o-verb frames
+    # sit up in the locative block on purpose: boję się o babcię
+    # (accusative) right next to myślę o babci (locative). And na-ide
+    # pairs with the locative na-jestem: same preposition, movement
+    # (accusative) vs rest (locative). słuchać and szukać take the
+    # GENITIVE, not the accusative — deliberately not drilled here.
+    {"id": "widze", "before": "Widzę", "after": ".",
+     "case": "accusative", "tags": ["verbs"],
+     "noun_tags": ["person", "animal", "place", "object", "vehicle", "food", "drink"],
+     "label": "verb: widzieć ___ (psa, ulicę, kawę...)"},
+    # mam is curated: the family you "have" (brat, syn, ojciec, mąż,
+    # chłopak, kolega, przyjaciel, rodzina, rodzic) plus the abstracts
+    # you "have" (cel, sposób, adres, myśl, plan, problem, pomysł,
+    # projekt, marzenie, sen, szansa).
+    {"id": "mam", "before": "Mam", "after": ".",
+     "case": "accusative", "tags": ["verbs"], "noun_tags": [],
+     "noun_ids": [4, 5, 6, 7, 8, 9, 10, 63, 302, 369, 370, 374,
+                  379, 380, 381, 382, 383, 384, 385, 386],
+     "label": "verb: mieć ___ (brata, plan, problem, marzenie...)"},
+    # kupuje-co, not kupuje: the dative section already has a "kupuje"
+    # frame (kupuję kwiaty komuś — the recipient). This one is the
+    # direct object: kupuję co? (chleb, kawę, gazetę).
+    {"id": "kupuje-co", "before": "Kupuję", "after": ".",
+     "case": "accusative", "tags": ["verbs"],
+     "noun_tags": ["food", "drink", "object"],
+     "label": "verb: kupować ___ (chleb, kawę, gazetę...)"},
+    # jem is tag-driven but pieprz and olej are not things you eat.
+    {"id": "jem", "before": "Jem", "after": ".",
+     "case": "accusative", "tags": ["verbs"],
+     "noun_tags": ["food"], "exclude_ids": [314, 315],
+     "label": "verb: jeść ___ (chleb, jabłko, kanapkę...)"},
+    # pije is curated: szklanka is drink-tagged but you don't drink it.
+    {"id": "pije", "before": "Piję", "after": ".",
+     "case": "accusative", "tags": ["verbs"], "noun_tags": [],
+     "noun_ids": [53, 72, 73, 74, 99, 191, 276, 318],
+     "label": "verb: pić ___ (kawę, herbatę, piwo, sok...)"},
+    {"id": "lubie", "before": "Lubię", "after": ".",
+     "case": "accusative", "tags": ["verbs"], "noun_tags": [],
+     "noun_ids": [53, 72, 73, 99, 191, 243, 316, 353, 354, 355, 356],
+     "label": "verb: lubić ___ (kawę, czekoladę, film, muzykę...)"},
+    {"id": "przez", "before": "Idę przez", "after": ".",
+     "case": "accusative", "tags": ["prepositions"], "noun_tags": [],
+     "noun_ids": [79, 87, 133, 134, 227, 236],
+     "label": "preposition: przez ___ (przez park, przez ulicę)"},
+    # na + accusative: movement to a destination/event. Curated to
+    # the places and events you actually go TO (na plażę, na targ,
+    # na koncert, na wycieczkę) — pairs with na-jestem above.
+    {"id": "na-ide", "before": "Idę na", "after": ".",
+     "case": "accusative", "tags": ["prepositions"], "noun_tags": [],
+     "noun_ids": [91, 159, 197, 235, 248, 249, 254, 256, 275,
+                  279, 280, 333, 336, 337, 339, 357],
+     "label": "preposition: na ___ (na plażę, na koncert, na targ...)"},
 
     # --- plural drills (liczba mnoga) ---
     # Frames marked "number": "plural" ask for the PLURAL cell of the
@@ -245,4 +348,29 @@ FRAMES = [
      "case": "dative", "tags": ["verbs"], "number": "plural",
      "noun_tags": ["person"],
      "label": "plural: pomagać ___ (dziadkom, kolegom...)"},
+
+    # Instrumental plural: companionship in the plural (idziemy z
+    # kolegami, z rodzicami) and the plural predicate of być (oni
+    # są studentami, nauczycielami).
+    {"id": "pl-z", "before": "Idziemy do kina z", "after": ".",
+     "case": "instrumental", "tags": ["prepositions"], "number": "plural",
+     "noun_tags": ["person"],
+     "label": "plural: z ___ (idziemy z kolegami, z rodzicami)"},
+    {"id": "pl-sa", "before": "Oni są", "after": ".",
+     "case": "instrumental", "tags": ["verbs"], "number": "plural",
+     "noun_ids": [11, 12, 13, 19, 22, 104, 105, 106, 107, 116, 117,
+                  118, 119, 201, 202, 206, 215, 303],
+     "label": "plural: oni są ___ (studentami, lekarzami...)"},
+
+    # Accusative plural: liking whole groups (lubię studentów, psy)
+    # and the market shopping list (kupuję jajka, jabłka, ziemniaki).
+    {"id": "pl-lubie", "before": "Lubię", "after": ".",
+     "case": "accusative", "tags": ["verbs"], "number": "plural",
+     "noun_tags": ["person", "animal"],
+     "label": "plural: lubić ___ (studentów, psy, kobiety...)"},
+    {"id": "pl-kupuje", "before": "Kupuję", "after": "na targu.",
+     "case": "accusative", "tags": ["verbs"], "number": "plural",
+     "noun_tags": [],
+     "noun_ids": [189, 190, 241, 244, 245, 246, 317],
+     "label": "plural: kupować ___ (jajka, jabłka, ziemniaki...)"},
 ]

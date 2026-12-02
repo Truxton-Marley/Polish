@@ -19,6 +19,18 @@ app.teardown_appcontext(db.close_db)
 with open("data/nouns_mvp_sample.json", encoding="utf-8") as f:
     NOUNS = json.load(f)
 
+# Verbs are the second content type: imperfective/perfective pairs,
+# with the present tense of the imperfective member. The perfective
+# half has no present tense of its own — its "present" forms are
+# the future of the pair — so only the imperfective conjugates here.
+with open("data/verbs_mvp_sample.json", encoding="utf-8") as f:
+    VERBS = json.load(f)
+
+# Present-tense persons, in canonical order. The prompt shows the
+# plain label (on covers on/ona/ono, oni covers oni/one: the forms
+# never differ in the present tense).
+PERSONS = ["ja", "ty", "on", "my", "wy", "oni"]
+
 GENDER_TAGS = {
     "feminine":             {"feminine"},
     "masculine":            {"masculine_animate", "masculine_inanimate"},
@@ -118,6 +130,44 @@ def build_question(noun, frame, qtype):
     }
 
 
+def build_verb_question(verb, person, qtype):
+    """One present-tense conjugation question: (ja) ___ for robić.
+
+    Reuses the noun question's shape (before/after/noun/english/
+    label) so drill.html needs no separate rendering path. The hint
+    shows the aspect pair — robić / zrobić — because the pairing is
+    the lesson; the answer is always the imperfective's present.
+    """
+    answer = verb["present"][person]
+    shown = verb["verb"]
+    if verb.get("perfective"):
+        shown += " / " + verb["perfective"]
+    q = {
+        "id": uuid.uuid4().hex,
+        "type": qtype,
+        "noun": shown,
+        "english": verb["english"],
+        "before": "(" + person + ")",
+        "after": "",
+        "label": "present tense",
+    }
+    if qtype == "choice":
+        # Distractors are the SAME verb's other persons: telling
+        # robimy from robisz is the skill, not telling robić from
+        # czytać.
+        pool = [f for p, f in verb["present"].items() if p != person]
+        others = random.sample(pool, min(3, len(pool)))
+        q["options"] = random.sample([answer] + others,
+                                     len([answer] + others))
+    sentence = person[0].upper() + person[1:] + " " + answer + "."
+    return q, {
+        "noun_id": None,           # verbs don't map onto word_progress
+        "accepted": [answer],
+        "answer": answer,
+        "sentence": sentence,
+    }
+
+
 @app.before_request
 def ensure_user():
     """Give every browser a stable anonymous id."""
@@ -130,6 +180,8 @@ def api_quiz():
 
     Tag rules:
       - a case name selects the case
+      - "present" selects the verb-conjugation quiz instead of the
+        noun/case quiz; "regular" / "irregular" then filter verbs
       - "plural" selects the plural frames (and plural answer forms);
         without it only singular frames are served
       - a gender tag filters nouns
@@ -137,6 +189,31 @@ def api_quiz():
     A noun is only ever paired with a frame it makes sense in.
     """
     tags = [t.strip() for t in request.args.get("tags", "").split(",") if t.strip()]
+
+    # The verb quiz is a different question shape (conjugation, not
+    # case), so it branches off before any of the noun machinery.
+    # Verbs have no frequency rank yet, so the level ceiling simply
+    # doesn't apply here.
+    if "present" in tags:
+        verbs = VERBS
+        for t in tags:
+            if t in ("regular", "irregular"):
+                verbs = [v for v in verbs if v.get("class") == t]
+        if not verbs:
+            return jsonify({"error": "no verbs match those tags"}), 400
+
+        picked = random.sample(verbs, min(QUIZ_SIZE, len(verbs)))
+        questions, key = [], {}
+        for i, verb in enumerate(picked):
+            person = random.choice(PERSONS)
+            qtype = "choice" if i % 2 == 0 else "type"
+            question, answer_key = build_verb_question(verb, person, qtype)
+            questions.append(question)
+            key[question["id"]] = answer_key
+
+        quiz_id = uuid.uuid4().hex
+        QUIZZES[quiz_id] = key
+        return jsonify({"quiz_id": quiz_id, "questions": questions})
 
     case = next((t for t in tags if t in
                  ("nominative", "genitive", "dative", "accusative",
@@ -206,36 +283,40 @@ def api_answer():
     now = datetime.now().isoformat(timespec="seconds")
     today = date.today().isoformat()
 
-    # Fact 1: this word was answered.
-    row = conn.execute(
-        "SELECT seen, correct, streak, status FROM word_progress"
-        " WHERE user_id = ? AND noun_id = ?",
-        (user_id, entry["noun_id"]),
-    ).fetchone()
+    # Fact 1: this word was answered. Verb questions carry no
+    # noun_id (None), so they count toward the day below but not
+    # the per-word table — verbs need their own progress shape
+    # before they can join word_progress.
+    if entry["noun_id"] is not None:
+        row = conn.execute(
+            "SELECT seen, correct, streak, status FROM word_progress"
+            " WHERE user_id = ? AND noun_id = ?",
+            (user_id, entry["noun_id"]),
+        ).fetchone()
 
-    if row is None:
-        seen, correct_count, streak = 1, int(correct), int(correct)
-        status = "learning"                    # first answer: new -> learning
-    else:
-        seen = row["seen"] + 1
-        correct_count = row["correct"] + int(correct)
-        streak = row["streak"] + 1 if correct else 0
-        status = row["status"]
-        if correct and status == "learning" and streak >= 3:
-            status = "known"                    # streak of 3: learned
-        elif not correct and status == "known":
-            status = "learning"                 # a miss undoes mastery
+        if row is None:
+            seen, correct_count, streak = 1, int(correct), int(correct)
+            status = "learning"                    # first answer: new -> learning
+        else:
+            seen = row["seen"] + 1
+            correct_count = row["correct"] + int(correct)
+            streak = row["streak"] + 1 if correct else 0
+            status = row["status"]
+            if correct and status == "learning" and streak >= 3:
+                status = "known"                    # streak of 3: learned
+            elif not correct and status == "known":
+                status = "learning"                 # a miss undoes mastery
 
-    conn.execute(
-        "INSERT INTO word_progress"
-        " (user_id, noun_id, status, seen, correct, streak, last_seen)"
-        " VALUES (?, ?, ?, ?, ?, ?, ?)"
-        " ON CONFLICT(user_id, noun_id) DO UPDATE SET"
-        "  status=excluded.status, seen=excluded.seen,"
-        "  correct=excluded.correct, streak=excluded.streak,"
-        "  last_seen=excluded.last_seen",
-        (user_id, entry["noun_id"], status, seen, correct_count, streak, now),
-    )
+        conn.execute(
+            "INSERT INTO word_progress"
+            " (user_id, noun_id, status, seen, correct, streak, last_seen)"
+            " VALUES (?, ?, ?, ?, ?, ?, ?)"
+            " ON CONFLICT(user_id, noun_id) DO UPDATE SET"
+            "  status=excluded.status, seen=excluded.seen,"
+            "  correct=excluded.correct, streak=excluded.streak,"
+            "  last_seen=excluded.last_seen",
+            (user_id, entry["noun_id"], status, seen, correct_count, streak, now),
+        )
 
     # Fact 2: something was answered today.
     conn.execute(
@@ -286,6 +367,23 @@ REFERENCE_TEMPLATES = {
     "dative,verbs":          "references/dative_verbs.html",
     "dative,prepositions":   "references/dative_prepositions.html",
     "dative,plural":         "references/dative_plural.html",
+    "instrumental":           "references/instrumental_all.html",
+    "instrumental,feminine":  "references/instrumental_feminine.html",
+    "instrumental,masculine": "references/instrumental_masculine.html",
+    "instrumental,neuter":    "references/instrumental_neuter.html",
+    "instrumental,verbs":    "references/instrumental_verbs.html",
+    "instrumental,prepositions": "references/instrumental_prepositions.html",
+    "instrumental,plural":    "references/instrumental_plural.html",
+    "accusative":             "references/accusative_all.html",
+    "accusative,feminine":    "references/accusative_feminine.html",
+    "accusative,masculine":   "references/accusative_masculine.html",
+    "accusative,neuter":      "references/accusative_neuter.html",
+    "accusative,verbs":       "references/accusative_verbs.html",
+    "accusative,prepositions": "references/accusative_prepositions.html",
+    "accusative,plural":      "references/accusative_plural.html",
+    "present":               "references/present_all.html",
+    "present,regular":       "references/present_all.html",
+    "present,irregular":     "references/present_all.html",
 }
 
 # English and Polish names for every case the drill page might be
@@ -301,6 +399,10 @@ CASE_META = {
     "vocative":     ("Vocative",     "wołacz"),
 }
 
+# The verb drills aren't a case, but they ride the same metadata
+# route into drill.html (title, Polish tag, subtitle word).
+PRESENT_META = ("Present tense", "czas teraźniejszy")
+
 
 @app.get("/drill")
 def drill():
@@ -310,8 +412,11 @@ def drill():
     raw_tags = [t.strip() for t in
                 request.args.get("tags", "genitive").split(",") if t.strip()]
     tags = ",".join(raw_tags)
-    case = next((t for t in raw_tags if t in CASE_META), "genitive")
-    case_en, case_pl = CASE_META[case]
+    if "present" in raw_tags:
+        case_en, case_pl = PRESENT_META
+    else:
+        case = next((t for t in raw_tags if t in CASE_META), "genitive")
+        case_en, case_pl = CASE_META[case]
     ref = REFERENCE_TEMPLATES.get(tags, "references/TODO.html")
     return render_template("drill.html", ref_template=ref,
                            case_en=case_en, case_pl=case_pl)
