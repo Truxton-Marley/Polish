@@ -68,7 +68,7 @@
   <div id="refPanel" hidden>
     {% include ref_template %}
   </div>
-  <p class="subtitle">Fill in the {{ case_en|lower }}. 10 questions, two formats.</p>
+  <p class="subtitle">{% if culture_item %}Fill in the missing words · questions taken from the text you just read.{% else %}Fill in the {{ case_en|lower }}. 10 questions, two formats.{% endif %}</p>
   <div class="progress"><div class="progress-bar" id="bar" style="width:0%"></div></div>
   <p class="hint" id="counter" style="margin:0 0 14px;"></p>
   <div id="stage">Loading…</div>
@@ -88,6 +88,9 @@ const QUIZ_TAGS = new URLSearchParams(location.search).get("tags") || "genitive"
 // The server told us which case this page drills (genitive,
 // locative, ...), so the subtitle and prompts stay in sync with it.
 const CASE_EN = "{{ case_en }}";
+// A culture drill rides the same page: its questions come from the
+// text the reader just read, so the subtitle says that instead.
+const CULTURE_MODE = {{ "true" if culture_item else "false" }};
 
 async function fetchQuiz() {
   const res = await fetch(`/api/quiz?tags=${QUIZ_TAGS}`);
@@ -179,7 +182,7 @@ function renderQuestion() {
     stage.innerHTML = `
       <p class="prompt">${prompt}</p>
       <p class="hint">${hint}</p>
-      <input type="text" id="answer" placeholder="type the {{ case_en|lower }}…" autocomplete="off" />
+      <input type="text" id="answer" placeholder="{% if culture_item %}type the answer…{% else %}type the {{ case_en|lower }}…{% endif %}" autocomplete="off" />
       <p class="feedback" id="feedback"></p>
       <button class="btn" id="next" disabled>Next</button>`;
     const input = document.getElementById("answer");
@@ -333,8 +336,9 @@ fetchQuiz().then(data => {
   quizId = data.quiz_id;
   quizLength = data.questions.length;
   // Show which drill this is, e.g. "genitive, feminine".
-  document.querySelector(".subtitle").textContent =
-    `Fill in the ${CASE_EN.toLowerCase()} · drill: ${QUIZ_TAGS.split(",").join(", ")}.`;
+  document.querySelector(".subtitle").textContent = CULTURE_MODE
+    ? `Fill in the missing words · questions taken from the text you just read.`
+    : `Fill in the ${CASE_EN.toLowerCase()} · drill: ${QUIZ_TAGS.split(",").join(", ")}.`;
   queue = data.questions.map(q => ({ ...q, attempted: false }));
   renderQuestion();
 }).catch(err => {

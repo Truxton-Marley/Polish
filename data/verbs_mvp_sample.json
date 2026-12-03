@@ -178,5 +178,185 @@
       "ja": "piję", "ty": "pijesz", "on": "pije",
       "my": "pijemy", "wy": "pijecie", "oni": "piją"
     }
+  },
+  {
+    "id": 16,
+    "verb": "wiedzieć",
+    "aspect": "imperfective",
+    "perfective": null,
+    "english": "to know (a fact)",
+    "class": "irregular",
+    "present": {
+      "ja": "wiem", "ty": "wiesz", "on": "wie",
+      "my": "wiemy", "wy": "wiecie", "oni": "wiedzą"
+    }
+  },
+  {
+    "id": 17,
+    "verb": "przychodzić",
+    "aspect": "imperfective",
+    "perfective": "przyjść",
+    "english": "to come",
+    "class": "regular",
+    "present": {
+      "ja": "przychodzę", "ty": "przychodzisz", "on": "przychodzi",
+      "my": "przychodzimy", "wy": "przychodzicie", "oni": "przychodzą"
+    }
+  },
+  {
+    "id": 18,
+    "verb": "jechać",
+    "aspect": "imperfective",
+    "perfective": "pojechać",
+    "english": "to go (by vehicle)",
+    "class": "irregular",
+    "present": {
+      "ja": "jadę", "ty": "jedziesz", "on": "jedzie",
+      "my": "jedziemy", "wy": "jedziecie", "oni": "jadą"
+    }
+  },
+  {
+    "id": 19,
+    "verb": "brać",
+    "aspect": "imperfective",
+    "perfective": "wziąć",
+    "english": "to take",
+    "class": "irregular",
+    "present": {
+      "ja": "biorę", "ty": "bierzesz", "on": "bierze",
+      "my": "bierzemy", "wy": "bierzecie", "oni": "biorą"
+    }
+  },
+  {
+    "id": 20,
+    "verb": "pomagać",
+    "aspect": "imperfective",
+    "perfective": "pomóc",
+    "english": "to help",
+    "class": "regular",
+    "present": {
+      "ja": "pomagam", "ty": "pomagasz", "on": "pomaga",
+      "my": "pomagamy", "wy": "pomagacie", "oni": "pomagają"
+    }
+  },
+  {
+    "id": 21,
+    "verb": "słyszeć",
+    "aspect": "imperfective",
+    "perfective": "usłyszeć",
+    "english": "to hear",
+    "class": "regular",
+    "present": {
+      "ja": "słyszę", "ty": "słyszysz", "on": "słyszy",
+      "my": "słyszymy", "wy": "słyszycie", "oni": "słyszą"
+    }
+  },
+  {
+    "id": 22,
+    "verb": "rozumieć",
+    "aspect": "imperfective",
+    "perfective": "zrozumieć",
+    "english": "to understand",
+    "class": "irregular",
+    "present": {
+      "ja": "rozumiem", "ty": "rozumiesz", "on": "rozumie",
+      "my": "rozumiemy", "wy": "rozumiecie", "oni": "rozumieją"
+    }
+  },
+  {
+    "id": 23,
+    "verb": "zaczynać",
+    "aspect": "imperfective",
+    "perfective": "zacząć",
+    "english": "to start, to begin",
+    "class": "regular",
+    "present": {
+      "ja": "zaczynam", "ty": "zaczynasz", "on": "zaczyna",
+      "my": "zaczynamy", "wy": "zaczynacie", "oni": "zaczynają"
+    }
+  },
+  {
+    "id": 24,
+    "verb": "kończyć",
+    "aspect": "imperfective",
+    "perfective": "skończyć",
+    "english": "to finish, to end",
+    "class": "regular",
+    "present": {
+      "ja": "kończę", "ty": "kończysz", "on": "kończy",
+      "my": "kończymy", "wy": "kończycie", "oni": "kończą"
+    }
+  },
+  {
+    "id": 25,
+    "verb": "spotykać",
+    "aspect": "imperfective",
+    "perfective": "spotkać",
+    "english": "to meet",
+    "class": "regular",
+    "present": {
+      "ja": "spotykam", "ty": "spotykasz", "on": "spotyka",
+      "my": "spotykamy", "wy": "spotykacie", "oni": "spotykają"
+    }
+  },
+  {
+    "id": 26,
+    "verb": "czekać",
+    "aspect": "imperfective",
+    "perfective": "poczekać",
+    "english": "to wait",
+    "class": "regular",
+    "present": {
+      "ja": "czekam", "ty": "czekasz", "on": "czeka",
+      "my": "czekamy", "wy": "czekacie", "oni": "czekają"
+    }
+  },
+  {
+    "id": 27,
+    "verb": "zapytywać",
+    "aspect": "imperfective",
+    "perfective": "zapytać",
+    "english": "to ask",
+    "class": "regular",
+    "present": {
+      "ja": "zapytuję", "ty": "zapytujesz", "on": "zapytuje",
+      "my": "zapytujemy", "wy": "zapytujecie", "oni": "zapytują"
+    }
+  },
+  {
+    "id": 28,
+    "verb": "odpowiadać",
+    "aspect": "imperfective",
+    "perfective": "odpowiedzieć",
+    "english": "to answer",
+    "class": "regular",
+    "present": {
+      "ja": "odpowiadam", "ty": "odpowiadasz", "on": "odpowiada",
+      "my": "odpowiadamy", "wy": "odpowiadacie", "oni": "odpowiadają"
+    }
+  },
+  {
+    "id": 29,
+    "verb": "otwierać",
+    "aspect": "imperfective",
+    "perfective": "otworzyć",
+    "english": "to open",
+    "class": "regular",
+    "present": {
+      "ja": "otwieram", "ty": "otwierasz", "on": "otwiera",
+      "my": "otwieramy", "wy": "otwieracie", "oni": "otwierają"
+    }
+  },
+  {
+    "id": 30,
+    "verb": "wracać",
+    "aspect": "imperfective",
+    "perfective": "wrócić",
+    "english": "to come back, to return",
+    "class": "regular",
+    "present": {
+      "ja": "wracam", "ty": "wracasz", "on": "wraca",
+      "my": "wracamy", "wy": "wracacie", "oni": "wracają"
+    }
   }
 ]

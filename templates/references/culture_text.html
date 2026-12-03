@@ -1,0 +1,11 @@
+{# The culture drill's reference panel: the text itself, so the
+   reading and the quiz can never drift apart. Rendered inside
+   drill.html's #refPanel, styled by its CSS. #}
+<h2>{{ culture_item.title }}</h2>
+<p style="color:#6b7280; margin:0 0 .4rem; font-size:.85rem;">{{ culture_item.subtitle }}</p>
+{% for part in culture_item.parts %}
+<h3>{{ part.label }}</h3>
+{% for stanza in part.stanzas %}
+<p style="margin:.2rem 0 .6rem;">{% for line in stanza %}{{ line }}{% if not loop.last %}<br/>{% endif %}{% endfor %}</p>
+{% endfor %}
+{% endfor %}

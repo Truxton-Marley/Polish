@@ -1,8 +1,10 @@
 # Polish Grammar Drills
 
 A Flask web app for drilling Polish grammatical cases — started with the
-genitive, now also covering the locative, the dative, the accusative and the
-instrumental.
+genitive, now also covering the locative, the dative, the accusative, the
+instrumental and the vocative — plus adjective agreement drills (genitive
+singular, nominative plural) and a nominative plural noun drill
+(`To są ___`: koledzy, psy, samochody).
 Built as a learning project:
 every piece (routing, quiz engine, semantic-fit system) is intentionally
 plain and readable.
@@ -13,7 +15,10 @@ I'll be trying to fix this.
 
 
 Intending to add more sections for grammar and diverse content beyond just
-grammar.
+grammar: the homepage is now organized in tabs — **Grammar drills**,
+**Time** (placeholder for now: telling time, days, months) and
+**Culture** (reading pages whose text becomes their own quiz, starting
+with Tuwim's poem *Lokomotywa*, in the public domain since 2024).
 
 
 **Code: MIT** (see [LICENSE](LICENSE)) · **Data: CC BY-SA 3.0** (see
@@ -24,7 +29,10 @@ grammar.
 - **Fill-in-the-blank drills** in two formats: multiple-choice and
   type-in (diacritics optional — the server normalizes answers).
 - **Plural drills**: quantity words and prepositions with plural
-  nouns (`kilo jabłek`, `w dwóch miastach`, `o wielu podróżach`).
+  nouns (`kilo jabłek`, `w dwóch miastach`, `o wielu podróżach`),
+  and the nominative plural itself (`To są ___` — `koledzy`, `psy`,
+  `samochody`), drillable per gender and by masculine personhood
+  (`masculine_personal` vs `masculine_nonpersonal`).
 - **Semantic fit**: every question pairs a noun with a sentence frame it
   actually makes sense in (you will never see "bez studentki"). Frames
   filter nouns by semantic tags, a curated allowlist, or exclusions.
@@ -41,6 +49,14 @@ grammar.
   (word progress, daily activity); mastery, streak and points are
   derived at read time. A settings page sets a word-rarity level
   (frequency-rank ceiling) and answer-count goals.
+- **Culture pages**: reading pages (`/culture/<slug>`) with the text,
+  a Polish description, an English glossary, and a fill-in-the-blank
+  quiz generated from that same text: a line of the reading with one
+  word missing, the dictionary form in the hint, the exact text form
+  as the answer (`Stoi na ___ (stacja)` → *stacji*).
+  The quiz is built from the item, so reading and questions can
+  never drift apart. Descriptions are in Polish; the homepage shows
+  a short excerpt of each.
 
 ## Quickstart
 
@@ -64,12 +80,26 @@ db.py                       SQLite connection layer (one per request)
 progress.py                 derived numbers: mastery, streak, points
 settings.py                 stored settings: level ceiling, answer goals
 schema.sql                  word_progress / daily_activity / user_settings
-data/nouns_mvp_sample.json   400 nouns with full declensions (MVP sample,
+data/nouns_mvp_sample.json   500 nouns with full declensions (MVP sample,
                             a larger set is planned)
-data/verbs_mvp_sample.json   15 imperfective/perfective verb pairs with
+data/verbs_mvp_sample.json   30 imperfective/perfective verb pairs with
                             present-tense conjugations (MVP sample)
-templates/home.html         landing page (case cards + progress scoreboard)
+data/adjectives_mvp_sample.json  15 adjectives with full declensions
+                            (singular × 4 gender columns, plural ×
+                            2 class columns, 7 cases each) and two
+                            curated noun-pair lists: noun_ids for the
+                            genitive drill, noun_ids_plural for the
+                            nominative-plural drill
+data/culture_mvp_sample.json  reading pages (poems, songs, people):
+                            text, English glossary with noun links,
+                            and blanks: lines of the text with one
+                            word removed (hint = dictionary form,
+                            answer = exact text form, 3 distractor
+                            forms of the same word)
+templates/home.html         landing page (tabs: grammar / time / culture,
+                            plus progress scoreboard)
 templates/drill.html        the drill page (fetches /api/quiz client-side)
+templates/culture.html      one culture item: the text, glossary, quiz link
 templates/settings.html     level + goals form (classic POST + redirect)
 templates/references/       one reference panel per drill (TODO placeholders)
 ```
@@ -101,6 +131,15 @@ Declensions come from pl.wiktionary.org; the frequency fields are based
 on the OpenSubtitles corpus 50k word list (corpus frequency, not an
 official CEFR label).
 
+Genders use the 5-class Polish system, matching pl.wiktionary's labels:
+`masculine_personal` (męskoosobowy, male persons), `masculine_animate`
+(męskozwierzęcy, animals), `masculine_inanimate` (męskonieżywotny,
+things), `feminine` (żeński), `neuter` (nijaki). Personhood — not
+animacy — governs the masculine plural endings (`koledzy` vs `psy`) and
+plural adjective agreement, so it lives in the gender field itself;
+feminine and neuter nouns can still carry the `person` tag (`kobieta`,
+`dziecko`), which never changes their gender.
+
 Place nouns also carry `locative_prep` (`"w"` / `"na"`): the locative
 preposition they take (`w mieście`, but `na wsi`, `na korytarzu`).
 The `w`/`na` sentence frames consult this field, so every new place
@@ -127,7 +166,8 @@ the imperfective member conjugates in the present drills.
 }
 ```
 
-Unpaired verbs (the modals `być`, `mieć`, `móc`, `musieć`, `chcieć`)
+Unpaired verbs (the modals `być`, `mieć`, `móc`, `musieć`, `chcieć`,
+plus `wiedzieć`, which has no perfective partner)
 have `"perfective": null`. The `class` field (`regular` /
 `irregular`) drives the home-page drill split.
 
@@ -139,6 +179,27 @@ have `"perfective": null`. The `class` field (`regular` /
   the noun quiz; add `regular` / `irregular` to filter.
   Verb answers count toward the daily goals but not the per-word
   progress table (verbs get their own progress shape later).
+- `GET /api/quiz?tags=nominative,plural` — the noun-plural drill:
+  the prompt shows the singular (`To są ___`, *car: samochód*), the
+  answer is the plural nominative. Gender tags narrow it
+  (`feminine`, `neuter`, ...); `masculine_personal` /
+  `masculine_nonpersonal` split the masculine by personhood — the
+  split that governs the plural endings (`koledzy` vs `psy`).
+  Singular-only nouns (no plural cells) never appear.
+- `GET /api/quiz?tags=genitive,adjectives` — adjective agreement
+  drill (singular genitive): the noun arrives already declined
+  (`Nie mam ___ samochodu`), the answer is the adjective's genitive.
+- `GET /api/quiz?tags=nominative,plural,adjectives` — nominative
+  plural agreement (`Koledzy są ___`): masculine personal `-i / -y`
+  vs everything else `-e`. Adjective answers count toward the daily
+  goals but not the per-word progress table (same as verbs).
+- `GET /api/quiz?tags=culture,<slug>` — the quiz of one culture item
+  (`/culture/<slug>` links here): 10 fill-in-the-blank questions
+  sampled from the item's curated blanks, each quoting a line of the
+  text. Choice questions offer 3 distractor forms of the same word;
+  typed answers accept every form of a linked noun's cell (dual
+  forms included) and diacritic-free typing. Culture answers count
+  toward the daily goals but not the per-word progress table.
 - `POST /api/answer` — `{quiz_id, question_id, response}` →
   `{correct, answer, sentence}`.
 

@@ -288,6 +288,56 @@ FRAMES = [
                   279, 280, 333, 336, 337, 339, 357],
      "label": "preposition: na ___ (na plażę, na koncert, na targ...)"},
 
+    # --- vocative (wołacz) ---
+    # The vocative is direct address: calling or writing to someone
+    # (Cześć, mamo! / Drogi Bracie!). It is the one case that never
+    # follows a preposition, and in everyday speech it survives
+    # mainly in greetings, leave-takings and letters — everywhere
+    # else the nominative has taken over. The greeting frames share
+    # one exclusion list: persons you don't greet or write to
+    # (wróg, osoba, złodziej, bóg, diabeł, ofiara). Watch the -o
+    # ending on masculine -a nouns (kolego, tato) — the same ending
+    # as feminine -a nouns (mamo), a classic trap.
+    {"id": "voc-czesc", "before": "Cześć,", "after": "!",
+     "case": "vocative", "tags": [],
+     "noun_tags": ["person"],
+     "exclude_ids": [30, 175, 209, 409, 410, 411],
+     "label": "greeting: cześć, ___!"},
+    {"id": "voc-dzien-dobry", "before": "Dzień dobry,", "after": "!",
+     "case": "vocative", "tags": [],
+     "noun_tags": ["person"],
+     "exclude_ids": [30, 175, 209, 409, 410, 411],
+     "label": "greeting: dzień dobry, ___!"},
+    {"id": "voc-do-widzenia", "before": "Do widzenia,", "after": "!",
+     "case": "vocative", "tags": [],
+     "noun_tags": ["person"],
+     "exclude_ids": [30, 175, 209, 409, 410, 411],
+     "label": "leave-taking: do widzenia, ___!"},
+    {"id": "voc-przepraszam", "before": "Przepraszam,", "after": "!",
+     "case": "vocative", "tags": [],
+     "noun_tags": ["person"],
+     "exclude_ids": [30, 175, 209, 409, 410, 411],
+     "label": "getting attention: przepraszam, ___!"},
+    # Curated: the family you call for help (Pomocy, mamo!).
+    {"id": "voc-pomocy", "before": "Pomocy,", "after": "!",
+     "case": "vocative", "tags": [],
+     "noun_tags": [],
+     "noun_ids": [4, 6, 65, 66, 101, 151, 401, 402],
+     "label": "call for help: pomocy, ___!"},
+    # Letter openings — a preview of adjective agreement:
+    # drogi + masculine (Drogi Bracie!), droga + feminine
+    # (Droga Mamo!). The curated lists are gender-pure on purpose.
+    {"id": "voc-drogi", "before": "Drogi", "after": "!",
+     "case": "vocative", "tags": [],
+     "noun_tags": [],
+     "noun_ids": [4, 5, 6, 7, 8, 9, 10, 15, 101, 102, 114],
+     "label": "letter: drogi ___!"},
+    {"id": "voc-droga", "before": "Droga", "after": "!",
+     "case": "vocative", "tags": [],
+     "noun_tags": [],
+     "noun_ids": [62, 63, 64, 65, 66, 67, 151, 152, 153, 154, 401],
+     "label": "letter: droga ___!"},
+
     # --- plural drills (liczba mnoga) ---
     # Frames marked "number": "plural" ask for the PLURAL cell of the
     # declension table (build_question reads the frame's number). The
@@ -373,4 +423,35 @@ FRAMES = [
      "noun_tags": [],
      "noun_ids": [189, 190, 241, 244, 245, 246, 317],
      "label": "plural: kupować ___ (jajka, jabłka, ziemniaki...)"},
+
+    # Vocative plural: addressing a whole group. The plural vocative
+    # is always identical to the nominative plural (Cześć, chłopcy!),
+    # which is itself the lesson.
+    {"id": "pl-voc-czesc", "before": "Cześć,", "after": "!",
+     "case": "vocative", "tags": [], "number": "plural",
+     "noun_tags": ["person"],
+     "exclude_ids": [30, 175, 209, 409, 410, 411],
+     "label": "plural: cześć, ___! (chłopcy, panie...)"},
+    {"id": "pl-voc-do-widzenia", "before": "Do widzenia,", "after": "!",
+     "case": "vocative", "tags": [], "number": "plural",
+     "noun_tags": ["person"],
+     "exclude_ids": [30, 175, 209, 409, 410, 411],
+     "label": "plural: do widzenia, ___!"},
+
+    # Nominative plural (mianownik liczby mnogiej): the plural
+    # itself is the lesson. The prompt shows the singular
+    # ((friend: kolega)), the blank is its plural: To są ___.
+    # The frames accept any noun with a plural nominative — the
+    # quiz engine filters out singular-only nouns (mleko, miłość) —
+    # while gender and personhood narrowing happens through the URL
+    # tags (?tags=nominative,plural,masculine_personal etc.), not
+    # here, because those filters are the drill, not the sentence.
+    {"id": "pl-to-sa", "before": "To są", "after": ".",
+     "case": "nominative", "tags": [], "number": "plural",
+     "noun_tags": None,
+     "label": "plural: to są ___ (koledzy, psy, samochody...)"},
+    {"id": "pl-tu-sa", "before": "Tu są", "after": ".",
+     "case": "nominative", "tags": [], "number": "plural",
+     "noun_tags": None,
+     "label": "plural: tu są ___"},
 ]

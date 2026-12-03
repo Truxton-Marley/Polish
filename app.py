@@ -26,16 +26,73 @@ with open("data/nouns_mvp_sample.json", encoding="utf-8") as f:
 with open("data/verbs_mvp_sample.json", encoding="utf-8") as f:
     VERBS = json.load(f)
 
+# Adjectives are the third content type, and the drills treat them
+# the way they actually behave: never alone, always agreeing with a
+# noun. Each record carries the FULL paradigm — singular in four
+# gender columns (masculine, masculine_inanimate, feminine, neuter),
+# plural in two class columns (masculine_personal,
+# nonmasculine_personal), seven cases each — plus two separately
+# curated noun lists: noun_ids pairs the singular genitive drill,
+# noun_ids_plural the nominative-plural drill. They are separate
+# because a pair can read naturally in one drill and not the other
+# (stary dziadek: "Dziadkowie są starzy" fine, "Potrzebuję starego
+# dziadka" odd), and sentences lists the templates its genitive
+# pairs read naturally with.
+with open("data/adjectives_mvp_sample.json", encoding="utf-8") as f:
+    ADJECTIVES = json.load(f)
+
+# Culture items are the fourth content type: reading pages (a poem,
+# a song, a person) whose own text becomes their quiz. Each item
+# carries its text, an English glossary of its words (linked to
+# noun records where they exist) and BLANKS: lines of the text with
+# one word removed — the dictionary form stays in the hint, the
+# exact text form is the answer. The quiz is generated from the
+# item, so the reading and its questions can never drift apart.
+with open("data/culture_mvp_sample.json", encoding="utf-8") as f:
+    CULTURE = json.load(f)
+
+# Sentence templates the adjective drills use. The noun arrives
+# already declined, right after the blank, so the blank is only
+# ever the adjective: "Nie mam ___ samochodu."
+ADJ_SENTENCES = {
+    "nie-mam": ("Nie mam", "."),
+    "potrzebuje": ("Potrzebuję", "."),
+}
+
+# Noun genders map onto the adjective table's singular columns:
+# masculine PERSONS and animals share the general masculine column
+# (their singular adjectives never differ), inanimate masculines
+# take their own. (The genitive adjective never distinguishes
+# masculine animacy — the two masculine columns hold identical
+# genitive forms — but other cells do, e.g. the accusative.)
+ADJ_GENDERS = {
+    "masculine_personal": "masculine",
+    "masculine_animate": "masculine",
+    "masculine_inanimate": "masculine_inanimate",
+    "feminine": "feminine",
+    "neuter": "neuter",
+}
+
 # Present-tense persons, in canonical order. The prompt shows the
 # plain label (on covers on/ona/ono, oni covers oni/one: the forms
 # never differ in the present tense).
 PERSONS = ["ja", "ty", "on", "my", "wy", "oni"]
 
+# The data's gender field uses the 5-class Polish system
+# (męskoosobowy / męskozwierzęcy / męskonieżywotny / żeński /
+# nijaki): masculine_personal covers PERSONS, masculine_animate
+# covers ANIMALS only. Personhood, not animacy, governs the
+# masculine plural endings (koledzy vs psy), so the
+# nominative-plural noun drill can ask for either half of the
+# masculine on its own — a plain gender lookup, no tag filtering.
 GENDER_TAGS = {
     "feminine":             {"feminine"},
-    "masculine":            {"masculine_animate", "masculine_inanimate"},
+    "masculine":            {"masculine_personal", "masculine_animate",
+                             "masculine_inanimate"},
     "masculine_animate":    {"masculine_animate"},
     "masculine_inanimate":  {"masculine_inanimate"},
+    "masculine_personal":    {"masculine_personal"},
+    "masculine_nonpersonal": {"masculine_animate", "masculine_inanimate"},
     "neuter":               {"neuter"},
 }
 
@@ -51,6 +108,9 @@ def normalize(s):
     """
     s = unicodedata.normalize("NFD", s.strip().lower())
     s = "".join(ch for ch in s if not unicodedata.combining(ch))
+    # ł (and Ł, now lowercased) has no NFD decomposition, so it
+    # survives the mark-stripping pass; map it by hand.
+    s = s.replace("ł", "l")
     return unicodedata.normalize("NFC", s)
 
 
@@ -168,6 +228,254 @@ def build_verb_question(verb, person, qtype):
     }
 
 
+def adj_plural_column(noun):
+    """Which plural column of the adjective table this noun takes.
+
+    The whole lesson of the nominative-plural drill: the adjective
+    has one plural shape for masculine PERSONS (koledzy są nowi)
+    and another for everything else — animals (psy są nowe),
+    feminines, neuters, even the person-tagged dziecko (dzieci są
+    małe). Personhood lives in the noun's gender field itself now
+    (masculine_personal), so this is a plain lookup.
+    """
+    if noun["gender"] == "masculine_personal":
+        return "masculine_personal"
+    return "nonmasculine_personal"
+
+
+def build_adjective_question(adj, noun, sentence_id, qtype, plural=False):
+    """One adjective-agreement question, in either drill.
+
+    Singular (genitive): Nie mam ___ samochodu. The noun arrives
+    already declined, right after the blank, so the blank is only
+    ever the adjective; the answer is its genitive, agreeing with
+    the noun's gender: that whole lesson. The prompt shows the
+    nominative pair (nowy samochód), so knowing the noun's gender
+    is the skill being drilled, not something the sentence gives
+    away.
+
+    Plural (nominative): Samochody są ___. The noun arrives as the
+    nominative-plural subject of "są"; the answer is the
+    adjective's nominative plural, whose lesson is the
+    masculine-personal split (Koledzy są nowi, Psy są nowe). The
+    prompt still shows the singular nominative pair (nowy kolega).
+    No demonstrative: ci/te would leak the answer. And the singular
+    nominative is never drilled — it IS the hint form.
+    """
+    if plural:
+        column = adj_plural_column(noun)
+        forms = adj["declensions"]["plural"][column]["nominative"]
+        answer = forms[0]
+        noun_pl = noun["declensions"]["plural"]["nominative"][0]
+        sg = ADJ_GENDERS[noun["gender"]]
+        q = {
+            "id": uuid.uuid4().hex,
+            "type": qtype,
+            "noun": adj["declensions"]["singular"][sg]["nominative"][0] + " " + noun["noun"],
+            "english": adj["english"] + " " + noun["english"],
+            "before": noun_pl + " są",
+            "after": ".",
+            "label": "nominative plural agreement",
+        }
+        if qtype == "choice":
+            # Distractors are the SAME adjective's other real forms:
+            # the singular nominatives plus the other plural column.
+            # Telling nowi from nowe — or from the nowy/nowa the
+            # hint shows — is the agreement skill.
+            pool = []
+            for col in ("masculine", "masculine_inanimate", "feminine", "neuter"):
+                for form in adj["declensions"]["singular"][col]["nominative"]:
+                    if form != answer and form not in pool:
+                        pool.append(form)
+            for col in ("masculine_personal", "nonmasculine_personal"):
+                for form in adj["declensions"]["plural"][col]["nominative"]:
+                    if form != answer and form not in pool:
+                        pool.append(form)
+            others = random.sample(pool, min(3, len(pool)))
+            q["options"] = random.sample([answer] + others,
+                                         len([answer] + others))
+        sentence = noun_pl[0].upper() + noun_pl[1:] + " są " + answer + "."
+        return q, {
+            "noun_id": None,       # adjectives don't map onto word_progress
+            "accepted": forms,
+            "answer": answer,
+            "sentence": sentence,
+        }
+
+    g = ADJ_GENDERS[noun["gender"]]
+    answer = adj["declensions"]["singular"][g]["genitive"][0]
+    noun_gen = noun["declensions"]["singular"]["genitive"][0]
+    before, after = ADJ_SENTENCES[sentence_id]
+    q = {
+        "id": uuid.uuid4().hex,
+        "type": qtype,
+        "noun": adj["declensions"]["singular"][g]["nominative"][0] + " " + noun["noun"],
+        "english": adj["english"] + " " + noun["english"],
+        "before": before,
+        "after": noun_gen + after,
+        "label": "genitive agreement",
+    }
+    if qtype == "choice":
+        # Distractors are the SAME adjective's wrong endings:
+        # telling nowego from nowej is the agreement skill, not
+        # telling nowy from dobry.
+        pool = []
+        for gk in ("masculine", "masculine_inanimate", "feminine", "neuter"):
+            for case in ("genitive", "nominative"):
+                for form in adj["declensions"]["singular"][gk][case]:
+                    if form != answer and form not in pool:
+                        pool.append(form)
+        others = random.sample(pool, min(3, len(pool)))
+        q["options"] = random.sample([answer] + others,
+                                     len([answer] + others))
+    sentence = before + " " + answer + " " + noun_gen + after
+    return q, {
+        "noun_id": None,           # adjectives don't map onto word_progress
+        "accepted": adj["declensions"]["singular"][g]["genitive"],
+        "answer": answer,
+        "sentence": sentence,
+    }
+
+
+def _adjective_quiz(tags, number):
+    """Shared machinery for both adjective drills (api_quiz
+    dispatches here): pair every adjective with its curated nouns —
+    noun_ids for the singular genitive, noun_ids_plural for the
+    nominative plural — honor the level ceiling through the PAIRED
+    NOUN's frequency rank, spread the questions across adjectives
+    and across answer shapes, and register the quiz."""
+    if number == "plural":
+        pair_key, noun_case, noun_number = "noun_ids_plural", "nominative", "plural"
+    else:
+        pair_key, noun_case, noun_number = "noun_ids", "genitive", "singular"
+
+    level = settings.get_settings(db.get_db(), session["user_id"])["level"]
+    by_id = {n["id"]: n for n in NOUNS}
+    pool = []
+    for adj in ADJECTIVES:
+        fitting = []
+        for nid in adj.get(pair_key, []):
+            noun = by_id.get(nid)
+            if noun is None or not forms_for(noun, noun_case, noun_number):
+                continue
+            if level and (noun.get("frequency_rank") is None
+                          or noun["frequency_rank"] > level):
+                continue
+            fitting.append(noun)
+        if fitting:
+            random.shuffle(fitting)
+            pool.append([adj, fitting])
+
+    if not pool:
+        return jsonify({"error": "no adjective pair fits this level"}), 400
+
+    # Round-robin across adjectives so ten questions reach ten
+    # different ones instead of draining one adjective's nouns.
+    # Each pick prefers a noun whose answer shape hasn't been served
+    # yet — gender columns in the singular, plural classes in the
+    # plural — so one quiz covers masculine, feminine and neuter
+    # endings (or BOTH plural classes) instead of, say, ten
+    # masculines; otherwise every answer ends in -ego and the choice
+    # questions can be solved by suffix alone, without reading the
+    # noun.
+    def shape(noun):
+        if number == "plural":
+            return adj_plural_column(noun)
+        return ADJ_GENDERS[noun["gender"]]
+
+    random.shuffle(pool)
+    picked = []
+    served = set()
+    while len(picked) < QUIZ_SIZE and any(f for _, f in pool):
+        for group in pool:
+            if group[1] and len(picked) < QUIZ_SIZE:
+                adj, fitting = group
+                chosen = next(
+                    (n for n in fitting if shape(n) not in served),
+                    fitting[-1])
+                fitting.remove(chosen)
+                served.add(shape(chosen))
+                picked.append((adj, chosen))
+
+    questions, key = [], {}
+    for i, (adj, noun) in enumerate(picked):
+        qtype = "choice" if i % 2 == 0 else "type"
+        if number == "plural":
+            question, answer_key = build_adjective_question(
+                adj, noun, None, qtype, plural=True)
+        else:
+            choices = adj.get("sentences") or ["nie-mam"]
+            question, answer_key = build_adjective_question(
+                adj, noun, choices[i % len(choices)], qtype)
+        questions.append(question)
+        key[question["id"]] = answer_key
+
+    quiz_id = uuid.uuid4().hex
+    QUIZZES[quiz_id] = key
+    return jsonify({"quiz_id": quiz_id, "questions": questions})
+
+
+def build_culture_question(item, blank, qtype):
+    """One culture-quiz question: a line of the text with one word
+    removed — the same before/after shape the noun drills use, so
+    drill.html needs no separate rendering path. The hint shows the
+    dictionary form (the base the answer is built from), exactly
+    like a noun drill: (hairdresser: fryzjer) → fryzjera. The answer
+    is the exact form the text uses."""
+    answer = blank["answer"]
+    q = {
+        "id": uuid.uuid4().hex,
+        "type": qtype,
+        "noun": blank["word"],
+        "english": blank["english"],
+        "before": blank["before"],
+        "after": blank.get("after") or "",
+        "label": "form from the text",
+    }
+    if qtype == "choice":
+        # Distractors are curated per blank: real forms of the same
+        # word that fit other cases — telling fryzjera from
+        # fryzjerowi is the skill, not telling fryzjer from ser.
+        q["options"] = random.sample([answer] + blank["options"],
+                                     1 + len(blank["options"]))
+    # A blank linked to a noun record accepts every form of that
+    # noun's cell (dual forms included); unlinked words (verbs,
+    # diminutives, rare words, the poem's one archaic form) accept
+    # only the exact text form.
+    accepted = [answer]
+    if blank.get("noun_id") is not None and blank.get("case"):
+        noun = next((n for n in NOUNS if n["id"] == blank["noun_id"]), None)
+        if noun:
+            accepted = forms_for(noun, blank["case"],
+                                 blank.get("number") or "singular") or [answer]
+    return q, {
+        "noun_id": None,   # culture answers don't touch word_progress yet
+        "accepted": accepted,
+        "answer": answer,
+        "sentence": sentence_for(q, answer),
+    }
+
+
+def _culture_quiz(item):
+    """Ten fill-in-the-blank questions drawn from one culture item:
+    a line of its text with a word missing, the dictionary form in
+    the hint, the exact text form as the answer. Choice and type
+    alternate like every other drill; the quiz samples the item's
+    blanks, so ten questions never rhyme into a pattern."""
+    blanks = random.sample(item["blanks"],
+                           min(QUIZ_SIZE, len(item["blanks"])))
+    random.shuffle(blanks)
+    questions, key = [], {}
+    for i, blank in enumerate(blanks):
+        qtype = "choice" if i % 2 == 0 else "type"
+        question, answer_key = build_culture_question(item, blank, qtype)
+        questions.append(question)
+        key[question["id"]] = answer_key
+    quiz_id = uuid.uuid4().hex
+    QUIZZES[quiz_id] = key
+    return jsonify({"quiz_id": quiz_id, "questions": questions})
+
+
 @app.before_request
 def ensure_user():
     """Give every browser a stable anonymous id."""
@@ -182,9 +490,13 @@ def api_quiz():
       - a case name selects the case
       - "present" selects the verb-conjugation quiz instead of the
         noun/case quiz; "regular" / "irregular" then filter verbs
+      - "culture,<slug>" selects the reading-based quiz of that
+        culture item (fill-in-the-blank questions quoting its text)
       - "plural" selects the plural frames (and plural answer forms);
         without it only singular frames are served
-      - a gender tag filters nouns
+      - a gender tag filters nouns; masculine_personal /
+        masculine_nonpersonal split the masculine by personhood
+        (the split that governs the plural endings: koledzy vs psy)
       - anything else filters frames (verbs, prepositions, negation)
     A noun is only ever paired with a frame it makes sense in.
     """
@@ -215,6 +527,38 @@ def api_quiz():
         QUIZZES[quiz_id] = key
         return jsonify({"quiz_id": quiz_id, "questions": questions})
 
+    # The culture quiz is the fourth question shape: reading-based.
+    # ?tags=culture,<slug> picks the item; the quiz quotes its text.
+    # The tag list is closed on purpose (a test section): an unknown
+    # slug, "culture" alone or extra tags all 400.
+    if "culture" in tags:
+        slug = next((t for t in tags if t != "culture"), None)
+        item = next((c for c in CULTURE if c["slug"] == slug), None)
+        if (item is None or len(tags) != 2
+                or set(tags) != {"culture", slug}):
+            return jsonify({"error": "unknown culture item"}), 400
+        return _culture_quiz(item)
+
+    # The adjective drills are the third question shape: agreement,
+    # not declension. Like the verbs they branch off before the
+    # noun/frame machinery — but each question still pairs the
+    # adjective with one of its curated nouns, whose level (the
+    # frequency-rank ceiling) is honored exactly like in noun
+    # quizzes. Two drills exist: the singular genitive
+    # (?tags=genitive,adjectives) and the nominative plural
+    # (?tags=nominative,plural,adjectives). The tag lists are
+    # closed on purpose (a test section): gender filters and every
+    # other case 400 for now.
+    if "adjectives" in tags:
+        case = next((t for t in tags if t in
+                     ("nominative", "genitive", "dative", "accusative",
+                      "instrumental", "locative", "vocative")), "genitive")
+        if case == "genitive" and set(tags) <= {"genitive", "adjectives"}:
+            return _adjective_quiz(tags, "singular")
+        if case == "nominative" and set(tags) <= {"nominative", "plural", "adjectives"}:
+            return _adjective_quiz(tags, "plural")
+        return jsonify({"error": "adjective drills exist only for the singular genitive and the nominative plural so far"}), 400
+
     case = next((t for t in tags if t in
                  ("nominative", "genitive", "dative", "accusative",
                   "instrumental", "locative", "vocative")), "genitive")
@@ -232,6 +576,12 @@ def api_quiz():
 
     nouns = NOUNS
     if gender_tags:
+        # masculine_personal / masculine_nonpersonal are genders
+        # in the data now, so plain set union does the personhood
+        # split (koledzy vs psy) — the same field
+        # adj_plural_column reads, so this drill and the adjective
+        # drills can never disagree about which nouns are
+        # "masculine personal".
         allowed = set().union(*(GENDER_TAGS[t] for t in gender_tags))
         nouns = [n for n in NOUNS if n["gender"] in allowed]
 
@@ -244,7 +594,14 @@ def api_quiz():
                  if n.get("frequency_rank") is not None
                  and n["frequency_rank"] <= level]
 
-    usable = [n for n in nouns if any(frame_accepts(f, n) for f in frames)]
+    # A noun joins the quiz only if it actually HAS the cell the
+    # frame asks for: singular-only nouns (mleko, miłość) are real
+    # in the singular drills but have nothing to give a plural one.
+    # Without this check they'd be picked and then skipped by
+    # build_question, silently shrinking plural quizzes.
+    usable = [n for n in nouns
+              if forms_for(n, case, "plural" if plural else "singular")
+              and any(frame_accepts(f, n) for f in frames)]
     if not usable:
         return jsonify({"error": "no noun fits these frames"}), 400
 
@@ -353,6 +710,15 @@ REFERENCE_TEMPLATES = {
     "genitive,verbs":        "references/genitive_verbs.html",
     "genitive,prepositions": "references/genitive_prepositions.html",
     "genitive,plural":       "references/genitive_plural.html",
+    "genitive,adjectives":   "references/genitive_adjectives.html",
+    "nominative,adjectives":        "references/nominative_adjectives.html",
+    "nominative,plural,adjectives":  "references/nominative_adjectives.html",
+    "nominative,plural":                       "references/nominative_plural.html",
+    "nominative,plural,masculine":              "references/nominative_plural.html",
+    "nominative,plural,masculine_personal":     "references/nominative_plural.html",
+    "nominative,plural,masculine_nonpersonal":  "references/nominative_plural.html",
+    "nominative,plural,feminine":              "references/nominative_plural.html",
+    "nominative,plural,neuter":                "references/nominative_plural.html",
     "locative":              "references/locative_all.html",
     "locative,feminine":     "references/locative_feminine.html",
     "locative,masculine":    "references/locative_masculine.html",
@@ -381,6 +747,10 @@ REFERENCE_TEMPLATES = {
     "accusative,verbs":       "references/accusative_verbs.html",
     "accusative,prepositions": "references/accusative_prepositions.html",
     "accusative,plural":      "references/accusative_plural.html",
+    "vocative":              "references/vocative_all.html",
+    "vocative,feminine":     "references/vocative_feminine.html",
+    "vocative,masculine":    "references/vocative_masculine.html",
+    "vocative,plural":       "references/vocative_plural.html",
     "present":               "references/present_all.html",
     "present,regular":       "references/present_all.html",
     "present,irregular":     "references/present_all.html",
@@ -412,14 +782,38 @@ def drill():
     raw_tags = [t.strip() for t in
                 request.args.get("tags", "genitive").split(",") if t.strip()]
     tags = ",".join(raw_tags)
-    if "present" in raw_tags:
-        case_en, case_pl = PRESENT_META
+    culture_item = None
+    if raw_tags and raw_tags[0] == "culture":
+        # A culture drill rides the same page, but its "reference
+        # material" is the text itself — the reading and the quiz
+        # can never drift apart.
+        slug = raw_tags[1] if len(raw_tags) > 1 else None
+        culture_item = next((c for c in CULTURE if c["slug"] == slug), None)
+        if culture_item:
+            case_en, case_pl = culture_item["title"], "kultura"
+        else:
+            case_en, case_pl = "Culture", "kultura"
+        ref = "references/culture_text.html"
     else:
-        case = next((t for t in raw_tags if t in CASE_META), "genitive")
-        case_en, case_pl = CASE_META[case]
-    ref = REFERENCE_TEMPLATES.get(tags, "references/TODO.html")
+        if "present" in raw_tags:
+            case_en, case_pl = PRESENT_META
+        else:
+            case = next((t for t in raw_tags if t in CASE_META), "genitive")
+            case_en, case_pl = CASE_META[case]
+        ref = REFERENCE_TEMPLATES.get(tags, "references/TODO.html")
     return render_template("drill.html", ref_template=ref,
-                           case_en=case_en, case_pl=case_pl)
+                           case_en=case_en, case_pl=case_pl,
+                           culture_item=culture_item)
+
+
+@app.get("/culture/<slug>")
+def culture_page(slug):
+    """One culture item: the text, a glossary and a door into the
+    quiz generated from it."""
+    item = next((c for c in CULTURE if c["slug"] == slug), None)
+    if item is None:
+        return redirect("/")
+    return render_template("culture.html", item=item)
 
 
 @app.get("/settings")
@@ -465,7 +859,7 @@ def settings_save():
 def home():
     p = progress.get_progress(db.get_db(), session["user_id"], len(NOUNS))
     s = settings.get_settings(db.get_db(), session["user_id"])
-    return render_template("home.html", p=p, s=s)
+    return render_template("home.html", p=p, s=s, culture=CULTURE)
 
 
 if __name__ == "__main__":
