@@ -16,7 +16,8 @@ I'll be trying to fix this.
 
 Intending to add more sections for grammar and diverse content beyond just
 grammar: the homepage is now organized in tabs — **Grammar drills**,
-**Time** (placeholder for now: telling time, days, months) and
+**Time** (telling the time now; days of the week, months and date
+phrases to follow) and
 **Culture** (reading pages whose text becomes their own quiz, starting
 with Tuwim's poem *Lokomotywa*, in the public domain since 2024).
 
@@ -53,7 +54,8 @@ with Tuwim's poem *Lokomotywa*, in the public domain since 2024).
   a Polish description, an English glossary, and a fill-in-the-blank
   quiz generated from that same text: a line of the reading with one
   word missing, the dictionary form in the hint, the exact text form
-  as the answer (`Stoi na ___ (stacja)` → *stacji*).
+  as the answer (`Stoi na ___ (stacja)` → *stacji*). An item may embed
+  a performance video (privacy-enhanced YouTube embed, credited).
   The quiz is built from the item, so reading and questions can
   never drift apart. Descriptions are in Polish; the homepage shows
   a short excerpt of each.
@@ -80,7 +82,7 @@ db.py                       SQLite connection layer (one per request)
 progress.py                 derived numbers: mastery, streak, points
 settings.py                 stored settings: level ceiling, answer goals
 schema.sql                  word_progress / daily_activity / user_settings
-data/nouns_mvp_sample.json   500 nouns with full declensions (MVP sample,
+data/nouns_mvp_sample.json   735 nouns with full declensions (MVP sample,
                             a larger set is planned)
 data/verbs_mvp_sample.json   30 imperfective/perfective verb pairs with
                             present-tense conjugations (MVP sample)
@@ -90,12 +92,17 @@ data/adjectives_mvp_sample.json  15 adjectives with full declensions
                             curated noun-pair lists: noun_ids for the
                             genitive drill, noun_ids_plural for the
                             nominative-plural drill
+data/ordinals_mvp_sample.json  ordinals 1-31 (the fifth content type):
+                            masculine/feminine/neuter cells the time
+                            and date drills need, compounds (21-29,
+                            31) composed from their recorded parts
 data/culture_mvp_sample.json  reading pages (poems, songs, people):
                             text, English glossary with noun links,
                             and blanks: lines of the text with one
                             word removed (hint = dictionary form,
                             answer = exact text form, 3 distractor
-                            forms of the same word)
+                            forms of the same word); optional
+                            embedded performance video
 templates/home.html         landing page (tabs: grammar / time / culture,
                             plus progress scoreboard)
 templates/drill.html        the drill page (fetches /api/quiz client-side)
@@ -200,6 +207,16 @@ have `"perfective": null`. The `class` field (`regular` /
   typed answers accept every form of a linked noun's cell (dual
   forms included) and diacritic-free typing. Culture answers count
   toward the daily goals but not the per-word progress table.
+- `GET /api/quiz?tags=time` — the telling-the-time quiz (closed tag
+  list: any other tag 400s): 10 questions sampled from all 24 hours
+  × the five-minute buckets, in the five patterns (on the hour,
+  `po` + genitive, `wpół do` + genitive, `za` + nominative,
+  `do` + genitive — `za` and `do` alternate as equals). Most go
+  clock → Polish (typed or chosen against case traps); every third
+  goes Polish → clock, multiple-choice only. The 24-hour style is
+  taught after noon with the 12-hour twin accepted; `południe` and
+  `północ` are noon and midnight. Time answers count toward the
+  daily goals but not the per-word progress table.
 - `POST /api/answer` — `{quiz_id, question_id, response}` →
   `{correct, answer, sentence}`.
 

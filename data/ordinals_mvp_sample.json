@@ -1,0 +1,724 @@
+[
+ {
+  "id": 1,
+  "num": 1,
+  "ordinal": "pierwszy",
+  "english": "first",
+  "forms": {
+   "masculine": {
+    "nominative": "pierwszy",
+    "genitive": "pierwszego",
+    "locative": "pierwszym"
+   },
+   "feminine": {
+    "nominative": "pierwsza",
+    "genitive": "pierwszej",
+    "locative": "pierwszej"
+   },
+   "neuter": {
+    "nominative": "pierwsze",
+    "genitive": "pierwszego"
+   }
+  }
+ },
+ {
+  "id": 2,
+  "num": 2,
+  "ordinal": "drugi",
+  "english": "second",
+  "forms": {
+   "masculine": {
+    "nominative": "drugi",
+    "genitive": "drugiego",
+    "locative": "drugim"
+   },
+   "feminine": {
+    "nominative": "druga",
+    "genitive": "drugiej",
+    "locative": "drugiej"
+   },
+   "neuter": {
+    "nominative": "drugie",
+    "genitive": "drugiego"
+   }
+  }
+ },
+ {
+  "id": 3,
+  "num": 3,
+  "ordinal": "trzeci",
+  "english": "third",
+  "forms": {
+   "masculine": {
+    "nominative": "trzeci",
+    "genitive": "trzeciego",
+    "locative": "trzecim"
+   },
+   "feminine": {
+    "nominative": "trzecia",
+    "genitive": "trzeciej",
+    "locative": "trzeciej"
+   },
+   "neuter": {
+    "nominative": "trzecie",
+    "genitive": "trzeciego"
+   }
+  }
+ },
+ {
+  "id": 4,
+  "num": 4,
+  "ordinal": "czwarty",
+  "english": "fourth",
+  "forms": {
+   "masculine": {
+    "nominative": "czwarty",
+    "genitive": "czwartego",
+    "locative": "czwartym"
+   },
+   "feminine": {
+    "nominative": "czwarta",
+    "genitive": "czwartej",
+    "locative": "czwartej"
+   },
+   "neuter": {
+    "nominative": "czwarte",
+    "genitive": "czwartego"
+   }
+  }
+ },
+ {
+  "id": 5,
+  "num": 5,
+  "ordinal": "piąty",
+  "english": "fifth",
+  "forms": {
+   "masculine": {
+    "nominative": "piąty",
+    "genitive": "piątego",
+    "locative": "piątym"
+   },
+   "feminine": {
+    "nominative": "piąta",
+    "genitive": "piątej",
+    "locative": "piątej"
+   },
+   "neuter": {
+    "nominative": "piąte",
+    "genitive": "piątego"
+   }
+  }
+ },
+ {
+  "id": 6,
+  "num": 6,
+  "ordinal": "szósty",
+  "english": "sixth",
+  "forms": {
+   "masculine": {
+    "nominative": "szósty",
+    "genitive": "szóstego",
+    "locative": "szóstym"
+   },
+   "feminine": {
+    "nominative": "szósta",
+    "genitive": "szóstej",
+    "locative": "szóstej"
+   },
+   "neuter": {
+    "nominative": "szóste",
+    "genitive": "szóstego"
+   }
+  }
+ },
+ {
+  "id": 7,
+  "num": 7,
+  "ordinal": "siódmy",
+  "english": "seventh",
+  "forms": {
+   "masculine": {
+    "nominative": "siódmy",
+    "genitive": "siódmego",
+    "locative": "siódmym"
+   },
+   "feminine": {
+    "nominative": "siódma",
+    "genitive": "siódmej",
+    "locative": "siódmej"
+   },
+   "neuter": {
+    "nominative": "siódme",
+    "genitive": "siódmego"
+   }
+  }
+ },
+ {
+  "id": 8,
+  "num": 8,
+  "ordinal": "ósmy",
+  "english": "eighth",
+  "forms": {
+   "masculine": {
+    "nominative": "ósmy",
+    "genitive": "ósmego",
+    "locative": "ósmym"
+   },
+   "feminine": {
+    "nominative": "ósma",
+    "genitive": "ósmej",
+    "locative": "ósmej"
+   },
+   "neuter": {
+    "nominative": "ósme",
+    "genitive": "ósmego"
+   }
+  }
+ },
+ {
+  "id": 9,
+  "num": 9,
+  "ordinal": "dziewiąty",
+  "english": "ninth",
+  "forms": {
+   "masculine": {
+    "nominative": "dziewiąty",
+    "genitive": "dziewiątego",
+    "locative": "dziewiątym"
+   },
+   "feminine": {
+    "nominative": "dziewiąta",
+    "genitive": "dziewiątej",
+    "locative": "dziewiątej"
+   },
+   "neuter": {
+    "nominative": "dziewiąte",
+    "genitive": "dziewiątego"
+   }
+  }
+ },
+ {
+  "id": 10,
+  "num": 10,
+  "ordinal": "dziesiąty",
+  "english": "tenth",
+  "forms": {
+   "masculine": {
+    "nominative": "dziesiąty",
+    "genitive": "dziesiątego",
+    "locative": "dziesiątym"
+   },
+   "feminine": {
+    "nominative": "dziesiąta",
+    "genitive": "dziesiątej",
+    "locative": "dziesiątej"
+   },
+   "neuter": {
+    "nominative": "dziesiąte",
+    "genitive": "dziesiątego"
+   }
+  }
+ },
+ {
+  "id": 11,
+  "num": 11,
+  "ordinal": "jedenasty",
+  "english": "eleventh",
+  "forms": {
+   "masculine": {
+    "nominative": "jedenasty",
+    "genitive": "jedenastego",
+    "locative": "jedenastym"
+   },
+   "feminine": {
+    "nominative": "jedenasta",
+    "genitive": "jedenastej",
+    "locative": "jedenastej"
+   },
+   "neuter": {
+    "nominative": "jedenaste",
+    "genitive": "jedenastego"
+   }
+  }
+ },
+ {
+  "id": 12,
+  "num": 12,
+  "ordinal": "dwunasty",
+  "english": "twelfth",
+  "forms": {
+   "masculine": {
+    "nominative": "dwunasty",
+    "genitive": "dwunastego",
+    "locative": "dwunastym"
+   },
+   "feminine": {
+    "nominative": "dwunasta",
+    "genitive": "dwunastej",
+    "locative": "dwunastej"
+   },
+   "neuter": {
+    "nominative": "dwunaste",
+    "genitive": "dwunastego"
+   }
+  }
+ },
+ {
+  "id": 13,
+  "num": 13,
+  "ordinal": "trzynasty",
+  "english": "thirteenth",
+  "forms": {
+   "masculine": {
+    "nominative": "trzynasty",
+    "genitive": "trzynastego",
+    "locative": "trzynastym"
+   },
+   "feminine": {
+    "nominative": "trzynasta",
+    "genitive": "trzynastej",
+    "locative": "trzynastej"
+   },
+   "neuter": {
+    "nominative": "trzynaste",
+    "genitive": "trzynastego"
+   }
+  }
+ },
+ {
+  "id": 14,
+  "num": 14,
+  "ordinal": "czternasty",
+  "english": "fourteenth",
+  "forms": {
+   "masculine": {
+    "nominative": "czternasty",
+    "genitive": "czternastego",
+    "locative": "czternastym"
+   },
+   "feminine": {
+    "nominative": "czternasta",
+    "genitive": "czternastej",
+    "locative": "czternastej"
+   },
+   "neuter": {
+    "nominative": "czternaste",
+    "genitive": "czternastego"
+   }
+  }
+ },
+ {
+  "id": 15,
+  "num": 15,
+  "ordinal": "piętnasty",
+  "english": "fifteenth",
+  "forms": {
+   "masculine": {
+    "nominative": "piętnasty",
+    "genitive": "piętnastego",
+    "locative": "piętnastym"
+   },
+   "feminine": {
+    "nominative": "piętnasta",
+    "genitive": "piętnastej",
+    "locative": "piętnastej"
+   },
+   "neuter": {
+    "nominative": "piętnaste",
+    "genitive": "piętnastego"
+   }
+  }
+ },
+ {
+  "id": 16,
+  "num": 16,
+  "ordinal": "szesnasty",
+  "english": "sixteenth",
+  "forms": {
+   "masculine": {
+    "nominative": "szesnasty",
+    "genitive": "szesnastego",
+    "locative": "szesnastym"
+   },
+   "feminine": {
+    "nominative": "szesnasta",
+    "genitive": "szesnastej",
+    "locative": "szesnastej"
+   },
+   "neuter": {
+    "nominative": "szesnaste",
+    "genitive": "szesnastego"
+   }
+  }
+ },
+ {
+  "id": 17,
+  "num": 17,
+  "ordinal": "siedemnasty",
+  "english": "seventeenth",
+  "forms": {
+   "masculine": {
+    "nominative": "siedemnasty",
+    "genitive": "siedemnastego",
+    "locative": "siedemnastym"
+   },
+   "feminine": {
+    "nominative": "siedemnasta",
+    "genitive": "siedemnastej",
+    "locative": "siedemnastej"
+   },
+   "neuter": {
+    "nominative": "siedemnaste",
+    "genitive": "siedemnastego"
+   }
+  }
+ },
+ {
+  "id": 18,
+  "num": 18,
+  "ordinal": "osiemnasty",
+  "english": "eighteenth",
+  "forms": {
+   "masculine": {
+    "nominative": "osiemnasty",
+    "genitive": "osiemnastego",
+    "locative": "osiemnastym"
+   },
+   "feminine": {
+    "nominative": "osiemnasta",
+    "genitive": "osiemnastej",
+    "locative": "osiemnastej"
+   },
+   "neuter": {
+    "nominative": "osiemnaste",
+    "genitive": "osiemnastego"
+   }
+  }
+ },
+ {
+  "id": 19,
+  "num": 19,
+  "ordinal": "dziewiętnasty",
+  "english": "nineteenth",
+  "forms": {
+   "masculine": {
+    "nominative": "dziewiętnasty",
+    "genitive": "dziewiętnastego",
+    "locative": "dziewiętnastym"
+   },
+   "feminine": {
+    "nominative": "dziewiętnasta",
+    "genitive": "dziewiętnastej",
+    "locative": "dziewiętnastej"
+   },
+   "neuter": {
+    "nominative": "dziewiętnaste",
+    "genitive": "dziewiętnastego"
+   }
+  }
+ },
+ {
+  "id": 20,
+  "num": 20,
+  "ordinal": "dwudziesty",
+  "english": "twentieth",
+  "forms": {
+   "masculine": {
+    "nominative": "dwudziesty",
+    "genitive": "dwudziestego",
+    "locative": "dwudziestym"
+   },
+   "feminine": {
+    "nominative": "dwudziesta",
+    "genitive": "dwudziestej",
+    "locative": "dwudziestej"
+   },
+   "neuter": {
+    "nominative": "dwudzieste",
+    "genitive": "dwudziestego"
+   }
+  }
+ },
+ {
+  "id": 21,
+  "num": 21,
+  "ordinal": "dwudziesty pierwszy",
+  "english": "twenty-first",
+  "forms": {
+   "masculine": {
+    "nominative": "dwudziesty pierwszy",
+    "genitive": "dwudziestego pierwszego",
+    "locative": "dwudziestym pierwszym"
+   },
+   "feminine": {
+    "nominative": "dwudziesta pierwsza",
+    "genitive": "dwudziestej pierwszej",
+    "locative": "dwudziestej pierwszej"
+   },
+   "neuter": {
+    "nominative": "dwudzieste pierwsze",
+    "genitive": "dwudziestego pierwszego"
+   }
+  },
+  "parts": [
+   20,
+   1
+  ]
+ },
+ {
+  "id": 22,
+  "num": 22,
+  "ordinal": "dwudziesty drugi",
+  "english": "twenty-second",
+  "forms": {
+   "masculine": {
+    "nominative": "dwudziesty drugi",
+    "genitive": "dwudziestego drugiego",
+    "locative": "dwudziestym drugim"
+   },
+   "feminine": {
+    "nominative": "dwudziesta druga",
+    "genitive": "dwudziestej drugiej",
+    "locative": "dwudziestej drugiej"
+   },
+   "neuter": {
+    "nominative": "dwudzieste drugie",
+    "genitive": "dwudziestego drugiego"
+   }
+  },
+  "parts": [
+   20,
+   2
+  ]
+ },
+ {
+  "id": 23,
+  "num": 23,
+  "ordinal": "dwudziesty trzeci",
+  "english": "twenty-third",
+  "forms": {
+   "masculine": {
+    "nominative": "dwudziesty trzeci",
+    "genitive": "dwudziestego trzeciego",
+    "locative": "dwudziestym trzecim"
+   },
+   "feminine": {
+    "nominative": "dwudziesta trzecia",
+    "genitive": "dwudziestej trzeciej",
+    "locative": "dwudziestej trzeciej"
+   },
+   "neuter": {
+    "nominative": "dwudzieste trzecie",
+    "genitive": "dwudziestego trzeciego"
+   }
+  },
+  "parts": [
+   20,
+   3
+  ]
+ },
+ {
+  "id": 24,
+  "num": 24,
+  "ordinal": "dwudziesty czwarty",
+  "english": "twenty-fourth",
+  "forms": {
+   "masculine": {
+    "nominative": "dwudziesty czwarty",
+    "genitive": "dwudziestego czwartego",
+    "locative": "dwudziestym czwartym"
+   },
+   "feminine": {
+    "nominative": "dwudziesta czwarta",
+    "genitive": "dwudziestej czwartej",
+    "locative": "dwudziestej czwartej"
+   },
+   "neuter": {
+    "nominative": "dwudzieste czwarte",
+    "genitive": "dwudziestego czwartego"
+   }
+  },
+  "parts": [
+   20,
+   4
+  ]
+ },
+ {
+  "id": 25,
+  "num": 25,
+  "ordinal": "dwudziesty piąty",
+  "english": "twenty-fifth",
+  "forms": {
+   "masculine": {
+    "nominative": "dwudziesty piąty",
+    "genitive": "dwudziestego piątego",
+    "locative": "dwudziestym piątym"
+   },
+   "feminine": {
+    "nominative": "dwudziesta piąta",
+    "genitive": "dwudziestej piątej",
+    "locative": "dwudziestej piątej"
+   },
+   "neuter": {
+    "nominative": "dwudzieste piąte",
+    "genitive": "dwudziestego piątego"
+   }
+  },
+  "parts": [
+   20,
+   5
+  ]
+ },
+ {
+  "id": 26,
+  "num": 26,
+  "ordinal": "dwudziesty szósty",
+  "english": "twenty-sixth",
+  "forms": {
+   "masculine": {
+    "nominative": "dwudziesty szósty",
+    "genitive": "dwudziestego szóstego",
+    "locative": "dwudziestym szóstym"
+   },
+   "feminine": {
+    "nominative": "dwudziesta szósta",
+    "genitive": "dwudziestej szóstej",
+    "locative": "dwudziestej szóstej"
+   },
+   "neuter": {
+    "nominative": "dwudzieste szóste",
+    "genitive": "dwudziestego szóstego"
+   }
+  },
+  "parts": [
+   20,
+   6
+  ]
+ },
+ {
+  "id": 27,
+  "num": 27,
+  "ordinal": "dwudziesty siódmy",
+  "english": "twenty-seventh",
+  "forms": {
+   "masculine": {
+    "nominative": "dwudziesty siódmy",
+    "genitive": "dwudziestego siódmego",
+    "locative": "dwudziestym siódmym"
+   },
+   "feminine": {
+    "nominative": "dwudziesta siódma",
+    "genitive": "dwudziestej siódmej",
+    "locative": "dwudziestej siódmej"
+   },
+   "neuter": {
+    "nominative": "dwudzieste siódme",
+    "genitive": "dwudziestego siódmego"
+   }
+  },
+  "parts": [
+   20,
+   7
+  ]
+ },
+ {
+  "id": 28,
+  "num": 28,
+  "ordinal": "dwudziesty ósmy",
+  "english": "twenty-eighth",
+  "forms": {
+   "masculine": {
+    "nominative": "dwudziesty ósmy",
+    "genitive": "dwudziestego ósmego",
+    "locative": "dwudziestym ósmym"
+   },
+   "feminine": {
+    "nominative": "dwudziesta ósma",
+    "genitive": "dwudziestej ósmej",
+    "locative": "dwudziestej ósmej"
+   },
+   "neuter": {
+    "nominative": "dwudzieste ósme",
+    "genitive": "dwudziestego ósmego"
+   }
+  },
+  "parts": [
+   20,
+   8
+  ]
+ },
+ {
+  "id": 29,
+  "num": 29,
+  "ordinal": "dwudziesty dziewiąty",
+  "english": "twenty-ninth",
+  "forms": {
+   "masculine": {
+    "nominative": "dwudziesty dziewiąty",
+    "genitive": "dwudziestego dziewiątego",
+    "locative": "dwudziestym dziewiątym"
+   },
+   "feminine": {
+    "nominative": "dwudziesta dziewiąta",
+    "genitive": "dwudziestej dziewiątej",
+    "locative": "dwudziestej dziewiątej"
+   },
+   "neuter": {
+    "nominative": "dwudzieste dziewiąte",
+    "genitive": "dwudziestego dziewiątego"
+   }
+  },
+  "parts": [
+   20,
+   9
+  ]
+ },
+ {
+  "id": 30,
+  "num": 30,
+  "ordinal": "trzydziesty",
+  "english": "thirtieth",
+  "forms": {
+   "masculine": {
+    "nominative": "trzydziesty",
+    "genitive": "trzydziestego",
+    "locative": "trzydziestym"
+   },
+   "feminine": {
+    "nominative": "trzydziesta",
+    "genitive": "trzydziestej",
+    "locative": "trzydziestej"
+   },
+   "neuter": {
+    "nominative": "trzydzieste",
+    "genitive": "trzydziestego"
+   }
+  }
+ },
+ {
+  "id": 31,
+  "num": 31,
+  "ordinal": "trzydziesty pierwszy",
+  "english": "thirty-first",
+  "forms": {
+   "masculine": {
+    "nominative": "trzydziesty pierwszy",
+    "genitive": "trzydziestego pierwszego",
+    "locative": "trzydziestym pierwszym"
+   },
+   "feminine": {
+    "nominative": "trzydziesta pierwsza",
+    "genitive": "trzydziestej pierwszej",
+    "locative": "trzydziestej pierwszej"
+   },
+   "neuter": {
+    "nominative": "trzydzieste pierwsze",
+    "genitive": "trzydziestego pierwszego"
+   }
+  },
+  "parts": [
+   30,
+   1
+  ]
+ }
+]

@@ -51,6 +51,20 @@ with open("data/adjectives_mvp_sample.json", encoding="utf-8") as f:
 with open("data/culture_mvp_sample.json", encoding="utf-8") as f:
     CULTURE = json.load(f)
 
+# Ordinals are the fifth content type, and the time drill's
+# vocabulary. 1-31 covers dates too (May 31st), but telling
+# time only ever needs 1-24, in the feminine (pierwsza, druga
+# godzina...). Each record carries the three gender cells the
+# time patterns and the coming date drills need: masculine
+# nominative/genitive/locative, feminine nominative/genitive/
+# locative (genitive == locative, the whole reason o + time
+# phrases will be free later), neuter nominative/genitive.
+# Compounds (dwudziesty pierwszy) carry their parts so the
+# composition is checkable, not just asserted.
+with open("data/ordinals_mvp_sample.json", encoding="utf-8") as f:
+    ORDINALS = json.load(f)
+ORDINALS_BY_NUM = {o["num"]: o for o in ORDINALS}
+
 # Sentence templates the adjective drills use. The noun arrives
 # already declined, right after the blank, so the blank is only
 # ever the adjective: "Nie mam ___ samochodu."
@@ -476,6 +490,178 @@ def _culture_quiz(item):
     return jsonify({"quiz_id": quiz_id, "questions": questions})
 
 
+
+# --- telling the time (która godzina?) ---
+# Minutes move in five-minute steps, the way Poles actually say
+# them; the quiz samples only these buckets, never odd minutes.
+TIME_BUCKETS = [0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55]
+TIME_MINUTES = {
+    5: "pięć", 10: "dziesięć", 15: "kwadrans", 20: "dwadzieścia",
+    25: "dwadzieścia pięć", 35: "dwadzieścia pięć", 40: "dwadzieścia",
+    45: "kwadrans", 50: "dziesięć", 55: "pięć",
+}
+
+
+def hour_forms(hour, case):
+    """The hour word(s) a time expression needs, in the case its
+    pattern asks for: the nominative for "Jest piąta" and "za pięć
+    szósta", the genitive for "po piątej", "wpół do szóstej" and
+    "pięć do szóstej" (the feminine genitive and locative are one
+    form). Midnight and noon are nouns, not ordinals: północ and
+    południe come first with the ordinal accepted alongside — and
+    południe has no genitive special on purpose: "pięć po
+    dwunastej", never "pięć po południu" (that phrase means "in
+    the afternoon"). Hours run 0-24: the 24-hour style (Jest
+    trzynasta) is the taught answer for 13-23 with the 12-hour
+    twin (Jest pierwsza) accepted alongside; 24 itself stays
+    dwudziesta czwarta, because its twin dwunasta is noon, not
+    midnight."""
+    col = "nominative" if case == "nominative" else "genitive"
+    forms = []
+    if hour == 0:
+        forms.append("północ" if col == "nominative" else "północy")
+        hour = 24                     # the 24-hour style of midnight
+    elif hour == 12 and col == "nominative":
+        forms.append("południe")
+    forms.append(ORDINALS_BY_NUM[hour]["forms"]["feminine"][col])
+    if 13 <= hour <= 23:
+        forms.append(ORDINALS_BY_NUM[hour - 12]["forms"]["feminine"][col])
+    return forms
+
+
+def build_time_question(hour, minute, direction, qtype):
+    """One telling-the-time question, in either direction.
+
+    "pl" (digital -> Polish): the scaffold is a clock reading
+    (13:15) and the blank is the hour word, case included — the
+    pattern decides it: Jest trzynasta (nominative), Jest kwadrans
+    po trzynastej (genitive), Jest wpół do czternastej (genitive),
+    Jest za kwadrans czternasta (nominative), Jest kwadrans do
+    czternastej (genitive). "za" and "do" are both primary, so
+    minutes-to-the-hour alternate between them.
+
+    "en" (Polish -> digital): the scaffold is the whole Polish
+    sentence, and the blank in parentheses is the clock reading.
+    Choice only: telling 13:15 from 13:45 is a reading exercise,
+    not a spelling one."""
+    if minute == 0:
+        family, target, target_case = "onhour", hour, "nominative"
+        pattern = "Jest"
+    elif minute < 30:
+        family, target, target_case = "po", hour, "genitive"
+        pattern = "Jest " + TIME_MINUTES[minute] + " po"
+    elif minute == 30:
+        # wpół do always looks forward, even at 23:30 -> 24
+        family, target, target_case = "wpol", hour + 1, "genitive"
+        pattern = "Jest wpół do"
+    elif random.choice([True, False]):
+        family, target, target_case = "za", hour + 1, "nominative"
+        pattern = "Jest za " + TIME_MINUTES[60 - minute]
+    else:
+        family, target, target_case = "do", hour + 1, "genitive"
+        pattern = "Jest " + TIME_MINUTES[60 - minute] + " do"
+    labels = {
+        "onhour": "on the hour",
+        "po": "po + genitive",
+        "wpol": "wpół do + genitive",
+        "za": "za + nominative",
+        "do": "do + genitive",
+    }
+    accepted = hour_forms(target, target_case)
+    answer = accepted[0]
+
+    if direction == "en":
+        base = pattern + " " + answer
+        digital = f"{hour}:{minute:02d}"
+        if minute == 0:
+            wrong = [f"{(hour + 1) % 24}:00", f"{(hour - 1) % 24}:00",
+                     f"{(hour + 12) % 24}:00"]
+        elif minute == 30:
+            wrong = [f"{(hour + 1) % 24}:30", f"{(hour - 1) % 24}:30",
+                     f"{hour}:00"]
+        else:
+            wrong = [f"{hour}:{60 - minute:02d}",
+                     f"{(hour + 1) % 24}:{minute:02d}",
+                     f"{(hour - 1) % 24}:{minute:02d}"]
+        q = {
+            "id": uuid.uuid4().hex,
+            "type": qtype,
+            "noun": "Która godzina?",
+            "english": "time",
+            "before": base + " (",
+            "after": ")",
+            "label": "read the clock",
+            "options": random.sample([digital] + wrong, 4),
+        }
+        return q, {
+            "noun_id": None,       # time answers don't touch word_progress
+            "accepted": [digital],
+            "answer": digital,
+            "sentence": base + " (" + digital + ").",
+        }
+
+    q = {
+        "id": uuid.uuid4().hex,
+        "type": qtype,
+        "noun": f"{hour}:{minute:02d}",
+        "english": "time",
+        "before": pattern,
+        "after": ".",
+        "label": labels[family],
+    }
+    sentence = pattern + " " + answer + "."
+    if qtype == "choice":
+        # Traps are the same hour in the OTHER case plus the
+        # neighbouring hours in both: telling "po trzynastej" from
+        # "po trzynasta" is the case lesson, telling it from
+        # "czternastej" is the arithmetic lesson. Every accepted
+        # form (the 12-hour twins included) is excluded.
+        other = "genitive" if target_case == "nominative" else "nominative"
+        traps = []
+        for form in hour_forms(target, other):
+            if form not in accepted and form not in traps:
+                traps.append(form)
+        step = 1
+        while len(traps) < 3 and step <= 24:
+            for h in ((target - step) % 24, (target + step) % 24):
+                for c in ("nominative", "genitive"):
+                    for form in hour_forms(h, c):
+                        if form not in accepted and form not in traps:
+                            traps.append(form)
+            step += 1
+        q["options"] = random.sample([answer] + traps[:3], 4)
+    return q, {
+        "noun_id": None,           # time answers don't touch word_progress
+        "accepted": accepted,
+        "answer": answer,
+        "sentence": sentence,
+    }
+
+
+def _time_quiz(tags):
+    """Ten telling-the-time questions drawn from all 24 hours and
+    the five-minute buckets: on the hour, po, wpół do, za and do.
+    No level ceiling: the ordinals aren't frequency-ranked words,
+    and reading a clock isn't vocabulary. Most questions go
+    digital -> Polish (typing the pattern's case, or choosing it
+    from traps); every third goes Polish -> digital, choice only."""
+    combos = [(h, m) for h in range(24) for m in TIME_BUCKETS]
+    picked = random.sample(combos, QUIZ_SIZE)
+    questions, key = [], {}
+    for i, (h, m) in enumerate(picked):
+        if i % 3 == 2:
+            direction, qtype = "en", "choice"
+        else:
+            direction = "pl"
+            qtype = "choice" if i % 2 == 0 else "type"
+        question, answer_key = build_time_question(h, m, direction, qtype)
+        questions.append(question)
+        key[question["id"]] = answer_key
+    quiz_id = uuid.uuid4().hex
+    QUIZZES[quiz_id] = key
+    return jsonify({"quiz_id": quiz_id, "questions": questions})
+
+
 @app.before_request
 def ensure_user():
     """Give every browser a stable anonymous id."""
@@ -492,6 +678,8 @@ def api_quiz():
         noun/case quiz; "regular" / "irregular" then filter verbs
       - "culture,<slug>" selects the reading-based quiz of that
         culture item (fill-in-the-blank questions quoting its text)
+      - "time" selects the telling-the-time quiz (clock readings
+        to Polish patterns and back)
       - "plural" selects the plural frames (and plural answer forms);
         without it only singular frames are served
       - a gender tag filters nouns; masculine_personal /
@@ -501,6 +689,16 @@ def api_quiz():
     A noun is only ever paired with a frame it makes sense in.
     """
     tags = [t.strip() for t in request.args.get("tags", "").split(",") if t.strip()]
+
+    # The time quiz is the fifth question shape: reading a clock,
+    # not declining a noun. It branches off before everything else
+    # because its tag list is closed on purpose (a test section):
+    # "time" alone is the drill, anything else 400s — including
+    # combinations that other branches would happily claim.
+    if "time" in tags:
+        if set(tags) != {"time"}:
+            return jsonify({"error": "the time drill takes no other tags yet"}), 400
+        return _time_quiz(tags)
 
     # The verb quiz is a different question shape (conjugation, not
     # case), so it branches off before any of the noun machinery.
@@ -715,8 +913,8 @@ REFERENCE_TEMPLATES = {
     "nominative,plural,adjectives":  "references/nominative_adjectives.html",
     "nominative,plural":                       "references/nominative_plural.html",
     "nominative,plural,masculine":              "references/nominative_plural.html",
-    "nominative,plural,masculine_personal":     "references/nominative_plural.html",
-    "nominative,plural,masculine_nonpersonal":  "references/nominative_plural.html",
+    "nominative,plural,masculine_personal":     "references/nominative_masculine_personal.html",
+    "nominative,plural,masculine_nonpersonal":  "references/nominative_masculine_nonpersonal.html",
     "nominative,plural,feminine":              "references/nominative_plural.html",
     "nominative,plural,neuter":                "references/nominative_plural.html",
     "locative":              "references/locative_all.html",
@@ -754,6 +952,7 @@ REFERENCE_TEMPLATES = {
     "present":               "references/present_all.html",
     "present,regular":       "references/present_all.html",
     "present,irregular":     "references/present_all.html",
+    "time":                 "references/time.html",
 }
 
 # English and Polish names for every case the drill page might be
@@ -772,6 +971,10 @@ CASE_META = {
 # The verb drills aren't a case, but they ride the same metadata
 # route into drill.html (title, Polish tag, subtitle word).
 PRESENT_META = ("Present tense", "czas teraźniejszy")
+
+# The time drill rides the same metadata route into drill.html
+# (title, the Polish question it answers).
+TIME_META = ("Telling time", "która godzina?")
 
 
 @app.get("/drill")
@@ -797,6 +1000,8 @@ def drill():
     else:
         if "present" in raw_tags:
             case_en, case_pl = PRESENT_META
+        elif "time" in raw_tags:
+            case_en, case_pl = TIME_META
         else:
             case = next((t for t in raw_tags if t in CASE_META), "genitive")
             case_en, case_pl = CASE_META[case]
