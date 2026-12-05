@@ -31,8 +31,8 @@
   /* Scoreboard stats reuse the drill-card look; the big number is
      the fact, the small label says what it measures. */
   .stat b { display: block; font-size: 1.3rem; margin-bottom: 2px; }
-  /* Tabs: the site's three sections — grammar drills, time,
-     culture. The pills only switch which pane is visible. */
+  /* Tabs: the site's four sections — grammar drills, time,
+     culture, dictation. The pills only switch which pane is visible. */
   .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 20px; }
   .tabs button { padding: 10px 20px; border: 1px solid #d1d5db; background: #fff;
                  border-radius: 999px; cursor: pointer; font-size: .95rem; font-weight: 500; }
@@ -68,6 +68,7 @@
     <button class="active" data-pane="grammar">Grammar drills</button>
     <button data-pane="time">Time</button>
     <button data-pane="culture">Culture</button>
+    <button data-pane="dictation">Dictation</button>
   </nav>
 
   <section class="pane active" id="pane-grammar">
@@ -297,6 +298,21 @@
         <p style="font-size:.95rem; color:#374151; line-height:1.55; margin:0 0 12px;">{{ item.blurb[:80].rsplit(' ', 1)[0] }}{% if item.blurb|length > 80 %}…{% endif %}</p>
         <div class="drills">
           <a href="/culture/{{ item.slug }}">Read the text <small>with glossary and a quiz taken from it</small></a>
+        </div>
+      </section>
+    {% endfor %}
+    </div>
+  </section>
+
+  <section class="pane" id="pane-dictation">
+    <div class="cards">
+    {% for item in dictation %}
+      <section class="card">
+        <h2>{{ item.title }} <span class="tag">dyktando</span></h2>
+        <p class="page-subtitle" style="text-align:left; margin:0 0 12px;">{{ item.subtitle }}</p>
+        <p style="font-size:.95rem; color:#374151; line-height:1.55; margin:0 0 12px;">{{ item.blurb }}</p>
+        <div class="drills">
+          <a href="/dictation/{{ item.slug }}">Take dictation <small>listen, write what you hear, then check word by word</small></a>
         </div>
       </section>
     {% endfor %}

@@ -65,6 +65,16 @@ with open("data/ordinals_mvp_sample.json", encoding="utf-8") as f:
     ORDINALS = json.load(f)
 ORDINALS_BY_NUM = {o["num"]: o for o in ORDINALS}
 
+# Dictation entries are the sixth content type: short texts the
+# user never reads — they HEAR the text (the browser's speech
+# synthesis), write out what they heard, then check their writing
+# against the real words one by one. The text still comes from
+# the server, the way a quiz's answers do: the page itself ships
+# without it, and fetches it from /api/dictation/<slug> when the
+# browser needs it to read aloud.
+with open("data/dictation_mvp_sample.json", encoding="utf-8") as f:
+    DICTATION = json.load(f)
+
 # Sentence templates the adjective drills use. The noun arrives
 # already declined, right after the blank, so the blank is only
 # ever the adjective: "Nie mam ___ samochodu."
@@ -1021,6 +1031,34 @@ def culture_page(slug):
     return render_template("culture.html", item=item)
 
 
+@app.get("/dictation/<slug>")
+def dictation_page(slug):
+    """One dictation entry: listen, write, check. The page carries
+    the entry's title and description but NOT its text; the
+    browser fetches that from /api/dictation/<slug> when it needs
+    to read the entry aloud."""
+    item = next((d for d in DICTATION if d["slug"] == slug), None)
+    if item is None:
+        return redirect("/")
+    return render_template("dictation.html", slug=item["slug"],
+                           title=item["title"],
+                           subtitle=item["subtitle"],
+                           blurb=item["blurb"],
+                           word_count=sum(len(p.split()) for p in item["paragraphs"]))
+
+
+@app.get("/api/dictation/<slug>")
+def api_dictation(slug):
+    """The dictation entry itself: its paragraphs (what the browser
+    reads aloud and checks the writing against) and its
+    translation. The word-by-word check runs client-side, so this
+    is the one place the exercise's text crosses the wire."""
+    item = next((d for d in DICTATION if d["slug"] == slug), None)
+    if item is None:
+        return jsonify({"error": "unknown dictation entry"}), 404
+    return jsonify(item)
+
+
 @app.get("/settings")
 def settings_page():
     """The one form-driven page: no fetch, a classic form POST.
@@ -1064,7 +1102,8 @@ def settings_save():
 def home():
     p = progress.get_progress(db.get_db(), session["user_id"], len(NOUNS))
     s = settings.get_settings(db.get_db(), session["user_id"])
-    return render_template("home.html", p=p, s=s, culture=CULTURE)
+    return render_template("home.html", p=p, s=s, culture=CULTURE,
+                           dictation=DICTATION)
 
 
 if __name__ == "__main__":

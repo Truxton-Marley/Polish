@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "slug": "piotr-pingwin-pocztowka",
+    "type": "postcard",
+    "title": "Pocztówka z Polski",
+    "subtitle": "Piotr Pingwin studiuje w Polsce i pisze do rodziny na Biegunie Południowym",
+    "blurb": "A short postcard from Piotr the Penguin, who is in Poland to study, to his family at the South Pole: hellos, the weather and the food, about 50 words of everyday vocabulary. Listen as often as you like, write out what you hear, then check your spelling word by word.",
+    "paragraphs": [
+      "Droga Rodzino!",
+      "Cześć z Polski! Jestem tutaj na studiach i mieszkam w małym mieszkaniu w Warszawie. Dzisiaj jest zimno i pada deszcz, ale miasto jest bardzo ładne.",
+      "Rano jem chleb z serem i piję gorącą kawę. W stołówce jem pierogi i zupę. Pierogi są bardzo smaczne!",
+      "Wrócę latem! Pozdrawiam i ściskam, Piotr!"
+    ],
+    "translation": "Dear Family! Greetings from Poland! I am here studying and I live in a small flat in Warsaw. Today it is cold and it is raining, but the city is very pretty. In the morning I eat bread with cheese and drink hot coffee. In the student canteen I eat pierogi and soup. The pierogi are very tasty! I will come back in the summer! Best wishes and a hug, Piotr",
+    "audio": "/static/audio/piotr-pingwin-pocztowka.mp3"
+  }
+]

@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>{{ title }} — Dictation</title>
+<style>
+  :root { font-family: Inter, system-ui, sans-serif; color: #111827; background: #f8fafc; }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px; }
+  .card { max-width: 680px; margin: 0 auto; background: #fff; border: 1px solid #e2e8f0;
+          border-radius: 12px; padding: 28px; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  h1 { font-size: 1.4rem; margin: 0 0 4px; }
+  h2 { font-size: 1.1rem; margin: 22px 0 8px; }
+  .subtitle { color: #6b7280; margin: 0 0 16px; font-size: .95rem; }
+  .blurb { font-size: .95rem; color: #374151; line-height: 1.55; margin: 0 0 8px; }
+  .listen { display: inline-flex; align-items: center; margin: 0 8px 8px 0; padding: 10px 18px;
+            font-size: 1rem; border: 1px solid #fecaca; border-radius: 999px;
+            background: #fef2f2; color: #b91c1c; cursor: pointer; }
+  .listen:disabled { color: #9ca3af; border-color: #e5e7eb; background: #f9fafb; cursor: default; }
+  .listen.playing { background: #fee2e2; }
+  .chip { display: inline-flex; align-items: center; margin-left: 10px; padding: 3px 10px;
+          font-size: .8rem; border: 1px solid #fecaca; border-radius: 999px;
+          background: #fef2f2; color: #b91c1c; cursor: pointer; vertical-align: middle; }
+  .chip:hover { background: #fee2e2; }
+  textarea { width: 100%; min-height: 170px; padding: 12px; font-size: 1.05rem;
+             border: 1px solid #d1d5db; border-radius: 8px; font-family: inherit;
+             resize: vertical; margin-bottom: 12px; }
+  textarea:focus { outline: 2px solid #fecaca; border-color: #dc2626; }
+  .btn { padding: 12px 24px; font-size: 1rem; border: none; border-radius: 8px; cursor: pointer;
+         background: #dc2626; color: #fff; }
+  .btn:disabled { background: #d1d5db; cursor: default; }
+  .feedback { margin: 0 0 12px; font-weight: 600; min-height: 24px; }
+  .feedback.ok  { color: #16a34a; }
+  .feedback.bad { color: #dc2626; }
+  .legend { font-size: .85rem; color: #6b7280; margin: 4px 0 14px; }
+  /* The word-by-word verdict: green words are right, red words
+     differ (what you typed sits underneath), dashed words were
+     missed, struck-through grey words are not in the text. The
+     chips wrap in a flex row, and overflow-wrap: anywhere keeps
+     even one giant unbroken token inside its chip and the card. */
+  .diff { margin: 0 0 4px; display: flex; flex-wrap: wrap; gap: 5px; }
+  .w { display: flex; flex-direction: column; align-items: center;
+       padding: 2px 8px; border-radius: 4px; max-width: 100%;
+       overflow-wrap: anywhere; }
+  .w.ok   { color: #16a34a; }
+  .w.bad  { color: #dc2626; background: #fef2f2; }
+  .w.bad::after { content: "you: " attr(data-typed); font-size: .68em;
+                  color: #9ca3af; font-weight: 400; text-align: center;
+                  margin-top: 2px; max-width: 100%; }
+  .w.miss { color: #dc2626; background: #fef2f2; border-bottom: 2px dashed #dc2626; }
+  .w.extra { color: #9ca3af; background: #f3f4f6; text-decoration: line-through; }
+  .text p { font-size: 1.05rem; line-height: 1.7; margin: 0 0 10px; }
+  .translation { font-size: .9rem; color: #6b7280; font-style: italic; line-height: 1.55; margin: 0; }
+  .voicewarn { display: none; margin: 8px 0 0; padding: 8px 12px; background: #fffbeb;
+               border: 1px solid #fde68a; border-radius: 8px; font-size: .85rem; color: #92400e; }
+  .tag { display: inline-block; background: #fef2f2; color: #b91c1c; border-radius: 999px;
+         padding: 2px 10px; font-size: .8rem; margin-left: 8px; vertical-align: middle; }
+</style>
+</head>
+<body>
+<main class="card">
+  <p style="margin:0 0 10px;"><a href="/" style="color:#b91c1c;text-decoration:none;">&larr; Home</a></p>
+  <h1>{{ title }} <span class="tag">dyktando</span></h1>
+  <p class="subtitle">{{ subtitle }}</p>
+  <p class="blurb">{{ blurb }}</p>
+
+  <h2>Posłuchaj (listen)</h2>
+  <p class="blurb">Play the postcard as many times as you like, then write out what you hear.
+     Punctuation is not checked, only the words. <b>{{ word_count }} words.</b></p>
+  <button class="listen" id="play" disabled>&#9654; Play</button>
+  <button class="listen" id="playSlow" disabled>&#128034; Play slower</button>
+  <p class="legend" id="audioNote" hidden></p>
+  <p class="voicewarn" id="voicewarn">No Polish voice found on this system, so the reading may
+     sound off. Adding a Polish text-to-speech voice (System Settings &rarr; Accessibility &rarr;
+     Spoken Content) fixes it.</p>
+
+  <h2>Napisz (write what you hear)</h2>
+  <textarea id="answer" placeholder="write what you hear, then press Check&#8230;"
+            spellcheck="false" autocorrect="off" autocapitalize="off"></textarea>
+  <p class="feedback" id="feedback"></p>
+  <button class="btn" id="check" disabled title="Ctrl+Enter or Cmd+Enter">Check</button>
+
+  <div id="result" hidden>
+    <h2>Sprawdź się (check yourself)</h2>
+    <p class="feedback" id="score"></p>
+    <div class="diff" id="diff"></div>
+    <p class="legend">Green: right. Red: wrong, with what you typed underneath.
+       Dashed red: a word you missed. Struck-through grey: not in the text.</p>
+
+    <h2>Tekst (the postcard)</h2>
+    <div class="text" id="text"></div>
+
+    <h2>Translation</h2>
+    <p class="translation" id="translation"></p>
+
+    <p style="margin:18px 0 0;">
+      <button class="btn" id="retry">Try again</button>
+    </p>
+  </div>
+</main>
+
+<script>
+// The page ships WITHOUT the text, the same way drill.html ships
+// without its answers: the browser fetches the entry from
+// /api/dictation/<slug> only when it needs it. It has to hold the
+// text eventually (speech synthesis runs client-side), but the
+// exercise stays honest until then.
+const SLUG = {{ slug | tojson }};
+let paragraphs = null;   // the postcard, never rendered before Check
+let translation = "";
+
+const playBtn  = document.getElementById("play");
+const slowBtn  = document.getElementById("playSlow");
+const checkBtn = document.getElementById("check");
+const answer   = document.getElementById("answer");
+const feedback = document.getElementById("feedback");
+const result   = document.getElementById("result");
+
+// ---------------------------------------------------------------
+// 1. AUDIO — a pre-generated clip when the entry has one (same
+//    voice on every machine, better than most browsers'), with
+//    the browser's speech synthesis as the fallback. Play slower
+//    rides the clip's playbackRate (pitch is preserved by
+//    default) or a slower utterance; either way the pauses fall
+//    where a reader would take them.
+// ---------------------------------------------------------------
+let audioEl = null;        // the recorded clip, once it loads
+let playingBtn = null;     // which pill started the current playback
+
+function attachAudio(src) {
+  audioEl = new Audio(src);
+  audioEl.addEventListener("canplaythrough", () => {
+    const n = document.getElementById("audioNote");
+    n.hidden = false;
+    n.textContent = "Playing the recorded clip.";
+  });
+  audioEl.addEventListener("playing", () =>
+    playingBtn && playingBtn.classList.add("playing"));
+  ["pause", "ended"].forEach(ev => audioEl.addEventListener(ev, () =>
+    playingBtn && playingBtn.classList.remove("playing")));
+  audioEl.addEventListener("error", () => {
+    // The file is missing (fresh checkout, clip not recorded yet):
+    // say so and fall back to the browser's voice.
+    audioEl = null;
+    const n = document.getElementById("audioNote");
+    n.hidden = false;
+    n.textContent = "The recorded clip is missing, so Play uses the browser's voice instead.";
+  });
+}
+
+function playFile(btn, rate) {
+  if ("speechSynthesis" in window) speechSynthesis.cancel();
+  audioEl.playbackRate = rate;
+  audioEl.currentTime = 0;
+  playingBtn = btn;
+  audioEl.play();
+}
+
+function plVoice() {
+  return speechSynthesis.getVoices().find(v => v.lang.startsWith("pl"));
+}
+
+if ("speechSynthesis" in window) {
+  speechSynthesis.getVoices();   // prime the async voice list
+}
+
+function speak(rate, btn) {
+  if (!("speechSynthesis" in window) || !paragraphs) return;
+  if (!plVoice()) document.getElementById("voicewarn").style.display = "block";
+  speechSynthesis.cancel();      // stop anything still playing
+  paragraphs.forEach((p, i) => {
+    const u = new SpeechSynthesisUtterance(p);
+    u.lang = "pl-PL";
+    const v = plVoice();
+    if (v) u.voice = v;
+    u.rate = rate;
+    if (btn) {
+      if (i === 0) u.onstart = () => btn.classList.add("playing");
+      if (i === paragraphs.length - 1) u.onend = () => btn.classList.remove("playing");
+    }
+    speechSynthesis.speak(u);
+  });
+}
+
+playBtn.addEventListener("click", () =>
+  audioEl ? playFile(playBtn, 1) : speak(1, playBtn));
+slowBtn.addEventListener("click", () =>
+  audioEl ? playFile(slowBtn, 0.75) : speak(0.75, slowBtn));
+
+// ---------------------------------------------------------------
+// 2. THE CHECK — word by word, longest common subsequence first,
+//    then any miss sitting next to an extra word is shown as a
+//    substitution (the classic "right place, wrong spelling").
+//    Comparison is case- and punctuation-insensitive but
+//    diacritics-STRICT: writing "wróce" for "wrócę" is exactly
+//    the error dictation exists to catch.
+// ---------------------------------------------------------------
+function tokens(s) {
+  return s.split(/\s+/).filter(Boolean);
+}
+
+function norm(t) {
+  return t.toLowerCase()
+          .replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, "");
+}
+
+function wordDiff(expected, typed) {
+  const e = expected.map(norm), t = typed.map(norm);
+  const n = e.length, m = t.length;
+  // dp[i][j] = LCS length of e[i..] and t[j..]
+  const dp = Array.from({ length: n + 1 }, () => new Array(m + 1).fill(0));
+  for (let i = n - 1; i >= 0; i--)
+    for (let j = m - 1; j >= 0; j--)
+      dp[i][j] = e[i] === t[j] ? dp[i + 1][j + 1] + 1
+                              : Math.max(dp[i + 1][j], dp[i][j + 1]);
+  // Backtrack into miss/extra/match ops, then pair each miss with
+  // the extra word that follows it into a substitution.
+  const raw = [];
+  let i = 0, j = 0;
+  while (i < n && j < m) {
+    if (e[i] === t[j]) {
+      raw.push({ type: "match", exp: expected[i], typed: typed[j] }); i++; j++;
+    } else if (dp[i + 1][j] >= dp[i][j + 1]) {
+      raw.push({ type: "miss", exp: expected[i] }); i++;
+    } else {
+      raw.push({ type: "extra", typed: typed[j] }); j++;
+    }
+  }
+  while (i < n) { raw.push({ type: "miss", exp: expected[i] }); i++; }
+  while (j < m) { raw.push({ type: "extra", typed: typed[j] }); j++; }
+
+  const ops = [];
+  for (let k = 0; k < raw.length; k++) {
+    if (raw[k].type === "miss" && raw[k + 1] && raw[k + 1].type === "extra") {
+      ops.push({ type: "sub", exp: raw[k].exp, typed: raw[k + 1].typed });
+      k++;                              // the pair is one substitution
+    } else {
+      ops.push(raw[k]);
+    }
+  }
+  return ops;
+}
+
+function span(cls, text, typed) {
+  const s = document.createElement("span");
+  s.className = "w " + cls;
+  s.textContent = text;
+  if (typed) s.dataset.typed = typed;
+  return s;
+}
+
+function runCheck() {
+  if (!paragraphs) return;
+  const expected = tokens(paragraphs.join(" "));
+  const typed = tokens(answer.value).filter(t => norm(t));
+  if (!typed.length) {
+    feedback.textContent = "Write what you hear first, then check.";
+    feedback.className = "feedback bad";
+    return;
+  }
+  const ops = wordDiff(expected, typed);
+  const matches = ops.filter(o => o.type === "match").length;
+  const extras = ops.filter(o => o.type === "extra").length;
+
+  const score = document.getElementById("score");
+  score.textContent = matches === expected.length && extras === 0
+    ? `Perfekcyjnie! All ${expected.length} words right.`
+    : `${matches} of ${expected.length} words right`
+      + (extras ? `, plus ${extras} word${extras > 1 ? "s" : ""} that isn't in the text.` : ".");
+  score.className = "feedback " + (matches === expected.length && extras === 0 ? "ok" : "bad");
+
+  const diff = document.getElementById("diff");
+  diff.replaceChildren();
+  ops.forEach(op => {
+    // A space text node after every chip: flex ignores it for
+    // layout, but selecting and copying the diff keeps the words
+    // separated instead of one glued-together string.
+    if (op.type === "match")
+      diff.append(span("ok", op.exp), document.createTextNode(" "));
+    else if (op.type === "sub")
+      diff.append(span("bad", op.exp, op.typed), document.createTextNode(" "));
+    else if (op.type === "miss")
+      diff.append(span("miss", op.exp), document.createTextNode(" "));
+    else
+      diff.append(span("extra", op.typed), document.createTextNode(" "));
+  });
+
+  // The postcard itself, at last, one paragraph at a time with a
+  // replay chip each, so a wrong word can be heard in context.
+  const textEl = document.getElementById("text");
+  textEl.replaceChildren();
+  paragraphs.forEach(p => {
+    const el = document.createElement("p");
+    el.textContent = p;
+    const chip = document.createElement("button");
+    chip.className = "chip";
+    chip.textContent = "\u{1F50A}";
+    chip.title = "Listen to this paragraph";
+    chip.setAttribute("aria-label", "Listen to this paragraph");
+    chip.addEventListener("click", () => {
+      if (!("speechSynthesis" in window)) return;
+      speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(p);
+      u.lang = "pl-PL";
+      const v = plVoice();
+      if (v) u.voice = v;
+      speechSynthesis.speak(u);
+    });
+    el.appendChild(chip);
+    textEl.append(el);
+  });
+
+  document.getElementById("translation").textContent = translation;
+  feedback.textContent = "";
+  result.hidden = false;
+}
+
+checkBtn.addEventListener("click", runCheck);
+answer.addEventListener("keydown", e => {
+  if (e.key === "Enter" && (e.metaKey || e.ctrlKey)) runCheck();
+});
+
+document.getElementById("retry").addEventListener("click", () => {
+  result.hidden = true;
+  answer.value = "";
+  feedback.textContent = "";
+  answer.focus();
+});
+
+// ---------------------------------------------------------------
+// 3. BOOTSTRAP — the entry (its paragraphs and translation) is
+//    the one fetch everything else waits for.
+// ---------------------------------------------------------------
+fetch(`/api/dictation/${SLUG}`)
+  .then(res => {
+    if (!res.ok) throw new Error(`dictation request failed: ${res.status}`);
+    return res.json();
+  })
+  .then(item => {
+    paragraphs = item.paragraphs;
+    translation = item.translation;
+    if (item.audio) attachAudio(item.audio);
+    playBtn.disabled = false;
+    slowBtn.disabled = false;
+    checkBtn.disabled = false;
+    answer.focus();
+  })
+  .catch(err => {
+    feedback.textContent = `Could not load this dictation: ${err.message}`;
+    feedback.className = "feedback bad";
+  });
+</script>
+</body>
+</html>
