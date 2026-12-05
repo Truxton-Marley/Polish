@@ -48,8 +48,9 @@ with Tuwim's poem *Lokomotywa*, in the public domain since 2024).
   `speechSynthesis` (pl-PL voice), with a replay chip on each sentence.
 - **Progress tracking**: every answer is stored in SQLite as facts
   (word progress, daily activity); mastery, streak and points are
-  derived at read time. A settings page sets a word-rarity level
-  (frequency-rank ceiling) and answer-count goals.
+  derived at read time. A settings page sets a CEFR level
+  (ceiling: while a level is set, quizzes serve only words whose
+  CEFR label sits at or below it) and answer-count goals.
 - **Culture pages**: reading pages (`/culture/<slug>`) with the text,
   a Polish description, an English glossary, and a fill-in-the-blank
   quiz generated from that same text: a line of the reading with one
@@ -113,10 +114,6 @@ templates/references/       one reference panel per drill (TODO placeholders)
 
 ### Noun record schema
 
-* Note: nouns are not labeled with CEFR levels (no official CEFR word
-list exists for Polish). `frequency_band`, derived from an OpenSubtitles
-corpus frequency rank, is used instead as the working measure of how
-common a word is.
 
 ```json
 {
@@ -128,15 +125,12 @@ common a word is.
   "declensions": { "singular": { "genitive": ["psa"], "...": [] },
                    "plural":   { "genitive": ["psów"], "...": [] } },
   "tags": ["animal"],
+  "cefr": "A1",
   "frequency_rank": 1321,
   "frequency_form": "pies",
   "frequency_band": "common"
 }
 ```
-
-Declensions come from pl.wiktionary.org; the frequency fields are based
-on the OpenSubtitles corpus 50k word list (corpus frequency, not an
-official CEFR label).
 
 Genders use the 5-class Polish system, matching pl.wiktionary's labels:
 `masculine_personal` (męskoosobowy, male persons), `masculine_animate`

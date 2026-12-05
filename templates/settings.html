@@ -36,15 +36,16 @@
   <!-- A classic form POST to /settings: no fetch, no JS. The route
        validates lightly, stores the row, and redirects back here. -->
   <form method="post" action="/settings">
-    <label for="level">Level — how common may your words be?
-      <small>A frequency-rank ceiling. “Top 3,000” drills only words among the 3,000 most common Polish forms; rarer words wait until you raise the level. Words without frequency data stay out while a level is set.</small>
+    <label for="level">Level: up to which CEFR level may your words be?
+      <small>A CEFR ceiling. “B1” drills only words labeled A1, A2 or B1; harder words wait until you raise the level. Words still awaiting a CEFR label stay out while a level is set.</small>
     </label>
     <select id="level" name="level">
-      <option value="" {% if not s.level %}selected{% endif %}>No limit — all {{ total_words }} words</option>
-      <option value="1000" {% if s.level == 1000 %}selected{% endif %}>Top 1,000</option>
-      <option value="3000" {% if s.level == 3000 %}selected{% endif %}>Top 3,000</option>
-      <option value="6000" {% if s.level == 6000 %}selected{% endif %}>Top 6,000</option>
-      <option value="20000" {% if s.level == 20000 %}selected{% endif %}>Top 20,000</option>
+      <option value="" {% if not s.level %}selected{% endif %}>No limit: all {{ total_words }} words</option>
+      <option value="A1" {% if s.level == "A1" %}selected{% endif %}>A1</option>
+      <option value="A2" {% if s.level == "A2" %}selected{% endif %}>A2</option>
+      <option value="B1" {% if s.level == "B1" %}selected{% endif %}>B1</option>
+      <option value="B2" {% if s.level == "B2" %}selected{% endif %}>B2</option>
+      <option value="C1" {% if s.level == "C1" %}selected{% endif %}>C1</option>
     </select>
 
     <div class="goals">

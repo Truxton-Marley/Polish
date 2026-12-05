@@ -6,9 +6,13 @@ is saved and read on every quiz fetch and scoreboard render.
 """
 from datetime import datetime
 
+# The level setting is a CEFR ceiling: while one is set, quizzes
+# serve only words whose cefr label sits at or below it.
+CEFR_LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"]
+
 # A brand-new user gets these until they save the settings form.
 DEFAULTS = {
-    "level": None,        # no frequency-rank ceiling until chosen
+    "level": None,        # no CEFR ceiling until chosen
     "daily_goal": 30,     # goals are measured in ANSWERS, not points
     "weekly_goal": 150,
     "monthly_goal": 600,
@@ -21,8 +25,11 @@ def get_settings(conn, user_id):
         " FROM user_settings WHERE user_id = ?", (user_id,)).fetchone()
     if row is None:
         return dict(DEFAULTS)       # the absence of a row IS the default
+    # Rows written by the old frequency-rank ceiling hold integers
+    # (1000, 3000...); those can't be CEFR levels, so they read as
+    # no limit until the user picks a new one.
     return {
-        "level": row["level"],
+        "level": row["level"] if row["level"] in CEFR_LEVELS else None,
         "daily_goal": row["daily_goal"],
         "weekly_goal": row["weekly_goal"],
         "monthly_goal": row["monthly_goal"],

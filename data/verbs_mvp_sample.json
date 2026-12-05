@@ -7,9 +7,14 @@
     "english": "to be",
     "class": "irregular",
     "present": {
-      "ja": "jestem", "ty": "jesteś", "on": "jest",
-      "my": "jesteśmy", "wy": "jesteście", "oni": "są"
-    }
+      "ja": "jestem",
+      "ty": "jesteś",
+      "on": "jest",
+      "my": "jesteśmy",
+      "wy": "jesteście",
+      "oni": "są"
+    },
+    "cefr": "A1"
   },
   {
     "id": 2,
@@ -19,9 +24,14 @@
     "english": "to have",
     "class": "irregular",
     "present": {
-      "ja": "mam", "ty": "masz", "on": "ma",
-      "my": "mamy", "wy": "macie", "oni": "mają"
-    }
+      "ja": "mam",
+      "ty": "masz",
+      "on": "ma",
+      "my": "mamy",
+      "wy": "macie",
+      "oni": "mają"
+    },
+    "cefr": "A1"
   },
   {
     "id": 3,
@@ -31,9 +41,14 @@
     "english": "can, to be able to",
     "class": "irregular",
     "present": {
-      "ja": "mogę", "ty": "możesz", "on": "może",
-      "my": "możemy", "wy": "możecie", "oni": "mogą"
-    }
+      "ja": "mogę",
+      "ty": "możesz",
+      "on": "może",
+      "my": "możemy",
+      "wy": "możecie",
+      "oni": "mogą"
+    },
+    "cefr": "A1"
   },
   {
     "id": 4,
@@ -43,9 +58,14 @@
     "english": "to have to, must",
     "class": "regular",
     "present": {
-      "ja": "muszę", "ty": "musisz", "on": "musi",
-      "my": "musimy", "wy": "musicie", "oni": "muszą"
-    }
+      "ja": "muszę",
+      "ty": "musisz",
+      "on": "musi",
+      "my": "musimy",
+      "wy": "musicie",
+      "oni": "muszą"
+    },
+    "cefr": "A1"
   },
   {
     "id": 5,
@@ -55,9 +75,14 @@
     "english": "to want",
     "class": "irregular",
     "present": {
-      "ja": "chcę", "ty": "chcesz", "on": "chce",
-      "my": "chcemy", "wy": "chcecie", "oni": "chcą"
-    }
+      "ja": "chcę",
+      "ty": "chcesz",
+      "on": "chce",
+      "my": "chcemy",
+      "wy": "chcecie",
+      "oni": "chcą"
+    },
+    "cefr": "A1"
   },
   {
     "id": 6,
@@ -67,9 +92,14 @@
     "english": "to do, to make",
     "class": "regular",
     "present": {
-      "ja": "robię", "ty": "robisz", "on": "robi",
-      "my": "robimy", "wy": "robicie", "oni": "robią"
-    }
+      "ja": "robię",
+      "ty": "robisz",
+      "on": "robi",
+      "my": "robimy",
+      "wy": "robicie",
+      "oni": "robią"
+    },
+    "cefr": "A1"
   },
   {
     "id": 7,
@@ -79,9 +109,14 @@
     "english": "to speak, to say",
     "class": "regular",
     "present": {
-      "ja": "mówię", "ty": "mówisz", "on": "mówi",
-      "my": "mówimy", "wy": "mówicie", "oni": "mówią"
-    }
+      "ja": "mówię",
+      "ty": "mówisz",
+      "on": "mówi",
+      "my": "mówimy",
+      "wy": "mówicie",
+      "oni": "mówią"
+    },
+    "cefr": "A1"
   },
   {
     "id": 8,
@@ -91,9 +126,14 @@
     "english": "to see",
     "class": "regular",
     "present": {
-      "ja": "widzę", "ty": "widzisz", "on": "widzi",
-      "my": "widzimy", "wy": "widzicie", "oni": "widzą"
-    }
+      "ja": "widzę",
+      "ty": "widzisz",
+      "on": "widzi",
+      "my": "widzimy",
+      "wy": "widzicie",
+      "oni": "widzą"
+    },
+    "cefr": "A1"
   },
   {
     "id": 9,
@@ -103,9 +143,14 @@
     "english": "to read",
     "class": "regular",
     "present": {
-      "ja": "czytam", "ty": "czytasz", "on": "czyta",
-      "my": "czytamy", "wy": "czytacie", "oni": "czytają"
-    }
+      "ja": "czytam",
+      "ty": "czytasz",
+      "on": "czyta",
+      "my": "czytamy",
+      "wy": "czytacie",
+      "oni": "czytają"
+    },
+    "cefr": "A1"
   },
   {
     "id": 10,
@@ -115,9 +160,14 @@
     "english": "to write",
     "class": "regular",
     "present": {
-      "ja": "piszę", "ty": "piszesz", "on": "pisze",
-      "my": "piszemy", "wy": "piszecie", "oni": "piszą"
-    }
+      "ja": "piszę",
+      "ty": "piszesz",
+      "on": "pisze",
+      "my": "piszemy",
+      "wy": "piszecie",
+      "oni": "piszą"
+    },
+    "cefr": "A1"
   },
   {
     "id": 11,
@@ -127,9 +177,14 @@
     "english": "to buy",
     "class": "regular",
     "present": {
-      "ja": "kupuję", "ty": "kupujesz", "on": "kupuje",
-      "my": "kupujemy", "wy": "kupujecie", "oni": "kupują"
-    }
+      "ja": "kupuję",
+      "ty": "kupujesz",
+      "on": "kupuje",
+      "my": "kupujemy",
+      "wy": "kupujecie",
+      "oni": "kupują"
+    },
+    "cefr": "A1"
   },
   {
     "id": 12,
@@ -139,9 +194,14 @@
     "english": "to give",
     "class": "regular",
     "present": {
-      "ja": "daję", "ty": "dajesz", "on": "daje",
-      "my": "dajemy", "wy": "dajecie", "oni": "dają"
-    }
+      "ja": "daję",
+      "ty": "dajesz",
+      "on": "daje",
+      "my": "dajemy",
+      "wy": "dajecie",
+      "oni": "dają"
+    },
+    "cefr": "A1"
   },
   {
     "id": 13,
@@ -151,9 +211,14 @@
     "english": "to go",
     "class": "irregular",
     "present": {
-      "ja": "idę", "ty": "idziesz", "on": "idzie",
-      "my": "idziemy", "wy": "idziecie", "oni": "idą"
-    }
+      "ja": "idę",
+      "ty": "idziesz",
+      "on": "idzie",
+      "my": "idziemy",
+      "wy": "idziecie",
+      "oni": "idą"
+    },
+    "cefr": "A1"
   },
   {
     "id": 14,
@@ -163,9 +228,14 @@
     "english": "to eat",
     "class": "irregular",
     "present": {
-      "ja": "jem", "ty": "jesz", "on": "je",
-      "my": "jemy", "wy": "jecie", "oni": "jedzą"
-    }
+      "ja": "jem",
+      "ty": "jesz",
+      "on": "je",
+      "my": "jemy",
+      "wy": "jecie",
+      "oni": "jedzą"
+    },
+    "cefr": "A1"
   },
   {
     "id": 15,
@@ -175,9 +245,14 @@
     "english": "to drink",
     "class": "regular",
     "present": {
-      "ja": "piję", "ty": "pijesz", "on": "pije",
-      "my": "pijemy", "wy": "pijecie", "oni": "piją"
-    }
+      "ja": "piję",
+      "ty": "pijesz",
+      "on": "pije",
+      "my": "pijemy",
+      "wy": "pijecie",
+      "oni": "piją"
+    },
+    "cefr": "A1"
   },
   {
     "id": 16,
@@ -187,9 +262,14 @@
     "english": "to know (a fact)",
     "class": "irregular",
     "present": {
-      "ja": "wiem", "ty": "wiesz", "on": "wie",
-      "my": "wiemy", "wy": "wiecie", "oni": "wiedzą"
-    }
+      "ja": "wiem",
+      "ty": "wiesz",
+      "on": "wie",
+      "my": "wiemy",
+      "wy": "wiecie",
+      "oni": "wiedzą"
+    },
+    "cefr": "A1"
   },
   {
     "id": 17,
@@ -199,9 +279,14 @@
     "english": "to come",
     "class": "regular",
     "present": {
-      "ja": "przychodzę", "ty": "przychodzisz", "on": "przychodzi",
-      "my": "przychodzimy", "wy": "przychodzicie", "oni": "przychodzą"
-    }
+      "ja": "przychodzę",
+      "ty": "przychodzisz",
+      "on": "przychodzi",
+      "my": "przychodzimy",
+      "wy": "przychodzicie",
+      "oni": "przychodzą"
+    },
+    "cefr": "A1"
   },
   {
     "id": 18,
@@ -211,9 +296,14 @@
     "english": "to go (by vehicle)",
     "class": "irregular",
     "present": {
-      "ja": "jadę", "ty": "jedziesz", "on": "jedzie",
-      "my": "jedziemy", "wy": "jedziecie", "oni": "jadą"
-    }
+      "ja": "jadę",
+      "ty": "jedziesz",
+      "on": "jedzie",
+      "my": "jedziemy",
+      "wy": "jedziecie",
+      "oni": "jadą"
+    },
+    "cefr": "A1"
   },
   {
     "id": 19,
@@ -223,9 +313,14 @@
     "english": "to take",
     "class": "irregular",
     "present": {
-      "ja": "biorę", "ty": "bierzesz", "on": "bierze",
-      "my": "bierzemy", "wy": "bierzecie", "oni": "biorą"
-    }
+      "ja": "biorę",
+      "ty": "bierzesz",
+      "on": "bierze",
+      "my": "bierzemy",
+      "wy": "bierzecie",
+      "oni": "biorą"
+    },
+    "cefr": "A1"
   },
   {
     "id": 20,
@@ -235,9 +330,14 @@
     "english": "to help",
     "class": "regular",
     "present": {
-      "ja": "pomagam", "ty": "pomagasz", "on": "pomaga",
-      "my": "pomagamy", "wy": "pomagacie", "oni": "pomagają"
-    }
+      "ja": "pomagam",
+      "ty": "pomagasz",
+      "on": "pomaga",
+      "my": "pomagamy",
+      "wy": "pomagacie",
+      "oni": "pomagają"
+    },
+    "cefr": "A1"
   },
   {
     "id": 21,
@@ -247,9 +347,14 @@
     "english": "to hear",
     "class": "regular",
     "present": {
-      "ja": "słyszę", "ty": "słyszysz", "on": "słyszy",
-      "my": "słyszymy", "wy": "słyszycie", "oni": "słyszą"
-    }
+      "ja": "słyszę",
+      "ty": "słyszysz",
+      "on": "słyszy",
+      "my": "słyszymy",
+      "wy": "słyszycie",
+      "oni": "słyszą"
+    },
+    "cefr": "A1"
   },
   {
     "id": 22,
@@ -259,9 +364,14 @@
     "english": "to understand",
     "class": "irregular",
     "present": {
-      "ja": "rozumiem", "ty": "rozumiesz", "on": "rozumie",
-      "my": "rozumiemy", "wy": "rozumiecie", "oni": "rozumieją"
-    }
+      "ja": "rozumiem",
+      "ty": "rozumiesz",
+      "on": "rozumie",
+      "my": "rozumiemy",
+      "wy": "rozumiecie",
+      "oni": "rozumieją"
+    },
+    "cefr": "A1"
   },
   {
     "id": 23,
@@ -271,9 +381,14 @@
     "english": "to start, to begin",
     "class": "regular",
     "present": {
-      "ja": "zaczynam", "ty": "zaczynasz", "on": "zaczyna",
-      "my": "zaczynamy", "wy": "zaczynacie", "oni": "zaczynają"
-    }
+      "ja": "zaczynam",
+      "ty": "zaczynasz",
+      "on": "zaczyna",
+      "my": "zaczynamy",
+      "wy": "zaczynacie",
+      "oni": "zaczynają"
+    },
+    "cefr": "A1"
   },
   {
     "id": 24,
@@ -283,9 +398,14 @@
     "english": "to finish, to end",
     "class": "regular",
     "present": {
-      "ja": "kończę", "ty": "kończysz", "on": "kończy",
-      "my": "kończymy", "wy": "kończycie", "oni": "kończą"
-    }
+      "ja": "kończę",
+      "ty": "kończysz",
+      "on": "kończy",
+      "my": "kończymy",
+      "wy": "kończycie",
+      "oni": "kończą"
+    },
+    "cefr": "A1"
   },
   {
     "id": 25,
@@ -295,9 +415,14 @@
     "english": "to meet",
     "class": "regular",
     "present": {
-      "ja": "spotykam", "ty": "spotykasz", "on": "spotyka",
-      "my": "spotykamy", "wy": "spotykacie", "oni": "spotykają"
-    }
+      "ja": "spotykam",
+      "ty": "spotykasz",
+      "on": "spotyka",
+      "my": "spotykamy",
+      "wy": "spotykacie",
+      "oni": "spotykają"
+    },
+    "cefr": "A1"
   },
   {
     "id": 26,
@@ -307,9 +432,14 @@
     "english": "to wait",
     "class": "regular",
     "present": {
-      "ja": "czekam", "ty": "czekasz", "on": "czeka",
-      "my": "czekamy", "wy": "czekacie", "oni": "czekają"
-    }
+      "ja": "czekam",
+      "ty": "czekasz",
+      "on": "czeka",
+      "my": "czekamy",
+      "wy": "czekacie",
+      "oni": "czekają"
+    },
+    "cefr": "A1"
   },
   {
     "id": 27,
@@ -319,9 +449,14 @@
     "english": "to ask",
     "class": "regular",
     "present": {
-      "ja": "zapytuję", "ty": "zapytujesz", "on": "zapytuje",
-      "my": "zapytujemy", "wy": "zapytujecie", "oni": "zapytują"
-    }
+      "ja": "zapytuję",
+      "ty": "zapytujesz",
+      "on": "zapytuje",
+      "my": "zapytujemy",
+      "wy": "zapytujecie",
+      "oni": "zapytują"
+    },
+    "cefr": "A1"
   },
   {
     "id": 28,
@@ -331,9 +466,14 @@
     "english": "to answer",
     "class": "regular",
     "present": {
-      "ja": "odpowiadam", "ty": "odpowiadasz", "on": "odpowiada",
-      "my": "odpowiadamy", "wy": "odpowiadacie", "oni": "odpowiadają"
-    }
+      "ja": "odpowiadam",
+      "ty": "odpowiadasz",
+      "on": "odpowiada",
+      "my": "odpowiadamy",
+      "wy": "odpowiadacie",
+      "oni": "odpowiadają"
+    },
+    "cefr": "A1"
   },
   {
     "id": 29,
@@ -343,9 +483,14 @@
     "english": "to open",
     "class": "regular",
     "present": {
-      "ja": "otwieram", "ty": "otwierasz", "on": "otwiera",
-      "my": "otwieramy", "wy": "otwieracie", "oni": "otwierają"
-    }
+      "ja": "otwieram",
+      "ty": "otwierasz",
+      "on": "otwiera",
+      "my": "otwieramy",
+      "wy": "otwieracie",
+      "oni": "otwierają"
+    },
+    "cefr": "A1"
   },
   {
     "id": 30,
@@ -355,8 +500,13 @@
     "english": "to come back, to return",
     "class": "regular",
     "present": {
-      "ja": "wracam", "ty": "wracasz", "on": "wraca",
-      "my": "wracamy", "wy": "wracacie", "oni": "wracają"
-    }
+      "ja": "wracam",
+      "ty": "wracasz",
+      "on": "wraca",
+      "my": "wracamy",
+      "wy": "wracacie",
+      "oni": "wracają"
+    },
+    "cefr": "A1"
   }
 ]

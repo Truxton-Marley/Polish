@@ -123,6 +123,19 @@ GENDER_TAGS = {
 QUIZ_SIZE = 10
 QUIZZES = {}
 
+# The user's level (settings page) is a CEFR ceiling: while one is
+# set, a word joins a quiz only if its CEFR label sits at or below
+# it. Words still carrying "TODO" (awaiting a manual label) can't
+# prove they qualify, so they wait until labeled, the same rule the
+# retired frequency-rank ceiling applied to unranked words.
+CEFR_ORDER = {level: i for i, level in enumerate(settings.CEFR_LEVELS)}
+
+
+def cefr_fits(cefr, level):
+    """True if a word with this CEFR label passes this ceiling."""
+    return (cefr in CEFR_ORDER
+            and CEFR_ORDER[cefr] <= CEFR_ORDER[level])
+
 
 def normalize(s):
     """Canonical form for comparing answers.
@@ -365,9 +378,10 @@ def _adjective_quiz(tags, number):
     """Shared machinery for both adjective drills (api_quiz
     dispatches here): pair every adjective with its curated nouns —
     noun_ids for the singular genitive, noun_ids_plural for the
-    nominative plural — honor the level ceiling through the PAIRED
-    NOUN's frequency rank, spread the questions across adjectives
-    and across answer shapes, and register the quiz."""
+    nominative plural — honor the level ceiling through BOTH the
+    adjective's and the paired noun's CEFR labels, spread the
+    questions across adjectives and across answer shapes, and
+    register the quiz."""
     if number == "plural":
         pair_key, noun_case, noun_number = "noun_ids_plural", "nominative", "plural"
     else:
@@ -382,8 +396,8 @@ def _adjective_quiz(tags, number):
             noun = by_id.get(nid)
             if noun is None or not forms_for(noun, noun_case, noun_number):
                 continue
-            if level and (noun.get("frequency_rank") is None
-                          or noun["frequency_rank"] > level):
+            if level and not (cefr_fits(noun.get("cefr"), level)
+                              and cefr_fits(adj.get("cefr"), level)):
                 continue
             fitting.append(noun)
         if fitting:
@@ -651,7 +665,7 @@ def build_time_question(hour, minute, direction, qtype):
 def _time_quiz(tags):
     """Ten telling-the-time questions drawn from all 24 hours and
     the five-minute buckets: on the hour, po, wpół do, za and do.
-    No level ceiling: the ordinals aren't frequency-ranked words,
+    No level ceiling: the ordinals aren't CEFR-labeled words,
     and reading a clock isn't vocabulary. Most questions go
     digital -> Polish (typing the pattern's case, or choosing it
     from traps); every third goes Polish -> digital, choice only."""
@@ -712,13 +726,17 @@ def api_quiz():
 
     # The verb quiz is a different question shape (conjugation, not
     # case), so it branches off before any of the noun machinery.
-    # Verbs have no frequency rank yet, so the level ceiling simply
-    # doesn't apply here.
+    # The CEFR ceiling applies here too: all 30 verbs are labeled
+    # A1 today, so a ceiling never excludes anything yet, but future
+    # verb batches can add harder words.
     if "present" in tags:
         verbs = VERBS
         for t in tags:
             if t in ("regular", "irregular"):
                 verbs = [v for v in verbs if v.get("class") == t]
+        level = settings.get_settings(db.get_db(), session["user_id"])["level"]
+        if level:
+            verbs = [v for v in verbs if cefr_fits(v.get("cefr"), level)]
         if not verbs:
             return jsonify({"error": "no verbs match those tags"}), 400
 
@@ -750,11 +768,11 @@ def api_quiz():
     # The adjective drills are the third question shape: agreement,
     # not declension. Like the verbs they branch off before the
     # noun/frame machinery — but each question still pairs the
-    # adjective with one of its curated nouns, whose level (the
-    # frequency-rank ceiling) is honored exactly like in noun
-    # quizzes. Two drills exist: the singular genitive
-    # (?tags=genitive,adjectives) and the nominative plural
-    # (?tags=nominative,plural,adjectives). The tag lists are
+    # adjective with one of its curated nouns, whose CEFR labels
+    # are honored exactly like in noun quizzes. Two drills exist:
+    # the singular genitive (?tags=genitive,adjectives) and the
+    # nominative plural (?tags=nominative,plural,adjectives). The
+    # tag lists are
     # closed on purpose (a test section): gender filters and every
     # other case 400 for now.
     if "adjectives" in tags:
@@ -793,14 +811,12 @@ def api_quiz():
         allowed = set().union(*(GENDER_TAGS[t] for t in gender_tags))
         nouns = [n for n in NOUNS if n["gender"] in allowed]
 
-    # The user's level is a frequency-rank ceiling: only words at
-    # least this common may appear. A word with no rank can't prove
+    # The user's level is a CEFR ceiling: only words labeled at or
+    # below it may appear. A word still carrying "TODO" can't prove
     # it qualifies, so it's out while any level is set.
     level = settings.get_settings(db.get_db(), session["user_id"])["level"]
     if level:
-        nouns = [n for n in nouns
-                 if n.get("frequency_rank") is not None
-                 and n["frequency_rank"] <= level]
+        nouns = [n for n in nouns if cefr_fits(n.get("cefr"), level)]
 
     # A noun joins the quiz only if it actually HAS the cell the
     # frame asks for: singular-only nouns (mleko, miłość) are real
@@ -1044,6 +1060,7 @@ def dictation_page(slug):
                            title=item["title"],
                            subtitle=item["subtitle"],
                            blurb=item["blurb"],
+                           level=item["level"],
                            word_count=sum(len(p.split()) for p in item["paragraphs"]))
 
 
@@ -1078,7 +1095,7 @@ def settings_save():
     form = request.form
 
     level_raw = (form.get("level") or "").strip()
-    level = int(level_raw) if level_raw.isdigit() else None
+    level = level_raw if level_raw in settings.CEFR_LEVELS else None
 
     def positive_int(name, fallback):
         # Bad or empty goal fields fall back to their default

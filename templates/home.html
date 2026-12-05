@@ -28,6 +28,11 @@
   .drills a small { display: block; color: #6b7280; font-weight: 400; margin-top: 2px; }
   .tag { display: inline-block; background: #fef2f2; color: #b91c1c; border-radius: 999px;
          padding: 2px 10px; font-size: .8rem; margin-left: 8px; vertical-align: middle; }
+  /* CEFR level badge (dictation cards): blue, to stand apart
+     from the red dyktando tag, same pill shape. */
+  .level { display: inline-block; background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe;
+           border-radius: 999px; padding: 1px 10px; font-size: .8rem; font-weight: 600;
+           margin-left: 8px; vertical-align: middle; }
   /* Scoreboard stats reuse the drill-card look; the big number is
      the fact, the small label says what it measures. */
   .stat b { display: block; font-size: 1.3rem; margin-bottom: 2px; }
@@ -308,7 +313,7 @@
     <div class="cards">
     {% for item in dictation %}
       <section class="card">
-        <h2>{{ item.title }} <span class="tag">dyktando</span></h2>
+        <h2>{{ item.title }} <span class="tag">dyktando</span><span class="level">{{ item.level }}</span></h2>
         <p class="page-subtitle" style="text-align:left; margin:0 0 12px;">{{ item.subtitle }}</p>
         <p style="font-size:.95rem; color:#374151; line-height:1.55; margin:0 0 12px;">{{ item.blurb }}</p>
         <div class="drills">

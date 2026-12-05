@@ -157,7 +157,8 @@
     ],
     "frequency_rank": 1321,
     "frequency_form": "pies",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 2,
@@ -316,7 +317,8 @@
     ],
     "frequency_rank": 3469,
     "frequency_form": "kota",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 3,
@@ -475,7 +477,8 @@
     ],
     "frequency_rank": 2159,
     "frequency_form": "konia",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 4,
@@ -539,7 +542,8 @@
     ],
     "frequency_rank": 664,
     "frequency_form": "brat",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 5,
@@ -600,7 +604,8 @@
     ],
     "frequency_rank": 611,
     "frequency_form": "syn",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 6,
@@ -661,7 +666,8 @@
     ],
     "frequency_rank": 268,
     "frequency_form": "ojciec",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 7,
@@ -722,7 +728,8 @@
     ],
     "frequency_rank": 624,
     "frequency_form": "mąż",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 8,
@@ -783,7 +790,8 @@
     ],
     "frequency_rank": 736,
     "frequency_form": "chłopaki",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 9,
@@ -844,7 +852,8 @@
     ],
     "frequency_rank": 1368,
     "frequency_form": "kolego",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 10,
@@ -905,7 +914,8 @@
     ],
     "frequency_rank": 813,
     "frequency_form": "przyjaciół",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 11,
@@ -966,7 +976,8 @@
     ],
     "frequency_rank": 4738,
     "frequency_form": "nauczyciel",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 12,
@@ -1027,7 +1038,8 @@
     ],
     "frequency_rank": 1468,
     "frequency_form": "lekarza",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 13,
@@ -1088,7 +1100,8 @@
     ],
     "frequency_rank": 6702,
     "frequency_form": "studentów",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 14,
@@ -1151,7 +1164,8 @@
     ],
     "frequency_rank": 5254,
     "frequency_form": "uczniów",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "B1"
   },
   {
     "id": 15,
@@ -1215,7 +1229,8 @@
     ],
     "frequency_rank": 5337,
     "frequency_form": "sąsiadów",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 16,
@@ -1276,7 +1291,8 @@
     ],
     "frequency_rank": 952,
     "frequency_form": "szefie",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A2"
   },
   {
     "id": 17,
@@ -1337,7 +1353,8 @@
     ],
     "frequency_rank": 972,
     "frequency_form": "gość",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 18,
@@ -1502,7 +1519,8 @@
     ],
     "frequency_rank": 2137,
     "frequency_form": "klientów",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 19,
@@ -1563,7 +1581,8 @@
     ],
     "frequency_rank": 4024,
     "frequency_form": "kierowca",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 20,
@@ -1624,7 +1643,8 @@
     ],
     "frequency_rank": 10587,
     "frequency_form": "sprzedawca",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A2"
   },
   {
     "id": 21,
@@ -1685,7 +1705,8 @@
     ],
     "frequency_rank": 7488,
     "frequency_form": "aktorem",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 22,
@@ -1748,7 +1769,8 @@
     ],
     "frequency_rank": 14620,
     "frequency_form": "inżynierem",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 23,
@@ -1809,7 +1831,8 @@
     ],
     "frequency_rank": 14328,
     "frequency_form": "robotników",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 24,
@@ -2016,7 +2039,8 @@
     ],
     "frequency_rank": 13783,
     "frequency_form": "przewodnik",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A2"
   },
   {
     "id": 25,
@@ -2078,7 +2102,8 @@
     ],
     "frequency_rank": 150,
     "frequency_form": "ludzie",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 26,
@@ -2229,7 +2254,8 @@
     ],
     "frequency_rank": 997,
     "frequency_form": "mężczyzna",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 27,
@@ -2290,7 +2316,8 @@
     ],
     "frequency_rank": 1660,
     "frequency_form": "prezydent",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 28,
@@ -2351,7 +2378,8 @@
     ],
     "frequency_rank": 7183,
     "frequency_form": "minister",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "B2"
   },
   {
     "id": 29,
@@ -2417,7 +2445,8 @@
     ],
     "frequency_rank": 2616,
     "frequency_form": "bohaterem",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 30,
@@ -2478,7 +2507,8 @@
     ],
     "frequency_rank": 2722,
     "frequency_form": "wroga",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "B1"
   },
   {
     "id": 31,
@@ -2540,7 +2570,8 @@
     "frequency_rank": 2425,
     "frequency_form": "stole",
     "frequency_band": "common",
-    "locative_prep": "na"
+    "locative_prep": "na",
+    "cefr": "A1"
   },
   {
     "id": 32,
@@ -2612,7 +2643,8 @@
     "frequency_rank": 98,
     "frequency_form": "domu",
     "frequency_band": "very_common",
-    "locative_prep": "w"
+    "locative_prep": "w",
+    "cefr": "A1"
   },
   {
     "id": 33,
@@ -2673,7 +2705,8 @@
     ],
     "frequency_rank": 457,
     "frequency_form": "samochód",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 34,
@@ -2734,7 +2767,8 @@
     ],
     "frequency_rank": 3021,
     "frequency_form": "autobus",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 35,
@@ -2795,7 +2829,8 @@
     ],
     "frequency_rank": 2196,
     "frequency_form": "pociąg",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 36,
@@ -2856,7 +2891,8 @@
     ],
     "frequency_rank": 1509,
     "frequency_form": "samolot",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 37,
@@ -2917,7 +2953,8 @@
     ],
     "frequency_rank": 5357,
     "frequency_form": "rower",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 38,
@@ -2978,7 +3015,8 @@
     ],
     "frequency_rank": 454,
     "frequency_form": "telefon",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 39,
@@ -3039,7 +3077,8 @@
     ],
     "frequency_rank": 2188,
     "frequency_form": "komputer",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 40,
@@ -3100,7 +3139,8 @@
     ],
     "frequency_rank": 4340,
     "frequency_form": "telewizor",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A2"
   },
   {
     "id": 41,
@@ -3161,7 +3201,8 @@
     ],
     "frequency_rank": 2994,
     "frequency_form": "zegarek",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 42,
@@ -3222,7 +3263,8 @@
     ],
     "frequency_rank": 1393,
     "frequency_form": "klucz",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 43,
@@ -3283,7 +3325,8 @@
     ],
     "frequency_rank": 1939,
     "frequency_form": "nóż",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 44,
@@ -3344,7 +3387,8 @@
     ],
     "frequency_rank": 16302,
     "frequency_form": "ołówek",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 45,
@@ -3405,7 +3449,8 @@
     ],
     "frequency_rank": 32845,
     "frequency_form": "zeszyt",
-    "frequency_band": "rare"
+    "frequency_band": "rare",
+    "cefr": "A1"
   },
   {
     "id": 46,
@@ -3466,7 +3511,8 @@
     ],
     "frequency_rank": 20213,
     "frequency_form": "podręcznik",
-    "frequency_band": "rare"
+    "frequency_band": "rare",
+    "cefr": "A2"
   },
   {
     "id": 47,
@@ -3527,7 +3573,8 @@
     ],
     "frequency_rank": 1168,
     "frequency_form": "list",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 48,
@@ -3588,7 +3635,8 @@
     ],
     "frequency_rank": 2784,
     "frequency_form": "rachunek",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 49,
@@ -3650,7 +3698,8 @@
     ],
     "frequency_rank": 1230,
     "frequency_form": "obiad",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 50,
@@ -3711,7 +3760,8 @@
     ],
     "frequency_rank": 4823,
     "frequency_form": "chleb",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 51,
@@ -3772,7 +3822,8 @@
     ],
     "frequency_rank": 4694,
     "frequency_form": "ser",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 52,
@@ -3917,7 +3968,8 @@
     ],
     "frequency_rank": 5351,
     "frequency_form": "cukru",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 53,
@@ -3978,7 +4030,8 @@
     ],
     "frequency_rank": 5189,
     "frequency_form": "sok",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 54,
@@ -4115,7 +4168,8 @@
     ],
     "frequency_rank": 458,
     "frequency_form": "świat",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 55,
@@ -4177,7 +4231,8 @@
     "frequency_rank": 907,
     "frequency_form": "kraju",
     "frequency_band": "very_common",
-    "locative_prep": "w"
+    "locative_prep": "w",
+    "cefr": "A1"
   },
   {
     "id": 56,
@@ -4356,7 +4411,8 @@
     ],
     "frequency_rank": 127,
     "frequency_form": "lat",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 57,
@@ -4591,7 +4647,8 @@
     ],
     "frequency_rank": 157,
     "frequency_form": "dzień",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 58,
@@ -4652,7 +4709,8 @@
     ],
     "frequency_rank": 735,
     "frequency_form": "tydzień",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 59,
@@ -4797,7 +4855,8 @@
     ],
     "frequency_rank": 724,
     "frequency_form": "miesięcy",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 60,
@@ -4947,7 +5006,8 @@
     ],
     "frequency_rank": 123,
     "frequency_form": "czas",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 61,
@@ -5008,7 +5068,8 @@
     ],
     "frequency_rank": 518,
     "frequency_form": "kobiety",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 62,
@@ -5069,7 +5130,8 @@
     ],
     "frequency_rank": 492,
     "frequency_form": "dziewczyna",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 63,
@@ -5130,7 +5192,8 @@
     ],
     "frequency_rank": 599,
     "frequency_form": "rodziny",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 64,
@@ -5191,7 +5254,8 @@
     ],
     "frequency_rank": 541,
     "frequency_form": "żona",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 65,
@@ -5252,7 +5316,8 @@
     ],
     "frequency_rank": 456,
     "frequency_form": "matka",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 66,
@@ -5313,7 +5378,8 @@
     ],
     "frequency_rank": 875,
     "frequency_form": "siostra",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 67,
@@ -5374,7 +5440,8 @@
     ],
     "frequency_rank": 864,
     "frequency_form": "córka",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 68,
@@ -5437,7 +5504,8 @@
     "frequency_rank": 243,
     "frequency_form": "pracy",
     "frequency_band": "very_common",
-    "locative_prep": "w"
+    "locative_prep": "w",
+    "cefr": "A1"
   },
   {
     "id": 69,
@@ -5500,7 +5568,8 @@
     "frequency_rank": 627,
     "frequency_form": "szkoły",
     "frequency_band": "very_common",
-    "locative_prep": "w"
+    "locative_prep": "w",
+    "cefr": "A1"
   },
   {
     "id": 70,
@@ -5637,7 +5706,8 @@
     ],
     "frequency_rank": 1460,
     "frequency_form": "książki",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 71,
@@ -5704,7 +5774,8 @@
     ],
     "frequency_rank": 3581,
     "frequency_form": "lekcje",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 72,
@@ -5765,7 +5836,8 @@
     ],
     "frequency_rank": 1465,
     "frequency_form": "kawę",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 73,
@@ -5826,7 +5898,8 @@
     ],
     "frequency_rank": 2853,
     "frequency_form": "herbaty",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 74,
@@ -5887,7 +5960,8 @@
     ],
     "frequency_rank": 746,
     "frequency_form": "wody",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 75,
@@ -5948,7 +6022,8 @@
     ],
     "frequency_rank": 8492,
     "frequency_form": "zupę",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 76,
@@ -6009,7 +6084,8 @@
     ],
     "frequency_rank": 3201,
     "frequency_form": "butelkę",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 77,
@@ -6071,7 +6147,8 @@
     ],
     "frequency_rank": 3235,
     "frequency_form": "torbę",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 78,
@@ -6132,7 +6209,8 @@
     ],
     "frequency_rank": 4214,
     "frequency_form": "sukienkę",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 79,
@@ -6270,7 +6348,8 @@
     "frequency_rank": 1046,
     "frequency_form": "ulicy",
     "frequency_band": "common",
-    "locative_prep": "na"
+    "locative_prep": "na",
+    "cefr": "A1"
   },
   {
     "id": 80,
@@ -6331,7 +6410,8 @@
     ],
     "frequency_rank": 1604,
     "frequency_form": "podróż",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 81,
@@ -6392,7 +6472,8 @@
     ],
     "frequency_rank": 378,
     "frequency_form": "sprawy",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 82,
@@ -6453,7 +6534,8 @@
     ],
     "frequency_rank": 1120,
     "frequency_form": "odpowiedź",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 83,
@@ -6514,7 +6596,8 @@
     ],
     "frequency_rank": 1602,
     "frequency_form": "rozmowy",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 84,
@@ -6581,7 +6664,8 @@
     ],
     "frequency_rank": 1619,
     "frequency_form": "decyzję",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 85,
@@ -6642,7 +6726,8 @@
     ],
     "frequency_rank": 571,
     "frequency_form": "godziny",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 86,
@@ -6740,7 +6825,8 @@
     ],
     "frequency_rank": 228,
     "frequency_form": "dzieci",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 87,
@@ -6878,7 +6964,8 @@
     "frequency_rank": 700,
     "frequency_form": "miasta",
     "frequency_band": "very_common",
-    "locative_prep": "w"
+    "locative_prep": "w",
+    "cefr": "A1"
   },
   {
     "id": 88,
@@ -7016,7 +7103,8 @@
     "frequency_rank": 1399,
     "frequency_form": "mieszkanie",
     "frequency_band": "common",
-    "locative_prep": "w"
+    "locative_prep": "w",
+    "cefr": "A1"
   },
   {
     "id": 89,
@@ -7077,7 +7165,8 @@
     ],
     "frequency_rank": 356,
     "frequency_form": "imię",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 90,
@@ -7138,7 +7227,8 @@
     ],
     "frequency_rank": 2495,
     "frequency_form": "zwierzęta",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 91,
@@ -7200,7 +7290,8 @@
     "frequency_rank": 3855,
     "frequency_form": "morza",
     "frequency_band": "fairly_common",
-    "locative_prep": "na"
+    "locative_prep": "na",
+    "cefr": "A1"
   },
   {
     "id": 92,
@@ -7345,7 +7436,8 @@
     ],
     "frequency_rank": 1685,
     "frequency_form": "słońce",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 93,
@@ -7423,7 +7515,8 @@
     ],
     "frequency_rank": 2046,
     "frequency_form": "nieba",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 94,
@@ -7490,7 +7583,8 @@
     ],
     "frequency_rank": 575,
     "frequency_form": "słowa",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 95,
@@ -7627,7 +7721,8 @@
     ],
     "frequency_rank": 1234,
     "frequency_form": "zdanie",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 96,
@@ -7772,7 +7867,8 @@
     ],
     "frequency_rank": 496,
     "frequency_form": "pytanie",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 97,
@@ -7834,7 +7930,8 @@
     "frequency_rank": 215,
     "frequency_form": "miejsce",
     "frequency_band": "very_common",
-    "locative_prep": "na"
+    "locative_prep": "na",
+    "cefr": "A1"
   },
   {
     "id": 98,
@@ -7895,7 +7992,8 @@
     ],
     "frequency_rank": 3136,
     "frequency_form": "ciasto",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 99,
@@ -8032,7 +8130,8 @@
     ],
     "frequency_rank": 3442,
     "frequency_form": "mleko",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 100,
@@ -8099,7 +8198,8 @@
     ],
     "frequency_rank": 3465,
     "frequency_form": "mięso",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 101,
@@ -8160,7 +8260,8 @@
     ],
     "frequency_rank": 2266,
     "frequency_form": "dziadek",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 102,
@@ -8221,7 +8322,8 @@
     ],
     "frequency_rank": 2017,
     "frequency_form": "wujek",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 103,
@@ -8284,7 +8386,8 @@
     ],
     "frequency_rank": 4279,
     "frequency_form": "kuzyn",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 104,
@@ -8345,7 +8448,8 @@
     ],
     "frequency_rank": 9931,
     "frequency_form": "kelner",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 105,
@@ -8406,7 +8510,8 @@
     ],
     "frequency_rank": 18517,
     "frequency_form": "mechanik",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "B1"
   },
   {
     "id": 106,
@@ -8467,7 +8572,8 @@
     ],
     "frequency_rank": 3121,
     "frequency_form": "prawnikiem",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A2"
   },
   {
     "id": 107,
@@ -8528,7 +8634,8 @@
     ],
     "frequency_rank": null,
     "frequency_form": null,
-    "frequency_band": "unlisted"
+    "frequency_band": "unlisted",
+    "cefr": "A1"
   },
   {
     "id": 108,
@@ -8589,7 +8696,8 @@
     ],
     "frequency_rank": 5984,
     "frequency_form": "polityka",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "B1"
   },
   {
     "id": 109,
@@ -8650,7 +8758,8 @@
     ],
     "frequency_rank": 4119,
     "frequency_form": "policjant",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 110,
@@ -8711,7 +8820,8 @@
     ],
     "frequency_rank": 18772,
     "frequency_form": "strażakiem",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "B1"
   },
   {
     "id": 111,
@@ -8772,7 +8882,8 @@
     ],
     "frequency_rank": 2716,
     "frequency_form": "żołnierzy",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 112,
@@ -8833,7 +8944,8 @@
     ],
     "frequency_rank": 12264,
     "frequency_form": "turystów",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 113,
@@ -8896,7 +9008,8 @@
     ],
     "frequency_rank": 2926,
     "frequency_form": "dyrektor",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 114,
@@ -8957,7 +9070,8 @@
     ],
     "frequency_rank": 45,
     "frequency_form": "pan",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "B1"
   },
   {
     "id": 115,
@@ -9018,7 +9132,8 @@
     ],
     "frequency_rank": 12017,
     "frequency_form": "wnuka",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A2"
   },
   {
     "id": 116,
@@ -9079,7 +9194,8 @@
     ],
     "frequency_rank": 13179,
     "frequency_form": "fryzjera",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "B1"
   },
   {
     "id": 117,
@@ -9140,7 +9256,8 @@
     ],
     "frequency_rank": 40501,
     "frequency_form": "elektryka",
-    "frequency_band": "rare"
+    "frequency_band": "rare",
+    "cefr": "B2"
   },
   {
     "id": 118,
@@ -9201,7 +9318,8 @@
     ],
     "frequency_rank": 8067,
     "frequency_form": "artystą",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 119,
@@ -9262,7 +9380,8 @@
     ],
     "frequency_rank": 26266,
     "frequency_form": "sportowcem",
-    "frequency_band": "rare"
+    "frequency_band": "rare",
+    "cefr": "A2"
   },
   {
     "id": 120,
@@ -9323,7 +9442,8 @@
     ],
     "frequency_rank": 2778,
     "frequency_form": "świadków",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "B2"
   },
   {
     "id": 121,
@@ -9384,7 +9504,8 @@
     ],
     "frequency_rank": 2545,
     "frequency_form": "bilety",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 122,
@@ -9445,7 +9566,8 @@
     ],
     "frequency_rank": 21215,
     "frequency_form": "parasol",
-    "frequency_band": "rare"
+    "frequency_band": "rare",
+    "cefr": "A1"
   },
   {
     "id": 123,
@@ -9506,7 +9628,8 @@
     ],
     "frequency_rank": 1717,
     "frequency_form": "obraz",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 124,
@@ -9568,7 +9691,8 @@
     ],
     "frequency_rank": 11552,
     "frequency_form": "kalendarz",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A2"
   },
   {
     "id": 125,
@@ -9629,7 +9753,8 @@
     ],
     "frequency_rank": 27770,
     "frequency_form": "słownik",
-    "frequency_band": "rare"
+    "frequency_band": "rare",
+    "cefr": "A1"
   },
   {
     "id": 126,
@@ -9690,7 +9815,8 @@
     ],
     "frequency_rank": 22424,
     "frequency_form": "banknoty",
-    "frequency_band": "rare"
+    "frequency_band": "rare",
+    "cefr": "B1"
   },
   {
     "id": 127,
@@ -9753,7 +9879,8 @@
     ],
     "frequency_rank": 4285,
     "frequency_form": "portfel",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A2"
   },
   {
     "id": 128,
@@ -9814,7 +9941,8 @@
     ],
     "frequency_rank": 9482,
     "frequency_form": "plecak",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "B1"
   },
   {
     "id": 129,
@@ -9875,7 +10003,8 @@
     ],
     "frequency_rank": 8108,
     "frequency_form": "bagaż",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "B1"
   },
   {
     "id": 130,
@@ -9936,7 +10065,8 @@
     ],
     "frequency_rank": 2992,
     "frequency_form": "dachu",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 131,
@@ -9998,7 +10128,8 @@
     "frequency_rank": 22395,
     "frequency_form": "balkon",
     "frequency_band": "rare",
-    "locative_prep": "na"
+    "locative_prep": "na",
+    "cefr": "A2"
   },
   {
     "id": 132,
@@ -10060,7 +10191,8 @@
     "frequency_rank": 5697,
     "frequency_form": "korytarzu",
     "frequency_band": "fairly_common",
-    "locative_prep": "na"
+    "locative_prep": "na",
+    "cefr": "B2"
   },
   {
     "id": 133,
@@ -10122,7 +10254,8 @@
     "frequency_rank": 2067,
     "frequency_form": "parku",
     "frequency_band": "common",
-    "locative_prep": "w"
+    "locative_prep": "w",
+    "cefr": "A1"
   },
   {
     "id": 134,
@@ -10184,7 +10317,8 @@
     "frequency_rank": 2662,
     "frequency_form": "lesie",
     "frequency_band": "common",
-    "locative_prep": "w"
+    "locative_prep": "w",
+    "cefr": "A2"
   },
   {
     "id": 135,
@@ -10246,7 +10380,8 @@
     "frequency_rank": 4305,
     "frequency_form": "rynku",
     "frequency_band": "fairly_common",
-    "locative_prep": "na"
+    "locative_prep": "na",
+    "cefr": "A2"
   },
   {
     "id": 136,
@@ -10309,7 +10444,8 @@
     "frequency_rank": 1144,
     "frequency_form": "hotelu",
     "frequency_band": "common",
-    "locative_prep": "w"
+    "locative_prep": "w",
+    "cefr": "A1"
   },
   {
     "id": 137,
@@ -10371,7 +10507,8 @@
     "frequency_rank": 4724,
     "frequency_form": "magazynu",
     "frequency_band": "fairly_common",
-    "locative_prep": "w"
+    "locative_prep": "w",
+    "cefr": "C1"
   },
   {
     "id": 138,
@@ -10432,7 +10569,8 @@
     ],
     "frequency_rank": 4544,
     "frequency_form": "aparat",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 139,
@@ -10494,7 +10632,8 @@
     "frequency_rank": 7675,
     "frequency_form": "dywan",
     "frequency_band": "less_common",
-    "locative_prep": "na"
+    "locative_prep": "na",
+    "cefr": "A2"
   },
   {
     "id": 140,
@@ -10558,7 +10697,8 @@
     "frequency_rank": 10711,
     "frequency_form": "fotel",
     "frequency_band": "less_common",
-    "locative_prep": "na"
+    "locative_prep": "na",
+    "cefr": "A2"
   },
   {
     "id": 141,
@@ -10620,7 +10760,8 @@
     "frequency_rank": 9439,
     "frequency_form": "talerz",
     "frequency_band": "less_common",
-    "locative_prep": "na"
+    "locative_prep": "na",
+    "cefr": "A2"
   },
   {
     "id": 142,
@@ -10681,7 +10822,8 @@
     ],
     "frequency_rank": 23674,
     "frequency_form": "garnek",
-    "frequency_band": "rare"
+    "frequency_band": "rare",
+    "cefr": "B1"
   },
   {
     "id": 143,
@@ -10742,7 +10884,8 @@
     ],
     "frequency_rank": 8246,
     "frequency_form": "kubek",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A2"
   },
   {
     "id": 144,
@@ -10803,7 +10946,8 @@
     ],
     "frequency_rank": 18956,
     "frequency_form": "widelec",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A2"
   },
   {
     "id": 145,
@@ -10865,7 +11009,8 @@
     "frequency_rank": 3762,
     "frequency_form": "zamek",
     "frequency_band": "fairly_common",
-    "locative_prep": "w"
+    "locative_prep": "w",
+    "cefr": "A2"
   },
   {
     "id": 146,
@@ -10927,7 +11072,8 @@
     ],
     "frequency_rank": 5059,
     "frequency_form": "cień",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A2"
   },
   {
     "id": 147,
@@ -10989,7 +11135,8 @@
     ],
     "frequency_rank": 3285,
     "frequency_form": "deszcz",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 148,
@@ -11050,7 +11197,8 @@
     ],
     "frequency_rank": 2606,
     "frequency_form": "wiatr",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 149,
@@ -11111,7 +11259,8 @@
     ],
     "frequency_rank": 1308,
     "frequency_form": "ogień",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 150,
@@ -11173,7 +11322,8 @@
     ],
     "frequency_rank": 673,
     "frequency_form": "wieczór",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 151,
@@ -11235,7 +11385,8 @@
     ],
     "frequency_rank": 2122,
     "frequency_form": "babcia",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 152,
@@ -11296,7 +11447,8 @@
     ],
     "frequency_rank": 16911,
     "frequency_form": "wnuczka",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A2"
   },
   {
     "id": 153,
@@ -11357,7 +11509,8 @@
     ],
     "frequency_rank": 6467,
     "frequency_form": "ciotka",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 154,
@@ -11418,7 +11571,8 @@
     ],
     "frequency_rank": 73,
     "frequency_form": "pani",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 155,
@@ -11479,7 +11633,8 @@
     ],
     "frequency_rank": 1776,
     "frequency_form": "dziewczynka",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 156,
@@ -11543,7 +11698,8 @@
     "frequency_rank": 1512,
     "frequency_form": "kuchni",
     "frequency_band": "common",
-    "locative_prep": "w"
+    "locative_prep": "w",
+    "cefr": "A1"
   },
   {
     "id": 157,
@@ -11605,7 +11761,8 @@
     "frequency_rank": 2828,
     "frequency_form": "łazienki",
     "frequency_band": "common",
-    "locative_prep": "w"
+    "locative_prep": "w",
+    "cefr": "A1"
   },
   {
     "id": 158,
@@ -11668,7 +11825,8 @@
     "frequency_rank": 2785,
     "frequency_form": "sypialni",
     "frequency_band": "common",
-    "locative_prep": "w"
+    "locative_prep": "w",
+    "cefr": "A1"
   },
   {
     "id": 159,
@@ -11733,7 +11891,8 @@
     "frequency_rank": 4984,
     "frequency_form": "wsi",
     "frequency_band": "fairly_common",
-    "locative_prep": "na"
+    "locative_prep": "na",
+    "cefr": "A1"
   },
   {
     "id": 160,
@@ -11795,7 +11954,8 @@
     "frequency_rank": 549,
     "frequency_form": "drogi",
     "frequency_band": "very_common",
-    "locative_prep": "na"
+    "locative_prep": "na",
+    "cefr": "A1"
   },
   {
     "id": 161,
@@ -11856,7 +12016,8 @@
     ],
     "frequency_rank": 364,
     "frequency_form": "minut",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 162,
@@ -11917,7 +12078,8 @@
     ],
     "frequency_rank": 306,
     "frequency_form": "nocy",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 163,
@@ -11978,7 +12140,8 @@
     ],
     "frequency_rank": 10988,
     "frequency_form": "zima",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 164,
@@ -12039,7 +12202,8 @@
     ],
     "frequency_rank": 12790,
     "frequency_form": "wiosna",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 165,
@@ -12100,7 +12264,8 @@
     ],
     "frequency_rank": 17415,
     "frequency_form": "jesieni",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 166,
@@ -12161,7 +12326,8 @@
     ],
     "frequency_rank": 5223,
     "frequency_form": "pogoda",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 167,
@@ -12223,7 +12389,8 @@
     ],
     "frequency_rank": 7202,
     "frequency_form": "szklankę",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 168,
@@ -12284,7 +12451,8 @@
     ],
     "frequency_rank": 24962,
     "frequency_form": "łyżki",
-    "frequency_band": "rare"
+    "frequency_band": "rare",
+    "cefr": "A2"
   },
   {
     "id": 169,
@@ -12346,7 +12514,8 @@
     "frequency_rank": 9833,
     "frequency_form": "poduszki",
     "frequency_band": "less_common",
-    "locative_prep": "na"
+    "locative_prep": "na",
+    "cefr": "B1"
   },
   {
     "id": 170,
@@ -12407,7 +12576,8 @@
     ],
     "frequency_rank": 4951,
     "frequency_form": "koszulę",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 171,
@@ -12468,7 +12638,8 @@
     ],
     "frequency_rank": 25315,
     "frequency_form": "spódnicę",
-    "frequency_band": "rare"
+    "frequency_band": "rare",
+    "cefr": "A1"
   },
   {
     "id": 172,
@@ -12529,7 +12700,8 @@
     ],
     "frequency_rank": 8985,
     "frequency_form": "czapkę",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 173,
@@ -12590,7 +12762,8 @@
     ],
     "frequency_rank": 5869,
     "frequency_form": "kurtkę",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 174,
@@ -12651,7 +12824,8 @@
     ],
     "frequency_rank": 7450,
     "frequency_form": "walizkę",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A2"
   },
   {
     "id": 175,
@@ -12712,7 +12886,8 @@
     ],
     "frequency_rank": 893,
     "frequency_form": "osób",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 176,
@@ -12773,7 +12948,8 @@
     ],
     "frequency_rank": 675,
     "frequency_form": "twarz",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 177,
@@ -12834,7 +13010,8 @@
     ],
     "frequency_rank": 663,
     "frequency_form": "głowy",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 178,
@@ -12898,7 +13075,8 @@
     ],
     "frequency_rank": 524,
     "frequency_form": "ręce",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 179,
@@ -12959,7 +13137,8 @@
     ],
     "frequency_rank": 1071,
     "frequency_form": "nogi",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 180,
@@ -13020,7 +13199,8 @@
     ],
     "frequency_rank": 567,
     "frequency_form": "wiadomość",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 181,
@@ -13081,7 +13261,8 @@
     ],
     "frequency_rank": 1710,
     "frequency_form": "okno",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 182,
@@ -13144,7 +13325,8 @@
     "frequency_rank": 3738,
     "frequency_form": "piętro",
     "frequency_band": "fairly_common",
-    "locative_prep": "na"
+    "locative_prep": "na",
+    "cefr": "A1"
   },
   {
     "id": 183,
@@ -13205,7 +13387,8 @@
     ],
     "frequency_rank": 1832,
     "frequency_form": "auto",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 184,
@@ -13266,7 +13449,8 @@
     ],
     "frequency_rank": 2549,
     "frequency_form": "radio",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 185,
@@ -13328,7 +13512,8 @@
     "frequency_rank": 3530,
     "frequency_form": "muzeum",
     "frequency_band": "fairly_common",
-    "locative_prep": "w"
+    "locative_prep": "w",
+    "cefr": "A1"
   },
   {
     "id": 186,
@@ -13390,7 +13575,8 @@
     "frequency_rank": 4072,
     "frequency_form": "kina",
     "frequency_band": "fairly_common",
-    "locative_prep": "w"
+    "locative_prep": "w",
+    "cefr": "A1"
   },
   {
     "id": 187,
@@ -13451,7 +13637,8 @@
     ],
     "frequency_rank": 574,
     "frequency_form": "ciało",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 188,
@@ -13512,7 +13699,8 @@
     ],
     "frequency_rank": 556,
     "frequency_form": "serce",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 189,
@@ -13573,7 +13761,8 @@
     ],
     "frequency_rank": 3637,
     "frequency_form": "jajka",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 190,
@@ -13634,7 +13823,8 @@
     ],
     "frequency_rank": 7441,
     "frequency_form": "jabłko",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 191,
@@ -13695,7 +13885,8 @@
     ],
     "frequency_rank": 1425,
     "frequency_form": "piwo",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 192,
@@ -13756,7 +13947,8 @@
     ],
     "frequency_rank": 5389,
     "frequency_form": "ćwiczenia",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 193,
@@ -13817,7 +14009,8 @@
     ],
     "frequency_rank": 684,
     "frequency_form": "spotkanie",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 194,
@@ -13878,7 +14071,8 @@
     ],
     "frequency_rank": 158,
     "frequency_form": "życie",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 195,
@@ -13939,7 +14133,8 @@
     ],
     "frequency_rank": 816,
     "frequency_form": "nazwisko",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A2"
   },
   {
     "id": 196,
@@ -14001,7 +14196,8 @@
     "frequency_rank": 2461,
     "frequency_form": "pole",
     "frequency_band": "common",
-    "locative_prep": "na"
+    "locative_prep": "na",
+    "cefr": "A1"
   },
   {
     "id": 197,
@@ -14063,7 +14259,8 @@
     "frequency_rank": 6610,
     "frequency_form": "jeziora",
     "frequency_band": "less_common",
-    "locative_prep": "na"
+    "locative_prep": "na",
+    "cefr": "A2"
   },
   {
     "id": 198,
@@ -14124,7 +14321,8 @@
     ],
     "frequency_rank": 127,
     "frequency_form": "lat",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 199,
@@ -14185,7 +14383,8 @@
     ],
     "frequency_rank": 2880,
     "frequency_form": "kolana",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 200,
@@ -14246,7 +14445,8 @@
     ],
     "frequency_rank": 3070,
     "frequency_form": "uszy",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 201,
@@ -14307,7 +14507,8 @@
     ],
     "frequency_rank": 13591,
     "frequency_form": "kucharz",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 202,
@@ -14368,7 +14569,8 @@
     ],
     "frequency_rank": null,
     "frequency_form": null,
-    "frequency_band": "unlisted"
+    "frequency_band": "unlisted",
+    "cefr": "B1"
   },
   {
     "id": 203,
@@ -14429,7 +14631,8 @@
     ],
     "frequency_rank": 33230,
     "frequency_form": "rolników",
-    "frequency_band": "rare"
+    "frequency_band": "rare",
+    "cefr": "A1"
   },
   {
     "id": 204,
@@ -14490,7 +14693,8 @@
     ],
     "frequency_rank": 24748,
     "frequency_form": "ogrodnik",
-    "frequency_band": "rare"
+    "frequency_band": "rare",
+    "cefr": "B2"
   },
   {
     "id": 205,
@@ -14551,7 +14755,8 @@
     ],
     "frequency_rank": 1882,
     "frequency_form": "muzyka",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 206,
@@ -14612,7 +14817,8 @@
     ],
     "frequency_rank": 18423,
     "frequency_form": "poeta",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "B1"
   },
   {
     "id": 207,
@@ -14673,7 +14879,8 @@
     ],
     "frequency_rank": 8118,
     "frequency_form": "pisarzem",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 208,
@@ -14734,7 +14941,8 @@
     ],
     "frequency_rank": 22019,
     "frequency_form": "tancerzem",
-    "frequency_band": "rare"
+    "frequency_band": "rare",
+    "cefr": "A1"
   },
   {
     "id": 209,
@@ -14797,7 +15005,8 @@
     ],
     "frequency_rank": 5780,
     "frequency_form": "złodziej",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A2"
   },
   {
     "id": 210,
@@ -14860,7 +15069,8 @@
     ],
     "frequency_rank": 21341,
     "frequency_form": "listonosz",
-    "frequency_band": "rare"
+    "frequency_band": "rare",
+    "cefr": "B1"
   },
   {
     "id": 211,
@@ -14921,7 +15131,8 @@
     ],
     "frequency_rank": 23287,
     "frequency_form": "malarz",
-    "frequency_band": "rare"
+    "frequency_band": "rare",
+    "cefr": "A2"
   },
   {
     "id": 212,
@@ -14982,7 +15193,8 @@
     ],
     "frequency_rank": 16951,
     "frequency_form": "fotograf",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A2"
   },
   {
     "id": 213,
@@ -15043,7 +15255,8 @@
     ],
     "frequency_rank": 11611,
     "frequency_form": "kandydatów",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "B1"
   },
   {
     "id": 214,
@@ -15104,7 +15317,8 @@
     ],
     "frequency_rank": 2868,
     "frequency_form": "pacjentów",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 215,
@@ -15165,7 +15379,8 @@
     ],
     "frequency_rank": 13696,
     "frequency_form": "dentysty",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A2"
   },
   {
     "id": 216,
@@ -15226,7 +15441,8 @@
     ],
     "frequency_rank": 10208,
     "frequency_form": "namiot",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "B1"
   },
   {
     "id": 217,
@@ -15287,7 +15503,8 @@
     ],
     "frequency_rank": 2707,
     "frequency_form": "prysznic",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 218,
@@ -15349,7 +15566,8 @@
     "locative_prep": "w",
     "frequency_rank": 6100,
     "frequency_form": "ogrodzie",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 219,
@@ -15411,7 +15629,8 @@
     ],
     "frequency_rank": 2120,
     "frequency_form": "kwiaty",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 220,
@@ -15472,7 +15691,8 @@
     ],
     "frequency_rank": 4933,
     "frequency_form": "pilot",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A2"
   },
   {
     "id": 221,
@@ -15533,7 +15753,8 @@
     ],
     "frequency_rank": 6263,
     "frequency_form": "wózek",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "B1"
   },
   {
     "id": 222,
@@ -15594,7 +15815,8 @@
     ],
     "frequency_rank": 5108,
     "frequency_form": "zegar",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 223,
@@ -15655,7 +15877,8 @@
     ],
     "frequency_rank": 9791,
     "frequency_form": "koc",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A2"
   },
   {
     "id": 224,
@@ -15716,7 +15939,8 @@
     ],
     "frequency_rank": 7710,
     "frequency_form": "sweter",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 225,
@@ -15777,7 +16001,8 @@
     ],
     "frequency_rank": 1379,
     "frequency_form": "buty",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 226,
@@ -15838,7 +16063,8 @@
     ],
     "frequency_rank": 2109,
     "frequency_form": "język",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 227,
@@ -15900,7 +16126,8 @@
     "locative_prep": "na",
     "frequency_rank": 4158,
     "frequency_form": "most",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 228,
@@ -15962,7 +16189,8 @@
     "locative_prep": "na",
     "frequency_rank": 5739,
     "frequency_form": "brzegu",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 229,
@@ -16023,7 +16251,8 @@
     ],
     "frequency_rank": 42280,
     "frequency_form": "tramwaj",
-    "frequency_band": "rare"
+    "frequency_band": "rare",
+    "cefr": "A2"
   },
   {
     "id": 230,
@@ -16084,7 +16313,8 @@
     ],
     "frequency_rank": 1026,
     "frequency_form": "statek",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 231,
@@ -16145,7 +16375,8 @@
     ],
     "frequency_rank": 16570,
     "frequency_form": "notes",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 232,
@@ -16206,7 +16437,8 @@
     ],
     "frequency_rank": 6927,
     "frequency_form": "długopis",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 233,
@@ -16267,7 +16499,8 @@
     ],
     "frequency_rank": 21719,
     "frequency_form": "znaczek",
-    "frequency_band": "rare"
+    "frequency_band": "rare",
+    "cefr": "A2"
   },
   {
     "id": 234,
@@ -16329,7 +16562,8 @@
     "locative_prep": "w",
     "frequency_rank": 4956,
     "frequency_form": "pałacu",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 235,
@@ -16391,7 +16625,8 @@
     "locative_prep": "na",
     "frequency_rank": 15410,
     "frequency_form": "dworzec",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 236,
@@ -16453,7 +16688,8 @@
     "locative_prep": "na",
     "frequency_rank": 7709,
     "frequency_form": "placu",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A2"
   },
   {
     "id": 237,
@@ -16516,7 +16752,8 @@
     "locative_prep": "w",
     "frequency_rank": 5203,
     "frequency_form": "tunel",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "B2"
   },
   {
     "id": 238,
@@ -16577,7 +16814,8 @@
     ],
     "frequency_rank": 6417,
     "frequency_form": "guzik",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 239,
@@ -16638,7 +16876,8 @@
     ],
     "frequency_rank": 21602,
     "frequency_form": "koszyk",
-    "frequency_band": "rare"
+    "frequency_band": "rare",
+    "cefr": "A2"
   },
   {
     "id": 240,
@@ -16699,7 +16938,8 @@
     ],
     "frequency_rank": 8960,
     "frequency_form": "świcie",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "B2"
   },
   {
     "id": 241,
@@ -16760,7 +17000,8 @@
     ],
     "frequency_rank": 26357,
     "frequency_form": "pomarańczy",
-    "frequency_band": "rare"
+    "frequency_band": "rare",
+    "cefr": "A1"
   },
   {
     "id": 242,
@@ -16821,7 +17062,8 @@
     ],
     "frequency_rank": 20269,
     "frequency_form": "cytryny",
-    "frequency_band": "rare"
+    "frequency_band": "rare",
+    "cefr": "A2"
   },
   {
     "id": 243,
@@ -16882,7 +17124,8 @@
     ],
     "frequency_rank": 10967,
     "frequency_form": "czekolady",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 244,
@@ -16943,7 +17186,8 @@
     ],
     "frequency_rank": 24316,
     "frequency_form": "marchewki",
-    "frequency_band": "rare"
+    "frequency_band": "rare",
+    "cefr": "A1"
   },
   {
     "id": 245,
@@ -17004,7 +17248,8 @@
     ],
     "frequency_rank": 43842,
     "frequency_form": "śliwki",
-    "frequency_band": "rare"
+    "frequency_band": "rare",
+    "cefr": "B2"
   },
   {
     "id": 246,
@@ -17065,7 +17310,8 @@
     ],
     "frequency_rank": 46930,
     "frequency_form": "gruszki",
-    "frequency_band": "rare"
+    "frequency_band": "rare",
+    "cefr": "A2"
   },
   {
     "id": 247,
@@ -17126,7 +17372,8 @@
     ],
     "frequency_rank": 5557,
     "frequency_form": "kanapkę",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 248,
@@ -17188,7 +17435,8 @@
     "locative_prep": "na",
     "frequency_rank": 2102,
     "frequency_form": "stacji",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 249,
@@ -17250,7 +17498,8 @@
     "locative_prep": "na",
     "frequency_rank": 2540,
     "frequency_form": "plaży",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 250,
@@ -17312,7 +17561,8 @@
     "locative_prep": "w",
     "frequency_rank": 7120,
     "frequency_form": "bibliotece",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 251,
@@ -17374,7 +17624,8 @@
     "locative_prep": "w",
     "frequency_rank": 2056,
     "frequency_form": "restauracji",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 252,
@@ -17436,7 +17687,8 @@
     "locative_prep": "w",
     "frequency_rank": 6353,
     "frequency_form": "kawiarni",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 253,
@@ -17498,7 +17750,8 @@
     "locative_prep": "w",
     "frequency_rank": 15655,
     "frequency_form": "apteki",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "B1"
   },
   {
     "id": 254,
@@ -17560,7 +17813,8 @@
     "locative_prep": "na",
     "frequency_rank": 6712,
     "frequency_form": "pocztę",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 255,
@@ -17622,7 +17876,8 @@
     "locative_prep": "w",
     "frequency_rank": 1021,
     "frequency_form": "szpitala",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 256,
@@ -17684,7 +17939,8 @@
     "locative_prep": "na",
     "frequency_rank": 9318,
     "frequency_form": "siłowni",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 257,
@@ -17745,7 +18001,8 @@
     ],
     "frequency_rank": 7460,
     "frequency_form": "krowy",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 258,
@@ -17806,7 +18063,8 @@
     ],
     "frequency_rank": 13820,
     "frequency_form": "owce",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 259,
@@ -17867,7 +18125,8 @@
     ],
     "frequency_rank": 11346,
     "frequency_form": "kaczki",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A2"
   },
   {
     "id": 260,
@@ -17928,7 +18187,8 @@
     ],
     "frequency_rank": 22081,
     "frequency_form": "wiewiórki",
-    "frequency_band": "rare"
+    "frequency_band": "rare",
+    "cefr": "B2"
   },
   {
     "id": 261,
@@ -17989,7 +18249,8 @@
     ],
     "frequency_rank": 19763,
     "frequency_form": "łódkę",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 262,
@@ -18050,7 +18311,8 @@
     ],
     "frequency_rank": 14165,
     "frequency_form": "lampy",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A2"
   },
   {
     "id": 263,
@@ -18111,7 +18373,8 @@
     ],
     "frequency_rank": 5966,
     "frequency_form": "szafie",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "B1"
   },
   {
     "id": 264,
@@ -18172,7 +18435,8 @@
     ],
     "frequency_rank": 36047,
     "frequency_form": "pralki",
-    "frequency_band": "rare"
+    "frequency_band": "rare",
+    "cefr": "A1"
   },
   {
     "id": 265,
@@ -18234,7 +18498,8 @@
     "locative_prep": "na",
     "frequency_rank": 13718,
     "frequency_form": "półki",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 266,
@@ -18295,7 +18560,8 @@
     ],
     "frequency_rank": 287,
     "frequency_form": "nadzieję",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 267,
@@ -18356,7 +18622,8 @@
     ],
     "frequency_rank": 526,
     "frequency_form": "miłość",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 268,
@@ -18417,7 +18684,8 @@
     ],
     "frequency_rank": 100,
     "frequency_form": "prawda",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A2"
   },
   {
     "id": 269,
@@ -18478,7 +18746,8 @@
     ],
     "frequency_rank": 2142,
     "frequency_form": "wolności",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 270,
@@ -18540,7 +18809,8 @@
     ],
     "frequency_rank": 336,
     "frequency_form": "chwilę",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 271,
@@ -18601,7 +18871,8 @@
     ],
     "frequency_rank": 3233,
     "frequency_form": "sobotę",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 272,
@@ -18663,7 +18934,8 @@
     ],
     "frequency_rank": 2619,
     "frequency_form": "przerwę",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 273,
@@ -18724,7 +18996,8 @@
     ],
     "frequency_rank": 531,
     "frequency_form": "gra",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 274,
@@ -18785,7 +19058,8 @@
     ],
     "frequency_rank": 1697,
     "frequency_form": "zabawy",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 275,
@@ -18846,7 +19120,8 @@
     ],
     "frequency_rank": 4253,
     "frequency_form": "wycieczkę",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 276,
@@ -18907,7 +19182,8 @@
     ],
     "frequency_rank": 473,
     "frequency_form": "wina",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 277,
@@ -18968,7 +19244,8 @@
     ],
     "frequency_rank": 7427,
     "frequency_form": "masłem",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 278,
@@ -19029,7 +19306,8 @@
     ],
     "frequency_rank": 10454,
     "frequency_form": "warzywa",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 279,
@@ -19091,7 +19369,8 @@
     "locative_prep": "na",
     "frequency_rank": 3503,
     "frequency_form": "lotnisko",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 280,
@@ -19153,7 +19432,8 @@
     "locative_prep": "na",
     "frequency_rank": 8287,
     "frequency_form": "boisku",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 281,
@@ -19215,7 +19495,8 @@
     "locative_prep": "na",
     "frequency_rank": 26417,
     "frequency_form": "osiedle",
-    "frequency_band": "rare"
+    "frequency_band": "rare",
+    "cefr": "B2"
   },
   {
     "id": 282,
@@ -19277,7 +19558,8 @@
     "locative_prep": "na",
     "frequency_rank": 9993,
     "frequency_form": "podwórku",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 283,
@@ -19339,7 +19621,8 @@
     "locative_prep": "na",
     "frequency_rank": 8775,
     "frequency_form": "wybrzeża",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A2"
   },
   {
     "id": 284,
@@ -19401,7 +19684,8 @@
     "locative_prep": "w",
     "frequency_rank": 6215,
     "frequency_form": "metra",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 285,
@@ -19463,7 +19747,8 @@
     "locative_prep": "na",
     "frequency_rank": 1180,
     "frequency_form": "łóżka",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 286,
@@ -19525,7 +19810,8 @@
     "locative_prep": "na",
     "frequency_rank": 4175,
     "frequency_form": "biurku",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 287,
@@ -19587,7 +19873,8 @@
     "locative_prep": "na",
     "frequency_rank": 4964,
     "frequency_form": "krzesło",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 288,
@@ -19648,7 +19935,8 @@
     ],
     "frequency_rank": 5643,
     "frequency_form": "lustro",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A2"
   },
   {
     "id": 289,
@@ -19710,7 +19998,8 @@
     ],
     "frequency_rank": 2931,
     "frequency_form": "drzewa",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 290,
@@ -19757,7 +20046,8 @@
     ],
     "frequency_rank": 2039,
     "frequency_form": "powietrze",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 291,
@@ -19819,7 +20109,8 @@
     ],
     "frequency_rank": 1608,
     "frequency_form": "śniadanie",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 292,
@@ -19880,7 +20171,8 @@
     ],
     "frequency_rank": 4615,
     "frequency_form": "wesele",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A2"
   },
   {
     "id": 293,
@@ -19941,7 +20233,8 @@
     ],
     "frequency_rank": 5177,
     "frequency_form": "wydarzenia",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 294,
@@ -19988,7 +20281,8 @@
     ],
     "frequency_rank": 610,
     "frequency_form": "szczęście",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A2"
   },
   {
     "id": 295,
@@ -20035,7 +20329,8 @@
     ],
     "frequency_rank": 5396,
     "frequency_form": "dzieciństwa",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A2"
   },
   {
     "id": 296,
@@ -20096,7 +20391,8 @@
     ],
     "frequency_rank": 448,
     "frequency_form": "oczy",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 297,
@@ -20157,7 +20453,8 @@
     ],
     "frequency_rank": 3869,
     "frequency_form": "gardło",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "B1"
   },
   {
     "id": 298,
@@ -20218,7 +20515,8 @@
     ],
     "frequency_rank": 2682,
     "frequency_form": "ramię",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 299,
@@ -20279,7 +20577,8 @@
     ],
     "frequency_rank": 2424,
     "frequency_form": "południe",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 300,
@@ -20340,7 +20639,8 @@
     ],
     "frequency_rank": 1552,
     "frequency_form": "święta",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 301,
@@ -20401,7 +20701,8 @@
     ],
     "frequency_rank": 945,
     "frequency_form": "chłopcy",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 302,
@@ -20462,7 +20763,8 @@
     ],
     "frequency_rank": 832,
     "frequency_form": "rodzice",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 303,
@@ -20523,7 +20825,8 @@
     ],
     "frequency_rank": null,
     "frequency_form": null,
-    "frequency_band": "unlisted"
+    "frequency_band": "unlisted",
+    "cefr": "B2"
   },
   {
     "id": 304,
@@ -20584,7 +20887,8 @@
     ],
     "frequency_rank": 5658,
     "frequency_form": "świnia",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 305,
@@ -20645,7 +20949,8 @@
     ],
     "frequency_rank": 4968,
     "frequency_form": "ptaki",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 306,
@@ -20706,7 +21011,8 @@
     ],
     "frequency_rank": 2528,
     "frequency_form": "ryby",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 307,
@@ -20767,7 +21073,8 @@
     ],
     "frequency_rank": 6622,
     "frequency_form": "wilk",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "B2"
   },
   {
     "id": 308,
@@ -20828,7 +21135,8 @@
     ],
     "frequency_rank": 2398,
     "frequency_form": "zęby",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 309,
@@ -20889,7 +21197,8 @@
     ],
     "frequency_rank": 2955,
     "frequency_form": "palców",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 310,
@@ -20950,7 +21259,8 @@
     ],
     "frequency_rank": 626,
     "frequency_form": "krwi",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A2"
   },
   {
     "id": 311,
@@ -21011,7 +21321,8 @@
     ],
     "frequency_rank": 3321,
     "frequency_form": "skóry",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A2"
   },
   {
     "id": 312,
@@ -21072,7 +21383,8 @@
     ],
     "frequency_rank": 4377,
     "frequency_form": "brzuch",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A2"
   },
   {
     "id": 313,
@@ -21133,7 +21445,8 @@
     ],
     "frequency_rank": 1052,
     "frequency_form": "włosy",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 314,
@@ -21194,7 +21507,8 @@
     ],
     "frequency_rank": 3437,
     "frequency_form": "pieprz",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 315,
@@ -21256,7 +21570,8 @@
     ],
     "frequency_rank": 6902,
     "frequency_form": "olej",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A2"
   },
   {
     "id": 316,
@@ -21317,7 +21632,8 @@
     ],
     "frequency_rank": 3436,
     "frequency_form": "lody",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 317,
@@ -21378,7 +21694,8 @@
     ],
     "frequency_rank": 9497,
     "frequency_form": "ziemniaki",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 318,
@@ -21440,7 +21757,8 @@
     ],
     "frequency_rank": 7318,
     "frequency_form": "napój",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 319,
@@ -21501,7 +21819,8 @@
     ],
     "frequency_rank": 3464,
     "frequency_form": "pierścionek",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A2"
   },
   {
     "id": 320,
@@ -21562,7 +21881,8 @@
     ],
     "frequency_rank": 3965,
     "frequency_form": "maszyna",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 321,
@@ -21623,7 +21943,8 @@
     ],
     "frequency_rank": 2858,
     "frequency_form": "kamień",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 322,
@@ -21684,7 +22005,8 @@
     ],
     "frequency_rank": 2222,
     "frequency_form": "gwiazdy",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 323,
@@ -21745,7 +22067,8 @@
     ],
     "frequency_rank": 3160,
     "frequency_form": "księżyc",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 324,
@@ -21806,7 +22129,8 @@
     ],
     "frequency_rank": 4781,
     "frequency_form": "śnieg",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 325,
@@ -21867,7 +22191,8 @@
     ],
     "frequency_rank": 4351,
     "frequency_form": "taksówkę",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 326,
@@ -21930,7 +22255,8 @@
     "locative_prep": "w",
     "frequency_rank": 421,
     "frequency_form": "pokoju",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 327,
@@ -21992,7 +22318,8 @@
     "locative_prep": "w",
     "frequency_rank": 1092,
     "frequency_form": "biura",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 328,
@@ -22054,7 +22381,8 @@
     "locative_prep": "w",
     "frequency_rank": 1437,
     "frequency_form": "budynku",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 329,
@@ -22116,7 +22444,8 @@
     "locative_prep": "w",
     "frequency_rank": 1842,
     "frequency_form": "banku",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 330,
@@ -22178,7 +22507,8 @@
     "locative_prep": "w",
     "frequency_rank": 1979,
     "frequency_form": "sklepu",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 331,
@@ -22240,7 +22570,8 @@
     "locative_prep": "w",
     "frequency_rank": 2484,
     "frequency_form": "kościoła",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 332,
@@ -22302,7 +22633,8 @@
     "locative_prep": "w",
     "frequency_rank": 1860,
     "frequency_form": "sali",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 333,
@@ -22364,7 +22696,8 @@
     "locative_prep": "na",
     "frequency_rank": 6259,
     "frequency_form": "basen",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 334,
@@ -22426,7 +22759,8 @@
     "locative_prep": "w",
     "frequency_rank": 7086,
     "frequency_form": "fabryki",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 335,
@@ -22488,7 +22822,8 @@
     "locative_prep": "w",
     "frequency_rank": 7103,
     "frequency_form": "urzędu",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 336,
@@ -22550,7 +22885,8 @@
     "locative_prep": "na",
     "frequency_rank": 6979,
     "frequency_form": "uniwersytecie",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 337,
@@ -22612,7 +22948,8 @@
     "locative_prep": "na",
     "frequency_rank": 815,
     "frequency_form": "góry",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 338,
@@ -22674,7 +23011,8 @@
     "locative_prep": "na",
     "frequency_rank": 3018,
     "frequency_form": "rzeki",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 339,
@@ -22736,7 +23074,8 @@
     "locative_prep": "na",
     "frequency_rank": 7475,
     "frequency_form": "targu",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 340,
@@ -22798,7 +23137,8 @@
     "locative_prep": "na",
     "frequency_rank": 3079,
     "frequency_form": "ściany",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 341,
@@ -22859,7 +23199,8 @@
     ],
     "frequency_rank": 605,
     "frequency_form": "ziemi",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 342,
@@ -22920,7 +23261,8 @@
     ],
     "frequency_rank": 4543,
     "frequency_form": "burza",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A2"
   },
   {
     "id": 343,
@@ -22982,7 +23324,8 @@
     ],
     "frequency_rank": 6549,
     "frequency_form": "poranek",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 344,
@@ -23043,7 +23386,8 @@
     ],
     "frequency_rank": 964,
     "frequency_form": "moment",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 345,
@@ -23104,7 +23448,8 @@
     ],
     "frequency_rank": 3986,
     "frequency_form": "niedzielę",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 346,
@@ -23165,7 +23510,8 @@
     ],
     "frequency_rank": 3111,
     "frequency_form": "poniedziałek",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 347,
@@ -23226,7 +23572,8 @@
     ],
     "frequency_rank": 4098,
     "frequency_form": "wtorek",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 348,
@@ -23287,7 +23634,8 @@
     ],
     "frequency_rank": 7069,
     "frequency_form": "środę",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 349,
@@ -23348,7 +23696,8 @@
     ],
     "frequency_rank": 3972,
     "frequency_form": "czwartek",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 350,
@@ -23409,7 +23758,8 @@
     ],
     "frequency_rank": 2326,
     "frequency_form": "piątek",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 351,
@@ -23470,7 +23820,8 @@
     ],
     "frequency_rank": 6164,
     "frequency_form": "egzamin",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A1"
   },
   {
     "id": 352,
@@ -23531,7 +23882,8 @@
     ],
     "frequency_rank": 1535,
     "frequency_form": "zadanie",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 353,
@@ -23592,7 +23944,8 @@
     ],
     "frequency_rank": 791,
     "frequency_form": "film",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 354,
@@ -23639,7 +23992,8 @@
     ],
     "frequency_rank": 1882,
     "frequency_form": "muzyka",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 355,
@@ -23700,7 +24054,8 @@
     ],
     "frequency_rank": 2464,
     "frequency_form": "piosenkę",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 356,
@@ -23762,7 +24117,8 @@
     ],
     "frequency_rank": 6422,
     "frequency_form": "serial",
-    "frequency_band": "less_common"
+    "frequency_band": "less_common",
+    "cefr": "A2"
   },
   {
     "id": 357,
@@ -23823,7 +24179,8 @@
     ],
     "frequency_rank": 3735,
     "frequency_form": "koncert",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 358,
@@ -23884,7 +24241,8 @@
     ],
     "frequency_rank": 3490,
     "frequency_form": "gazety",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 359,
@@ -23945,7 +24303,8 @@
     ],
     "frequency_rank": 1651,
     "frequency_form": "kasę",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 360,
@@ -24006,7 +24365,8 @@
     ],
     "frequency_rank": 2153,
     "frequency_form": "cenę",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 361,
@@ -24067,7 +24427,8 @@
     ],
     "frequency_rank": 5404,
     "frequency_form": "koszt",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 362,
@@ -24128,7 +24489,8 @@
     ],
     "frequency_rank": 3084,
     "frequency_form": "sprzedaż",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 363,
@@ -24189,7 +24551,8 @@
     ],
     "frequency_rank": 658,
     "frequency_form": "strony",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 364,
@@ -24250,7 +24613,8 @@
     ],
     "frequency_rank": 2533,
     "frequency_form": "sieci",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 365,
@@ -24311,7 +24675,8 @@
     ],
     "frequency_rank": 4901,
     "frequency_form": "hasło",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "B1"
   },
   {
     "id": 366,
@@ -24372,7 +24737,8 @@
     ],
     "frequency_rank": 1380,
     "frequency_form": "program",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 367,
@@ -24433,7 +24799,8 @@
     ],
     "frequency_rank": 859,
     "frequency_form": "błąd",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 368,
@@ -24494,7 +24861,8 @@
     ],
     "frequency_rank": 999,
     "frequency_form": "głos",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A2"
   },
   {
     "id": 369,
@@ -24555,7 +24923,8 @@
     ],
     "frequency_rank": 1090,
     "frequency_form": "cel",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 370,
@@ -24616,7 +24985,8 @@
     ],
     "frequency_rank": 239,
     "frequency_form": "sposób",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 371,
@@ -24677,7 +25047,8 @@
     ],
     "frequency_rank": 659,
     "frequency_form": "część",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 372,
@@ -24738,7 +25109,8 @@
     ],
     "frequency_rank": 481,
     "frequency_form": "numer",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 373,
@@ -24799,7 +25171,8 @@
     ],
     "frequency_rank": 2018,
     "frequency_form": "kod",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 374,
@@ -24860,7 +25233,8 @@
     ],
     "frequency_rank": 1348,
     "frequency_form": "adres",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 375,
@@ -24921,7 +25295,8 @@
     ],
     "frequency_rank": 366,
     "frequency_form": "prawie",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 376,
@@ -24982,7 +25357,8 @@
     ],
     "frequency_rank": 833,
     "frequency_form": "początku",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 377,
@@ -25043,7 +25419,8 @@
     ],
     "frequency_rank": 328,
     "frequency_form": "koniec",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 378,
@@ -25104,7 +25481,8 @@
     ],
     "frequency_rank": 680,
     "frequency_form": "środku",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A2"
   },
   {
     "id": 379,
@@ -25165,7 +25543,8 @@
     ],
     "frequency_rank": 224,
     "frequency_form": "myśli",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A2"
   },
   {
     "id": 380,
@@ -25226,7 +25605,8 @@
     ],
     "frequency_rank": 572,
     "frequency_form": "plan",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 381,
@@ -25287,7 +25667,8 @@
     ],
     "frequency_rank": 293,
     "frequency_form": "problem",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 382,
@@ -25348,7 +25729,8 @@
     ],
     "frequency_rank": 380,
     "frequency_form": "pomysł",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 383,
@@ -25409,7 +25791,8 @@
     ],
     "frequency_rank": 2385,
     "frequency_form": "projekt",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 384,
@@ -25470,7 +25853,8 @@
     ],
     "frequency_rank": 2881,
     "frequency_form": "marzenia",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 385,
@@ -25531,7 +25915,8 @@
     ],
     "frequency_rank": 1309,
     "frequency_form": "sen",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 386,
@@ -25592,7 +25977,8 @@
     ],
     "frequency_rank": 743,
     "frequency_form": "szansę",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A2"
   },
   {
     "id": 387,
@@ -25653,7 +26039,8 @@
     ],
     "frequency_rank": 2260,
     "frequency_form": "ryzyko",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "B1"
   },
   {
     "id": 388,
@@ -25714,7 +26101,8 @@
     ],
     "frequency_rank": 2172,
     "frequency_form": "strach",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 389,
@@ -25776,7 +26164,8 @@
     ],
     "frequency_rank": 1158,
     "frequency_form": "ból",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 390,
@@ -25823,7 +26212,8 @@
     ],
     "frequency_rank": 1750,
     "frequency_form": "zdrowie",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 391,
@@ -25884,7 +26274,8 @@
     ],
     "frequency_rank": 3520,
     "frequency_form": "choroba",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A2"
   },
   {
     "id": 392,
@@ -25945,7 +26336,8 @@
     ],
     "frequency_rank": 391,
     "frequency_form": "pomocy",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 393,
@@ -26006,7 +26398,8 @@
     ],
     "frequency_rank": 641,
     "frequency_form": "radę",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 394,
@@ -26067,7 +26460,8 @@
     ],
     "frequency_rank": 1265,
     "frequency_form": "siły",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 395,
@@ -26128,7 +26522,8 @@
     ],
     "frequency_rank": 1366,
     "frequency_form": "zasady",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 396,
@@ -26189,7 +26584,8 @@
     ],
     "frequency_rank": 1632,
     "frequency_form": "możliwości",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 397,
@@ -26250,7 +26646,8 @@
     ],
     "frequency_rank": 3463,
     "frequency_form": "nauki",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 398,
@@ -26311,7 +26708,8 @@
     ],
     "frequency_rank": 910,
     "frequency_form": "historia",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 399,
@@ -26372,7 +26770,8 @@
     ],
     "frequency_rank": 1600,
     "frequency_form": "rząd",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 400,
@@ -26433,7 +26832,8 @@
     ],
     "frequency_rank": 1932,
     "frequency_form": "państwo",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 401,
@@ -26494,7 +26894,8 @@
     ],
     "frequency_rank": 34,
     "frequency_form": "mam",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 402,
@@ -26555,7 +26956,8 @@
     ],
     "frequency_rank": 301,
     "frequency_form": "tato",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 403,
@@ -26616,7 +27018,8 @@
     ],
     "frequency_rank": 403,
     "frequency_form": "facet",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 404,
@@ -26677,7 +27080,8 @@
     ],
     "frequency_rank": 1254,
     "frequency_form": "dzieciak",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 405,
@@ -26740,7 +27144,8 @@
     ],
     "frequency_rank": 687,
     "frequency_form": "doktorze",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 406,
@@ -26801,7 +27206,8 @@
     ],
     "frequency_rank": 1527,
     "frequency_form": "detektyw",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 407,
@@ -26862,7 +27268,8 @@
     ],
     "frequency_rank": 1478,
     "frequency_form": "król",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 408,
@@ -26923,7 +27330,8 @@
     ],
     "frequency_rank": 1606,
     "frequency_form": "agent",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 409,
@@ -26985,7 +27393,8 @@
     ],
     "frequency_rank": 145,
     "frequency_form": "boże",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A2"
   },
   {
     "id": 410,
@@ -27049,7 +27458,8 @@
     ],
     "frequency_rank": 619,
     "frequency_form": "diabła",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "B2"
   },
   {
     "id": 411,
@@ -27110,7 +27520,8 @@
     ],
     "frequency_rank": 1221,
     "frequency_form": "ofiary",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "B1"
   },
   {
     "id": 412,
@@ -27171,7 +27582,8 @@
     ],
     "frequency_rank": 449,
     "frequency_form": "rano",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "B1"
   },
   {
     "id": 413,
@@ -27232,7 +27644,8 @@
     ],
     "frequency_rank": 1302,
     "frequency_form": "ciąży",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "C1"
   },
   {
     "id": 414,
@@ -27293,7 +27706,8 @@
     ],
     "frequency_rank": 1390,
     "frequency_form": "mózgu",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 415,
@@ -27354,7 +27768,8 @@
     ],
     "frequency_rank": 1574,
     "frequency_form": "kości",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 416,
@@ -27415,7 +27830,8 @@
     ],
     "frequency_rank": 1041,
     "frequency_form": "jedzenie",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 417,
@@ -27476,7 +27892,8 @@
     ],
     "frequency_rank": 314,
     "frequency_form": "pieniądze",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 418,
@@ -27537,7 +27954,8 @@
     ],
     "frequency_rank": 1192,
     "frequency_form": "prezent",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 419,
@@ -27598,7 +28016,8 @@
     ],
     "frequency_rank": 670,
     "frequency_form": "skarbie",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A2"
   },
   {
     "id": 420,
@@ -27659,7 +28078,8 @@
     ],
     "frequency_rank": 1232,
     "frequency_form": "dowód",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 421,
@@ -27720,7 +28140,8 @@
     ],
     "frequency_rank": 1243,
     "frequency_form": "system",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 422,
@@ -27781,7 +28202,8 @@
     ],
     "frequency_rank": 1210,
     "frequency_form": "światło",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 423,
@@ -27842,7 +28264,8 @@
     ],
     "frequency_rank": 1424,
     "frequency_form": "koło",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 424,
@@ -27903,7 +28326,8 @@
     ],
     "frequency_rank": 1440,
     "frequency_form": "ślady",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 425,
@@ -27964,7 +28388,8 @@
     ],
     "frequency_rank": 1517,
     "frequency_form": "kawałek",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 426,
@@ -28025,7 +28450,8 @@
     ],
     "frequency_rank": 1508,
     "frequency_form": "znak",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 427,
@@ -28086,7 +28512,8 @@
     ],
     "frequency_rank": 1561,
     "frequency_form": "raport",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 428,
@@ -28147,7 +28574,8 @@
     ],
     "frequency_rank": 2088,
     "frequency_form": "dokumenty",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 429,
@@ -28209,7 +28637,8 @@
     "frequency_rank": 930,
     "frequency_form": "dół",
     "frequency_band": "very_common",
-    "locative_prep": "w"
+    "locative_prep": "w",
+    "cefr": "A1"
   },
   {
     "id": 430,
@@ -28271,7 +28700,8 @@
     "frequency_rank": 1123,
     "frequency_form": "centrum",
     "frequency_band": "common",
-    "locative_prep": "w"
+    "locative_prep": "w",
+    "cefr": "A1"
   },
   {
     "id": 431,
@@ -28333,7 +28763,8 @@
     "frequency_rank": 1391,
     "frequency_form": "laboratorium",
     "frequency_band": "common",
-    "locative_prep": "w"
+    "locative_prep": "w",
+    "cefr": "B1"
   },
   {
     "id": 432,
@@ -28395,7 +28826,8 @@
     "frequency_rank": 1074,
     "frequency_form": "sądzie",
     "frequency_band": "common",
-    "locative_prep": "w"
+    "locative_prep": "w",
+    "cefr": "A2"
   },
   {
     "id": 433,
@@ -28457,7 +28889,8 @@
     "frequency_rank": 1139,
     "frequency_form": "więzienia",
     "frequency_band": "common",
-    "locative_prep": "w"
+    "locative_prep": "w",
+    "cefr": "A2"
   },
   {
     "id": 434,
@@ -28519,7 +28952,8 @@
     "frequency_rank": 625,
     "frequency_form": "wyjść",
     "frequency_band": "very_common",
-    "locative_prep": "w"
+    "locative_prep": "w",
+    "cefr": "B1"
   },
   {
     "id": 435,
@@ -28580,7 +29014,8 @@
     ],
     "frequency_rank": 2083,
     "frequency_form": "łódź",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 436,
@@ -28641,7 +29076,8 @@
     ],
     "frequency_rank": 1644,
     "frequency_form": "kolej",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 437,
@@ -28702,7 +29138,8 @@
     ],
     "frequency_rank": 136,
     "frequency_form": "razem",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 438,
@@ -28763,7 +29200,8 @@
     ],
     "frequency_rank": 941,
     "frequency_form": "wieku",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 439,
@@ -28824,7 +29262,8 @@
     ],
     "frequency_rank": 1472,
     "frequency_form": "pora",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 440,
@@ -28885,7 +29324,8 @@
     ],
     "frequency_rank": 1510,
     "frequency_form": "weekend",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 441,
@@ -28932,7 +29372,8 @@
     ],
     "frequency_rank": 1183,
     "frequency_form": "przyszłość",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 442,
@@ -28979,7 +29420,8 @@
     ],
     "frequency_rank": 1807,
     "frequency_form": "przeszłości",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 443,
@@ -29041,7 +29483,8 @@
     "frequency_rank": 1327,
     "frequency_form": "przyjęcie",
     "frequency_band": "common",
-    "locative_prep": "na"
+    "locative_prep": "na",
+    "cefr": "A1"
   },
   {
     "id": 444,
@@ -29103,7 +29546,8 @@
     "frequency_rank": 1857,
     "frequency_form": "imprezę",
     "frequency_band": "common",
-    "locative_prep": "na"
+    "locative_prep": "na",
+    "cefr": "A1"
   },
   {
     "id": 445,
@@ -29164,7 +29608,8 @@
     ],
     "frequency_rank": 94,
     "frequency_form": "porządku",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 446,
@@ -29225,7 +29670,8 @@
     ],
     "frequency_rank": 161,
     "frequency_form": "rzeczy",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 447,
@@ -29272,7 +29718,8 @@
     ],
     "frequency_rank": 335,
     "frequency_form": "spokój",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 448,
@@ -29333,7 +29780,8 @@
     ],
     "frequency_rank": 264,
     "frequency_form": "rację",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 449,
@@ -29394,7 +29842,8 @@
     ],
     "frequency_rank": 271,
     "frequency_form": "stanie",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A2"
   },
   {
     "id": 450,
@@ -29455,7 +29904,8 @@
     ],
     "frequency_rank": 372,
     "frequency_form": "powodu",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 451,
@@ -29516,7 +29966,8 @@
     ],
     "frequency_rank": 479,
     "frequency_form": "śmierci",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A2"
   },
   {
     "id": 452,
@@ -29577,7 +30028,8 @@
     ],
     "frequency_rank": 491,
     "frequency_form": "tłumaczenie",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A2"
   },
   {
     "id": 453,
@@ -29638,7 +30090,8 @@
     ],
     "frequency_rank": 559,
     "frequency_form": "pojęcia",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "B1"
   },
   {
     "id": 454,
@@ -29699,7 +30152,8 @@
     ],
     "frequency_rank": 615,
     "frequency_form": "powrotem",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 455,
@@ -29760,7 +30214,8 @@
     ],
     "frequency_rank": 637,
     "frequency_form": "policja",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 456,
@@ -29821,7 +30276,8 @@
     ],
     "frequency_rank": 688,
     "frequency_form": "temat",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 457,
@@ -29882,7 +30338,8 @@
     ],
     "frequency_rank": 703,
     "frequency_form": "robota",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 458,
@@ -29943,7 +30400,8 @@
     ],
     "frequency_rank": 732,
     "frequency_form": "wypadek",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A2"
   },
   {
     "id": 459,
@@ -30004,7 +30462,8 @@
     ],
     "frequency_rank": 782,
     "frequency_form": "uwagę",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A2"
   },
   {
     "id": 460,
@@ -30065,7 +30524,8 @@
     ],
     "frequency_rank": 848,
     "frequency_form": "kłopoty",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A2"
   },
   {
     "id": 461,
@@ -30126,7 +30586,8 @@
     ],
     "frequency_rank": 873,
     "frequency_form": "szkoda",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A2"
   },
   {
     "id": 462,
@@ -30187,7 +30648,8 @@
     ],
     "frequency_rank": 924,
     "frequency_form": "przykład",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 463,
@@ -30248,7 +30710,8 @@
     ],
     "frequency_rank": 963,
     "frequency_form": "okazji",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A2"
   },
   {
     "id": 464,
@@ -30309,7 +30772,8 @@
     ],
     "frequency_rank": 1004,
     "frequency_form": "powodzenia",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 465,
@@ -30356,7 +30820,8 @@
     ],
     "frequency_rank": 1009,
     "frequency_form": "pewnością",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "B1"
   },
   {
     "id": 466,
@@ -30417,7 +30882,8 @@
     ],
     "frequency_rank": 1057,
     "frequency_form": "zamiar",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "B1"
   },
   {
     "id": 467,
@@ -30478,7 +30944,8 @@
     ],
     "frequency_rank": 1084,
     "frequency_form": "wyboru",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 468,
@@ -30539,7 +31006,8 @@
     ],
     "frequency_rank": 1101,
     "frequency_form": "znaczenia",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 469,
@@ -30600,7 +31068,8 @@
     ],
     "frequency_rank": 1107,
     "frequency_form": "informacje",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 470,
@@ -30661,7 +31130,8 @@
     ],
     "frequency_rank": 1122,
     "frequency_form": "związek",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 471,
@@ -30708,7 +31178,8 @@
     ],
     "frequency_rank": 1140,
     "frequency_form": "mnóstwo",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 472,
@@ -30769,7 +31240,8 @@
     ],
     "frequency_rank": 1149,
     "frequency_form": "reszta",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 473,
@@ -30830,7 +31302,8 @@
     ],
     "frequency_rank": 1157,
     "frequency_form": "sensu",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 474,
@@ -30891,7 +31364,8 @@
     ],
     "frequency_rank": 1159,
     "frequency_form": "ślub",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 475,
@@ -30952,7 +31426,8 @@
     ],
     "frequency_rank": 1161,
     "frequency_form": "wojny",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 476,
@@ -31013,7 +31488,8 @@
     ],
     "frequency_rank": 1194,
     "frequency_form": "mocy",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 477,
@@ -31074,7 +31550,8 @@
     ],
     "frequency_rank": 1197,
     "frequency_form": "walki",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 478,
@@ -31135,7 +31612,8 @@
     ],
     "frequency_rank": 1205,
     "frequency_form": "sytuacji",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 479,
@@ -31196,7 +31674,8 @@
     ],
     "frequency_rank": 1213,
     "frequency_form": "los",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 480,
@@ -31257,7 +31736,8 @@
     ],
     "frequency_rank": 1222,
     "frequency_form": "morderstwo",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 481,
@@ -31318,7 +31798,8 @@
     ],
     "frequency_rank": 1342,
     "frequency_form": "firmy",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 482,
@@ -31379,7 +31860,8 @@
     ],
     "frequency_rank": 1360,
     "frequency_form": "rodzaju",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 483,
@@ -31440,7 +31922,8 @@
     ],
     "frequency_rank": 1372,
     "frequency_form": "zespół",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 484,
@@ -31501,7 +31984,8 @@
     ],
     "frequency_rank": 1377,
     "frequency_form": "atak",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 485,
@@ -31548,7 +32032,8 @@
     ],
     "frequency_rank": 1404,
     "frequency_form": "bezpieczeństwa",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "B1"
   },
   {
     "id": 486,
@@ -31609,7 +32094,8 @@
     ],
     "frequency_rank": 1418,
     "frequency_form": "uczucie",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 487,
@@ -31670,7 +32156,8 @@
     ],
     "frequency_rank": 1477,
     "frequency_form": "badania",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 488,
@@ -31731,7 +32218,8 @@
     ],
     "frequency_rank": 1499,
     "frequency_form": "ruch",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 489,
@@ -31792,7 +32280,8 @@
     ],
     "frequency_rank": 1562,
     "frequency_form": "fakt",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 490,
@@ -31853,7 +32342,8 @@
     ],
     "frequency_rank": 1586,
     "frequency_form": "wrażenie",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "B1"
   },
   {
     "id": 491,
@@ -31914,7 +32404,8 @@
     ],
     "frequency_rank": 1594,
     "frequency_form": "krok",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 492,
@@ -31975,7 +32466,8 @@
     ],
     "frequency_rank": 1595,
     "frequency_form": "wyniki",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 493,
@@ -32036,7 +32528,8 @@
     ],
     "frequency_rank": 1617,
     "frequency_form": "grupa",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 494,
@@ -32097,7 +32590,8 @@
     ],
     "frequency_rank": 1624,
     "frequency_form": "udział",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 495,
@@ -32158,7 +32652,8 @@
     ],
     "frequency_rank": 1700,
     "frequency_form": "żart",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 496,
@@ -32219,7 +32714,8 @@
     ],
     "frequency_rank": 1778,
     "frequency_form": "zmiany",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 497,
@@ -32280,7 +32776,8 @@
     ],
     "frequency_rank": 1902,
     "frequency_form": "punkt",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 498,
@@ -32341,7 +32838,8 @@
     ],
     "frequency_rank": 2019,
     "frequency_form": "proces",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 499,
@@ -32402,7 +32900,8 @@
     ],
     "frequency_rank": 2044,
     "frequency_form": "akcji",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 500,
@@ -32449,7 +32948,8 @@
     ],
     "frequency_rank": 2070,
     "frequency_form": "energii",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 501,
@@ -32510,7 +33010,8 @@
     ],
     "frequency_rank": 2141,
     "frequency_form": "ducha",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 502,
@@ -32571,7 +33072,8 @@
     ],
     "frequency_rank": 2182,
     "frequency_form": "przyjaciółka",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 503,
@@ -32635,7 +33137,8 @@
     ],
     "frequency_rank": 2717,
     "frequency_form": "sędzia",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "B1"
   },
   {
     "id": 504,
@@ -32696,7 +33199,8 @@
     ],
     "frequency_rank": 2766,
     "frequency_form": "morderca",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "B1"
   },
   {
     "id": 505,
@@ -32757,7 +33261,8 @@
     ],
     "frequency_rank": 2001,
     "frequency_form": "zabójca",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 506,
@@ -32818,7 +33323,8 @@
     ],
     "frequency_rank": 762,
     "frequency_form": "kapitanie",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A2"
   },
   {
     "id": 507,
@@ -32881,7 +33387,8 @@
     ],
     "frequency_rank": 3264,
     "frequency_form": "majorze",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "B2"
   },
   {
     "id": 508,
@@ -32942,7 +33449,8 @@
     ],
     "frequency_rank": 2539,
     "frequency_form": "generale",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "B1"
   },
   {
     "id": 509,
@@ -33005,7 +33513,8 @@
     ],
     "frequency_rank": 3358,
     "frequency_form": "oficer",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 510,
@@ -33066,7 +33575,8 @@
     ],
     "frequency_rank": 4103,
     "frequency_form": "ksiądz",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "B1"
   },
   {
     "id": 511,
@@ -33127,7 +33637,8 @@
     ],
     "frequency_rank": 3392,
     "frequency_form": "adwokata",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A2"
   },
   {
     "id": 512,
@@ -33188,7 +33699,8 @@
     ],
     "frequency_rank": 4384,
     "frequency_form": "prokurator",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "C1"
   },
   {
     "id": 513,
@@ -33249,7 +33761,8 @@
     ],
     "frequency_rank": 3025,
     "frequency_form": "pracowników",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 514,
@@ -33360,7 +33873,8 @@
     ],
     "frequency_rank": 3597,
     "frequency_form": "członków",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 515,
@@ -33421,7 +33935,8 @@
     ],
     "frequency_rank": 3689,
     "frequency_form": "właścicielem",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 516,
@@ -33482,7 +33997,8 @@
     ],
     "frequency_rank": 3408,
     "frequency_form": "partnera",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 517,
@@ -33543,7 +34059,8 @@
     ],
     "frequency_rank": 2476,
     "frequency_form": "mistrzu",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "B1"
   },
   {
     "id": 518,
@@ -33604,7 +34121,8 @@
     ],
     "frequency_rank": 2643,
     "frequency_form": "książę",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 519,
@@ -33665,7 +34183,8 @@
     ],
     "frequency_rank": 2736,
     "frequency_form": "idiota",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "B2"
   },
   {
     "id": 520,
@@ -33727,7 +34246,8 @@
     ],
     "frequency_rank": 3759,
     "frequency_form": "kurczaka",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 521,
@@ -33789,7 +34309,8 @@
     ],
     "frequency_rank": 3902,
     "frequency_form": "potwór",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "B1"
   },
   {
     "id": 522,
@@ -33854,7 +34375,8 @@
     ],
     "frequency_rank": 3876,
     "frequency_form": "anioł",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A2"
   },
   {
     "id": 523,
@@ -33915,7 +34437,8 @@
     ],
     "frequency_rank": 2460,
     "frequency_form": "nos",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 524,
@@ -33976,7 +34499,8 @@
     ],
     "frequency_rank": 2371,
     "frequency_form": "stóp",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 525,
@@ -34037,7 +34561,8 @@
     ],
     "frequency_rank": 3724,
     "frequency_form": "szyi",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 526,
@@ -34099,7 +34624,8 @@
     ],
     "frequency_rank": 3390,
     "frequency_form": "dłoń",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 527,
@@ -34160,7 +34686,8 @@
     ],
     "frequency_rank": 4251,
     "frequency_form": "czoła",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "B1"
   },
   {
     "id": 528,
@@ -34222,7 +34749,8 @@
     ],
     "frequency_rank": 3890,
     "frequency_form": "alkohol",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "B1"
   },
   {
     "id": 529,
@@ -34283,7 +34811,8 @@
     ],
     "frequency_rank": 2208,
     "frequency_form": "pistolet",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 530,
@@ -34344,7 +34873,8 @@
     ],
     "frequency_rank": 2228,
     "frequency_form": "kamery",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 531,
@@ -34405,7 +34935,8 @@
     ],
     "frequency_rank": 2233,
     "frequency_form": "alarm",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 532,
@@ -34466,7 +34997,8 @@
     ],
     "frequency_rank": 2341,
     "frequency_form": "leki",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 533,
@@ -34527,7 +35059,8 @@
     ],
     "frequency_rank": 2442,
     "frequency_form": "kieszeni",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 534,
@@ -34588,7 +35121,8 @@
     ],
     "frequency_rank": 3984,
     "frequency_form": "kapelusz",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 535,
@@ -34650,7 +35184,8 @@
     ],
     "frequency_rank": 3953,
     "frequency_form": "płaszcz",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 536,
@@ -34711,7 +35246,8 @@
     ],
     "frequency_rank": 4365,
     "frequency_form": "garnitur",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A2"
   },
   {
     "id": 537,
@@ -34772,7 +35308,8 @@
     ],
     "frequency_rank": 4394,
     "frequency_form": "pas",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A2"
   },
   {
     "id": 538,
@@ -34833,7 +35370,8 @@
     ],
     "frequency_rank": 1948,
     "frequency_form": "ubrania",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 539,
@@ -34894,7 +35432,8 @@
     ],
     "frequency_rank": 4299,
     "frequency_form": "pudełko",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 540,
@@ -34955,7 +35494,8 @@
     ],
     "frequency_rank": 3227,
     "frequency_form": "papiery",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 541,
@@ -35016,7 +35556,8 @@
     ],
     "frequency_rank": 1672,
     "frequency_form": "karty",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 542,
@@ -35077,7 +35618,8 @@
     ],
     "frequency_rank": 780,
     "frequency_form": "zdjęcia",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 543,
@@ -35138,7 +35680,8 @@
     ],
     "frequency_rank": 2488,
     "frequency_form": "nagranie",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 544,
@@ -35199,7 +35742,8 @@
     ],
     "frequency_rank": 3133,
     "frequency_form": "urządzenie",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A2"
   },
   {
     "id": 545,
@@ -35260,7 +35804,8 @@
     ],
     "frequency_rank": 3614,
     "frequency_form": "silnik",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A2"
   },
   {
     "id": 546,
@@ -35321,7 +35866,8 @@
     ],
     "frequency_rank": 2627,
     "frequency_form": "bomba",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "B1"
   },
   {
     "id": 547,
@@ -35383,7 +35929,8 @@
     ],
     "frequency_rank": 3526,
     "frequency_form": "kula",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 548,
@@ -35444,7 +35991,8 @@
     ],
     "frequency_rank": 2443,
     "frequency_form": "piłkę",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 549,
@@ -35505,7 +36053,8 @@
     ],
     "frequency_rank": 2518,
     "frequency_form": "sprzęt",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 550,
@@ -35566,7 +36115,8 @@
     ],
     "frequency_rank": 2810,
     "frequency_form": "komórki",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 551,
@@ -35628,7 +36178,8 @@
     "frequency_rank": 2096,
     "frequency_form": "barze",
     "frequency_band": "common",
-    "locative_prep": "w"
+    "locative_prep": "w",
+    "cefr": "A1"
   },
   {
     "id": 552,
@@ -35690,7 +36241,8 @@
     "frequency_rank": 2186,
     "frequency_form": "klubu",
     "frequency_band": "common",
-    "locative_prep": "w"
+    "locative_prep": "w",
+    "cefr": "A1"
   },
   {
     "id": 553,
@@ -35752,7 +36304,8 @@
     "frequency_rank": 2621,
     "frequency_form": "piwnicy",
     "frequency_band": "common",
-    "locative_prep": "w"
+    "locative_prep": "w",
+    "cefr": "B1"
   },
   {
     "id": 554,
@@ -35814,7 +36367,8 @@
     "frequency_rank": 3795,
     "frequency_form": "toalety",
     "frequency_band": "fairly_common",
-    "locative_prep": "w"
+    "locative_prep": "w",
+    "cefr": "A1"
   },
   {
     "id": 555,
@@ -35877,7 +36431,8 @@
     "frequency_rank": 3867,
     "frequency_form": "garażu",
     "frequency_band": "fairly_common",
-    "locative_prep": "w"
+    "locative_prep": "w",
+    "cefr": "A2"
   },
   {
     "id": 556,
@@ -35939,7 +36494,8 @@
     "frequency_rank": 4162,
     "frequency_form": "parkingu",
     "frequency_band": "fairly_common",
-    "locative_prep": "na"
+    "locative_prep": "na",
+    "cefr": "A2"
   },
   {
     "id": 557,
@@ -36001,7 +36557,8 @@
     "frequency_rank": 4242,
     "frequency_form": "posterunek",
     "frequency_band": "fairly_common",
-    "locative_prep": "na"
+    "locative_prep": "na",
+    "cefr": "A1"
   },
   {
     "id": 558,
@@ -36063,7 +36620,8 @@
     "frequency_rank": 1856,
     "frequency_form": "klasy",
     "frequency_band": "common",
-    "locative_prep": "w"
+    "locative_prep": "w",
+    "cefr": "A1"
   },
   {
     "id": 559,
@@ -36125,7 +36683,8 @@
     "frequency_rank": 3397,
     "frequency_form": "obozu",
     "frequency_band": "fairly_common",
-    "locative_prep": "na"
+    "locative_prep": "na",
+    "cefr": "A1"
   },
   {
     "id": 560,
@@ -36187,7 +36746,8 @@
     "frequency_rank": 3476,
     "frequency_form": "wydział",
     "frequency_band": "fairly_common",
-    "locative_prep": "na"
+    "locative_prep": "na",
+    "cefr": "A2"
   },
   {
     "id": 561,
@@ -36249,7 +36809,8 @@
     "frequency_rank": 2774,
     "frequency_form": "bazy",
     "frequency_band": "common",
-    "locative_prep": "na"
+    "locative_prep": "na",
+    "cefr": "A2"
   },
   {
     "id": 562,
@@ -36311,7 +36872,8 @@
     "frequency_rank": 4272,
     "frequency_form": "agencji",
     "frequency_band": "fairly_common",
-    "locative_prep": "w"
+    "locative_prep": "w",
+    "cefr": "A2"
   },
   {
     "id": 563,
@@ -36373,7 +36935,8 @@
     "frequency_rank": 731,
     "frequency_form": "wejść",
     "frequency_band": "very_common",
-    "locative_prep": "na"
+    "locative_prep": "na",
+    "cefr": "A2"
   },
   {
     "id": 564,
@@ -36434,7 +36997,8 @@
     ],
     "frequency_rank": 2268,
     "frequency_form": "wóz",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 565,
@@ -36495,7 +37059,8 @@
     ],
     "frequency_rank": 2541,
     "frequency_form": "lot",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 566,
@@ -36556,7 +37121,8 @@
     ],
     "frequency_rank": 1970,
     "frequency_form": "jazda",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 567,
@@ -36603,7 +37169,8 @@
     ],
     "frequency_rank": 2319,
     "frequency_form": "północy",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 568,
@@ -36664,7 +37231,8 @@
     ],
     "frequency_rank": 2650,
     "frequency_form": "okres",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 569,
@@ -36725,7 +37293,8 @@
     ],
     "frequency_rank": 3833,
     "frequency_form": "sezon",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A2"
   },
   {
     "id": 570,
@@ -36786,7 +37355,8 @@
     ],
     "frequency_rank": 2368,
     "frequency_form": "połowę",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 571,
@@ -36847,7 +37417,8 @@
     ],
     "frequency_rank": 3371,
     "frequency_form": "zachód",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 572,
@@ -36908,7 +37479,8 @@
     ],
     "frequency_rank": 3676,
     "frequency_form": "wschód",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 573,
@@ -36969,7 +37541,8 @@
     ],
     "frequency_rank": 2298,
     "frequency_form": "zajęcia",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 574,
@@ -37030,7 +37603,8 @@
     ],
     "frequency_rank": 3308,
     "frequency_form": "spacer",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 575,
@@ -37091,7 +37665,8 @@
     ],
     "frequency_rank": 3029,
     "frequency_form": "taniec",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 576,
@@ -37153,7 +37728,8 @@
     ],
     "frequency_rank": 1065,
     "frequency_form": "kolację",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 577,
@@ -37214,7 +37790,8 @@
     ],
     "frequency_rank": 1855,
     "frequency_form": "randkę",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 578,
@@ -37275,7 +37852,8 @@
     ],
     "frequency_rank": 3572,
     "frequency_form": "wizytę",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 579,
@@ -37336,7 +37914,8 @@
     ],
     "frequency_rank": 2952,
     "frequency_form": "wywiad",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 580,
@@ -37397,7 +37976,8 @@
     ],
     "frequency_rank": 3274,
     "frequency_form": "wyzwanie",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A2"
   },
   {
     "id": 581,
@@ -37458,7 +38038,8 @@
     ],
     "frequency_rank": 2446,
     "frequency_form": "działania",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 582,
@@ -37519,7 +38100,8 @@
     ],
     "frequency_rank": 1809,
     "frequency_form": "operacji",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "B1"
   },
   {
     "id": 583,
@@ -37580,7 +38162,8 @@
     ],
     "frequency_rank": 2815,
     "frequency_form": "kurs",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 584,
@@ -37641,7 +38224,8 @@
     ],
     "frequency_rank": 3140,
     "frequency_form": "przedstawienie",
-    "frequency_band": "fairly_common"
+    "frequency_band": "fairly_common",
+    "cefr": "A1"
   },
   {
     "id": 585,
@@ -37702,7 +38286,8 @@
     ],
     "frequency_rank": 1935,
     "frequency_form": "mecz",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 586,
@@ -37763,7 +38348,8 @@
     ],
     "frequency_rank": 2144,
     "frequency_form": "układ",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 587,
@@ -37824,7 +38410,8 @@
     ],
     "frequency_rank": 2094,
     "frequency_form": "kontrolę",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 588,
@@ -37885,7 +38472,8 @@
     ],
     "frequency_rank": 2152,
     "frequency_form": "pamięć",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 589,
@@ -37946,7 +38534,8 @@
     ],
     "frequency_rank": 2210,
     "frequency_form": "zapach",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 590,
@@ -38007,7 +38596,8 @@
     ],
     "frequency_rank": 2286,
     "frequency_form": "śledztwo",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "B1"
   },
   {
     "id": 591,
@@ -38068,7 +38658,8 @@
     ],
     "frequency_rank": 2333,
     "frequency_form": "sztuki",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 592,
@@ -38115,7 +38706,8 @@
     ],
     "frequency_rank": 2342,
     "frequency_form": "cisza",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 593,
@@ -38176,7 +38768,8 @@
     ],
     "frequency_rank": 2261,
     "frequency_form": "strzał",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 594,
@@ -38237,7 +38830,8 @@
     ],
     "frequency_rank": 2289,
     "frequency_form": "wspomnienia",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 595,
@@ -38298,7 +38892,8 @@
     ],
     "frequency_rank": 1603,
     "frequency_form": "rozkaz",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 596,
@@ -38359,7 +38954,8 @@
     ],
     "frequency_rank": 2306,
     "frequency_form": "towar",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "B1"
   },
   {
     "id": 597,
@@ -38420,7 +39016,8 @@
     ],
     "frequency_rank": 2329,
     "frequency_form": "okoliczności",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "B2"
   },
   {
     "id": 598,
@@ -38481,7 +39078,8 @@
     ],
     "frequency_rank": 2474,
     "frequency_form": "kłamstwo",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "B1"
   },
   {
     "id": 599,
@@ -38542,7 +39140,8 @@
     ],
     "frequency_rank": 2392,
     "frequency_form": "sekret",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 600,
@@ -38603,7 +39202,8 @@
     ],
     "frequency_rank": 2399,
     "frequency_form": "kwestia",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 601,
@@ -38664,7 +39264,8 @@
     ],
     "frequency_rank": 1916,
     "frequency_form": "umowę",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "B1"
   },
   {
     "id": 602,
@@ -38725,7 +39326,8 @@
     ],
     "frequency_rank": 2434,
     "frequency_form": "armii",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 603,
@@ -38786,7 +39388,8 @@
     ],
     "frequency_rank": 2521,
     "frequency_form": "nagrodę",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 604,
@@ -38847,7 +39450,8 @@
     ],
     "frequency_rank": 2535,
     "frequency_form": "boku",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 605,
@@ -38908,7 +39512,8 @@
     ],
     "frequency_rank": 2532,
     "frequency_form": "rzeczywistości",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "B1"
   },
   {
     "id": 606,
@@ -38969,7 +39574,8 @@
     ],
     "frequency_rank": 2571,
     "frequency_form": "dźwięk",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 607,
@@ -39030,7 +39636,8 @@
     ],
     "frequency_rank": 2582,
     "frequency_form": "oddech",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "B1"
   },
   {
     "id": 608,
@@ -39077,7 +39684,8 @@
     ],
     "frequency_rank": 2760,
     "frequency_form": "wstyd",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "B1"
   },
   {
     "id": 609,
@@ -39138,7 +39746,8 @@
     ],
     "frequency_rank": 2765,
     "frequency_form": "planety",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 610,
@@ -39199,7 +39808,8 @@
     ],
     "frequency_rank": 560,
     "frequency_form": "parę",
-    "frequency_band": "very_common"
+    "frequency_band": "very_common",
+    "cefr": "A1"
   },
   {
     "id": 611,
@@ -39260,7 +39870,8 @@
     ],
     "frequency_rank": 2780,
     "frequency_form": "władzy",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "id": 612,
@@ -39321,7 +39932,8 @@
     ],
     "frequency_rank": 2817,
     "frequency_form": "pomyłka",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 613,
@@ -39382,7 +39994,8 @@
     ],
     "frequency_rank": 2826,
     "frequency_form": "sukces",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A1"
   },
   {
     "id": 614,
@@ -39443,7 +40056,8 @@
     ],
     "frequency_rank": 2836,
     "frequency_form": "przeznaczenie",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "B2"
   },
   {
     "id": 615,
@@ -39504,7 +40118,8 @@
     ],
     "frequency_rank": 2969,
     "frequency_form": "doświadczenie",
-    "frequency_band": "common"
+    "frequency_band": "common",
+    "cefr": "A2"
   },
   {
     "noun": "lunch",
@@ -39565,7 +40180,8 @@
     "frequency_rank": 1542,
     "frequency_form": "lunch",
     "frequency_band": "common",
-    "id": 616
+    "id": 616,
+    "cefr": "A1"
   },
   {
     "noun": "kontakt",
@@ -39626,7 +40242,8 @@
     "frequency_rank": 1669,
     "frequency_form": "kontakt",
     "frequency_band": "common",
-    "id": 617
+    "id": 617,
+    "cefr": "A2"
   },
   {
     "noun": "drużyna",
@@ -39687,7 +40304,8 @@
     "frequency_rank": 2213,
     "frequency_form": "drużyny",
     "frequency_band": "common",
-    "id": 618
+    "id": 618,
+    "cefr": "A1"
   },
   {
     "noun": "pozwolenie",
@@ -39748,7 +40366,8 @@
     "frequency_rank": 3010,
     "frequency_form": "pozwolenie",
     "frequency_band": "fairly_common",
-    "id": 619
+    "id": 619,
+    "cefr": "A2"
   },
   {
     "noun": "wpływ",
@@ -39809,7 +40428,8 @@
     "frequency_rank": 3040,
     "frequency_form": "wpływ",
     "frequency_band": "fairly_common",
-    "id": 620
+    "id": 620,
+    "cefr": "A2"
   },
   {
     "noun": "kradzież",
@@ -39870,7 +40490,8 @@
     "frequency_rank": 3167,
     "frequency_form": "kradzież",
     "frequency_band": "fairly_common",
-    "id": 621
+    "id": 621,
+    "cefr": "B1"
   },
   {
     "noun": "przestrzeń",
@@ -39931,7 +40552,8 @@
     "frequency_rank": 3195,
     "frequency_form": "przestrzeni",
     "frequency_band": "fairly_common",
-    "id": 622
+    "id": 622,
+    "cefr": "A1"
   },
   {
     "noun": "oferta",
@@ -39992,7 +40614,8 @@
     "frequency_rank": 3234,
     "frequency_form": "ofertę",
     "frequency_band": "fairly_common",
-    "id": 623
+    "id": 623,
+    "cefr": "A2"
   },
   {
     "noun": "wyspa",
@@ -40054,7 +40677,8 @@
     "frequency_rank": 3307,
     "frequency_form": "wyspie",
     "frequency_band": "fairly_common",
-    "id": 624
+    "id": 624,
+    "cefr": "A1"
   },
   {
     "noun": "podłoga",
@@ -40116,7 +40740,8 @@
     "frequency_rank": 3380,
     "frequency_form": "podłodze",
     "frequency_band": "fairly_common",
-    "id": 625
+    "id": 625,
+    "cefr": "A1"
   },
   {
     "noun": "nastrój",
@@ -40177,7 +40802,8 @@
     "frequency_rank": 3440,
     "frequency_form": "nastroju",
     "frequency_band": "fairly_common",
-    "id": 626
+    "id": 626,
+    "cefr": "A2"
   },
   {
     "noun": "obowiązek",
@@ -40238,7 +40864,8 @@
     "frequency_rank": 3549,
     "frequency_form": "obowiązek",
     "frequency_band": "fairly_common",
-    "id": 627
+    "id": 627,
+    "cefr": "B1"
   },
   {
     "noun": "kariera",
@@ -40299,7 +40926,8 @@
     "frequency_rank": 3588,
     "frequency_form": "karierę",
     "frequency_band": "fairly_common",
-    "id": 628
+    "id": 628,
+    "cefr": "A1"
   },
   {
     "noun": "zdolność",
@@ -40360,7 +40988,8 @@
     "frequency_rank": 3619,
     "frequency_form": "zdolności",
     "frequency_band": "fairly_common",
-    "id": 629
+    "id": 629,
+    "cefr": "A2"
   },
   {
     "noun": "odwaga",
@@ -40407,7 +41036,8 @@
     "frequency_rank": 3729,
     "frequency_form": "odwagi",
     "frequency_band": "fairly_common",
-    "id": 630
+    "id": 630,
+    "cefr": "B1"
   },
   {
     "noun": "scena",
@@ -40469,7 +41099,8 @@
     "frequency_rank": 3764,
     "frequency_form": "scenę",
     "frequency_band": "fairly_common",
-    "id": 631
+    "id": 631,
+    "cefr": "A1"
   },
   {
     "noun": "zeznanie",
@@ -40530,7 +41161,8 @@
     "frequency_rank": 3880,
     "frequency_form": "zeznania",
     "frequency_band": "fairly_common",
-    "id": 632
+    "id": 632,
+    "cefr": "B2"
   },
   {
     "noun": "przestępstwo",
@@ -40591,7 +41223,8 @@
     "frequency_rank": 3990,
     "frequency_form": "przestępstwo",
     "frequency_band": "fairly_common",
-    "id": 633
+    "id": 633,
+    "cefr": "A2"
   },
   {
     "noun": "tożsamość",
@@ -40638,7 +41271,8 @@
     "frequency_rank": 4101,
     "frequency_form": "tożsamość",
     "frequency_band": "fairly_common",
-    "id": 634
+    "id": 634,
+    "cefr": "B1"
   },
   {
     "noun": "wojsko",
@@ -40699,7 +41333,8 @@
     "frequency_rank": 4111,
     "frequency_form": "wojska",
     "frequency_band": "fairly_common",
-    "id": 635
+    "id": 635,
+    "cefr": "A2"
   },
   {
     "noun": "ciocia",
@@ -40760,7 +41395,8 @@
     "frequency_rank": 4238,
     "frequency_form": "ciociu",
     "frequency_band": "fairly_common",
-    "id": 636
+    "id": 636,
+    "cefr": "A1"
   },
   {
     "noun": "teoria",
@@ -40821,7 +41457,8 @@
     "frequency_rank": 4267,
     "frequency_form": "teoria",
     "frequency_band": "fairly_common",
-    "id": 637
+    "id": 637,
+    "cefr": "B1"
   },
   {
     "noun": "wirus",
@@ -40883,7 +41520,8 @@
     "frequency_rank": 4422,
     "frequency_form": "wirus",
     "frequency_band": "fairly_common",
-    "id": 638
+    "id": 638,
+    "cefr": "A2"
   },
   {
     "noun": "data",
@@ -40944,7 +41582,8 @@
     "frequency_rank": 4454,
     "frequency_form": "data",
     "frequency_band": "fairly_common",
-    "id": 639
+    "id": 639,
+    "cefr": "A1"
   },
   {
     "noun": "ostrzeżenie",
@@ -41005,7 +41644,8 @@
     "frequency_rank": 4470,
     "frequency_form": "ostrzeżenie",
     "frequency_band": "fairly_common",
-    "id": 640
+    "id": 640,
+    "cefr": "B1"
   },
   {
     "noun": "posiłek",
@@ -41066,7 +41706,8 @@
     "frequency_rank": 4480,
     "frequency_form": "posiłek",
     "frequency_band": "fairly_common",
-    "id": 641
+    "id": 641,
+    "cefr": "A1"
   },
   {
     "noun": "raj",
@@ -41128,7 +41769,8 @@
     "frequency_rank": 4486,
     "frequency_form": "raj",
     "frequency_band": "fairly_common",
-    "id": 642
+    "id": 642,
+    "cefr": "B1"
   },
   {
     "noun": "oświadczenie",
@@ -41189,7 +41831,8 @@
     "frequency_rank": 4492,
     "frequency_form": "oświadczenie",
     "frequency_band": "fairly_common",
-    "id": 643
+    "id": 643,
+    "cefr": "A1"
   },
   {
     "noun": "ekipa",
@@ -41250,7 +41893,8 @@
     "frequency_rank": 4534,
     "frequency_form": "ekipa",
     "frequency_band": "fairly_common",
-    "id": 644
+    "id": 644,
+    "cefr": "A1"
   },
   {
     "noun": "fan",
@@ -41311,7 +41955,8 @@
     "frequency_rank": 4545,
     "frequency_form": "fanem",
     "frequency_band": "fairly_common",
-    "id": 645
+    "id": 645,
+    "cefr": "A1"
   },
   {
     "noun": "szczyt",
@@ -41373,7 +42018,8 @@
     "frequency_rank": 4583,
     "frequency_form": "szczyt",
     "frequency_band": "fairly_common",
-    "id": 646
+    "id": 646,
+    "cefr": "B1"
   },
   {
     "noun": "dochodzenie",
@@ -41434,7 +42080,8 @@
     "frequency_rank": 4599,
     "frequency_form": "dochodzenie",
     "frequency_band": "fairly_common",
-    "id": 647
+    "id": 647,
+    "cefr": "B1"
   },
   {
     "noun": "humor",
@@ -41495,7 +42142,8 @@
     "frequency_rank": 4602,
     "frequency_form": "humoru",
     "frequency_band": "fairly_common",
-    "id": 648
+    "id": 648,
+    "cefr": "A1"
   },
   {
     "noun": "tył",
@@ -41556,7 +42204,8 @@
     "frequency_rank": 4614,
     "frequency_form": "tył",
     "frequency_band": "fairly_common",
-    "id": 649
+    "id": 649,
+    "cefr": "A1"
   },
   {
     "noun": "wybuch",
@@ -41617,7 +42266,8 @@
     "frequency_rank": 4633,
     "frequency_form": "wybuch",
     "frequency_band": "fairly_common",
-    "id": 650
+    "id": 650,
+    "cefr": "B1"
   },
   {
     "noun": "dobro",
@@ -41665,7 +42315,8 @@
     "frequency_rank": 4647,
     "frequency_form": "dobro",
     "frequency_band": "fairly_common",
-    "id": 651
+    "id": 651,
+    "cefr": "A2"
   },
   {
     "noun": "strażnik",
@@ -41727,7 +42378,8 @@
     "frequency_rank": 4654,
     "frequency_form": "strażnik",
     "frequency_band": "fairly_common",
-    "id": 652
+    "id": 652,
+    "cefr": "A2"
   },
   {
     "noun": "ciężarówka",
@@ -41788,7 +42440,8 @@
     "frequency_rank": 4660,
     "frequency_form": "ciężarówki",
     "frequency_band": "fairly_common",
-    "id": 653
+    "id": 653,
+    "cefr": "A1"
   },
   {
     "noun": "model",
@@ -41850,7 +42503,8 @@
     "frequency_rank": 4667,
     "frequency_form": "model",
     "frequency_band": "fairly_common",
-    "id": 654
+    "id": 654,
+    "cefr": "A1"
   },
   {
     "noun": "internet",
@@ -41897,7 +42551,8 @@
     "frequency_rank": 4683,
     "frequency_form": "internecie",
     "frequency_band": "fairly_common",
-    "id": 655
+    "id": 655,
+    "cefr": "A1"
   },
   {
     "noun": "szok",
@@ -41958,7 +42613,8 @@
     "frequency_rank": 4690,
     "frequency_form": "szoku",
     "frequency_band": "fairly_common",
-    "id": 656
+    "id": 656,
+    "cefr": "A2"
   },
   {
     "noun": "mieszkaniec",
@@ -42019,7 +42675,8 @@
     "frequency_rank": 4695,
     "frequency_form": "mieszkańców",
     "frequency_band": "fairly_common",
-    "id": 657
+    "id": 657,
+    "cefr": "B1"
   },
   {
     "noun": "honor",
@@ -42080,7 +42737,8 @@
     "frequency_rank": 4710,
     "frequency_form": "honor",
     "frequency_band": "fairly_common",
-    "id": 658
+    "id": 658,
+    "cefr": "A2"
   },
   {
     "noun": "usługa",
@@ -42141,7 +42799,8 @@
     "frequency_rank": 4712,
     "frequency_form": "usług",
     "frequency_band": "fairly_common",
-    "id": 659
+    "id": 659,
+    "cefr": "A2"
   },
   {
     "noun": "trening",
@@ -42202,7 +42861,8 @@
     "frequency_rank": 4715,
     "frequency_form": "trening",
     "frequency_band": "fairly_common",
-    "id": 660
+    "id": 660,
+    "cefr": "A2"
   },
   {
     "noun": "wyścig",
@@ -42263,7 +42923,8 @@
     "frequency_rank": 4723,
     "frequency_form": "wyścig",
     "frequency_band": "fairly_common",
-    "id": 661
+    "id": 661,
+    "cefr": "A2"
   },
   {
     "noun": "rozum",
@@ -42324,7 +42985,8 @@
     "frequency_rank": 4728,
     "frequency_form": "rozum",
     "frequency_band": "fairly_common",
-    "id": 662
+    "id": 662,
+    "cefr": "A1"
   },
   {
     "noun": "straż",
@@ -42385,7 +43047,8 @@
     "frequency_rank": 4732,
     "frequency_form": "straż",
     "frequency_band": "fairly_common",
-    "id": 663
+    "id": 663,
+    "cefr": "A1"
   },
   {
     "noun": "burmistrz",
@@ -42446,7 +43109,8 @@
     "frequency_rank": 4749,
     "frequency_form": "burmistrz",
     "frequency_band": "fairly_common",
-    "id": 664
+    "id": 664,
+    "cefr": "B1"
   },
   {
     "noun": "organizacja",
@@ -42507,7 +43171,8 @@
     "frequency_rank": 4755,
     "frequency_form": "organizacji",
     "frequency_band": "fairly_common",
-    "id": 665
+    "id": 665,
+    "cefr": "A2"
   },
   {
     "noun": "rozdział",
@@ -42568,7 +43233,8 @@
     "frequency_rank": 4780,
     "frequency_form": "rozdział",
     "frequency_band": "fairly_common",
-    "id": 666
+    "id": 666,
+    "cefr": "A2"
   },
   {
     "noun": "trener",
@@ -42629,7 +43295,8 @@
     "frequency_rank": 4783,
     "frequency_form": "trener",
     "frequency_band": "fairly_common",
-    "id": 667
+    "id": 667,
+    "cefr": "A1"
   },
   {
     "noun": "złość",
@@ -42676,7 +43343,8 @@
     "frequency_rank": 4821,
     "frequency_form": "złość",
     "frequency_band": "fairly_common",
-    "id": 668
+    "id": 668,
+    "cefr": "B1"
   },
   {
     "noun": "emerytura",
@@ -42737,7 +43405,8 @@
     "frequency_rank": 4837,
     "frequency_form": "emeryturę",
     "frequency_band": "fairly_common",
-    "id": 669
+    "id": 669,
+    "cefr": "B2"
   },
   {
     "noun": "zakaz",
@@ -42798,7 +43467,8 @@
     "frequency_rank": 4839,
     "frequency_form": "zakaz",
     "frequency_band": "fairly_common",
-    "id": 670
+    "id": 670,
+    "cefr": "B1"
   },
   {
     "noun": "księżniczka",
@@ -42859,7 +43529,8 @@
     "frequency_rank": 4868,
     "frequency_form": "księżniczka",
     "frequency_band": "fairly_common",
-    "id": 671
+    "id": 671,
+    "cefr": "A1"
   },
   {
     "noun": "oskarżenie",
@@ -42920,7 +43591,8 @@
     "frequency_rank": 4872,
     "frequency_form": "oskarżenia",
     "frequency_band": "fairly_common",
-    "id": 672
+    "id": 672,
+    "cefr": "B2"
   },
   {
     "noun": "dowódca",
@@ -42981,7 +43653,8 @@
     "frequency_rank": 4900,
     "frequency_form": "dowódca",
     "frequency_band": "fairly_common",
-    "id": 673
+    "id": 673,
+    "cefr": "B2"
   },
   {
     "noun": "kanapa",
@@ -43043,7 +43716,8 @@
     "frequency_rank": 4902,
     "frequency_form": "kanapie",
     "frequency_band": "fairly_common",
-    "id": 674
+    "id": 674,
+    "cefr": "A1"
   },
   {
     "noun": "prośba",
@@ -43104,7 +43778,8 @@
     "frequency_rank": 4907,
     "frequency_form": "prośbę",
     "frequency_band": "fairly_common",
-    "id": 675
+    "id": 675,
+    "cefr": "A2"
   },
   {
     "noun": "tatuaż",
@@ -43166,7 +43841,8 @@
     "frequency_rank": 4966,
     "frequency_form": "tatuaż",
     "frequency_band": "fairly_common",
-    "id": 676
+    "id": 676,
+    "cefr": "B2"
   },
   {
     "noun": "pobyt",
@@ -43227,7 +43903,8 @@
     "frequency_rank": 4976,
     "frequency_form": "pobytu",
     "frequency_band": "fairly_common",
-    "id": 677
+    "id": 677,
+    "cefr": "A2"
   },
   {
     "noun": "opinia",
@@ -43288,7 +43965,8 @@
     "frequency_rank": 5007,
     "frequency_form": "opinii",
     "frequency_band": "fairly_common",
-    "id": 678
+    "id": 678,
+    "cefr": "A1"
   },
   {
     "noun": "kryzys",
@@ -43349,7 +44027,8 @@
     "frequency_rank": 5046,
     "frequency_form": "kryzys",
     "frequency_band": "fairly_common",
-    "id": 679
+    "id": 679,
+    "cefr": "B1"
   },
   {
     "noun": "pizza",
@@ -43410,7 +44089,8 @@
     "frequency_rank": 5050,
     "frequency_form": "pizzę",
     "frequency_band": "fairly_common",
-    "id": 680
+    "id": 680,
+    "cefr": "A1"
   },
   {
     "noun": "kostium",
@@ -43471,7 +44151,8 @@
     "frequency_rank": 5068,
     "frequency_form": "kostium",
     "frequency_band": "fairly_common",
-    "id": 681
+    "id": 681,
+    "cefr": "B1"
   },
   {
     "noun": "naszyjnik",
@@ -43532,7 +44213,8 @@
     "frequency_rank": 5077,
     "frequency_form": "naszyjnik",
     "frequency_band": "fairly_common",
-    "id": 682
+    "id": 682,
+    "cefr": "B1"
   },
   {
     "noun": "pustynia",
@@ -43594,7 +44276,8 @@
     "frequency_rank": 5098,
     "frequency_form": "pustyni",
     "frequency_band": "fairly_common",
-    "id": 683
+    "id": 683,
+    "cefr": "A2"
   },
   {
     "noun": "skrzydło",
@@ -43655,7 +44338,8 @@
     "frequency_rank": 5104,
     "frequency_form": "skrzydła",
     "frequency_band": "fairly_common",
-    "id": 684
+    "id": 684,
+    "cefr": "B1"
   },
   {
     "noun": "inspektor",
@@ -43719,7 +44403,8 @@
     "frequency_rank": 5121,
     "frequency_form": "inspektorze",
     "frequency_band": "fairly_common",
-    "id": 685
+    "id": 685,
+    "cefr": "B2"
   },
   {
     "noun": "pierścień",
@@ -43780,7 +44465,8 @@
     "frequency_rank": 5124,
     "frequency_form": "pierścień",
     "frequency_band": "fairly_common",
-    "id": 686
+    "id": 686,
+    "cefr": "A2"
   },
   {
     "noun": "prąd",
@@ -43841,7 +44527,8 @@
     "frequency_rank": 5143,
     "frequency_form": "prąd",
     "frequency_band": "fairly_common",
-    "id": 687
+    "id": 687,
+    "cefr": "A2"
   },
   {
     "noun": "rozwód",
@@ -43902,7 +44589,8 @@
     "frequency_rank": 5184,
     "frequency_form": "rozwód",
     "frequency_band": "fairly_common",
-    "id": 688
+    "id": 688,
+    "cefr": "B2"
   },
   {
     "noun": "paliwo",
@@ -43963,7 +44651,8 @@
     "frequency_rank": 5201,
     "frequency_form": "paliwa",
     "frequency_band": "fairly_common",
-    "id": 689
+    "id": 689,
+    "cefr": "B1"
   },
   {
     "noun": "świątynia",
@@ -44025,7 +44714,8 @@
     "frequency_rank": 5202,
     "frequency_form": "świątyni",
     "frequency_band": "fairly_common",
-    "id": 690
+    "id": 690,
+    "cefr": "A1"
   },
   {
     "noun": "kanał",
@@ -44087,7 +44777,8 @@
     "frequency_rank": 5205,
     "frequency_form": "kanał",
     "frequency_band": "fairly_common",
-    "id": 691
+    "id": 691,
+    "cefr": "B1"
   },
   {
     "noun": "termin",
@@ -44148,7 +44839,8 @@
     "frequency_rank": 5220,
     "frequency_form": "termin",
     "frequency_band": "fairly_common",
-    "id": 692
+    "id": 692,
+    "cefr": "A2"
   },
   {
     "noun": "puls",
@@ -44209,7 +44901,8 @@
     "frequency_rank": 5271,
     "frequency_form": "puls",
     "frequency_band": "fairly_common",
-    "id": 693
+    "id": 693,
+    "cefr": "B2"
   },
   {
     "noun": "maska",
@@ -44270,7 +44963,8 @@
     "frequency_rank": 5275,
     "frequency_form": "maskę",
     "frequency_band": "fairly_common",
-    "id": 694
+    "id": 694,
+    "cefr": "B2"
   },
   {
     "noun": "nerw",
@@ -44331,7 +45025,8 @@
     "frequency_rank": 5283,
     "frequency_form": "nerwy",
     "frequency_band": "fairly_common",
-    "id": 695
+    "id": 695,
+    "cefr": "B2"
   },
   {
     "noun": "ocean",
@@ -44393,7 +45088,8 @@
     "frequency_rank": 5311,
     "frequency_form": "ocean",
     "frequency_band": "fairly_common",
-    "id": 696
+    "id": 696,
+    "cefr": "A2"
   },
   {
     "noun": "pranie",
@@ -44454,7 +45150,8 @@
     "frequency_rank": 5314,
     "frequency_form": "pranie",
     "frequency_band": "fairly_common",
-    "id": 697
+    "id": 697,
+    "cefr": "A2"
   },
   {
     "noun": "zamówienie",
@@ -44515,7 +45212,8 @@
     "frequency_rank": 5321,
     "frequency_form": "zamówienie",
     "frequency_band": "fairly_common",
-    "id": 698
+    "id": 698,
+    "cefr": "A1"
   },
   {
     "noun": "więzień",
@@ -44576,7 +45274,8 @@
     "frequency_rank": 5330,
     "frequency_form": "więźniów",
     "frequency_band": "fairly_common",
-    "id": 699
+    "id": 699,
+    "cefr": "B1"
   },
   {
     "noun": "leczenie",
@@ -44637,7 +45336,8 @@
     "frequency_rank": 5331,
     "frequency_form": "leczenie",
     "frequency_band": "fairly_common",
-    "id": 700
+    "id": 700,
+    "cefr": "B1"
   },
   {
     "noun": "przyczyna",
@@ -44698,7 +45398,8 @@
     "frequency_rank": 5365,
     "frequency_form": "przyczyną",
     "frequency_band": "fairly_common",
-    "id": 701
+    "id": 701,
+    "cefr": "A1"
   },
   {
     "noun": "katastrofa",
@@ -44759,7 +45460,8 @@
     "frequency_rank": 5375,
     "frequency_form": "katastrofa",
     "frequency_band": "fairly_common",
-    "id": 702
+    "id": 702,
+    "cefr": "A2"
   },
   {
     "noun": "terytorium",
@@ -44820,7 +45522,8 @@
     "frequency_rank": 5376,
     "frequency_form": "terytorium",
     "frequency_band": "fairly_common",
-    "id": 703
+    "id": 703,
+    "cefr": "B2"
   },
   {
     "noun": "więź",
@@ -44881,7 +45584,8 @@
     "frequency_rank": 5381,
     "frequency_form": "więź",
     "frequency_band": "fairly_common",
-    "id": 704
+    "id": 704,
+    "cefr": "B1"
   },
   {
     "noun": "dziennik",
@@ -44942,7 +45646,8 @@
     "frequency_rank": 5408,
     "frequency_form": "dziennik",
     "frequency_band": "fairly_common",
-    "id": 705
+    "id": 705,
+    "cefr": "A1"
   },
   {
     "noun": "senator",
@@ -45005,7 +45710,8 @@
     "frequency_rank": 5421,
     "frequency_form": "senator",
     "frequency_band": "fairly_common",
-    "id": 706
+    "id": 706,
+    "cefr": "B2"
   },
   {
     "noun": "marynarka",
@@ -45066,7 +45772,8 @@
     "frequency_rank": 5459,
     "frequency_form": "marynarki",
     "frequency_band": "fairly_common",
-    "id": 707
+    "id": 707,
+    "cefr": "A1"
   },
   {
     "noun": "sos",
@@ -45127,7 +45834,8 @@
     "frequency_rank": 5474,
     "frequency_form": "sos",
     "frequency_band": "fairly_common",
-    "id": 708
+    "id": 708,
+    "cefr": "A2"
   },
   {
     "noun": "transport",
@@ -45188,7 +45896,8 @@
     "frequency_rank": 5485,
     "frequency_form": "transport",
     "frequency_band": "fairly_common",
-    "id": 709
+    "id": 709,
+    "cefr": "A2"
   },
   {
     "noun": "odległość",
@@ -45249,7 +45958,8 @@
     "frequency_rank": 5508,
     "frequency_form": "odległość",
     "frequency_band": "fairly_common",
-    "id": 710
+    "id": 710,
+    "cefr": "A2"
   },
   {
     "noun": "efekt",
@@ -45310,7 +46020,8 @@
     "frequency_rank": 5514,
     "frequency_form": "efekt",
     "frequency_band": "fairly_common",
-    "id": 711
+    "id": 711,
+    "cefr": "A2"
   },
   {
     "noun": "symbol",
@@ -45372,7 +46083,8 @@
     "frequency_rank": 5516,
     "frequency_form": "symbol",
     "frequency_band": "fairly_common",
-    "id": 712
+    "id": 712,
+    "cefr": "A2"
   },
   {
     "noun": "społeczeństwo",
@@ -45433,7 +46145,8 @@
     "frequency_rank": 5683,
     "frequency_form": "społeczeństwa",
     "frequency_band": "fairly_common",
-    "id": 713
+    "id": 713,
+    "cefr": "A2"
   },
   {
     "noun": "kosz",
@@ -45495,7 +46208,8 @@
     "frequency_rank": 5773,
     "frequency_form": "kosza",
     "frequency_band": "fairly_common",
-    "id": 714
+    "id": 714,
+    "cefr": "A2"
   },
   {
     "noun": "społeczność",
@@ -45556,7 +46270,8 @@
     "frequency_rank": 5821,
     "frequency_form": "społeczności",
     "frequency_band": "fairly_common",
-    "id": 715
+    "id": 715,
+    "cefr": "A2"
   },
   {
     "noun": "worek",
@@ -45617,7 +46332,8 @@
     "frequency_rank": 5833,
     "frequency_form": "worek",
     "frequency_band": "fairly_common",
-    "id": 716
+    "id": 716,
+    "cefr": "A1"
   },
   {
     "noun": "szczur",
@@ -45678,7 +46394,8 @@
     "frequency_rank": 5861,
     "frequency_form": "szczury",
     "frequency_band": "fairly_common",
-    "id": 717
+    "id": 717,
+    "cefr": "A1"
   },
   {
     "noun": "deser",
@@ -45739,7 +46456,8 @@
     "frequency_rank": 5906,
     "frequency_form": "deser",
     "frequency_band": "fairly_common",
-    "id": 718
+    "id": 718,
+    "cefr": "A2"
   },
   {
     "noun": "jaskinia",
@@ -45801,7 +46519,8 @@
     "frequency_rank": 5956,
     "frequency_form": "jaskini",
     "frequency_band": "fairly_common",
-    "id": 719
+    "id": 719,
+    "cefr": "B1"
   },
   {
     "noun": "porwanie",
@@ -45862,7 +46581,8 @@
     "frequency_rank": 5977,
     "frequency_form": "porwanie",
     "frequency_band": "fairly_common",
-    "id": 720
+    "id": 720,
+    "cefr": "B2"
   },
   {
     "noun": "metoda",
@@ -45923,7 +46643,8 @@
     "frequency_rank": 5985,
     "frequency_form": "metody",
     "frequency_band": "fairly_common",
-    "id": 721
+    "id": 721,
+    "cefr": "A2"
   },
   {
     "noun": "helikopter",
@@ -45984,7 +46705,8 @@
     "frequency_rank": 6053,
     "frequency_form": "helikopter",
     "frequency_band": "less_common",
-    "id": 722
+    "id": 722,
+    "cefr": "B1"
   },
   {
     "noun": "ubezpieczenie",
@@ -46045,7 +46767,8 @@
     "frequency_rank": 6061,
     "frequency_form": "ubezpieczenie",
     "frequency_band": "less_common",
-    "id": 723
+    "id": 723,
+    "cefr": "B1"
   },
   {
     "noun": "dżungla",
@@ -46107,7 +46830,8 @@
     "frequency_rank": 6121,
     "frequency_form": "dżungli",
     "frequency_band": "less_common",
-    "id": 724
+    "id": 724,
+    "cefr": "B1"
   },
   {
     "noun": "tragedia",
@@ -46168,7 +46892,8 @@
     "frequency_rank": 6123,
     "frequency_form": "tragedia",
     "frequency_band": "less_common",
-    "id": 725
+    "id": 725,
+    "cefr": "B1"
   },
   {
     "noun": "wyjazd",
@@ -46229,7 +46954,8 @@
     "frequency_rank": 6127,
     "frequency_form": "wyjazd",
     "frequency_band": "less_common",
-    "id": 726
+    "id": 726,
+    "cefr": "A1"
   },
   {
     "noun": "róg",
@@ -46291,7 +47017,8 @@
     "frequency_rank": 3780,
     "frequency_form": "rogu",
     "frequency_band": "fairly_common",
-    "id": 727
+    "id": 727,
+    "cefr": "A1"
   },
   {
     "noun": "grosz",
@@ -46352,7 +47079,8 @@
     "frequency_rank": 6486,
     "frequency_form": "grosza",
     "frequency_band": "less_common",
-    "id": 728
+    "id": 728,
+    "cefr": "A2"
   },
   {
     "noun": "piec",
@@ -46413,7 +47141,8 @@
     "frequency_rank": 10675,
     "frequency_form": "piec",
     "frequency_band": "less_common",
-    "id": 729
+    "id": 729,
+    "cefr": "A2"
   },
   {
     "noun": "orzech",
@@ -46474,7 +47203,8 @@
     "frequency_rank": 15399,
     "frequency_form": "orzechy",
     "frequency_band": "less_common",
-    "id": 730
+    "id": 730,
+    "cefr": "A2"
   },
   {
     "noun": "gołąb",
@@ -46535,7 +47265,8 @@
     "frequency_rank": 18881,
     "frequency_form": "gołębie",
     "frequency_band": "less_common",
-    "id": 731
+    "id": 731,
+    "cefr": "B2"
   },
   {
     "noun": "baran",
@@ -46596,7 +47327,8 @@
     "frequency_rank": 28890,
     "frequency_form": "baranie",
     "frequency_band": "rare",
-    "id": 732
+    "id": 732,
+    "cefr": "B2"
   },
   {
     "noun": "karp",
@@ -46657,7 +47389,8 @@
     "frequency_rank": 42553,
     "frequency_form": "karp",
     "frequency_band": "rare",
-    "id": 733
+    "id": 733,
+    "cefr": "A1"
   },
   {
     "noun": "Belg",
@@ -46719,7 +47452,8 @@
     "frequency_rank": null,
     "frequency_form": null,
     "frequency_band": "unlisted",
-    "id": 734
+    "id": 734,
+    "cefr": "A2"
   },
   {
     "noun": "Rosjanin",
@@ -46780,6 +47514,7 @@
     "frequency_rank": null,
     "frequency_form": null,
     "frequency_band": "unlisted",
-    "id": 735
+    "id": 735,
+    "cefr": "A2"
   }
 ]

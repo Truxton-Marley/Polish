@@ -19,7 +19,7 @@ CREATE TABLE IF NOT EXISTS daily_activity (
 
 CREATE TABLE IF NOT EXISTS user_settings (
     user_id      TEXT PRIMARY KEY,
-    level        INTEGER,                       -- target frequency rank ceiling
+    level        TEXT,                           -- CEFR ceiling (A1..C2), NULL = no limit
     daily_goal   INTEGER,                       -- goals measured in answers
     weekly_goal  INTEGER,
     monthly_goal INTEGER,

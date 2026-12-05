@@ -31,5 +31,7 @@ data/*.bak
 # are written by hand one by one)
 templates/references/drafts/
 
+
 # Local prompt/TODO scratchpad
+cefr/
 notes

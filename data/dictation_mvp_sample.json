@@ -3,6 +3,7 @@
     "id": 1,
     "slug": "piotr-pingwin-pocztowka",
     "type": "postcard",
+    "level": "A1",
     "title": "Pocztówka z Polski",
     "subtitle": "Piotr Pingwin studiuje w Polsce i pisze do rodziny na Biegunie Południowym",
     "blurb": "A short postcard from Piotr the Penguin, who is in Poland to study, to his family at the South Pole: hellos, the weather and the food, about 50 words of everyday vocabulary. Listen as often as you like, write out what you hear, then check your spelling word by word.",
@@ -14,5 +15,21 @@
     ],
     "translation": "Dear Family! Greetings from Poland! I am here studying and I live in a small flat in Warsaw. Today it is cold and it is raining, but the city is very pretty. In the morning I eat bread with cheese and drink hot coffee. In the student canteen I eat pierogi and soup. The pierogi are very tasty! I will come back in the summer! Best wishes and a hug, Piotr",
     "audio": "/static/audio/piotr-pingwin-pocztowka.mp3"
+  },
+  {
+    "id": 2,
+    "slug": "poranek-zuzi",
+    "type": "diary",
+    "level": "A2",
+    "title": "Poranek Zuzi",
+    "subtitle": "Zuzia, studentka z Warszawy, opisuje swój poranek",
+    "blurb": "Zuzia, a student in Warsaw, walks through her morning: the alarm, the shower, breakfast and the tram to class. About 60 words pushing the A2 edge: the genitive after słuchać and szklanka, the instrumental with z, a bo-clause, and telling the half hour. Listen as often as you like, write what you hear, then check your spelling word by word.",
+    "paragraphs": [
+      "Codziennie budzę się o szóstej trzydziestu. Najpierw gaszę budzik i otwieram okno. Jestem bardzo śpiąca, ale piję szklankę wody i już nie mogę spać.",
+      "Potem biorę prysznic, myję zęby i ubieram się. Na śniadanie jem owsiankę z bananem, bo jest zdrowa. Czasami jem kanapki z jajkiem.",
+      "O ósmej wychodzę z domu i idę na zajęcia. W tramwaju słucham muzyki albo czytam książkę. Lubię spokojne poranki!"
+    ],
+    "translation": "Every day I wake up at six thirty. First I turn off the alarm and open the window. I am very sleepy, but I drink a glass of water and I cannot sleep anymore. Then I take a shower, brush my teeth and get dressed. For breakfast I eat porridge with a banana, because it is healthy. Sometimes I eat sandwiches with egg. At eight I leave home and go to classes. On the tram I listen to music or read a book. I like calm mornings!",
+    "audio": "/static/audio/poranek-zuzi.mp3"
   }
 ]
