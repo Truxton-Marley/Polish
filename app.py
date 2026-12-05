@@ -1,4 +1,4 @@
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from flask import Flask, render_template, jsonify, redirect, request, session
 import os
 import json
@@ -75,6 +75,21 @@ ORDINALS_BY_NUM = {o["num"]: o for o in ORDINALS}
 with open("data/dictation_mvp_sample.json", encoding="utf-8") as f:
     DICTATION = json.load(f)
 
+# Vocab sentences are the seventh content type and the vocab
+# builder's authored layer: one blank per sentence, typed with the
+# properly declined form. A word WITH sentences always serves them
+# (every one of them on the introduction round, one random pick on
+# a review); a word WITHOUT any falls back to the drill engine —
+# a random frame the engine itself says fits the word, so the case
+# and number come from a real sentence, never from a coin flip
+# over cells the word might not even have (singular-only words
+# never draw plural exercises).
+with open("data/vocab_sentences_mvp_sample.json", encoding="utf-8") as f:
+    VOCAB_SENTENCES = json.load(f)
+VOCAB_BY_NOUN = {}
+for _s in VOCAB_SENTENCES:
+    VOCAB_BY_NOUN.setdefault(_s["noun_id"], []).append(_s)
+
 # Sentence templates the adjective drills use. The noun arrives
 # already declined, right after the blank, so the blank is only
 # ever the adjective: "Nie mam ___ samochodu."
@@ -122,6 +137,14 @@ GENDER_TAGS = {
 
 QUIZ_SIZE = 10
 QUIZZES = {}
+
+# Vocab deck sessions: like QUIZZES, the answers live in this
+# server-side registry, keyed by session id — the payload the
+# browser fetches carries the sentences but never the answers,
+# and only /api/vocab/answer can tell right from wrong.
+VOCAB_SESSIONS = {}
+VOCAB_SESSION_SIZE = 20        # cards per session, due cards first
+VOCAB_NEW_PER_SESSION = 10     # new words introduced per session
 
 # The user's level (settings page) is a CEFR ceiling: while one is
 # set, a word joins a quiz only if its CEFR label sits at or below
@@ -847,6 +870,53 @@ def api_quiz():
     return jsonify({"quiz_id": quiz_id, "questions": questions})
 
 
+def _record_word_answer(conn, user_id, noun_id, correct, now):
+    """Fact 1: this word was answered. Verb and adjective questions
+    carry no noun_id (None), so they count toward the day but not
+    the per-word table. A streak of 3 promotes a word to 'known';
+    a miss undoes mastery."""
+    row = conn.execute(
+        "SELECT seen, correct, streak, status FROM word_progress"
+        " WHERE user_id = ? AND noun_id = ?",
+        (user_id, noun_id),
+    ).fetchone()
+
+    if row is None:
+        seen, correct_count, streak = 1, int(correct), int(correct)
+        status = "learning"                    # first answer: new -> learning
+    else:
+        seen = row["seen"] + 1
+        correct_count = row["correct"] + int(correct)
+        streak = row["streak"] + 1 if correct else 0
+        status = row["status"]
+        if correct and status == "learning" and streak >= 3:
+            status = "known"                    # streak of 3: learned
+        elif not correct and status == "known":
+            status = "learning"                 # a miss undoes mastery
+
+    conn.execute(
+        "INSERT INTO word_progress"
+        " (user_id, noun_id, status, seen, correct, streak, last_seen)"
+        " VALUES (?, ?, ?, ?, ?, ?, ?)"
+        " ON CONFLICT(user_id, noun_id) DO UPDATE SET"
+        "  status=excluded.status, seen=excluded.seen,"
+        "  correct=excluded.correct, streak=excluded.streak,"
+        "  last_seen=excluded.last_seen",
+        (user_id, noun_id, status, seen, correct_count, streak, now),
+    )
+
+
+def _record_daily(conn, user_id, today, correct):
+    """Fact 2: something was answered today."""
+    conn.execute(
+        "INSERT INTO daily_activity (user_id, day, answered, correct)"
+        " VALUES (?, ?, 1, ?)"
+        " ON CONFLICT(user_id, day) DO UPDATE SET"
+        "  answered = answered + 1, correct = correct + excluded.correct",
+        (user_id, today, int(correct)),
+    )
+
+
 @app.post("/api/answer")
 def api_answer():
     """POST /api/answer {quiz_id, question_id, response}"""
@@ -864,49 +934,15 @@ def api_answer():
     now = datetime.now().isoformat(timespec="seconds")
     today = date.today().isoformat()
 
-    # Fact 1: this word was answered. Verb questions carry no
-    # noun_id (None), so they count toward the day below but not
-    # the per-word table — verbs need their own progress shape
-    # before they can join word_progress.
+    # Fact 1: this word was answered. Verb and adjective questions
+    # carry no noun_id (None), so they count toward the day below
+    # but not the per-word table — verbs need their own progress
+    # shape before they can join word_progress.
     if entry["noun_id"] is not None:
-        row = conn.execute(
-            "SELECT seen, correct, streak, status FROM word_progress"
-            " WHERE user_id = ? AND noun_id = ?",
-            (user_id, entry["noun_id"]),
-        ).fetchone()
-
-        if row is None:
-            seen, correct_count, streak = 1, int(correct), int(correct)
-            status = "learning"                    # first answer: new -> learning
-        else:
-            seen = row["seen"] + 1
-            correct_count = row["correct"] + int(correct)
-            streak = row["streak"] + 1 if correct else 0
-            status = row["status"]
-            if correct and status == "learning" and streak >= 3:
-                status = "known"                    # streak of 3: learned
-            elif not correct and status == "known":
-                status = "learning"                 # a miss undoes mastery
-
-        conn.execute(
-            "INSERT INTO word_progress"
-            " (user_id, noun_id, status, seen, correct, streak, last_seen)"
-            " VALUES (?, ?, ?, ?, ?, ?, ?)"
-            " ON CONFLICT(user_id, noun_id) DO UPDATE SET"
-            "  status=excluded.status, seen=excluded.seen,"
-            "  correct=excluded.correct, streak=excluded.streak,"
-            "  last_seen=excluded.last_seen",
-            (user_id, entry["noun_id"], status, seen, correct_count, streak, now),
-        )
+        _record_word_answer(conn, user_id, entry["noun_id"], correct, now)
 
     # Fact 2: something was answered today.
-    conn.execute(
-        "INSERT INTO daily_activity (user_id, day, answered, correct)"
-        " VALUES (?, ?, 1, ?)"
-        " ON CONFLICT(user_id, day) DO UPDATE SET"
-        "  answered = answered + 1, correct = correct + excluded.correct",
-        (user_id, today, int(correct)),
-    )
+    _record_daily(conn, user_id, today, correct)
 
     conn.commit()   # both facts become visible together, or not at all
     return jsonify({
@@ -1074,6 +1110,241 @@ def api_dictation(slug):
     if item is None:
         return jsonify({"error": "unknown dictation entry"}), 404
     return jsonify(item)
+
+
+# --- the vocab deck (słownik): spaced repetition ---
+# Anki meets the app: every noun in the current vocab list is a
+# card. New words arrive as an introduction (meaning, gender, the
+# full declension table) followed by their sentences; reviews ask
+# for the declension from memory. Words with authored sentences
+# serve them; the rest fall back to the drill engine. Scheduling
+# is SM-2 with day granularity and binary grading — the exercise
+# itself is the grade — and the SRS state lives in vocab_cards.
+
+def _vocab_next_interval(interval, ease, correct):
+    """SM-2 with day granularity and binary grading. A miss empties
+    the card back to a one-day interval and dents the ease factor
+    (floored at 1.3, as in SM-2); a pass walks the ladder — first
+    success one day, second three, every later one the interval
+    times the ease factor."""
+    if not correct:
+        return 1, max(1.3, ease - 0.2)
+    if interval <= 0:
+        return 1, ease
+    if interval == 1:
+        return 3, ease
+    return max(1, round(interval * ease)), ease
+
+
+def _vocab_finalize_card(conn, user_id, noun_id, correct, now):
+    """Apply one finished card to the SRS table; return the
+    scheduling facts the browser shows (next due date, interval)."""
+    row = conn.execute(
+        "SELECT interval, ease, reps, lapses FROM vocab_cards"
+        " WHERE user_id = ? AND noun_id = ?",
+        (user_id, noun_id)).fetchone()
+    if row is None:
+        interval, ease, reps, lapses = 0, 2.5, 0, 0
+    else:
+        interval, ease = row["interval"], row["ease"]
+        reps, lapses = row["reps"], row["lapses"]
+    new_interval, new_ease = _vocab_next_interval(interval, ease, correct)
+    if correct:
+        reps += 1
+    else:
+        reps, lapses = 0, lapses + 1
+    due = (date.today() + timedelta(days=new_interval)).isoformat()
+    conn.execute(
+        "INSERT INTO vocab_cards"
+        " (user_id, noun_id, due, interval, ease, reps, lapses, last_seen)"
+        " VALUES (?, ?, ?, ?, ?, ?, ?, ?)"
+        " ON CONFLICT(user_id, noun_id) DO UPDATE SET"
+        "  due=excluded.due, interval=excluded.interval,"
+        "  ease=excluded.ease, reps=excluded.reps,"
+        "  lapses=excluded.lapses, last_seen=excluded.last_seen",
+        (user_id, noun_id, due, new_interval, new_ease, reps, lapses, now))
+    return {"due": due, "interval": new_interval}
+
+
+def _vocab_card_plan(noun, is_new):
+    """One card's exercises: payloads for the browser, answer keys
+    for the session registry. A word with authored sentences serves
+    them — all of them on the introduction round, one random pick
+    on a review; a word without falls back to the drill engine, a
+    random frame that fits it, so the case and number come from a
+    real sentence (and never from cells the word doesn't have)."""
+    authored = VOCAB_BY_NOUN.get(noun["id"], [])
+    plans = []
+    if authored:
+        chosen = authored if is_new else [random.choice(authored)]
+        for s in chosen:
+            payload = {
+                "idx": s["idx"],
+                "before": s["sentence"].split("___")[0],
+                "after": s["sentence"].split("___")[1],
+                "label": s["case"] + " " + s["number"],
+                "case": s["case"],
+                "number": s["number"],
+                "audio": s.get("audio"),
+            }
+            key = {
+                "accepted": s["answers"],
+                "answer": s["answers"][0],
+                "sentence": s["sentence"].replace("___", s["answers"][0]),
+            }
+            plans.append((payload, key))
+        return plans
+    fitting = [f for f in FRAMES
+               if forms_for(noun, f["case"], f.get("number", "singular"))
+               and frame_accepts(f, noun)]
+    if not fitting:
+        return []       # nothing sensible to ask: the word sits this round out
+    frame = random.choice(fitting)
+    built = build_question(noun, frame, "type")
+    if not built:
+        return []
+    q, key = built
+    payload = {
+        "idx": 1,
+        "before": q["before"],
+        "after": q["after"],
+        "label": q["label"],
+        "case": frame["case"],
+        "number": frame.get("number", "singular"),
+        "audio": None,
+    }
+    return [(payload, key)]
+
+
+@app.get("/vocab")
+def vocab_page():
+    """The vocab builder: spaced repetition over the whole noun
+    list. The page ships no data; the browser fetches the day's
+    session from /api/vocab/session."""
+    return render_template("vocab.html")
+
+
+@app.get("/api/vocab/session")
+def api_vocab_session():
+    """The day's spaced-repetition session: due cards first (most
+    overdue first), then new words (most frequent first — the deck
+    starts where the language starts). The response carries the
+    cards and their sentences but never the answers; those stay in
+    VOCAB_SESSIONS, exactly the way QUIZZES holds a quiz's answers."""
+    user_id = session["user_id"]
+    conn = db.get_db()
+    level = settings.get_settings(conn, user_id)["level"]
+    words = [n for n in NOUNS if not level or cefr_fits(n.get("cefr"), level)]
+    by_id = {n["id"]: n for n in words}
+    rows = conn.execute(
+        "SELECT noun_id, due, interval FROM vocab_cards WHERE user_id = ?",
+        (user_id,)).fetchall()
+    cards = {r["noun_id"]: r for r in rows if r["noun_id"] in by_id}
+    today = date.today().isoformat()
+
+    due_ids = sorted((nid for nid, r in cards.items() if r["due"] <= today),
+                     key=lambda nid: (cards[nid]["due"], nid))
+    new_ids = sorted((nid for nid in by_id if nid not in cards),
+                     key=lambda nid: (by_id[nid].get("frequency_rank") is None,
+                                     by_id[nid].get("frequency_rank") or 0,
+                                     nid))
+    picked = due_ids[:VOCAB_SESSION_SIZE]
+    picked += new_ids[:min(VOCAB_NEW_PER_SESSION,
+                           VOCAB_SESSION_SIZE - len(picked))]
+
+    cards_payload, registry = [], {}
+    for nid in picked:
+        noun = by_id[nid]
+        is_new = nid not in cards
+        plans = _vocab_card_plan(noun, is_new)
+        if not plans:
+            continue
+        card = {
+            "noun_id": nid,
+            "noun": noun["noun"],
+            "english": noun["english"],
+            "gender": noun["gender"],
+            "cefr": noun.get("cefr"),
+            "new": is_new,
+            "exercises": [p for p, _ in plans],
+        }
+        if is_new:
+            # The introduction studies the whole declension table;
+            # a review recalls from memory, so the table stays home.
+            card["declensions"] = noun["declensions"]
+            card["tags"] = noun["tags"]
+            card["band"] = noun.get("frequency_band")
+        cards_payload.append(card)
+        registry[nid] = {
+            "new": is_new,
+            "exercises": {p["idx"]: k for p, k in plans},
+            "answered": {},
+            "all_correct": True,
+        }
+
+    session_id = uuid.uuid4().hex
+    VOCAB_SESSIONS[session_id] = registry
+    return jsonify({
+        "session_id": session_id,
+        "cards": cards_payload,
+        "stats": {
+            "deck": len(words),
+            "due": len(due_ids),
+            "new": len(new_ids),
+            "learning": len(words) - len(due_ids) - len(new_ids),
+        },
+    })
+
+
+@app.post("/api/vocab/answer")
+def api_vocab_answer():
+    """POST /api/vocab/answer {session_id, noun_id, idx, response}
+
+    One exercise of one card. Each exercise is answered exactly
+    once — a miss reveals the answer, and the schedule IS the
+    relearning (tomorrow, on the one-day lapse interval). When the
+    card's last exercise is answered the SRS row is written: the
+    card's outcome is all-correct-first-try or it isn't."""
+    data = request.get_json(silent=True) or {}
+    state = VOCAB_SESSIONS.get(data.get("session_id"))
+    card = (state or {}).get(data.get("noun_id"))
+    if card is None or data.get("idx") not in card["exercises"]:
+        return jsonify({"error": "unknown vocab card or exercise"}), 404
+    idx = data["idx"]
+    if idx in card["answered"]:
+        return jsonify({"error": "this exercise was already answered"}), 400
+
+    key = card["exercises"][idx]
+    response = data.get("response", "")
+    correct = normalize(response) in (normalize(f) for f in key["accepted"])
+    card["answered"][idx] = correct
+    if not correct:
+        card["all_correct"] = False
+
+    user_id = session["user_id"]
+    conn = db.get_db()
+    now = datetime.now().isoformat(timespec="seconds")
+    today = date.today().isoformat()
+
+    # The same two facts every drill answer records — vocab answers
+    # are full citizens of the scoreboard.
+    _record_word_answer(conn, user_id, data["noun_id"], correct, now)
+    _record_daily(conn, user_id, today, correct)
+
+    payload = {
+        "correct": correct,
+        "answer": key["answer"],
+        "sentence": key["sentence"],
+    }
+    if len(card["answered"]) == len(card["exercises"]):
+        sched = _vocab_finalize_card(conn, user_id, data["noun_id"],
+                                    card["all_correct"], now)
+        payload["card_done"] = True
+        payload["next_due"] = sched["due"]
+        payload["interval"] = sched["interval"]
+        payload["outcome"] = "good" if card["all_correct"] else "again"
+    conn.commit()
+    return jsonify(payload)
 
 
 @app.get("/settings")

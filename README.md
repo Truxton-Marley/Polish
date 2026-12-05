@@ -14,12 +14,18 @@ AI assisted build. Some of the sample questions are a bit akward for now, but
 I'll be trying to fix this.
 
 
+Working on making more logical sentences and adding more grammar references
+bit by bit. All sections are currently works in progress. 
+
+
 Intending to add more sections for grammar and diverse content beyond just
 grammar: the homepage is now organized in tabs — **Grammar drills**,
 **Time** (telling the time now; days of the week, months and date
 phrases to follow) and
 **Culture** (reading pages whose text becomes their own quiz, starting
-with Tuwim's poem *Lokomotywa*, in the public domain since 2024).
+with Tuwim's poem *Lokomotywa*, in the public domain since 2024) and
+**Vocab** (spaced repetition over the noun deck: due cards first, then
+new words a few at a time).
 
 
 **Code: MIT** (see [LICENSE](LICENSE)) · **Data: CC BY-SA 3.0** (see
@@ -51,6 +57,18 @@ with Tuwim's poem *Lokomotywa*, in the public domain since 2024).
   derived at read time. A settings page sets a CEFR level
   (ceiling: while a level is set, quizzes serve only words whose
   CEFR label sits at or below it) and answer-count goals.
+- **Vocab deck** (`/vocab`): spaced repetition over every noun in the
+  current vocab list (the CEFR ceiling gates the deck like the drills).
+  New words open with an introduction — meaning, gender, the full
+  declension table — then all their authored sentences; reviews recall
+  from memory. Words with authored sentences serve them; the rest fall
+  back to the drill engine, a random frame the engine itself says fits
+  the word, so the case and number come from a real sentence
+  (singular-only words never draw plural exercises). Scheduling is
+  SM-2 with day granularity and binary grading; the state lives in
+  `vocab_cards` (absence of a row = "new"). Sessions are 20 cards,
+  10 new per session; answers update the same scoreboard facts as
+  drill answers.
 - **Culture pages**: reading pages (`/culture/<slug>`) with the text,
   a Polish description, an English glossary, and a fill-in-the-blank
   quiz generated from that same text: a line of the reading with one
@@ -82,8 +100,9 @@ frames.py                   FRAMES: sentence frames per case (content layer)
 db.py                       SQLite connection layer (one per request)
 progress.py                 derived numbers: mastery, streak, points
 settings.py                 stored settings: level ceiling, answer goals
-schema.sql                  word_progress / daily_activity / user_settings
-data/nouns_mvp_sample.json   735 nouns with full declensions (MVP sample,
+schema.sql                  word_progress / daily_activity / user_settings /
+                            vocab_cards (spaced-repetition state)
+data/nouns_mvp_sample.json   844 nouns with full declensions (MVP sample,
                             a larger set is planned)
 data/verbs_mvp_sample.json   30 imperfective/perfective verb pairs with
                             present-tense conjugations (MVP sample)
@@ -104,9 +123,11 @@ data/culture_mvp_sample.json  reading pages (poems, songs, people):
                             answer = exact text form, 3 distractor
                             forms of the same word); optional
                             embedded performance video
-templates/home.html         landing page (tabs: grammar / time / culture,
-                            plus progress scoreboard)
+templates/home.html         landing page (tabs: grammar / time / culture /
+                            dictation / vocab, plus progress scoreboard)
 templates/drill.html        the drill page (fetches /api/quiz client-side)
+templates/vocab.html        the spaced-repetition player (fetches
+                            /api/vocab/session client-side)
 templates/culture.html      one culture item: the text, glossary, quiz link
 templates/settings.html     level + goals form (classic POST + redirect)
 templates/references/       one reference panel per drill (TODO placeholders)
@@ -213,6 +234,20 @@ have `"perfective": null`. The `class` field (`regular` /
   daily goals but not the per-word progress table.
 - `POST /api/answer` — `{quiz_id, question_id, response}` →
   `{correct, answer, sentence}`.
+- `GET /vocab` — the spaced-repetition player (no data in the page;
+  the browser fetches the session).
+- `GET /api/vocab/session` — the day's session: due cards first (most
+  overdue first), then new words (most frequent first), 20 cards with
+  at most 10 new. Cards carry their sentences but never the answers;
+  those live in a server-side registry, like a quiz's. The response
+  also reports the deck stats (`deck`, `due`, `new`, `learning`).
+- `POST /api/vocab/answer` — `{session_id, noun_id, idx, response}` →
+  `{correct, answer, sentence}`; when the card's last exercise is
+  answered, the schedule is written and the response adds
+  `card_done`, `next_due`, `interval` and the card's `outcome`
+  (all-correct-first-try or not). Each exercise is answered exactly
+  once: a miss reveals the answer, and the schedule is the
+  relearning. Unknown session/card/exercise 404s; a repeat answer 400s.
 
 ## Adding a new case section
 

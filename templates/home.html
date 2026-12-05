@@ -36,8 +36,8 @@
   /* Scoreboard stats reuse the drill-card look; the big number is
      the fact, the small label says what it measures. */
   .stat b { display: block; font-size: 1.3rem; margin-bottom: 2px; }
-  /* Tabs: the site's four sections — grammar drills, time,
-     culture, dictation. The pills only switch which pane is visible. */
+  /* Tabs: the site's five sections — grammar drills, time,
+     culture, dictation, vocab. The pills only switch which pane is visible. */
   .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 20px; }
   .tabs button { padding: 10px 20px; border: 1px solid #d1d5db; background: #fff;
                  border-radius: 999px; cursor: pointer; font-size: .95rem; font-weight: 500; }
@@ -49,7 +49,7 @@
 <body>
 <main class="wrap">
   <h1>Polish Grammar <span class="tag">gramatyka</span></h1>
-  <p class="page-subtitle">Case drills on 735 common nouns with full declensions, plus present-tense verb drills.</p>
+  <p class="page-subtitle">Case drills on 844 common nouns with full declensions, plus present-tense verb drills.</p>
 
   <!-- Scoreboard: every number here is DERIVED at read time from
        the facts in SQLite. Nothing below is stored as a number. -->
@@ -74,6 +74,7 @@
     <button data-pane="time">Time</button>
     <button data-pane="culture">Culture</button>
     <button data-pane="dictation">Dictation</button>
+    <button data-pane="vocab">Vocab</button>
   </nav>
 
   <section class="pane active" id="pane-grammar">
@@ -321,6 +322,26 @@
         </div>
       </section>
     {% endfor %}
+    </div>
+  </section>
+
+  <section class="pane" id="pane-vocab">
+    <div class="cards">
+      <section class="card">
+        <h2>Vocab <span class="tag">słownik</span></h2>
+        <p style="margin:0 0 8px; font-size:.95rem; color:#374151; line-height:1.55;">
+          Spaced repetition over the whole noun deck: due words come
+          back on their schedule, new ones arrive a few at a time.
+          New words open with an introduction — meaning, gender,
+          the full declension table — then their sentences; reviews
+          ask for the declension from memory. Words with authored
+          sentences serve them; the rest draw a drill-engine
+          sentence in a case that fits them.
+        </p>
+        <div class="drills">
+          <a href="/vocab">Start today's session <small>due cards first, then new words · 20 cards, 10 new</small></a>
+        </div>
+      </section>
     </div>
   </section>
 </main>

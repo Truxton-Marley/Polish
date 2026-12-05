@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Vocab</title>
+<style>
+  :root { font-family: Inter, system-ui, sans-serif; color: #111827; background: #f8fafc; }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px; }
+  .card { max-width: 560px; margin: 0 auto; background: #fff; border: 1px solid #e2e8f0;
+          border-radius: 12px; padding: 28px; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  h1 { font-size: 1.4rem; margin: 0 0 4px; }
+  .subtitle { color: #6b7280; margin: 0 0 14px; font-size: .95rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 16px; }
+  .chip { display: inline-flex; align-items: center; padding: 3px 10px;
+          font-size: .8rem; border: 1px solid #e2e8f0; border-radius: 999px;
+          background: #f8fafc; color: #374151; }
+  .progress { height: 6px; background: #e5e7eb; border-radius: 3px; margin-bottom: 20px; }
+  .progress-bar { height: 100%; background: #dc2626; border-radius: 3px; transition: width .3s; }
+  .prompt { font-size: 1.15rem; margin-bottom: 6px; }
+  .hint { color: #6b7280; font-style: italic; margin-bottom: 16px; }
+  .blank { display: inline-block; min-width: 90px; border-bottom: 2px solid #111827;
+           text-align: center; font-weight: 600; padding: 0 6px; }
+  input[type=text] { width: 100%; padding: 12px; font-size: 1.05rem; border: 1px solid #d1d5db;
+                     border-radius: 8px; margin-bottom: 12px; }
+  input[type=text].correct { background: #dcfce7; border-color: #16a34a; }
+  input[type=text].wrong   { background: #fee2e2; border-color: #dc2626; }
+  .btn { padding: 12px 24px; font-size: 1rem; border: none; border-radius: 8px; cursor: pointer;
+         background: #dc2626; color: #fff; }
+  .btn:disabled { background: #d1d5db; }
+  .listen { display: inline-flex; align-items: center; margin-left: 10px; padding: 3px 10px;
+            font-size: .85rem; border: 1px solid #fecaca; border-radius: 999px;
+            background: #fef2f2; color: #b91c1c; cursor: pointer; vertical-align: middle; }
+  .tag { display: inline-block; background: #fef2f2; color: #b91c1c; border-radius: 999px;
+         padding: 2px 10px; font-size: .8rem; margin-left: 8px; vertical-align: middle; }
+  .word { font-size: 2rem; font-weight: 700; margin: 0 0 2px; }
+  .gender { color: #6b7280; font-size: .9rem; margin-bottom: 12px; }
+  table.decl { border-collapse: collapse; width: 100%; margin: 8px 0 18px; }
+  .decl th, .decl td { border: 1px solid #e2e8f0; padding: 5px 8px;
+                       text-align: left; font-size: .88rem; }
+  .decl th { background: #f1f5f9; font-weight: 600; }
+  .decl td b { color: #b91c1c; }
+  .feedback { min-height: 28px; margin: 4px 0 8px; font-weight: 600; }
+  .feedback.ok  { color: #16a34a; }
+  .feedback.bad { color: #dc2626; }
+  .sched { margin: 0 0 14px; padding: 8px 12px; border-radius: 8px; font-size: .92rem; }
+  .sched.good { background: #f0fdf4; color: #15803d; border: 1px solid #bbf7d0; }
+  .sched.again { background: #fef2f2; color: #b91c1c; border: 1px solid #fecaca; }
+  .result { text-align: center; }
+  .result .score { font-size: 3rem; font-weight: 700; }
+</style>
+</head>
+<body>
+<main class="card" id="app">
+  <p style="margin:0 0 10px;"><a href="/" style="color:#b91c1c;text-decoration:none;">&larr; Home</a></p>
+  <h1>Vocab <span class="tag">słownik</span>
+      <span class="chip" id="todayChip" style="cursor: default;">today: —</span></h1>
+  <p class="subtitle">Spaced repetition over the noun deck: new words arrive with their
+     declensions, reviews ask for them from memory.</p>
+  <div class="chips" id="stats"></div>
+  <div class="progress"><div class="progress-bar" id="bar" style="width:0%"></div></div>
+  <p class="hint" id="counter" style="margin:0 0 14px;"></p>
+  <div id="stage">Loading…</div>
+</main>
+
+<script>
+// ---------------------------------------------------------------
+// 1. SESSION FETCH
+//    Like the drill page, this ships no data and no answers: the
+//    browser asks for the day's session, and only
+//    /api/vocab/answer can say what's right. The server also
+//    decides the ORDER: due cards first, then new words by
+//    frequency. Here we only walk the list.
+// ---------------------------------------------------------------
+const stage = document.getElementById("stage");
+const bar = document.getElementById("bar");
+let sid = null;
+let cards = [];
+let ci = 0;          // card index
+let ei = 0;          // exercise index within the card
+let totalEx = 0;     // exercises answered
+let firstTry = 0;    // of those, correct on the first attempt
+let todayAnswered = 0, todayCorrect = 0;
+
+async function fetchSession() {
+  const res = await fetch("/api/vocab/session");
+  if (!res.ok) throw new Error(`session request failed: ${res.status}`);
+  return res.json();
+}
+
+async function answer(card, ex, response) {
+  const res = await fetch("/api/vocab/answer", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ session_id: sid, noun_id: card.noun_id,
+                           idx: ex.idx, response }),
+  });
+  if (!res.ok) throw new Error(`answer request failed: ${res.status}`);
+  return res.json();
+}
+
+// ---------------------------------------------------------------
+// 2. HELPERS
+// ---------------------------------------------------------------
+// Same TTS setup as the drill page: find a Polish voice so Polish
+// is never read with an English one.
+function speak(text) {
+  if (!("speechSynthesis" in window)) return;
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = "pl-PL";
+  const plVoice = speechSynthesis.getVoices().find(v => v.lang.startsWith("pl"));
+  if (plVoice) u.voice = plVoice;
+  speechSynthesis.cancel();
+  speechSynthesis.speak(u);
+}
+
+// An authored sentence may carry a recorded clip (audio); without
+// one the completed sentence is read aloud with TTS.
+function playSentence(text, audio) {
+  if (audio) new Audio(audio).play();
+  else speak(text);
+}
+
+function updateTodayChip() {
+  document.getElementById("todayChip").textContent =
+    `today: ${todayCorrect}/${todayAnswered}`;
+}
+
+function updateStats(stats) {
+  document.getElementById("stats").innerHTML = [
+    ["deck", stats.deck], ["due", stats.due],
+    ["new", stats.new], ["learning", stats.learning],
+  ].map(([k, v]) => `<span class="chip">${k}: <b>&nbsp;${v}</b></span>`).join("");
+}
+
+// ---------------------------------------------------------------
+// 3. CARD FLOW
+//    NEW cards open with the introduction (word, meaning, the
+//    whole declension table), then walk their exercises. REVIEW
+//    cards skip the introduction: recall from memory. Either way
+//    each exercise is typed once, revealed, and moved past.
+// ---------------------------------------------------------------
+function renderCard() {
+  const card = cards[ci];
+  bar.style.width = (ci / cards.length * 100) + "%";
+  document.getElementById("counter").textContent =
+    `Card ${ci + 1} of ${cards.length}` + (card.new ? " · new word" : " · review");
+  if (card.new) renderIntro(card);
+  else { ei = 0; renderExercise(card); }
+}
+
+function renderIntro(card) {
+  const CASES = ["nominative", "genitive", "dative", "accusative",
+                 "instrumental", "locative", "vocative"];
+  const rows = CASES.map(c => `
+    <tr><th>${c}</th>
+        <td><b>${card.declensions.singular[c].join(" / ")}</b></td>
+        <td>${card.declensions.plural[c].length
+              ? card.declensions.plural[c].join(" / ") : "—"}</td></tr>`).join("");
+  const tags = (card.tags || []).map(t => `<span class="tag">${t}</span>`).join("");
+  const band = card.band ? `<span class="tag">${card.band.replace(/_/g, " ")}</span>` : "";
+  const level = card.cefr ? `<span class="tag">${card.cefr}</span>` : "";
+  stage.innerHTML = `
+    <p class="word">${card.noun}</p>
+    <p class="gender">${card.gender.replace(/_/g, " ")} · ${card.english}
+       ${level}${band}${tags}</p>
+    <table class="decl">
+      <tr><th></th><th>singular</th><th>plural</th></tr>${rows}
+    </table>
+    <button class="btn" id="start">Start</button>`;
+  document.getElementById("start").addEventListener("click", () => {
+    ei = 0;
+    renderExercise(card);
+  });
+  document.getElementById("start").focus();
+}
+
+function renderExercise(card) {
+  const ex = card.exercises[ei];
+  const blank = `<span class="blank" id="blank">___</span>`;
+  const prompt = `${ex.before} ${blank}${ex.after ? " " + ex.after : ""}`;
+  const hint = `(${card.english}: <b>${card.noun}</b>) · ${ex.label}`;
+  document.getElementById("counter").textContent =
+    `Card ${ci + 1} of ${cards.length}` +
+    (card.new ? ` · new word · sentence ${ei + 1} of ${card.exercises.length}` : " · review");
+
+  stage.innerHTML = `
+    <p class="prompt">${prompt}</p>
+    <p class="hint">${hint}</p>
+    <input type="text" id="response" placeholder="type the ${ex.case}…" autocomplete="off" />
+    <p class="feedback" id="feedback"></p>
+    <p class="sched" id="sched" hidden></p>
+    <button class="btn" id="next" disabled>Next</button>`;
+  const input = document.getElementById("response");
+  input.focus();
+  let inFlight = false;
+  const submit = async () => {
+    if (input.disabled || inFlight) return;
+    inFlight = true;
+    input.disabled = true;
+    const result = await answer(card, ex, input.value);
+    reveal(card, ex, result, input.value);
+  };
+  input.addEventListener("keydown", e => { if (e.key === "Enter") submit(); });
+}
+
+function reveal(card, ex, result, picked) {
+  const ok = result.correct;
+  totalEx++;
+  if (ok) firstTry++;
+  todayAnswered++; if (ok) todayCorrect++;
+  updateTodayChip();
+
+  const input = document.getElementById("response");
+  input.classList.add(ok ? "correct" : "wrong");
+  const fb = document.getElementById("feedback");
+  fb.textContent = ok ? "Dobrze! ✓" : `Not quite — it's “${result.answer}”.`;
+  fb.className = "feedback " + (ok ? "ok" : "bad");
+
+  // The blank fills with the right form either way, and the full
+  // sentence is heard once — clip if there is one, TTS otherwise.
+  document.getElementById("blank").textContent = result.answer;
+  playSentence(result.sentence, ex.audio);
+  const replay = document.createElement("button");
+  replay.className = "listen";
+  replay.textContent = "🔊";
+  replay.title = "Listen again";
+  replay.setAttribute("aria-label", "Listen again");
+  replay.addEventListener("click", () => playSentence(result.sentence, ex.audio));
+  document.getElementById("blank").closest("p.prompt").appendChild(replay);
+
+  // When the card's last exercise is answered the server writes
+  // the schedule; that's the moment to show when it returns.
+  if (result.card_done) {
+    const sched = document.getElementById("sched");
+    sched.hidden = false;
+    sched.className = "sched " + result.outcome;
+    sched.textContent =
+      (result.outcome === "good" ? "Card learned for now. "
+       : "Card reset. ") +
+      `Next review: ${result.next_due} · in ${result.interval} day${result.interval !== 1 ? "s" : ""}.`;
+  }
+
+  const next = document.getElementById("next");
+  next.disabled = false;
+
+  // Enter after reading: on to the next exercise or card. Once
+  // per reveal, however it's triggered.
+  let advanced = false;
+  const enterToAdvance = (e) => {
+    if (e.key !== "Enter" || e.target.tagName === "INPUT" || e.target.tagName === "BUTTON") return;
+    advance();
+  };
+  const advance = () => {
+    if (advanced) return;
+    advanced = true;
+    document.removeEventListener("keydown", enterToAdvance);
+    ei++;
+    if (ei < card.exercises.length) renderExercise(card);
+    else { ci++; cards[ci] ? renderCard() : renderSummary(); }
+  };
+  next.addEventListener("click", advance);
+  next.focus();
+  document.addEventListener("keydown", enterToAdvance);
+}
+
+// ---------------------------------------------------------------
+// 4. RESULTS
+// ---------------------------------------------------------------
+function renderSummary() {
+  bar.style.width = "100%";
+  stage.innerHTML = `
+    <div class="result">
+      <p class="score">${firstTry} / ${totalEx}</p>
+      <p>${firstTry === totalEx ? "Perfekcyjnie!" : "Dobra robota!"}</p>
+      <p class="hint">Cards reviewed come back on their due dates;
+         new ones arrive tomorrow.</p>
+      <button class="btn" id="again">New session</button>
+    </div>`;
+  document.getElementById("again").addEventListener("click", () => location.reload());
+}
+
+// ---------------------------------------------------------------
+// 5. BOOTSTRAP
+// ---------------------------------------------------------------
+fetch("/api/progress").then(r => r.json()).then(pr => {
+  todayAnswered = pr.today.answered;
+  todayCorrect = pr.today.correct;
+  updateTodayChip();
+}).catch(() => {});   // chip just stays "—" if this fails
+
+fetchSession().then(data => {
+  sid = data.session_id;
+  cards = data.cards;
+  updateStats(data.stats);
+  if (!cards.length) {
+    stage.innerHTML = `<p class="hint">Nothing due right now — come back tomorrow,
+      or raise the level ceiling in <a href="/settings">settings</a>.</p>`;
+    bar.style.width = "100%";
+    return;
+  }
+  renderCard();
+}).catch(err => {
+  stage.innerHTML = `<p class="feedback bad">Could not load the session: ${err.message}</p>`;
+});
+</script>
+</body>
+</html>
