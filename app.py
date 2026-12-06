@@ -19,10 +19,15 @@ app.teardown_appcontext(db.close_db)
 with open("data/nouns_mvp_sample.json", encoding="utf-8") as f:
     NOUNS = json.load(f)
 
-# Verbs are the second content type: imperfective/perfective pairs,
-# with the present tense of the imperfective member. The perfective
-# half has no present tense of its own — its "present" forms are
-# the future of the pair — so only the imperfective conjugates here.
+# Verbs are the second content type, one record per aspect since
+# batch 3: the imperfective member conjugates in the present, the
+# perfective member carries the pair's simple FUTURE (its own
+# "present" forms), and both aspects carry the gendered past and
+# the imperative. Records with no perfective partner (być, mieć,
+# the modals) keep perfective: null. Always-reflexive verbs store
+# every form WITH the particle (uczę się); the drills move it out
+# of the blank. The old 30 records keep their minimal shape until
+# their pages are fetched for past/imperative.
 with open("data/verbs_mvp_sample.json", encoding="utf-8") as f:
     VERBS = json.load(f)
 
@@ -250,39 +255,173 @@ def build_question(noun, frame, qtype):
     }
 
 
-def build_verb_question(verb, person, qtype):
-    """One present-tense conjugation question: (ja) ___ for robić.
+def verb_drillable(verb):
+    """False for the 3rd-person-only verbs (pattern group G10:
+    boleć, dziać się, padać). Their personal forms exist in the
+    data but are marginal, and a (ja) ___ prompt would teach
+    nobody anything, so they stay in the data and out of drills."""
+    return not (verb.get("pattern") or "").startswith("G10")
+
+
+def split_reflexive(verb, form):
+    """(bare form, suffix shown after the blank). Always-reflexive
+    verbs store forms WITH the particle (uczę się); the drill puts
+    the particle outside the blank — (ja) ___ się — so the answer
+    drills the conjugated stem. Typed answers accept both
+    spellings."""
+    if verb.get("reflexive") == "always" and form.endswith(" się"):
+        return form[:-len(" się")], " się"
+    return form, ""
+
+
+# Person+gender prompts for the past tense: the Polish past agrees
+# with the subject's person AND gender, so (ja, m) zrobiłem but
+# (ja, f) zrobiłam, (my, m) zrobiliśmy but (my, f) zrobiłyśmy. The
+# marginal 1st/2nd person neuter forms (kochałom, kochałoś) exist
+# in the data but stay out of the drill. Tuples are
+# (prompt, sentence person, past block, gender cell).
+PAST_COMBOS = [
+    ("ja, m", "ja", "s1", "m"), ("ja, f", "ja", "s1", "f"),
+    ("ty, m", "ty", "s2", "m"), ("ty, f", "ty", "s2", "f"),
+    ("on", "on", "s3", "m"), ("ona", "ona", "s3", "f"),
+    ("ono", "ono", "s3", "n"),
+    ("my, m", "my", "p1", "vr"), ("my, f", "my", "p1", "nv"),
+    ("wy, m", "wy", "p2", "vr"), ("wy, f", "wy", "p2", "nv"),
+    ("oni", "oni", "p3", "vr"), ("one", "one", "p3", "nv"),
+]
+
+# The verb drill tags. "future" serves the perfective records'
+# stored future (the pair's simple future); the imperfectives'
+# compound future (będę robić / robiłem) is a derived form and is
+# deliberately not drilled yet.
+VERB_TENSES = ("present", "future", "past", "imperative")
+
+
+def build_verb_question(verb, person, qtype, tense="present"):
+    """One conjugation question: (ja) ___ for robić (present) or
+    zagrać (future — the perfective's "present" forms ARE the
+    pair's future).
 
     Reuses the noun question's shape (before/after/noun/english/
     label) so drill.html needs no separate rendering path. The hint
-    shows the aspect pair — robić / zrobić — because the pairing is
-    the lesson; the answer is always the imperfective's present.
+    shows ONLY the tested verb — robić here, zrobić on the future
+    drill — never the aspect pair. Pairing the two in the hint made
+    it ambiguous which aspect's forms to type (tańczyłem or
+    zatańczyłem?); aspect itself is taught in the reference pages,
+    not in the prompt.
     """
-    answer = verb["present"][person]
-    shown = verb["verb"]
-    if verb.get("perfective"):
-        shown += " / " + verb["perfective"]
+    forms = verb[tense]
+    answer, suffix = split_reflexive(verb, forms[person])
     q = {
         "id": uuid.uuid4().hex,
         "type": qtype,
-        "noun": shown,
+        "noun": verb["verb"],
         "english": verb["english"],
         "before": "(" + person + ")",
-        "after": "",
-        "label": "present tense",
+        "after": suffix,
+        # "future simple", not "future tense": this drill serves only
+        # the perfective records' forms (zrobię, czas przyszły
+        # prosty). The compound future (będę robić, czas przyszły
+        # złożony) is a separate later grammar point and saying just
+        # "future" made it unclear which one was being asked for.
+        "label": "future simple" if tense == "future" else tense + " tense",
     }
     if qtype == "choice":
         # Distractors are the SAME verb's other persons: telling
         # robimy from robisz is the skill, not telling robić from
         # czytać.
-        pool = [f for p, f in verb["present"].items() if p != person]
+        pool = []
+        for p, f in forms.items():
+            if p != person:
+                bare, _ = split_reflexive(verb, f)
+                pool.append(bare)
         others = random.sample(pool, min(3, len(pool)))
         q["options"] = random.sample([answer] + others,
                                      len([answer] + others))
-    sentence = person[0].upper() + person[1:] + " " + answer + "."
+    full = forms[person]
+    sentence = person[0].upper() + person[1:] + " " + full + "."
+    accepted = [answer]
+    if suffix:
+        accepted.append(full)
     return q, {
         "noun_id": None,           # verbs don't map onto word_progress
-        "accepted": [answer],
+        "accepted": accepted,
+        "answer": answer,
+        "sentence": sentence,
+    }
+
+
+def build_verb_past_question(verb, combo, qtype):
+    """One past-tense question: (ja, m) ___ zrobiłem for zagrać.
+
+    The past is gendered, so the prompt carries the gender.
+    Distractors are the same verb's other person/gender forms:
+    telling zrobiłem from zrobiłam is the skill.
+    """
+    prompt, person, block, cell = combo
+    flat = {c[0]: verb["past"][c[2]][c[3]] for c in PAST_COMBOS}
+    full = flat[prompt]
+    answer, suffix = split_reflexive(verb, full)
+    q = {
+        "id": uuid.uuid4().hex,
+        "type": qtype,
+        "noun": verb["verb"],
+        "english": verb["english"],
+        "before": "(" + prompt + ")",
+        "after": suffix,
+        "label": "past tense",
+    }
+    if qtype == "choice":
+        pool = []
+        for k, f in flat.items():
+            if k != prompt and f != full and f not in pool:
+                bare, _ = split_reflexive(verb, f)
+                pool.append(bare)
+        others = random.sample(pool, min(3, len(pool)))
+        q["options"] = random.sample([answer] + others,
+                                     len([answer] + others))
+    sentence = (person[0].upper() + person[1:] + " " + full + ".")
+    accepted = [answer]
+    if suffix:
+        accepted.append(full)
+    return q, {
+        "noun_id": None,
+        "accepted": accepted,
+        "answer": answer,
+        "sentence": sentence,
+    }
+
+
+def build_verb_imperative_question(verb, qtype):
+    """One imperative question: (ty) ___! → zagraj. The 2nd person
+    singular is the drilled form; the 1p/2p imperatives (zagrajmy,
+    zagrajcie) are the same-verb distractors."""
+    imp = verb["imperative"]
+    full = imp["ty"]
+    answer, suffix = split_reflexive(verb, full)
+    q = {
+        "id": uuid.uuid4().hex,
+        "type": qtype,
+        "noun": verb["verb"],
+        "english": verb["english"],
+        "before": "(ty)",
+        "after": suffix + "!",
+        "label": "imperative",
+    }
+    if qtype == "choice":
+        pool = []
+        for p in ("my", "wy"):
+            bare, _ = split_reflexive(verb, imp[p])
+            pool.append(bare)
+        q["options"] = random.sample([answer] + pool,
+                                     len([answer] + pool))
+    sentence = full[0].upper() + full[1:] + "!"
+    accepted = [answer]
+    if suffix:
+        accepted.append(full)
+    return q, {
+        "noun_id": None,
+        "accepted": accepted,
         "answer": answer,
         "sentence": sentence,
     }
@@ -548,6 +687,18 @@ TIME_MINUTES = {
     45: "kwadrans", 50: "dziesięć", 55: "pięć",
 }
 
+# Minutes for the o-pattern (o której godzinie?): AT a time always
+# reads its minutes PAST the hour — o piątej dziesięć (5:10), o
+# dziewiątej czterdzieści pięć (9:45) — never the po/za/wpół do/do
+# arithmetic of telling the time. So the plain cardinals cover
+# every bucket, and the quarter is piętnaście, not kwadrans.
+TIME_O_MINUTES = {
+    5: "pięć", 10: "dziesięć", 15: "piętnaście", 20: "dwadzieścia",
+    25: "dwadzieścia pięć", 30: "trzydzieści", 35: "trzydzieści pięć",
+    40: "czterdzieści", 45: "czterdzieści pięć", 50: "pięćdziesiąt",
+    55: "pięćdziesiąt pięć",
+}
+
 
 def hour_forms(hour, case):
     """The hour word(s) a time expression needs, in the case its
@@ -574,6 +725,27 @@ def hour_forms(hour, case):
     if 13 <= hour <= 23:
         forms.append(ORDINALS_BY_NUM[hour - 12]["forms"]["feminine"][col])
     return forms
+
+
+def _hour_traps(target, target_case, accepted):
+    """Three wrong hour words for a choice question: the same hour
+    in the OTHER case first (the case lesson), then the
+    neighbouring hours in both (the arithmetic lesson). Every
+    accepted form (the 12-hour twins included) stays out."""
+    other = "genitive" if target_case == "nominative" else "nominative"
+    traps = []
+    for form in hour_forms(target, other):
+        if form not in accepted and form not in traps:
+            traps.append(form)
+    step = 1
+    while len(traps) < 3 and step <= 24:
+        for h in ((target - step) % 24, (target + step) % 24):
+            for c in ("nominative", "genitive"):
+                for form in hour_forms(h, c):
+                    if form not in accepted and form not in traps:
+                        traps.append(form)
+        step += 1
+    return traps[:3]
 
 
 def build_time_question(hour, minute, direction, qtype):
@@ -661,22 +833,9 @@ def build_time_question(hour, minute, direction, qtype):
         # Traps are the same hour in the OTHER case plus the
         # neighbouring hours in both: telling "po trzynastej" from
         # "po trzynasta" is the case lesson, telling it from
-        # "czternastej" is the arithmetic lesson. Every accepted
-        # form (the 12-hour twins included) is excluded.
-        other = "genitive" if target_case == "nominative" else "nominative"
-        traps = []
-        for form in hour_forms(target, other):
-            if form not in accepted and form not in traps:
-                traps.append(form)
-        step = 1
-        while len(traps) < 3 and step <= 24:
-            for h in ((target - step) % 24, (target + step) % 24):
-                for c in ("nominative", "genitive"):
-                    for form in hour_forms(h, c):
-                        if form not in accepted and form not in traps:
-                            traps.append(form)
-            step += 1
-        q["options"] = random.sample([answer] + traps[:3], 4)
+        # "czternastej" is the arithmetic lesson.
+        q["options"] = random.sample(
+            [answer] + _hour_traps(target, target_case, accepted), 4)
     return q, {
         "noun_id": None,           # time answers don't touch word_progress
         "accepted": accepted,
@@ -709,6 +868,93 @@ def _time_quiz(tags):
     return jsonify({"quiz_id": quiz_id, "questions": questions})
 
 
+def build_o_time_question(hour, minute, direction, qtype):
+    """One at-what-time question (o której godzinie?): o + the
+    feminine locative, the minutes read plainly past the hour —
+    o pierwszej (1:00), o piątej dziesięć (5:10), o dziewiątej
+    czterdzieści pięć (9:45). Noon is o dwunastej (never
+    o południu, the phrase that means "in the afternoon");
+    midnight is o północy. The blank is the hour word, case
+    included; the "en" direction reads the whole phrase back to
+    the clock."""
+    accepted = hour_forms(hour, "locative")
+    answer = accepted[0]
+    minutes = " " + TIME_O_MINUTES[minute] if minute else ""
+    sentence = "O " + answer + minutes + "."
+
+    if direction == "en":
+        digital = f"{hour}:{minute:02d}"
+        if minute == 0:
+            wrong = [f"{(hour + 1) % 24}:00", f"{(hour - 1) % 24}:00",
+                     f"{(hour + 12) % 24}:00"]
+        else:
+            # The mirrored reading (5:10 vs 5:50) is the real trap:
+            # reading backwards is the skill here, not spelling.
+            wrong = [f"{hour}:{60 - minute:02d}",
+                     f"{(hour + 1) % 24}:{minute:02d}",
+                     f"{(hour - 1) % 24}:{minute:02d}"]
+        q = {
+            "id": uuid.uuid4().hex,
+            "type": qtype,
+            "noun": "O której godzinie?",
+            "english": "time",
+            "before": "O " + answer + minutes + " (",
+            "after": ")",
+            "label": "read the clock",
+            "options": random.sample([digital] + wrong, 4),
+        }
+        return q, {
+            "noun_id": None,       # time answers don't touch word_progress
+            "accepted": [digital],
+            "answer": digital,
+            "sentence": "O " + answer + minutes + " (" + digital + ").",
+        }
+
+    q = {
+        "id": uuid.uuid4().hex,
+        "type": qtype,
+        "noun": f"{hour}:{minute:02d}",
+        "english": "time",
+        "before": "O",
+        "after": TIME_O_MINUTES[minute] + "." if minute else ".",
+        "label": "o + locative (at what time)",
+    }
+    if qtype == "choice":
+        # The same traps as telling the time: o piątej vs o piąta
+        # is the case lesson, o piątej vs o szóstej the arithmetic.
+        q["options"] = random.sample(
+            [answer] + _hour_traps(hour, "locative", accepted), 4)
+    return q, {
+        "noun_id": None,           # time answers don't touch word_progress
+        "accepted": accepted,
+        "answer": answer,
+        "sentence": sentence,
+    }
+
+
+def _o_time_quiz(tags):
+    """Ten at-what-time questions (o której godzinie?) over the
+    same 24 hours and five-minute buckets: o + the feminine
+    locative, minutes read plainly past the hour. Same shape as
+    telling the time — mostly digital -> Polish, every third
+    Polish -> digital, choice only — and no level ceiling either."""
+    combos = [(h, m) for h in range(24) for m in TIME_BUCKETS]
+    picked = random.sample(combos, QUIZ_SIZE)
+    questions, key = [], {}
+    for i, (h, m) in enumerate(picked):
+        if i % 3 == 2:
+            direction, qtype = "en", "choice"
+        else:
+            direction = "pl"
+            qtype = "choice" if i % 2 == 0 else "type"
+        question, answer_key = build_o_time_question(h, m, direction, qtype)
+        questions.append(question)
+        key[question["id"]] = answer_key
+    quiz_id = uuid.uuid4().hex
+    QUIZZES[quiz_id] = key
+    return jsonify({"quiz_id": quiz_id, "questions": questions})
+
+
 @app.before_request
 def ensure_user():
     """Give every browser a stable anonymous id."""
@@ -726,7 +972,8 @@ def api_quiz():
       - "culture,<slug>" selects the reading-based quiz of that
         culture item (fill-in-the-blank questions quoting its text)
       - "time" selects the telling-the-time quiz (clock readings
-        to Polish patterns and back)
+        to Polish patterns and back); "time,o" the at-what-time
+        quiz (o + locative)
       - "plural" selects the plural frames (and plural answer forms);
         without it only singular frames are served
       - a gender tag filters nouns; masculine_personal /
@@ -737,23 +984,42 @@ def api_quiz():
     """
     tags = [t.strip() for t in request.args.get("tags", "").split(",") if t.strip()]
 
-    # The time quiz is the fifth question shape: reading a clock,
-    # not declining a noun. It branches off before everything else
-    # because its tag list is closed on purpose (a test section):
-    # "time" alone is the drill, anything else 400s — including
-    # combinations that other branches would happily claim.
+    # The time quizzes are the fifth question shape: reading a
+    # clock, not declining a noun. They branch off before
+    # everything else because the tag list is closed on purpose
+    # (a test section): "time" alone and "time,o" are the drills,
+    # anything else 400s — including combinations that other
+    # branches would happily claim.
     if "time" in tags:
-        if set(tags) != {"time"}:
-            return jsonify({"error": "the time drill takes no other tags yet"}), 400
-        return _time_quiz(tags)
+        if set(tags) == {"time"}:
+            return _time_quiz(tags)
+        if set(tags) == {"time", "o"}:
+            return _o_time_quiz(tags)
+        return jsonify({"error": "the time drill takes no other tags yet"}), 400
 
-    # The verb quiz is a different question shape (conjugation, not
-    # case), so it branches off before any of the noun machinery.
-    # The CEFR ceiling applies here too: all 30 verbs are labeled
-    # A1 today, so a ceiling never excludes anything yet, but future
-    # verb batches can add harder words.
-    if "present" in tags:
-        verbs = VERBS
+    # The verb quizzes are a different question shape (conjugation,
+    # not case), so they branch off before any of the noun
+    # machinery. Four tenses share one branch: "present" drills the
+    # imperfective records, "future" the perfective records (their
+    # stored future), "past" the gendered past of whichever records
+    # have it, "imperative" the 2sg forms. The CEFR ceiling applies
+    # here too; asking for two tenses at once is a 400.
+    tense = next((t for t in VERB_TENSES if t in tags), None)
+    if tense is not None:
+        if len([t for t in VERB_TENSES if t in tags]) > 1:
+            return jsonify({"error": "one verb tense per drill"}), 400
+        if tense == "present":
+            verbs = [v for v in VERBS
+                     if v["aspect"] == "imperfective" and verb_drillable(v)]
+        elif tense == "future":
+            verbs = [v for v in VERBS if v["aspect"] == "perfective"]
+        elif tense == "past":
+            verbs = [v for v in VERBS
+                     if "past" in v and verb_drillable(v)]
+        else:   # imperative
+            verbs = [v for v in VERBS
+                     if (v.get("imperative") or {}).get("ty")
+                     and verb_drillable(v)]
         for t in tags:
             if t in ("regular", "irregular"):
                 verbs = [v for v in verbs if v.get("class") == t]
@@ -766,9 +1032,18 @@ def api_quiz():
         picked = random.sample(verbs, min(QUIZ_SIZE, len(verbs)))
         questions, key = [], {}
         for i, verb in enumerate(picked):
-            person = random.choice(PERSONS)
             qtype = "choice" if i % 2 == 0 else "type"
-            question, answer_key = build_verb_question(verb, person, qtype)
+            if tense in ("present", "future"):
+                person = random.choice(PERSONS)
+                question, answer_key = build_verb_question(
+                    verb, person, qtype, tense)
+            elif tense == "past":
+                combo = random.choice(PAST_COMBOS)
+                question, answer_key = build_verb_past_question(
+                    verb, combo, qtype)
+            else:
+                question, answer_key = build_verb_imperative_question(
+                    verb, qtype)
             questions.append(question)
             key[question["id"]] = answer_key
 
@@ -1014,7 +1289,17 @@ REFERENCE_TEMPLATES = {
     "present":               "references/present_all.html",
     "present,regular":       "references/present_all.html",
     "present,irregular":     "references/present_all.html",
+    "future":                "references/future_all.html",
+    "future,regular":        "references/future_all.html",
+    "future,irregular":      "references/future_all.html",
+    "past":                  "references/past_all.html",
+    "past,regular":          "references/past_all.html",
+    "past,irregular":        "references/past_all.html",
+    "imperative":            "references/imperative_all.html",
+    "imperative,regular":    "references/imperative_all.html",
+    "imperative,irregular":  "references/imperative_all.html",
     "time":                 "references/time.html",
+    "time,o":               "references/time_o.html",
 }
 
 # English and Polish names for every case the drill page might be
@@ -1031,12 +1316,21 @@ CASE_META = {
 }
 
 # The verb drills aren't a case, but they ride the same metadata
-# route into drill.html (title, Polish tag, subtitle word).
-PRESENT_META = ("Present tense", "czas teraźniejszy")
+# route into drill.html (title, Polish tag, subtitle word). One
+# pair per tense, so the same page serves all four verb drills.
+VERB_META = {
+    "present":   ("Present tense",  "czas teraźniejszy"),
+    "future":    ("Future simple",  "czas przyszły prosty"),
+    "past":      ("Past tense",     "czas przeszły"),
+    "imperative": ("Imperative",    "tryb rozkazujący"),
+}
 
 # The time drill rides the same metadata route into drill.html
-# (title, the Polish question it answers).
+# (title, the Polish question it answers). The o-drill has its
+# own pair: it answers a different question (when?) with its own
+# pattern (o + locative).
 TIME_META = ("Telling time", "która godzina?")
+O_TIME_META = ("At what time", "o której godzinie?")
 
 
 @app.get("/drill")
@@ -1060,10 +1354,11 @@ def drill():
             case_en, case_pl = "Culture", "kultura"
         ref = "references/culture_text.html"
     else:
-        if "present" in raw_tags:
-            case_en, case_pl = PRESENT_META
+        verb_tag = next((t for t in VERB_TENSES if t in raw_tags), None)
+        if verb_tag is not None:
+            case_en, case_pl = VERB_META[verb_tag]
         elif "time" in raw_tags:
-            case_en, case_pl = TIME_META
+            case_en, case_pl = O_TIME_META if "o" in raw_tags else TIME_META
         else:
             case = next((t for t in raw_tags if t in CASE_META), "genitive")
             case_en, case_pl = CASE_META[case]

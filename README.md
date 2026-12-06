@@ -19,7 +19,9 @@ bit by bit. All sections are currently works in progress.
 
 
 Intending to add more sections for grammar and diverse content beyond just
-grammar: the homepage is now organized in tabs — **Grammar drills**,
+grammar: the homepage is now organized in tabs — **Cases** (the case
+drills), **Verbs** (the tense drills: present, future simple, past,
+imperative),
 **Time** (telling the time now; days of the week, months and date
 phrases to follow) and
 **Culture** (reading pages whose text becomes their own quiz, starting
@@ -104,14 +106,28 @@ schema.sql                  word_progress / daily_activity / user_settings /
                             vocab_cards (spaced-repetition state)
 data/nouns_mvp_sample.json   844 nouns with full declensions (MVP sample,
                             a larger set is planned)
-data/verbs_mvp_sample.json   30 imperfective/perfective verb pairs with
-                            present-tense conjugations (MVP sample)
-data/adjectives_mvp_sample.json  15 adjectives with full declensions
+data/verbs_mvp_sample.json   166 verb records: aspect pairs stored as
+                            separate entries (96 imperfective +
+                            70 perfective), with present/future
+                            conjugations, gendered past tense,
+                            and the 2sg imperative
+data/adjectives_mvp_sample.json  161 adjectives with full declensions
                             (singular × 4 gender columns, plural ×
                             2 class columns, 7 cases each) and two
                             curated noun-pair lists: noun_ids for the
                             genitive drill, noun_ids_plural for the
-                            nominative-plural drill
+                            nominative-plural drill. The original 15
+                            sample words plus adjective batch 1: 146
+                            A1 gap-fill adjectives (colors, weather,
+                            size and physical, feelings, quality and
+                            opinion, position and time) fetched from
+                            pl.wiktionary via scripts/fetch_wiktionary_raw.sh.
+                            Collision headwords are kept as separate
+                            records per English gloss (zły = bad/angry/
+                            wrong, wolny = slow/free, wysoki = tall/high),
+                            each record with its own 3-7 curated drill
+                            nouns covering all gender columns. Excited
+                            (podekscytowany) is queued for a later fetch.
 data/ordinals_mvp_sample.json  ordinals 1-31 (the fifth content type):
                             masculine/feminine/neuter cells the time
                             and date drills need, compounds (21-29,
@@ -171,34 +187,72 @@ noun needs it set — the frames then stay correct without edits.
 
 Polish usually pairs one English verb with two: an imperfective
 (`robić`, ongoing/habitual) and a perfective (`zrobić`, completed).
-The present tense exists only for the imperfective half — a
-perfective's "present" forms are the future of the pair — so only
-the imperfective member conjugates in the present drills.
+Each half is its own record, cross-referenced through the
+`perfective` / `imperfective` fields. The present tense exists only
+for the imperfective half, so an imperfective record stores its
+`present`; a perfective record stores its `future` instead (a
+perfective's "present" forms are the future of the pair). Both
+aspects carry the gendered `past` and the `imperative`.
 
 ```json
 {
-  "id": 6,
-  "verb": "robić",
+  "id": 31,
+  "verb": "biegać",
   "aspect": "imperfective",
-  "perfective": "zrobić",
-  "english": "to do, to make",
+  "perfective": null,
+  "imperfective": null,
+  "english": "run",
   "class": "regular",
-  "present": { "ja": "robię", "ty": "robisz", "on": "robi",
-               "my": "robimy", "wy": "robicie", "oni": "robią" }
+  "reflexive": "no",
+  "pattern": "G1 -am/-asz",
+  "present": { "ja": "biegam", "ty": "biegasz", "on": "biega",
+               "my": "biegamy", "wy": "biegacie", "oni": "biegają" },
+  "past": { "s1": { "m": "biegałem", "f": "biegałam" },
+            "s2": { "m": "biegałeś", "f": "biegałaś" },
+            "s3": { "m": "biegał", "f": "biegała", "n": "biegało" },
+            "p1": { "vr": "biegaliśmy", "nv": "biegałyśmy" },
+            "p2": { "vr": "biegaliście", "nv": "biegałyście" },
+            "p3": { "vr": "biegali", "nv": "biegały" },
+            "impers": "biegano" },
+  "imperative": { "ty": "biegaj", "my": "biegajmy", "wy": "biegajcie" },
+  "cefr": "A1"
 }
 ```
+
+The past block is keyed by person (`s1`-`s3` singular, `p1`-`p3`
+plural) and gender (`m` masculine, `f` feminine, `n` neuter in the
+3rd singular; plural splits `vr` personal-masculine, `nv`
+non-masculine). The past drill prompts the 13 ordinary combinations
+(ja/ty × m/f, on/ona/ono, my/wy/oni/one) and skips the rare
+neuter first/second person forms. The validator requires the full
+shape whenever `past` is present, and every verb that has an
+imperative at all must have the `ty` cell. A handful of third-person-only verbs
+(`boleć`, `dziać się`, `padać`, pattern `G10 3rd person only`) are
+excluded from every verb drill; their `ja` cell cannot be prompted.
 
 Unpaired verbs (the modals `być`, `mieć`, `móc`, `musieć`, `chcieć`,
 plus `wiedzieć`, which has no perfective partner)
 have `"perfective": null`. The `class` field (`regular` /
-`irregular`) drives the home-page drill split.
+`irregular`) drives the home-page drill split. The 24 perfective
+partners of the original 30 verbs (`zrobić`, `powiedzieć`, ...)
+inherit their English gloss, CEFR band, and class from their
+imperfective partner. The `pattern` field (conjugation group,
+`G1`-`G12`) is filled on the batch-3 records and stays `null` on
+the older records until they are enriched.
 
 ## API
 
 - `GET /api/quiz?tags=case,gender,frame-tag` — 10 questions, no answers.
   Add `plural` to the tags for plural drills (`tags=genitive,plural`).
 - `GET /api/quiz?tags=present` — the verb-conjugation quiz instead of
-  the noun quiz; add `regular` / `irregular` to filter.
+  the noun quiz; add `regular` / `irregular` to filter. The same
+  endpoint serves the other verb drills with `tags=future`
+  (the **future simple**, czas przyszły prosty: perfective
+  records, their stored forms, zrobię — the compound future
+  będę robić is a separate later grammar point and is not
+  drilled), `tags=past` (gendered
+  past: prompts like `(ja, f)` → `robiłam`), and `tags=imperative`
+  (the 2sg forms). Two verb tenses in one request are a 400.
   Verb answers count toward the daily goals but not the per-word
   progress table (verbs get their own progress shape later).
 - `GET /api/quiz?tags=nominative,plural` — the noun-plural drill:
@@ -232,6 +286,14 @@ have `"perfective": null`. The `class` field (`regular` /
   taught after noon with the 12-hour twin accepted; `południe` and
   `północ` are noon and midnight. Time answers count toward the
   daily goals but not the per-word progress table.
+- `GET /api/quiz?tags=time,o` — the at-what-time quiz (`o której
+  godzinie?`, same closed-list rule): `o` + the feminine locative of
+  the hour ordinal, minutes read plainly past the hour — `o pierwszej`
+  (1:00), `o piątej dziesięć` (5:10), `o dziewiątej czterdzieści pięć`
+  (9:45), never the `po`/`za` backwards arithmetic. Noon is
+  `o dwunastej` (never `o południu`); midnight is `o północy` (ordinal
+  twin accepted); after noon the 12-hour twin is accepted too. Answers
+  count toward the daily goals but not the per-word progress table.
 - `POST /api/answer` — `{quiz_id, question_id, response}` →
   `{correct, answer, sentence}`.
 - `GET /vocab` — the spaced-repetition player (no data in the page;
@@ -267,8 +329,9 @@ The data already carries all 7 cases, so no data changes are needed.
   under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
   This project's derived data files (`data/*.json`) carry that license
   along with this attribution.
-- **Verb conjugations**: the present-tense tables and imperfective/
-  perfective pairings were extracted from
+- **Verb conjugations**: the present/future tables, gendered past
+  tense, imperatives, and imperfective/perfective pairings were
+  extracted from
   [en.wiktionary.org](https://en.wiktionary.org) (same license family,
   CC BY-SA 3.0), because its Polish verb tables expose all six
   persons in one extractable table.

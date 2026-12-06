@@ -36,7 +36,7 @@
   /* Scoreboard stats reuse the drill-card look; the big number is
      the fact, the small label says what it measures. */
   .stat b { display: block; font-size: 1.3rem; margin-bottom: 2px; }
-  /* Tabs: the site's five sections — grammar drills, time,
+  /* Tabs: the site's six sections — cases, verbs, time,
      culture, dictation, vocab. The pills only switch which pane is visible. */
   .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 20px; }
   .tabs button { padding: 10px 20px; border: 1px solid #d1d5db; background: #fff;
@@ -49,7 +49,7 @@
 <body>
 <main class="wrap">
   <h1>Polish Grammar <span class="tag">gramatyka</span></h1>
-  <p class="page-subtitle">Case drills on 844 common nouns with full declensions, plus present-tense verb drills.</p>
+  <p class="page-subtitle">Case drills on 844 common nouns with full declensions, plus verb drills in four tenses.</p>
 
   <!-- Scoreboard: every number here is DERIVED at read time from
        the facts in SQLite. Nothing below is stored as a number. -->
@@ -67,10 +67,11 @@
     </div>
   </section>
 
-  <!-- Tabs: three sections of the site. Grammar stays the default,
+  <!-- Tabs: six sections of the site. Cases stays the default,
        so the page opens exactly as it did before. -->
   <nav class="tabs">
-    <button class="active" data-pane="grammar">Grammar drills</button>
+    <button class="active" data-pane="grammar">Cases</button>
+    <button data-pane="verbs">Verbs</button>
     <button data-pane="time">Time</button>
     <button data-pane="culture">Culture</button>
     <button data-pane="dictation">Dictation</button>
@@ -232,14 +233,23 @@
       <a href="/drill?tags=vocative,plural">Plural persons <small>panie, chłopcy…</small></a>
     </div>
   </section>
+  </div>
+  </section>
 
+  <!-- Verbs: the tense drills, one pane of their own. The card
+       holds the aspect-pair explainer, the present-tense pattern
+       table and the four tenses' drill links. -->
+  <section class="pane" id="pane-verbs">
+  <div class="cards">
   <section class="card">
     <h2>Present tense (czas teraźniejszy) — verbs</h2>
     <p style="margin:0 0 8px; font-size:.95rem; color:#374151;">
       Polish usually pairs one English verb with two: an <b>imperfective</b>
       (robić — ongoing or habitual) and a <b>perfective</b> (zrobić —
-      completed). The present tense exists only for the imperfective half,
-      so drills conjugate robić, never zrobić.
+      completed). Each half is its own entry in the site's verb list.
+      The present tense exists only
+      for the imperfective half, so these drills conjugate robić,
+      never zrobić.
     </p>
     <table>
       <tr><th>Pattern</th><th>Singular <small>ja, ty, on</small></th><th>Plural <small>my, wy, oni</small></th></tr>
@@ -251,9 +261,22 @@
 
     <h2>Present tense drills</h2>
     <div class="drills">
-      <a href="/drill?tags=present">All 30 verbs <small>ja → oni, mixed</small></a>
+      <a href="/drill?tags=present">All 93 verbs <small>ja → oni, mixed</small></a>
       <a href="/drill?tags=present,regular">Regular verbs <small>robić, czytać, pisać…</small></a>
       <a href="/drill?tags=present,irregular">Irregular verbs <small>być, mieć, iść, jeść…</small></a>
+    </div>
+
+    <h2>Future simple, past, imperative drills</h2>
+    <div class="drills">
+      <a href="/drill?tags=future">Future simple <small>the perfective future: zrobię → zrobią, not będę robić</small></a>
+      <a href="/drill?tags=future,regular">Future simple, regular <small>zrobię, kupię, powiem…</small></a>
+      <a href="/drill?tags=future,irregular">Future simple, irregular <small>pójdę, wezmę, przyjdę…</small></a>
+      <a href="/drill?tags=past">Past tense <small>byłem/byłam → były</small></a>
+      <a href="/drill?tags=past,regular">Past regular <small>robiłem, zrobiła…</small></a>
+      <a href="/drill?tags=past,irregular">Past irregular <small>był, szedł, poszedła…</small></a>
+      <a href="/drill?tags=imperative">Imperative <small>zrób, czytaj, idź…</small></a>
+      <a href="/drill?tags=imperative,regular">Imperative regular <small>zrób, pisz, kup…</small></a>
+      <a href="/drill?tags=imperative,irregular">Imperative irregular <small>bądź, jedz, weź…</small></a>
     </div>
   </section>
   </div>
@@ -279,17 +302,16 @@
           <tr><th>za + nominative</th><td>Jest za dziesięć dziewiąta. <small>(8:50)</small></td></tr>
           <tr><th>do + genitive</th><td>Jest dziesięć do dziewiątej. <small>(8:50)</small></td></tr>
           <tr><th>noon / midnight</th><td>Jest południe. / Jest północ. <small>(12:00 / 0:00)</small></td></tr>
+          <tr><th>o + locative</th><td>O pierwszej. / O piątej dziesięć. <small>(1:00 / 5:10)</small></td></tr>
         </table>
 
         <h2>Telling time drills</h2>
         <div class="drills">
           <a href="/drill?tags=time">Telling the time <small>The current time</small></a>
-          <a href="/drill?tags=instrumental">Time words in the instrumental <small>Placeholder</small></a>
-          <a href="/drill?tags=accusative">…and in the accusative <small>Placeholder</small></a>
+          <a href="/drill?tags=time,o">At what time? o + locative <small>o pierwszej, o piątej dziesięć…</small></a>
         </div>
         <p style="margin:12px 0 0; font-size:.9rem; color:#6b7280;">
-          Coming next: o + time (<b>o piątej</b>, at five), the days of
-          the week, the months and date phrases.
+          Coming next: the days of the week, the months and date phrases.
         </p>
       </section>
     </div>

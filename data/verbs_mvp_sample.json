@@ -4,8 +4,10 @@
     "verb": "być",
     "aspect": "imperfective",
     "perfective": null,
+    "imperfective": null,
     "english": "to be",
     "class": "irregular",
+    "reflexive": "no",
     "present": {
       "ja": "jestem",
       "ty": "jesteś",
@@ -21,8 +23,10 @@
     "verb": "mieć",
     "aspect": "imperfective",
     "perfective": null,
+    "imperfective": null,
     "english": "to have",
     "class": "irregular",
+    "reflexive": "no",
     "present": {
       "ja": "mam",
       "ty": "masz",
@@ -38,8 +42,10 @@
     "verb": "móc",
     "aspect": "imperfective",
     "perfective": null,
+    "imperfective": null,
     "english": "can, to be able to",
     "class": "irregular",
+    "reflexive": "no",
     "present": {
       "ja": "mogę",
       "ty": "możesz",
@@ -55,8 +61,10 @@
     "verb": "musieć",
     "aspect": "imperfective",
     "perfective": null,
+    "imperfective": null,
     "english": "to have to, must",
     "class": "regular",
+    "reflexive": "no",
     "present": {
       "ja": "muszę",
       "ty": "musisz",
@@ -72,8 +80,10 @@
     "verb": "chcieć",
     "aspect": "imperfective",
     "perfective": null,
+    "imperfective": null,
     "english": "to want",
     "class": "irregular",
+    "reflexive": "no",
     "present": {
       "ja": "chcę",
       "ty": "chcesz",
@@ -89,8 +99,10 @@
     "verb": "robić",
     "aspect": "imperfective",
     "perfective": "zrobić",
+    "imperfective": null,
     "english": "to do, to make",
     "class": "regular",
+    "reflexive": "no",
     "present": {
       "ja": "robię",
       "ty": "robisz",
@@ -106,8 +118,10 @@
     "verb": "mówić",
     "aspect": "imperfective",
     "perfective": "powiedzieć",
+    "imperfective": null,
     "english": "to speak, to say",
     "class": "regular",
+    "reflexive": "no",
     "present": {
       "ja": "mówię",
       "ty": "mówisz",
@@ -123,8 +137,10 @@
     "verb": "widzieć",
     "aspect": "imperfective",
     "perfective": "zobaczyć",
+    "imperfective": null,
     "english": "to see",
     "class": "regular",
+    "reflexive": "no",
     "present": {
       "ja": "widzę",
       "ty": "widzisz",
@@ -140,8 +156,10 @@
     "verb": "czytać",
     "aspect": "imperfective",
     "perfective": "przeczytać",
+    "imperfective": null,
     "english": "to read",
     "class": "regular",
+    "reflexive": "no",
     "present": {
       "ja": "czytam",
       "ty": "czytasz",
@@ -157,8 +175,10 @@
     "verb": "pisać",
     "aspect": "imperfective",
     "perfective": "napisać",
+    "imperfective": null,
     "english": "to write",
     "class": "regular",
+    "reflexive": "no",
     "present": {
       "ja": "piszę",
       "ty": "piszesz",
@@ -174,8 +194,10 @@
     "verb": "kupować",
     "aspect": "imperfective",
     "perfective": "kupić",
+    "imperfective": null,
     "english": "to buy",
     "class": "regular",
+    "reflexive": "no",
     "present": {
       "ja": "kupuję",
       "ty": "kupujesz",
@@ -191,8 +213,10 @@
     "verb": "dawać",
     "aspect": "imperfective",
     "perfective": "dać",
+    "imperfective": null,
     "english": "to give",
     "class": "regular",
+    "reflexive": "no",
     "present": {
       "ja": "daję",
       "ty": "dajesz",
@@ -208,8 +232,10 @@
     "verb": "iść",
     "aspect": "imperfective",
     "perfective": "pójść",
+    "imperfective": null,
     "english": "to go",
     "class": "irregular",
+    "reflexive": "no",
     "present": {
       "ja": "idę",
       "ty": "idziesz",
@@ -225,8 +251,10 @@
     "verb": "jeść",
     "aspect": "imperfective",
     "perfective": "zjeść",
+    "imperfective": null,
     "english": "to eat",
     "class": "irregular",
+    "reflexive": "no",
     "present": {
       "ja": "jem",
       "ty": "jesz",
@@ -242,8 +270,10 @@
     "verb": "pić",
     "aspect": "imperfective",
     "perfective": "wypić",
+    "imperfective": null,
     "english": "to drink",
     "class": "regular",
+    "reflexive": "no",
     "present": {
       "ja": "piję",
       "ty": "pijesz",
@@ -259,8 +289,10 @@
     "verb": "wiedzieć",
     "aspect": "imperfective",
     "perfective": null,
+    "imperfective": null,
     "english": "to know (a fact)",
     "class": "irregular",
+    "reflexive": "no",
     "present": {
       "ja": "wiem",
       "ty": "wiesz",
@@ -276,8 +308,10 @@
     "verb": "przychodzić",
     "aspect": "imperfective",
     "perfective": "przyjść",
+    "imperfective": null,
     "english": "to come",
     "class": "regular",
+    "reflexive": "no",
     "present": {
       "ja": "przychodzę",
       "ty": "przychodzisz",
@@ -293,8 +327,10 @@
     "verb": "jechać",
     "aspect": "imperfective",
     "perfective": "pojechać",
+    "imperfective": null,
     "english": "to go (by vehicle)",
     "class": "irregular",
+    "reflexive": "no",
     "present": {
       "ja": "jadę",
       "ty": "jedziesz",
@@ -310,8 +346,10 @@
     "verb": "brać",
     "aspect": "imperfective",
     "perfective": "wziąć",
+    "imperfective": null,
     "english": "to take",
     "class": "irregular",
+    "reflexive": "no",
     "present": {
       "ja": "biorę",
       "ty": "bierzesz",
@@ -327,8 +365,10 @@
     "verb": "pomagać",
     "aspect": "imperfective",
     "perfective": "pomóc",
+    "imperfective": null,
     "english": "to help",
     "class": "regular",
+    "reflexive": "no",
     "present": {
       "ja": "pomagam",
       "ty": "pomagasz",
@@ -344,8 +384,10 @@
     "verb": "słyszeć",
     "aspect": "imperfective",
     "perfective": "usłyszeć",
+    "imperfective": null,
     "english": "to hear",
     "class": "regular",
+    "reflexive": "no",
     "present": {
       "ja": "słyszę",
       "ty": "słyszysz",
@@ -361,8 +403,10 @@
     "verb": "rozumieć",
     "aspect": "imperfective",
     "perfective": "zrozumieć",
+    "imperfective": null,
     "english": "to understand",
     "class": "irregular",
+    "reflexive": "no",
     "present": {
       "ja": "rozumiem",
       "ty": "rozumiesz",
@@ -378,8 +422,10 @@
     "verb": "zaczynać",
     "aspect": "imperfective",
     "perfective": "zacząć",
+    "imperfective": null,
     "english": "to start, to begin",
     "class": "regular",
+    "reflexive": "no",
     "present": {
       "ja": "zaczynam",
       "ty": "zaczynasz",
@@ -395,8 +441,10 @@
     "verb": "kończyć",
     "aspect": "imperfective",
     "perfective": "skończyć",
+    "imperfective": null,
     "english": "to finish, to end",
     "class": "regular",
+    "reflexive": "no",
     "present": {
       "ja": "kończę",
       "ty": "kończysz",
@@ -412,8 +460,10 @@
     "verb": "spotykać",
     "aspect": "imperfective",
     "perfective": "spotkać",
+    "imperfective": null,
     "english": "to meet",
     "class": "regular",
+    "reflexive": "no",
     "present": {
       "ja": "spotykam",
       "ty": "spotykasz",
@@ -429,8 +479,10 @@
     "verb": "czekać",
     "aspect": "imperfective",
     "perfective": "poczekać",
+    "imperfective": null,
     "english": "to wait",
     "class": "regular",
+    "reflexive": "no",
     "present": {
       "ja": "czekam",
       "ty": "czekasz",
@@ -446,8 +498,10 @@
     "verb": "zapytywać",
     "aspect": "imperfective",
     "perfective": "zapytać",
+    "imperfective": null,
     "english": "to ask",
     "class": "regular",
+    "reflexive": "no",
     "present": {
       "ja": "zapytuję",
       "ty": "zapytujesz",
@@ -463,8 +517,10 @@
     "verb": "odpowiadać",
     "aspect": "imperfective",
     "perfective": "odpowiedzieć",
+    "imperfective": null,
     "english": "to answer",
     "class": "regular",
+    "reflexive": "no",
     "present": {
       "ja": "odpowiadam",
       "ty": "odpowiadasz",
@@ -480,8 +536,10 @@
     "verb": "otwierać",
     "aspect": "imperfective",
     "perfective": "otworzyć",
+    "imperfective": null,
     "english": "to open",
     "class": "regular",
+    "reflexive": "no",
     "present": {
       "ja": "otwieram",
       "ty": "otwierasz",
@@ -497,8 +555,10 @@
     "verb": "wracać",
     "aspect": "imperfective",
     "perfective": "wrócić",
+    "imperfective": null,
     "english": "to come back, to return",
     "class": "regular",
+    "reflexive": "no",
     "present": {
       "ja": "wracam",
       "ty": "wracasz",
@@ -508,5 +568,7821 @@
       "oni": "wracają"
     },
     "cefr": "A1"
+  },
+  {
+    "id": 31,
+    "verb": "biegać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "run",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G1 -am/-asz",
+    "present": {
+      "ja": "biegam",
+      "ty": "biegasz",
+      "on": "biega",
+      "my": "biegamy",
+      "wy": "biegacie",
+      "oni": "biegają"
+    },
+    "past": {
+      "s1": {
+        "m": "biegałem",
+        "f": "biegałam",
+        "n": "biegałom"
+      },
+      "s2": {
+        "m": "biegałeś",
+        "f": "biegałaś",
+        "n": "biegałoś"
+      },
+      "s3": {
+        "m": "biegał",
+        "f": "biegała",
+        "n": "biegało"
+      },
+      "p1": {
+        "vr": "biegaliśmy",
+        "nv": "biegałyśmy"
+      },
+      "p2": {
+        "vr": "biegaliście",
+        "nv": "biegałyście"
+      },
+      "p3": {
+        "vr": "biegali",
+        "nv": "biegały"
+      },
+      "impers": "biegano"
+    },
+    "imperative": {
+      "ty": "biegaj",
+      "my": "biegajmy",
+      "wy": "biegajcie"
+    },
+    "cefr": "A1",
+    "notes": "iterative/multidirectional; no perfective",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 32,
+    "verb": "grać",
+    "aspect": "imperfective",
+    "perfective": "zagrać",
+    "imperfective": null,
+    "english": "play",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G1 -am/-asz",
+    "present": {
+      "ja": "gram",
+      "ty": "grasz",
+      "on": "gra",
+      "my": "gramy",
+      "wy": "gracie",
+      "oni": "grają"
+    },
+    "past": {
+      "s1": {
+        "m": "grałem",
+        "f": "grałam",
+        "n": "grałom"
+      },
+      "s2": {
+        "m": "grałeś",
+        "f": "grałaś",
+        "n": "grałoś"
+      },
+      "s3": {
+        "m": "grał",
+        "f": "grała",
+        "n": "grało"
+      },
+      "p1": {
+        "vr": "graliśmy",
+        "nv": "grałyśmy"
+      },
+      "p2": {
+        "vr": "graliście",
+        "nv": "grałyście"
+      },
+      "p3": {
+        "vr": "grali",
+        "nv": "grały"
+      },
+      "impers": "grano"
+    },
+    "imperative": {
+      "ty": "graj",
+      "my": "grajmy",
+      "wy": "grajcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 33,
+    "verb": "kochać",
+    "aspect": "imperfective",
+    "perfective": "pokochać",
+    "imperfective": null,
+    "english": "love",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G1 -am/-asz",
+    "present": {
+      "ja": "kocham",
+      "ty": "kochasz",
+      "on": "kocha",
+      "my": "kochamy",
+      "wy": "kochacie",
+      "oni": "kochają"
+    },
+    "past": {
+      "s1": {
+        "m": "kochałem",
+        "f": "kochałam",
+        "n": "kochałom"
+      },
+      "s2": {
+        "m": "kochałeś",
+        "f": "kochałaś",
+        "n": "kochałoś"
+      },
+      "s3": {
+        "m": "kochał",
+        "f": "kochała",
+        "n": "kochało"
+      },
+      "p1": {
+        "vr": "kochaliśmy",
+        "nv": "kochałyśmy"
+      },
+      "p2": {
+        "vr": "kochaliście",
+        "nv": "kochałyście"
+      },
+      "p3": {
+        "vr": "kochali",
+        "nv": "kochały"
+      },
+      "impers": "kochano"
+    },
+    "imperative": {
+      "ty": "kochaj",
+      "my": "kochajmy",
+      "wy": "kochajcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 34,
+    "verb": "latać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "fly",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G1 -am/-asz",
+    "present": {
+      "ja": "latam",
+      "ty": "latasz",
+      "on": "lata",
+      "my": "latamy",
+      "wy": "latacie",
+      "oni": "latają"
+    },
+    "past": {
+      "s1": {
+        "m": "latałem",
+        "f": "latałam",
+        "n": "latałom"
+      },
+      "s2": {
+        "m": "latałeś",
+        "f": "latałaś",
+        "n": "latałoś"
+      },
+      "s3": {
+        "m": "latał",
+        "f": "latała",
+        "n": "latało"
+      },
+      "p1": {
+        "vr": "lataliśmy",
+        "nv": "latałyśmy"
+      },
+      "p2": {
+        "vr": "lataliście",
+        "nv": "latałyście"
+      },
+      "p3": {
+        "vr": "latali",
+        "nv": "latały"
+      },
+      "impers": "latano"
+    },
+    "imperative": {
+      "ty": "lataj",
+      "my": "latajmy",
+      "wy": "latajcie"
+    },
+    "cefr": "A1",
+    "notes": "iterative; no perfective",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 35,
+    "verb": "mieszkać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "live, reside",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G1 -am/-asz",
+    "present": {
+      "ja": "mieszkam",
+      "ty": "mieszkasz",
+      "on": "mieszka",
+      "my": "mieszkamy",
+      "wy": "mieszkacie",
+      "oni": "mieszkają"
+    },
+    "past": {
+      "s1": {
+        "m": "mieszkałem",
+        "f": "mieszkałam",
+        "n": "mieszkałom"
+      },
+      "s2": {
+        "m": "mieszkałeś",
+        "f": "mieszkałaś",
+        "n": "mieszkałoś"
+      },
+      "s3": {
+        "m": "mieszkał",
+        "f": "mieszkała",
+        "n": "mieszkało"
+      },
+      "p1": {
+        "vr": "mieszkaliśmy",
+        "nv": "mieszkałyśmy"
+      },
+      "p2": {
+        "vr": "mieszkaliście",
+        "nv": "mieszkałyście"
+      },
+      "p3": {
+        "vr": "mieszkali",
+        "nv": "mieszkały"
+      },
+      "impers": "mieszkano"
+    },
+    "imperative": {
+      "ty": "mieszkaj",
+      "my": "mieszkajmy",
+      "wy": "mieszkajcie"
+    },
+    "cefr": "A1",
+    "notes": "no pure pf; zamieszkać = move in (sense-shifted)",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 36,
+    "verb": "nazywać się",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "be called",
+    "class": "regular",
+    "reflexive": "always",
+    "pattern": "G1 -am/-asz",
+    "present": {
+      "ja": "nazywam się",
+      "ty": "nazywasz się",
+      "on": "nazywa się",
+      "my": "nazywamy się",
+      "wy": "nazywacie się",
+      "oni": "nazywają się"
+    },
+    "past": {
+      "s1": {
+        "m": "nazywałem się",
+        "f": "nazywałam się",
+        "n": "nazywałom się"
+      },
+      "s2": {
+        "m": "nazywałeś się",
+        "f": "nazywałaś się",
+        "n": "nazywałoś się"
+      },
+      "s3": {
+        "m": "nazywał się",
+        "f": "nazywała się",
+        "n": "nazywało się"
+      },
+      "p1": {
+        "vr": "nazywaliśmy się",
+        "nv": "nazywałyśmy się"
+      },
+      "p2": {
+        "vr": "nazywaliście się",
+        "nv": "nazywałyście się"
+      },
+      "p3": {
+        "vr": "nazywali się",
+        "nv": "nazywały się"
+      },
+      "impers": "nazywano się"
+    },
+    "imperative": {
+      "ty": "nazywaj się",
+      "my": "nazywajmy się",
+      "wy": "nazywajcie się"
+    },
+    "cefr": "A1",
+    "notes": "no perfective",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 37,
+    "verb": "odpoczywać",
+    "aspect": "imperfective",
+    "perfective": "odpocząć",
+    "imperfective": null,
+    "english": "rest",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G1 -am/-asz",
+    "present": {
+      "ja": "odpoczywam",
+      "ty": "odpoczywasz",
+      "on": "odpoczywa",
+      "my": "odpoczywamy",
+      "wy": "odpoczywacie",
+      "oni": "odpoczywają"
+    },
+    "past": {
+      "s1": {
+        "m": "odpoczywałem",
+        "f": "odpoczywałam",
+        "n": "odpoczywałom"
+      },
+      "s2": {
+        "m": "odpoczywałeś",
+        "f": "odpoczywałaś",
+        "n": "odpoczywałoś"
+      },
+      "s3": {
+        "m": "odpoczywał",
+        "f": "odpoczywała",
+        "n": "odpoczywało"
+      },
+      "p1": {
+        "vr": "odpoczywaliśmy",
+        "nv": "odpoczywałyśmy"
+      },
+      "p2": {
+        "vr": "odpoczywaliście",
+        "nv": "odpoczywałyście"
+      },
+      "p3": {
+        "vr": "odpoczywali",
+        "nv": "odpoczywały"
+      },
+      "impers": "odpoczywano"
+    },
+    "imperative": {
+      "ty": "odpoczywaj",
+      "my": "odpoczywajmy",
+      "wy": "odpoczywajcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 38,
+    "verb": "odwiedzać",
+    "aspect": "imperfective",
+    "perfective": "odwiedzić",
+    "imperfective": null,
+    "english": "visit",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G1 -am/-asz",
+    "present": {
+      "ja": "odwiedzam",
+      "ty": "odwiedzasz",
+      "on": "odwiedza",
+      "my": "odwiedzamy",
+      "wy": "odwiedzacie",
+      "oni": "odwiedzają"
+    },
+    "past": {
+      "s1": {
+        "m": "odwiedzałem",
+        "f": "odwiedzałam",
+        "n": "odwiedzałom"
+      },
+      "s2": {
+        "m": "odwiedzałeś",
+        "f": "odwiedzałaś",
+        "n": "odwiedzałoś"
+      },
+      "s3": {
+        "m": "odwiedzał",
+        "f": "odwiedzała",
+        "n": "odwiedzało"
+      },
+      "p1": {
+        "vr": "odwiedzaliśmy",
+        "nv": "odwiedzałyśmy"
+      },
+      "p2": {
+        "vr": "odwiedzaliście",
+        "nv": "odwiedzałyście"
+      },
+      "p3": {
+        "vr": "odwiedzali",
+        "nv": "odwiedzały"
+      },
+      "impers": "odwiedzano"
+    },
+    "imperative": {
+      "ty": "odwiedzaj",
+      "my": "odwiedzajmy",
+      "wy": "odwiedzajcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 39,
+    "verb": "oglądać",
+    "aspect": "imperfective",
+    "perfective": "obejrzeć",
+    "imperfective": null,
+    "english": "watch",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G1 -am/-asz",
+    "present": {
+      "ja": "oglądam",
+      "ty": "oglądasz",
+      "on": "ogląda",
+      "my": "oglądamy",
+      "wy": "oglądacie",
+      "oni": "oglądają"
+    },
+    "past": {
+      "s1": {
+        "m": "oglądałem",
+        "f": "oglądałam",
+        "n": "oglądałom"
+      },
+      "s2": {
+        "m": "oglądałeś",
+        "f": "oglądałaś",
+        "n": "oglądałoś"
+      },
+      "s3": {
+        "m": "oglądał",
+        "f": "oglądała",
+        "n": "oglądało"
+      },
+      "p1": {
+        "vr": "oglądaliśmy",
+        "nv": "oglądałyśmy"
+      },
+      "p2": {
+        "vr": "oglądaliście",
+        "nv": "oglądałyście"
+      },
+      "p3": {
+        "vr": "oglądali",
+        "nv": "oglądały"
+      },
+      "impers": "oglądano"
+    },
+    "imperative": {
+      "ty": "oglądaj",
+      "my": "oglądajmy",
+      "wy": "oglądajcie"
+    },
+    "cefr": "A1",
+    "notes": "suppletive partner",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 40,
+    "verb": "pamiętać",
+    "aspect": "imperfective",
+    "perfective": "zapamiętać",
+    "imperfective": null,
+    "english": "remember",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G1 -am/-asz",
+    "present": {
+      "ja": "pamiętam",
+      "ty": "pamiętasz",
+      "on": "pamięta",
+      "my": "pamiętamy",
+      "wy": "pamiętacie",
+      "oni": "pamiętają"
+    },
+    "past": {
+      "s1": {
+        "m": "pamiętałem",
+        "f": "pamiętałam",
+        "n": "pamiętałom"
+      },
+      "s2": {
+        "m": "pamiętałeś",
+        "f": "pamiętałaś",
+        "n": "pamiętałoś"
+      },
+      "s3": {
+        "m": "pamiętał",
+        "f": "pamiętała",
+        "n": "pamiętało"
+      },
+      "p1": {
+        "vr": "pamiętaliśmy",
+        "nv": "pamiętałyśmy"
+      },
+      "p2": {
+        "vr": "pamiętaliście",
+        "nv": "pamiętałyście"
+      },
+      "p3": {
+        "vr": "pamiętali",
+        "nv": "pamiętały"
+      },
+      "impers": "pamiętano"
+    },
+    "imperative": {
+      "ty": "pamiętaj",
+      "my": "pamiętajmy",
+      "wy": "pamiętajcie"
+    },
+    "cefr": "A1",
+    "notes": "zapamiętać = commit to memory",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 41,
+    "verb": "pokochać",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "kochać",
+    "english": "love",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G1 -am/-asz",
+    "future": {
+      "ja": "pokocham",
+      "ty": "pokochasz",
+      "on": "pokocha",
+      "my": "pokochamy",
+      "wy": "pokochacie",
+      "oni": "pokochają"
+    },
+    "past": {
+      "s1": {
+        "m": "pokochałem",
+        "f": "pokochałam",
+        "n": "pokochałom"
+      },
+      "s2": {
+        "m": "pokochałeś",
+        "f": "pokochałaś",
+        "n": "pokochałoś"
+      },
+      "s3": {
+        "m": "pokochał",
+        "f": "pokochała",
+        "n": "pokochało"
+      },
+      "p1": {
+        "vr": "pokochaliśmy",
+        "nv": "pokochałyśmy"
+      },
+      "p2": {
+        "vr": "pokochaliście",
+        "nv": "pokochałyście"
+      },
+      "p3": {
+        "vr": "pokochali",
+        "nv": "pokochały"
+      },
+      "impers": "pokochano"
+    },
+    "imperative": {
+      "ty": "pokochaj",
+      "my": "pokochajmy",
+      "wy": "pokochajcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 42,
+    "verb": "porozmawiać",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "rozmawiać",
+    "english": "talk",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G1 -am/-asz",
+    "future": {
+      "ja": "porozmawiam",
+      "ty": "porozmawiasz",
+      "on": "porozmawia",
+      "my": "porozmawiamy",
+      "wy": "porozmawiacie",
+      "oni": "porozmawiają"
+    },
+    "past": {
+      "s1": {
+        "m": "porozmawiałem",
+        "f": "porozmawiałam",
+        "n": "porozmawiałom"
+      },
+      "s2": {
+        "m": "porozmawiałeś",
+        "f": "porozmawiałaś",
+        "n": "porozmawiałoś"
+      },
+      "s3": {
+        "m": "porozmawiał",
+        "f": "porozmawiała",
+        "n": "porozmawiało"
+      },
+      "p1": {
+        "vr": "porozmawialiśmy",
+        "nv": "porozmawiałyśmy"
+      },
+      "p2": {
+        "vr": "porozmawialiście",
+        "nv": "porozmawiałyście"
+      },
+      "p3": {
+        "vr": "porozmawiali",
+        "nv": "porozmawiały"
+      },
+      "impers": "porozmawiano"
+    },
+    "imperative": {
+      "ty": "porozmawiaj",
+      "my": "porozmawiajmy",
+      "wy": "porozmawiajcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 43,
+    "verb": "posprzątać",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "sprzątać",
+    "english": "tidy up",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G1 -am/-asz",
+    "future": {
+      "ja": "posprzątam",
+      "ty": "posprzątasz",
+      "on": "posprząta",
+      "my": "posprzątamy",
+      "wy": "posprzątacie",
+      "oni": "posprzątają"
+    },
+    "past": {
+      "s1": {
+        "m": "posprzątałem",
+        "f": "posprzątałam",
+        "n": "posprzątałom"
+      },
+      "s2": {
+        "m": "posprzątałeś",
+        "f": "posprzątałaś",
+        "n": "posprzątałoś"
+      },
+      "s3": {
+        "m": "posprzątał",
+        "f": "posprzątała",
+        "n": "posprzątało"
+      },
+      "p1": {
+        "vr": "posprzątaliśmy",
+        "nv": "posprzątałyśmy"
+      },
+      "p2": {
+        "vr": "posprzątaliście",
+        "nv": "posprzątałyście"
+      },
+      "p3": {
+        "vr": "posprzątali",
+        "nv": "posprzątały"
+      },
+      "impers": "posprzątano"
+    },
+    "imperative": {
+      "ty": "posprzątaj",
+      "my": "posprzątajmy",
+      "wy": "posprzątajcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 44,
+    "verb": "posłuchać",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "słuchać",
+    "english": "listen",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G1 -am/-asz",
+    "future": {
+      "ja": "posłucham",
+      "ty": "posłuchasz",
+      "on": "posłucha",
+      "my": "posłuchamy",
+      "wy": "posłuchacie",
+      "oni": "posłuchają"
+    },
+    "past": {
+      "s1": {
+        "m": "posłuchałem",
+        "f": "posłuchałam",
+        "n": "posłuchałom"
+      },
+      "s2": {
+        "m": "posłuchałeś",
+        "f": "posłuchałaś",
+        "n": "posłuchałoś"
+      },
+      "s3": {
+        "m": "posłuchał",
+        "f": "posłuchała",
+        "n": "posłuchało"
+      },
+      "p1": {
+        "vr": "posłuchaliśmy",
+        "nv": "posłuchałyśmy"
+      },
+      "p2": {
+        "vr": "posłuchaliście",
+        "nv": "posłuchałyście"
+      },
+      "p3": {
+        "vr": "posłuchali",
+        "nv": "posłuchały"
+      },
+      "impers": "posłuchano"
+    },
+    "imperative": {
+      "ty": "posłuchaj",
+      "my": "posłuchajmy",
+      "wy": "posłuchajcie"
+    },
+    "cefr": "A1",
+    "notes": "posłuchać also governs the genitive",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 45,
+    "verb": "poznać",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "znać",
+    "english": "know, get to know",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G1 -am/-asz",
+    "future": {
+      "ja": "poznam",
+      "ty": "poznasz",
+      "on": "pozna",
+      "my": "poznamy",
+      "wy": "poznacie",
+      "oni": "poznają"
+    },
+    "past": {
+      "s1": {
+        "m": "poznałem",
+        "f": "poznałam",
+        "n": "poznałom"
+      },
+      "s2": {
+        "m": "poznałeś",
+        "f": "poznałaś",
+        "n": "poznałoś"
+      },
+      "s3": {
+        "m": "poznał",
+        "f": "poznała",
+        "n": "poznało"
+      },
+      "p1": {
+        "vr": "poznaliśmy",
+        "nv": "poznałyśmy"
+      },
+      "p2": {
+        "vr": "poznaliście",
+        "nv": "poznałyście"
+      },
+      "p3": {
+        "vr": "poznali",
+        "nv": "poznały"
+      },
+      "impers": "poznano"
+    },
+    "imperative": {
+      "ty": "poznaj",
+      "my": "poznajmy",
+      "wy": "poznajcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 46,
+    "verb": "przedstawiać się",
+    "aspect": "imperfective",
+    "perfective": "przedstawić się",
+    "imperfective": null,
+    "english": "introduce oneself",
+    "class": "regular",
+    "reflexive": "always",
+    "pattern": "G1 -am/-asz",
+    "present": {
+      "ja": "przedstawiam się",
+      "ty": "przedstawiasz się",
+      "on": "przedstawia się",
+      "my": "przedstawiamy się",
+      "wy": "przedstawiacie się",
+      "oni": "przedstawiają się"
+    },
+    "past": {
+      "s1": {
+        "m": "przedstawiałem się",
+        "f": "przedstawiałam się",
+        "n": "przedstawiałom się"
+      },
+      "s2": {
+        "m": "przedstawiałeś się",
+        "f": "przedstawiałaś się",
+        "n": "przedstawiałoś się"
+      },
+      "s3": {
+        "m": "przedstawiał się",
+        "f": "przedstawiała się",
+        "n": "przedstawiało się"
+      },
+      "p1": {
+        "vr": "przedstawialiśmy się",
+        "nv": "przedstawiałyśmy się"
+      },
+      "p2": {
+        "vr": "przedstawialiście się",
+        "nv": "przedstawiałyście się"
+      },
+      "p3": {
+        "vr": "przedstawiali się",
+        "nv": "przedstawiały się"
+      },
+      "impers": "przedstawiano się"
+    },
+    "imperative": {
+      "ty": "przedstawiaj się",
+      "my": "przedstawiajmy się",
+      "wy": "przedstawiajcie się"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 47,
+    "verb": "przepraszać",
+    "aspect": "imperfective",
+    "perfective": "przeprosić",
+    "imperfective": null,
+    "english": "apologize",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G1 -am/-asz",
+    "present": {
+      "ja": "przepraszam",
+      "ty": "przepraszasz",
+      "on": "przeprasza",
+      "my": "przepraszamy",
+      "wy": "przepraszacie",
+      "oni": "przepraszają"
+    },
+    "past": {
+      "s1": {
+        "m": "przepraszałem",
+        "f": "przepraszałam",
+        "n": "przepraszałom"
+      },
+      "s2": {
+        "m": "przepraszałeś",
+        "f": "przepraszałaś",
+        "n": "przepraszałoś"
+      },
+      "s3": {
+        "m": "przepraszał",
+        "f": "przepraszała",
+        "n": "przepraszało"
+      },
+      "p1": {
+        "vr": "przepraszaliśmy",
+        "nv": "przepraszałyśmy"
+      },
+      "p2": {
+        "vr": "przepraszaliście",
+        "nv": "przepraszałyście"
+      },
+      "p3": {
+        "vr": "przepraszali",
+        "nv": "przepraszały"
+      },
+      "impers": "przepraszano"
+    },
+    "imperative": {
+      "ty": "przepraszaj",
+      "my": "przepraszajmy",
+      "wy": "przepraszajcie"
+    },
+    "cefr": "A1",
+    "notes": "invisible to the gloss method",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 48,
+    "verb": "przyjeżdżać",
+    "aspect": "imperfective",
+    "perfective": "przyjechać",
+    "imperfective": null,
+    "english": "arrive (by vehicle)",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G1 -am/-asz",
+    "present": {
+      "ja": "przyjeżdżam",
+      "ty": "przyjeżdżasz",
+      "on": "przyjeżdża",
+      "my": "przyjeżdżamy",
+      "wy": "przyjeżdżacie",
+      "oni": "przyjeżdżają"
+    },
+    "past": {
+      "s1": {
+        "m": "przyjeżdżałem",
+        "f": "przyjeżdżałam",
+        "n": "przyjeżdżałom"
+      },
+      "s2": {
+        "m": "przyjeżdżałeś",
+        "f": "przyjeżdżałaś",
+        "n": "przyjeżdżałoś"
+      },
+      "s3": {
+        "m": "przyjeżdżał",
+        "f": "przyjeżdżała",
+        "n": "przyjeżdżało"
+      },
+      "p1": {
+        "vr": "przyjeżdżaliśmy",
+        "nv": "przyjeżdżałyśmy"
+      },
+      "p2": {
+        "vr": "przyjeżdżaliście",
+        "nv": "przyjeżdżałyście"
+      },
+      "p3": {
+        "vr": "przyjeżdżali",
+        "nv": "przyjeżdżały"
+      },
+      "impers": "przyjeżdżano"
+    },
+    "imperative": {
+      "ty": "przyjeżdżaj",
+      "my": "przyjeżdżajmy",
+      "wy": "przyjeżdżajcie"
+    },
+    "cefr": "A1",
+    "notes": "suppletive partner",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 49,
+    "verb": "pływać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "swim",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G1 -am/-asz",
+    "present": {
+      "ja": "pływam",
+      "ty": "pływasz",
+      "on": "pływa",
+      "my": "pływamy",
+      "wy": "pływacie",
+      "oni": "pływają"
+    },
+    "past": {
+      "s1": {
+        "m": "pływałem",
+        "f": "pływałam",
+        "n": "pływałom"
+      },
+      "s2": {
+        "m": "pływałeś",
+        "f": "pływałaś",
+        "n": "pływałoś"
+      },
+      "s3": {
+        "m": "pływał",
+        "f": "pływała",
+        "n": "pływało"
+      },
+      "p1": {
+        "vr": "pływaliśmy",
+        "nv": "pływałyśmy"
+      },
+      "p2": {
+        "vr": "pływaliście",
+        "nv": "pływałyście"
+      },
+      "p3": {
+        "vr": "pływali",
+        "nv": "pływały"
+      },
+      "impers": "pływano"
+    },
+    "imperative": {
+      "ty": "pływaj",
+      "my": "pływajmy",
+      "wy": "pływajcie"
+    },
+    "cefr": "A1",
+    "notes": "iterative; no perfective",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 50,
+    "verb": "rozmawiać",
+    "aspect": "imperfective",
+    "perfective": "porozmawiać",
+    "imperfective": null,
+    "english": "talk",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G1 -am/-asz",
+    "present": {
+      "ja": "rozmawiam",
+      "ty": "rozmawiasz",
+      "on": "rozmawia",
+      "my": "rozmawiamy",
+      "wy": "rozmawiacie",
+      "oni": "rozmawiają"
+    },
+    "past": {
+      "s1": {
+        "m": "rozmawiałem",
+        "f": "rozmawiałam",
+        "n": "rozmawiałom"
+      },
+      "s2": {
+        "m": "rozmawiałeś",
+        "f": "rozmawiałaś",
+        "n": "rozmawiałoś"
+      },
+      "s3": {
+        "m": "rozmawiał",
+        "f": "rozmawiała",
+        "n": "rozmawiało"
+      },
+      "p1": {
+        "vr": "rozmawialiśmy",
+        "nv": "rozmawiałyśmy"
+      },
+      "p2": {
+        "vr": "rozmawialiście",
+        "nv": "rozmawiałyście"
+      },
+      "p3": {
+        "vr": "rozmawiali",
+        "nv": "rozmawiały"
+      },
+      "impers": "rozmawiano"
+    },
+    "imperative": {
+      "ty": "rozmawiaj",
+      "my": "rozmawiajmy",
+      "wy": "rozmawiajcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 51,
+    "verb": "sprzedać",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "sprzedawać",
+    "english": "sell",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G1 -am/-asz",
+    "future": {
+      "ja": "sprzedam",
+      "ty": "sprzedasz",
+      "on": "sprzeda",
+      "my": "sprzedamy",
+      "wy": "sprzedacie",
+      "oni": "sprzedadzą"
+    },
+    "past": {
+      "s1": {
+        "m": "sprzedałem",
+        "f": "sprzedałam",
+        "n": "sprzedałom"
+      },
+      "s2": {
+        "m": "sprzedałeś",
+        "f": "sprzedałaś",
+        "n": "sprzedałoś"
+      },
+      "s3": {
+        "m": "sprzedał",
+        "f": "sprzedała",
+        "n": "sprzedało"
+      },
+      "p1": {
+        "vr": "sprzedaliśmy",
+        "nv": "sprzedałyśmy"
+      },
+      "p2": {
+        "vr": "sprzedaliście",
+        "nv": "sprzedałyście"
+      },
+      "p3": {
+        "vr": "sprzedali",
+        "nv": "sprzedały"
+      },
+      "impers": "sprzedano"
+    },
+    "imperative": {
+      "ty": "sprzedaj",
+      "my": "sprzedajmy",
+      "wy": "sprzedajcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 52,
+    "verb": "sprzątać",
+    "aspect": "imperfective",
+    "perfective": "posprzątać",
+    "imperfective": null,
+    "english": "tidy up",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G1 -am/-asz",
+    "present": {
+      "ja": "sprzątam",
+      "ty": "sprzątasz",
+      "on": "sprząta",
+      "my": "sprzątamy",
+      "wy": "sprzątacie",
+      "oni": "sprzątają"
+    },
+    "past": {
+      "s1": {
+        "m": "sprzątałem",
+        "f": "sprzątałam",
+        "n": "sprzątałom"
+      },
+      "s2": {
+        "m": "sprzątałeś",
+        "f": "sprzątałaś",
+        "n": "sprzątałoś"
+      },
+      "s3": {
+        "m": "sprzątał",
+        "f": "sprzątała",
+        "n": "sprzątało"
+      },
+      "p1": {
+        "vr": "sprzątaliśmy",
+        "nv": "sprzątałyśmy"
+      },
+      "p2": {
+        "vr": "sprzątaliście",
+        "nv": "sprzątałyście"
+      },
+      "p3": {
+        "vr": "sprzątali",
+        "nv": "sprzątały"
+      },
+      "impers": "sprzątano"
+    },
+    "imperative": {
+      "ty": "sprzątaj",
+      "my": "sprzątajmy",
+      "wy": "sprzątajcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 53,
+    "verb": "słuchać",
+    "aspect": "imperfective",
+    "perfective": "posłuchać",
+    "imperfective": null,
+    "english": "listen",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G1 -am/-asz",
+    "present": {
+      "ja": "słucham",
+      "ty": "słuchasz",
+      "on": "słucha",
+      "my": "słuchamy",
+      "wy": "słuchacie",
+      "oni": "słuchają"
+    },
+    "past": {
+      "s1": {
+        "m": "słuchałem",
+        "f": "słuchałam",
+        "n": "słuchałom"
+      },
+      "s2": {
+        "m": "słuchałeś",
+        "f": "słuchałaś",
+        "n": "słuchałoś"
+      },
+      "s3": {
+        "m": "słuchał",
+        "f": "słuchała",
+        "n": "słuchało"
+      },
+      "p1": {
+        "vr": "słuchaliśmy",
+        "nv": "słuchałyśmy"
+      },
+      "p2": {
+        "vr": "słuchaliście",
+        "nv": "słuchałyście"
+      },
+      "p3": {
+        "vr": "słuchali",
+        "nv": "słuchały"
+      },
+      "impers": "słuchano"
+    },
+    "imperative": {
+      "ty": "słuchaj",
+      "my": "słuchajmy",
+      "wy": "słuchajcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 54,
+    "verb": "ubierać się",
+    "aspect": "imperfective",
+    "perfective": "ubrać się",
+    "imperfective": null,
+    "english": "get dressed",
+    "class": "regular",
+    "reflexive": "always",
+    "pattern": "G1 -am/-asz",
+    "present": {
+      "ja": "ubieram się",
+      "ty": "ubierasz się",
+      "on": "ubiera się",
+      "my": "ubieramy się",
+      "wy": "ubieracie się",
+      "oni": "ubierają się"
+    },
+    "past": {
+      "s1": {
+        "m": "ubierałem się",
+        "f": "ubierałam się",
+        "n": "ubierałom się"
+      },
+      "s2": {
+        "m": "ubierałeś się",
+        "f": "ubierałaś się",
+        "n": "ubierałoś się"
+      },
+      "s3": {
+        "m": "ubierał się",
+        "f": "ubierała się",
+        "n": "ubierało się"
+      },
+      "p1": {
+        "vr": "ubieraliśmy się",
+        "nv": "ubierałyśmy się"
+      },
+      "p2": {
+        "vr": "ubieraliście się",
+        "nv": "ubierałyście się"
+      },
+      "p3": {
+        "vr": "ubierali się",
+        "nv": "ubierały się"
+      },
+      "impers": "ubierano się"
+    },
+    "imperative": {
+      "ty": "ubieraj się",
+      "my": "ubierajmy się",
+      "wy": "ubierajcie się"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 55,
+    "verb": "witać się",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "greet",
+    "class": "regular",
+    "reflexive": "always",
+    "pattern": "G1 -am/-asz",
+    "present": {
+      "ja": "witam się",
+      "ty": "witasz się",
+      "on": "wita się",
+      "my": "witamy się",
+      "wy": "witacie się",
+      "oni": "witają się"
+    },
+    "past": {
+      "s1": {
+        "m": "witałem się",
+        "f": "witałam się",
+        "n": "witałom się"
+      },
+      "s2": {
+        "m": "witałeś się",
+        "f": "witałaś się",
+        "n": "witałoś się"
+      },
+      "s3": {
+        "m": "witał się",
+        "f": "witała się",
+        "n": "witało się"
+      },
+      "p1": {
+        "vr": "witaliśmy się",
+        "nv": "witałyśmy się"
+      },
+      "p2": {
+        "vr": "witaliście się",
+        "nv": "witałyście się"
+      },
+      "p3": {
+        "vr": "witali się",
+        "nv": "witały się"
+      },
+      "impers": "witano się"
+    },
+    "imperative": {
+      "ty": "witaj się",
+      "my": "witajmy się",
+      "wy": "witajcie się"
+    },
+    "cefr": "A1",
+    "notes": "no standard pf; powitać = welcome someone",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 56,
+    "verb": "zagrać",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "grać",
+    "english": "play",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G1 -am/-asz",
+    "future": {
+      "ja": "zagram",
+      "ty": "zagrasz",
+      "on": "zagra",
+      "my": "zagramy",
+      "wy": "zagracie",
+      "oni": "zagrają"
+    },
+    "past": {
+      "s1": {
+        "m": "zagrałem",
+        "f": "zagrałam",
+        "n": "zagrałom"
+      },
+      "s2": {
+        "m": "zagrałeś",
+        "f": "zagrałaś",
+        "n": "zagrałoś"
+      },
+      "s3": {
+        "m": "zagrał",
+        "f": "zagrała",
+        "n": "zagrało"
+      },
+      "p1": {
+        "vr": "zagraliśmy",
+        "nv": "zagrałyśmy"
+      },
+      "p2": {
+        "vr": "zagraliście",
+        "nv": "zagrałyście"
+      },
+      "p3": {
+        "vr": "zagrali",
+        "nv": "zagrały"
+      },
+      "impers": "zagrano"
+    },
+    "imperative": {
+      "ty": "zagraj",
+      "my": "zagrajmy",
+      "wy": "zagrajcie"
+    },
+    "cefr": "A1",
+    "notes": "primary pf; pograć = play a while",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 57,
+    "verb": "zamawiać",
+    "aspect": "imperfective",
+    "perfective": "zamówić",
+    "imperfective": null,
+    "english": "order",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G1 -am/-asz",
+    "present": {
+      "ja": "zamawiam",
+      "ty": "zamawiasz",
+      "on": "zamawia",
+      "my": "zamawiamy",
+      "wy": "zamawiacie",
+      "oni": "zamawiają"
+    },
+    "past": {
+      "s1": {
+        "m": "zamawiałem",
+        "f": "zamawiałam",
+        "n": "zamawiałom"
+      },
+      "s2": {
+        "m": "zamawiałeś",
+        "f": "zamawiałaś",
+        "n": "zamawiałoś"
+      },
+      "s3": {
+        "m": "zamawiał",
+        "f": "zamawiała",
+        "n": "zamawiało"
+      },
+      "p1": {
+        "vr": "zamawialiśmy",
+        "nv": "zamawiałyśmy"
+      },
+      "p2": {
+        "vr": "zamawialiście",
+        "nv": "zamawiałyście"
+      },
+      "p3": {
+        "vr": "zamawiali",
+        "nv": "zamawiały"
+      },
+      "impers": "zamawiano"
+    },
+    "imperative": {
+      "ty": "zamawiaj",
+      "my": "zamawiajmy",
+      "wy": "zamawiajcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 58,
+    "verb": "zamykać",
+    "aspect": "imperfective",
+    "perfective": "zamknąć",
+    "imperfective": null,
+    "english": "close",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G1 -am/-asz",
+    "present": {
+      "ja": "zamykam",
+      "ty": "zamykasz",
+      "on": "zamyka",
+      "my": "zamykamy",
+      "wy": "zamykacie",
+      "oni": "zamykają"
+    },
+    "past": {
+      "s1": {
+        "m": "zamykałem",
+        "f": "zamykałam",
+        "n": "zamykałom"
+      },
+      "s2": {
+        "m": "zamykałeś",
+        "f": "zamykałaś",
+        "n": "zamykałoś"
+      },
+      "s3": {
+        "m": "zamykał",
+        "f": "zamykała",
+        "n": "zamykało"
+      },
+      "p1": {
+        "vr": "zamykaliśmy",
+        "nv": "zamykałyśmy"
+      },
+      "p2": {
+        "vr": "zamykaliście",
+        "nv": "zamykałyście"
+      },
+      "p3": {
+        "vr": "zamykali",
+        "nv": "zamykały"
+      },
+      "impers": "zamykano"
+    },
+    "imperative": {
+      "ty": "zamykaj",
+      "my": "zamykajmy",
+      "wy": "zamykajcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 59,
+    "verb": "zapamiętać",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "pamiętać",
+    "english": "remember",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G1 -am/-asz",
+    "future": {
+      "ja": "zapamiętam",
+      "ty": "zapamiętasz",
+      "on": "zapamięta",
+      "my": "zapamiętamy",
+      "wy": "zapamiętacie",
+      "oni": "zapamiętają"
+    },
+    "past": {
+      "s1": {
+        "m": "zapamiętałem",
+        "f": "zapamiętałam",
+        "n": "zapamiętałom"
+      },
+      "s2": {
+        "m": "zapamiętałeś",
+        "f": "zapamiętałaś",
+        "n": "zapamiętałoś"
+      },
+      "s3": {
+        "m": "zapamiętał",
+        "f": "zapamiętała",
+        "n": "zapamiętało"
+      },
+      "p1": {
+        "vr": "zapamiętaliśmy",
+        "nv": "zapamiętałyśmy"
+      },
+      "p2": {
+        "vr": "zapamiętaliście",
+        "nv": "zapamiętałyście"
+      },
+      "p3": {
+        "vr": "zapamiętali",
+        "nv": "zapamiętały"
+      },
+      "impers": "zapamiętano"
+    },
+    "imperative": {
+      "ty": "zapamiętaj",
+      "my": "zapamiętajmy",
+      "wy": "zapamiętajcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 60,
+    "verb": "zapominać",
+    "aspect": "imperfective",
+    "perfective": "zapomnieć",
+    "imperfective": null,
+    "english": "forget",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G1 -am/-asz",
+    "present": {
+      "ja": "zapominam",
+      "ty": "zapominasz",
+      "on": "zapomina",
+      "my": "zapominamy",
+      "wy": "zapominacie",
+      "oni": "zapominają"
+    },
+    "past": {
+      "s1": {
+        "m": "zapominałem",
+        "f": "zapominałam",
+        "n": "zapominałom"
+      },
+      "s2": {
+        "m": "zapominałeś",
+        "f": "zapominałaś",
+        "n": "zapominałoś"
+      },
+      "s3": {
+        "m": "zapominał",
+        "f": "zapominała",
+        "n": "zapominało"
+      },
+      "p1": {
+        "vr": "zapominaliśmy",
+        "nv": "zapominałyśmy"
+      },
+      "p2": {
+        "vr": "zapominaliście",
+        "nv": "zapominałyście"
+      },
+      "p3": {
+        "vr": "zapominali",
+        "nv": "zapominały"
+      },
+      "impers": "zapominano"
+    },
+    "imperative": {
+      "ty": "zapominaj",
+      "my": "zapominajmy",
+      "wy": "zapominajcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 61,
+    "verb": "zapraszać",
+    "aspect": "imperfective",
+    "perfective": "zaprosić",
+    "imperfective": null,
+    "english": "invite",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G1 -am/-asz",
+    "present": {
+      "ja": "zapraszam",
+      "ty": "zapraszasz",
+      "on": "zaprasza",
+      "my": "zapraszamy",
+      "wy": "zapraszacie",
+      "oni": "zapraszają"
+    },
+    "past": {
+      "s1": {
+        "m": "zapraszałem",
+        "f": "zapraszałam",
+        "n": "zapraszałom"
+      },
+      "s2": {
+        "m": "zapraszałeś",
+        "f": "zapraszałaś",
+        "n": "zapraszałoś"
+      },
+      "s3": {
+        "m": "zapraszał",
+        "f": "zapraszała",
+        "n": "zapraszało"
+      },
+      "p1": {
+        "vr": "zapraszaliśmy",
+        "nv": "zapraszałyśmy"
+      },
+      "p2": {
+        "vr": "zapraszaliście",
+        "nv": "zapraszałyście"
+      },
+      "p3": {
+        "vr": "zapraszali",
+        "nv": "zapraszały"
+      },
+      "impers": "zapraszano"
+    },
+    "imperative": {
+      "ty": "zapraszaj",
+      "my": "zapraszajmy",
+      "wy": "zapraszajcie"
+    },
+    "cefr": "A1",
+    "notes": "invisible to the gloss method",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 62,
+    "verb": "zaśpiewać",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "śpiewać",
+    "english": "sing",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G1 -am/-asz",
+    "future": {
+      "ja": "zaśpiewam",
+      "ty": "zaśpiewasz",
+      "on": "zaśpiewa",
+      "my": "zaśpiewamy",
+      "wy": "zaśpiewacie",
+      "oni": "zaśpiewają"
+    },
+    "past": {
+      "s1": {
+        "m": "zaśpiewałem",
+        "f": "zaśpiewałam",
+        "n": "zaśpiewałom"
+      },
+      "s2": {
+        "m": "zaśpiewałeś",
+        "f": "zaśpiewałaś",
+        "n": "zaśpiewałoś"
+      },
+      "s3": {
+        "m": "zaśpiewał",
+        "f": "zaśpiewała",
+        "n": "zaśpiewało"
+      },
+      "p1": {
+        "vr": "zaśpiewaliśmy",
+        "nv": "zaśpiewałyśmy"
+      },
+      "p2": {
+        "vr": "zaśpiewaliście",
+        "nv": "zaśpiewałyście"
+      },
+      "p3": {
+        "vr": "zaśpiewali",
+        "nv": "zaśpiewały"
+      },
+      "impers": "zaśpiewano"
+    },
+    "imperative": {
+      "ty": "zaśpiewaj",
+      "my": "zaśpiewajmy",
+      "wy": "zaśpiewajcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 63,
+    "verb": "znać",
+    "aspect": "imperfective",
+    "perfective": "poznać",
+    "imperfective": null,
+    "english": "know (a person)",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G1 -am/-asz",
+    "present": {
+      "ja": "znam",
+      "ty": "znasz",
+      "on": "zna",
+      "my": "znamy",
+      "wy": "znacie",
+      "oni": "znają"
+    },
+    "past": {
+      "s1": {
+        "m": "znałem",
+        "f": "znałam",
+        "n": "znałom"
+      },
+      "s2": {
+        "m": "znałeś",
+        "f": "znałaś",
+        "n": "znałoś"
+      },
+      "s3": {
+        "m": "znał",
+        "f": "znała",
+        "n": "znało"
+      },
+      "p1": {
+        "vr": "znaliśmy",
+        "nv": "znałyśmy"
+      },
+      "p2": {
+        "vr": "znaliście",
+        "nv": "znałyście"
+      },
+      "p3": {
+        "vr": "znali",
+        "nv": "znały"
+      },
+      "impers": "znano"
+    },
+    "imperative": {
+      "ty": "znaj",
+      "my": "znajmy",
+      "wy": "znajcie"
+    },
+    "cefr": "A1",
+    "notes": "suppletive partner; wiedzieć already in DB",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 64,
+    "verb": "śpiewać",
+    "aspect": "imperfective",
+    "perfective": "zaśpiewać",
+    "imperfective": null,
+    "english": "sing",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G1 -am/-asz",
+    "present": {
+      "ja": "śpiewam",
+      "ty": "śpiewasz",
+      "on": "śpiewa",
+      "my": "śpiewamy",
+      "wy": "śpiewacie",
+      "oni": "śpiewają"
+    },
+    "past": {
+      "s1": {
+        "m": "śpiewałem",
+        "f": "śpiewałam",
+        "n": "śpiewałom"
+      },
+      "s2": {
+        "m": "śpiewałeś",
+        "f": "śpiewałaś",
+        "n": "śpiewałoś"
+      },
+      "s3": {
+        "m": "śpiewał",
+        "f": "śpiewała",
+        "n": "śpiewało"
+      },
+      "p1": {
+        "vr": "śpiewaliśmy",
+        "nv": "śpiewałyśmy"
+      },
+      "p2": {
+        "vr": "śpiewaliście",
+        "nv": "śpiewałyście"
+      },
+      "p3": {
+        "vr": "śpiewali",
+        "nv": "śpiewały"
+      },
+      "impers": "śpiewano"
+    },
+    "imperative": {
+      "ty": "śpiewaj",
+      "my": "śpiewajmy",
+      "wy": "śpiewajcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 65,
+    "verb": "czuć",
+    "aspect": "imperfective",
+    "perfective": "poczuć",
+    "imperfective": null,
+    "english": "feel, sense",
+    "class": "regular",
+    "reflexive": "optional",
+    "pattern": "G2 -uję/-ujesz",
+    "present": {
+      "ja": "czuję",
+      "ty": "czujesz",
+      "on": "czuje",
+      "my": "czujemy",
+      "wy": "czujecie",
+      "oni": "czują"
+    },
+    "past": {
+      "s1": {
+        "m": "czułem",
+        "f": "czułam",
+        "n": "czułom"
+      },
+      "s2": {
+        "m": "czułeś",
+        "f": "czułaś",
+        "n": "czułoś"
+      },
+      "s3": {
+        "m": "czuł",
+        "f": "czuła",
+        "n": "czuło"
+      },
+      "p1": {
+        "vr": "czuliśmy",
+        "nv": "czułyśmy"
+      },
+      "p2": {
+        "vr": "czuliście",
+        "nv": "czułyście"
+      },
+      "p3": {
+        "vr": "czuli",
+        "nv": "czuły"
+      },
+      "impers": "czuto"
+    },
+    "imperative": {
+      "ty": "czuj",
+      "my": "czujmy",
+      "wy": "czujcie"
+    },
+    "cefr": "A1",
+    "notes": "czuć się = feel (well); the 'feel' sense is reflexive",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 66,
+    "verb": "dziękować",
+    "aspect": "imperfective",
+    "perfective": "podziękować",
+    "imperfective": null,
+    "english": "thank",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G2 -uję/-ujesz",
+    "present": {
+      "ja": "dziękuję",
+      "ty": "dziękujesz",
+      "on": "dziękuje",
+      "my": "dziękujemy",
+      "wy": "dziękujecie",
+      "oni": "dziękują"
+    },
+    "past": {
+      "s1": {
+        "m": "dziękowałem",
+        "f": "dziękowałam",
+        "n": "dziękowałom"
+      },
+      "s2": {
+        "m": "dziękowałeś",
+        "f": "dziękowałaś",
+        "n": "dziękowałoś"
+      },
+      "s3": {
+        "m": "dziękował",
+        "f": "dziękowała",
+        "n": "dziękowało"
+      },
+      "p1": {
+        "vr": "dziękowaliśmy",
+        "nv": "dziękowałyśmy"
+      },
+      "p2": {
+        "vr": "dziękowaliście",
+        "nv": "dziękowałyście"
+      },
+      "p3": {
+        "vr": "dziękowali",
+        "nv": "dziękowały"
+      },
+      "impers": "dziękowano"
+    },
+    "imperative": {
+      "ty": "dziękuj",
+      "my": "dziękujmy",
+      "wy": "dziękujcie"
+    },
+    "cefr": "A1",
+    "notes": "governs the dative",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 67,
+    "verb": "gotować",
+    "aspect": "imperfective",
+    "perfective": "ugotować",
+    "imperfective": null,
+    "english": "cook",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G2 -uję/-ujesz",
+    "present": {
+      "ja": "gotuję",
+      "ty": "gotujesz",
+      "on": "gotuje",
+      "my": "gotujemy",
+      "wy": "gotujecie",
+      "oni": "gotują"
+    },
+    "past": {
+      "s1": {
+        "m": "gotowałem",
+        "f": "gotowałam",
+        "n": "gotowałom"
+      },
+      "s2": {
+        "m": "gotowałeś",
+        "f": "gotowałaś",
+        "n": "gotowałoś"
+      },
+      "s3": {
+        "m": "gotował",
+        "f": "gotowała",
+        "n": "gotowało"
+      },
+      "p1": {
+        "vr": "gotowaliśmy",
+        "nv": "gotowałyśmy"
+      },
+      "p2": {
+        "vr": "gotowaliście",
+        "nv": "gotowałyście"
+      },
+      "p3": {
+        "vr": "gotowali",
+        "nv": "gotowały"
+      },
+      "impers": "gotowano"
+    },
+    "imperative": {
+      "ty": "gotuj",
+      "my": "gotujmy",
+      "wy": "gotujcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 68,
+    "verb": "malować",
+    "aspect": "imperfective",
+    "perfective": "pomalować",
+    "imperfective": null,
+    "english": "paint",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G2 -uję/-ujesz",
+    "present": {
+      "ja": "maluję",
+      "ty": "malujesz",
+      "on": "maluje",
+      "my": "malujemy",
+      "wy": "malujecie",
+      "oni": "malują"
+    },
+    "past": {
+      "s1": {
+        "m": "malowałem",
+        "f": "malowałam",
+        "n": "malowałom"
+      },
+      "s2": {
+        "m": "malowałeś",
+        "f": "malowałaś",
+        "n": "malowałoś"
+      },
+      "s3": {
+        "m": "malował",
+        "f": "malowała",
+        "n": "malowało"
+      },
+      "p1": {
+        "vr": "malowaliśmy",
+        "nv": "malowałyśmy"
+      },
+      "p2": {
+        "vr": "malowaliście",
+        "nv": "malowałyście"
+      },
+      "p3": {
+        "vr": "malowali",
+        "nv": "malowały"
+      },
+      "impers": "malowano"
+    },
+    "imperative": {
+      "ty": "maluj",
+      "my": "malujmy",
+      "wy": "malujcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 69,
+    "verb": "narysować",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "rysować",
+    "english": "draw",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G2 -uję/-ujesz",
+    "future": {
+      "ja": "narysuję",
+      "ty": "narysujesz",
+      "on": "narysuje",
+      "my": "narysujemy",
+      "wy": "narysujecie",
+      "oni": "narysują"
+    },
+    "past": {
+      "s1": {
+        "m": "narysowałem",
+        "f": "narysowałam",
+        "n": "narysowałom"
+      },
+      "s2": {
+        "m": "narysowałeś",
+        "f": "narysowałaś",
+        "n": "narysowałoś"
+      },
+      "s3": {
+        "m": "narysował",
+        "f": "narysowała",
+        "n": "narysowało"
+      },
+      "p1": {
+        "vr": "narysowaliśmy",
+        "nv": "narysowałyśmy"
+      },
+      "p2": {
+        "vr": "narysowaliście",
+        "nv": "narysowałyście"
+      },
+      "p3": {
+        "vr": "narysowali",
+        "nv": "narysowały"
+      },
+      "impers": "narysowano"
+    },
+    "imperative": {
+      "ty": "narysuj",
+      "my": "narysujmy",
+      "wy": "narysujcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 70,
+    "verb": "poczuć",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "czuć",
+    "english": "feel, sense",
+    "class": "regular",
+    "reflexive": "optional",
+    "pattern": "G2 -uję/-ujesz",
+    "future": {
+      "ja": "poczuję",
+      "ty": "poczujesz",
+      "on": "poczuje",
+      "my": "poczujemy",
+      "wy": "poczujecie",
+      "oni": "poczują"
+    },
+    "past": {
+      "s1": {
+        "m": "poczułem",
+        "f": "poczułam",
+        "n": "poczułom"
+      },
+      "s2": {
+        "m": "poczułeś",
+        "f": "poczułaś",
+        "n": "poczułoś"
+      },
+      "s3": {
+        "m": "poczuł",
+        "f": "poczuła",
+        "n": "poczuło"
+      },
+      "p1": {
+        "vr": "poczuliśmy",
+        "nv": "poczułyśmy"
+      },
+      "p2": {
+        "vr": "poczuliście",
+        "nv": "poczułyście"
+      },
+      "p3": {
+        "vr": "poczuli",
+        "nv": "poczuły"
+      },
+      "impers": "poczuto"
+    },
+    "imperative": {
+      "ty": "poczuj",
+      "my": "poczujmy",
+      "wy": "poczujcie"
+    },
+    "cefr": "A1",
+    "notes": "poczuć się = start feeling",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 71,
+    "verb": "podróżować",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "travel",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G2 -uję/-ujesz",
+    "present": {
+      "ja": "podróżuję",
+      "ty": "podróżujesz",
+      "on": "podróżuje",
+      "my": "podróżujemy",
+      "wy": "podróżujecie",
+      "oni": "podróżują"
+    },
+    "past": {
+      "s1": {
+        "m": "podróżowałem",
+        "f": "podróżowałam",
+        "n": "podróżowałom"
+      },
+      "s2": {
+        "m": "podróżowałeś",
+        "f": "podróżowałaś",
+        "n": "podróżowałoś"
+      },
+      "s3": {
+        "m": "podróżował",
+        "f": "podróżowała",
+        "n": "podróżowało"
+      },
+      "p1": {
+        "vr": "podróżowaliśmy",
+        "nv": "podróżowałyśmy"
+      },
+      "p2": {
+        "vr": "podróżowaliście",
+        "nv": "podróżowałyście"
+      },
+      "p3": {
+        "vr": "podróżowali",
+        "nv": "podróżowały"
+      },
+      "impers": "podróżowano"
+    },
+    "imperative": {
+      "ty": "podróżuj",
+      "my": "podróżujmy",
+      "wy": "podróżujcie"
+    },
+    "cefr": "A1",
+    "notes": "no clean perfective",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 72,
+    "verb": "podziękować",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "dziękować",
+    "english": "thank",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G2 -uję/-ujesz",
+    "future": {
+      "ja": "podziękuję",
+      "ty": "podziękujesz",
+      "on": "podziękuje",
+      "my": "podziękujemy",
+      "wy": "podziękujecie",
+      "oni": "podziękują"
+    },
+    "past": {
+      "s1": {
+        "m": "podziękowałem",
+        "f": "podziękowałam",
+        "n": "podziękowałom"
+      },
+      "s2": {
+        "m": "podziękowałeś",
+        "f": "podziękowałaś",
+        "n": "podziękowałoś"
+      },
+      "s3": {
+        "m": "podziękował",
+        "f": "podziękowała",
+        "n": "podziękowało"
+      },
+      "p1": {
+        "vr": "podziękowaliśmy",
+        "nv": "podziękowałyśmy"
+      },
+      "p2": {
+        "vr": "podziękowaliście",
+        "nv": "podziękowałyście"
+      },
+      "p3": {
+        "vr": "podziękowali",
+        "nv": "podziękowały"
+      },
+      "impers": "podziękowano"
+    },
+    "imperative": {
+      "ty": "podziękuj",
+      "my": "podziękujmy",
+      "wy": "podziękujcie"
+    },
+    "cefr": "A1",
+    "notes": "governs the dative",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 73,
+    "verb": "pokazywać",
+    "aspect": "imperfective",
+    "perfective": "pokazać",
+    "imperfective": null,
+    "english": "show",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G2 -uję/-ujesz",
+    "present": {
+      "ja": "pokazuję",
+      "ty": "pokazujesz",
+      "on": "pokazuje",
+      "my": "pokazujemy",
+      "wy": "pokazujecie",
+      "oni": "pokazują"
+    },
+    "past": {
+      "s1": {
+        "m": "pokazywałem",
+        "f": "pokazywałam",
+        "n": "pokazywałom"
+      },
+      "s2": {
+        "m": "pokazywałeś",
+        "f": "pokazywałaś",
+        "n": "pokazywałoś"
+      },
+      "s3": {
+        "m": "pokazywał",
+        "f": "pokazywała",
+        "n": "pokazywało"
+      },
+      "p1": {
+        "vr": "pokazywaliśmy",
+        "nv": "pokazywałyśmy"
+      },
+      "p2": {
+        "vr": "pokazywaliście",
+        "nv": "pokazywałyście"
+      },
+      "p3": {
+        "vr": "pokazywali",
+        "nv": "pokazywały"
+      },
+      "impers": "pokazywano"
+    },
+    "imperative": {
+      "ty": "pokazuj",
+      "my": "pokazujmy",
+      "wy": "pokazujcie"
+    },
+    "cefr": "A1",
+    "notes": "suppletive partner",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 74,
+    "verb": "pomalować",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "malować",
+    "english": "paint",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G2 -uję/-ujesz",
+    "future": {
+      "ja": "pomaluję",
+      "ty": "pomalujesz",
+      "on": "pomaluje",
+      "my": "pomalujemy",
+      "wy": "pomalujecie",
+      "oni": "pomalują"
+    },
+    "past": {
+      "s1": {
+        "m": "pomalowałem",
+        "f": "pomalowałam",
+        "n": "pomalowałom"
+      },
+      "s2": {
+        "m": "pomalowałeś",
+        "f": "pomalowałaś",
+        "n": "pomalowałoś"
+      },
+      "s3": {
+        "m": "pomalował",
+        "f": "pomalowała",
+        "n": "pomalowało"
+      },
+      "p1": {
+        "vr": "pomalowaliśmy",
+        "nv": "pomalowałyśmy"
+      },
+      "p2": {
+        "vr": "pomalowaliście",
+        "nv": "pomalowałyście"
+      },
+      "p3": {
+        "vr": "pomalowali",
+        "nv": "pomalowały"
+      },
+      "impers": "pomalowano"
+    },
+    "imperative": {
+      "ty": "pomaluj",
+      "my": "pomalujmy",
+      "wy": "pomalujcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 75,
+    "verb": "potrzebować",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "need",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G2 -uję/-ujesz",
+    "present": {
+      "ja": "potrzebuję",
+      "ty": "potrzebujesz",
+      "on": "potrzebuje",
+      "my": "potrzebujemy",
+      "wy": "potrzebujecie",
+      "oni": "potrzebują"
+    },
+    "past": {
+      "s1": {
+        "m": "potrzebowałem",
+        "f": "potrzebowałam",
+        "n": "potrzebowałom"
+      },
+      "s2": {
+        "m": "potrzebowałeś",
+        "f": "potrzebowałaś",
+        "n": "potrzebowałoś"
+      },
+      "s3": {
+        "m": "potrzebował",
+        "f": "potrzebowała",
+        "n": "potrzebowało"
+      },
+      "p1": {
+        "vr": "potrzebowaliśmy",
+        "nv": "potrzebowałyśmy"
+      },
+      "p2": {
+        "vr": "potrzebowaliście",
+        "nv": "potrzebowałyście"
+      },
+      "p3": {
+        "vr": "potrzebowali",
+        "nv": "potrzebowały"
+      },
+      "impers": "potrzebowano"
+    },
+    "imperative": {
+      "ty": "potrzebuj",
+      "my": "potrzebujmy",
+      "wy": "potrzebujcie"
+    },
+    "cefr": "A1",
+    "notes": "no perfective",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 76,
+    "verb": "pracować",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "work",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G2 -uję/-ujesz",
+    "present": {
+      "ja": "pracuję",
+      "ty": "pracujesz",
+      "on": "pracuje",
+      "my": "pracujemy",
+      "wy": "pracujecie",
+      "oni": "pracują"
+    },
+    "past": {
+      "s1": {
+        "m": "pracowałem",
+        "f": "pracowałam",
+        "n": "pracowałom"
+      },
+      "s2": {
+        "m": "pracowałeś",
+        "f": "pracowałaś",
+        "n": "pracowałoś"
+      },
+      "s3": {
+        "m": "pracował",
+        "f": "pracowała",
+        "n": "pracowało"
+      },
+      "p1": {
+        "vr": "pracowaliśmy",
+        "nv": "pracowałyśmy"
+      },
+      "p2": {
+        "vr": "pracowaliście",
+        "nv": "pracowałyście"
+      },
+      "p3": {
+        "vr": "pracowali",
+        "nv": "pracowały"
+      },
+      "impers": "pracowano"
+    },
+    "imperative": {
+      "ty": "pracuj",
+      "my": "pracujmy",
+      "wy": "pracujcie"
+    },
+    "cefr": "A1",
+    "notes": "no clean pf; przepracować = work through",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 77,
+    "verb": "rysować",
+    "aspect": "imperfective",
+    "perfective": "narysować",
+    "imperfective": null,
+    "english": "draw",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G2 -uję/-ujesz",
+    "present": {
+      "ja": "rysuję",
+      "ty": "rysujesz",
+      "on": "rysuje",
+      "my": "rysujemy",
+      "wy": "rysujecie",
+      "oni": "rysują"
+    },
+    "past": {
+      "s1": {
+        "m": "rysowałem",
+        "f": "rysowałam",
+        "n": "rysowałom"
+      },
+      "s2": {
+        "m": "rysowałeś",
+        "f": "rysowałaś",
+        "n": "rysowałoś"
+      },
+      "s3": {
+        "m": "rysował",
+        "f": "rysowała",
+        "n": "rysowało"
+      },
+      "p1": {
+        "vr": "rysowaliśmy",
+        "nv": "rysowałyśmy"
+      },
+      "p2": {
+        "vr": "rysowaliście",
+        "nv": "rysowałyście"
+      },
+      "p3": {
+        "vr": "rysowali",
+        "nv": "rysowały"
+      },
+      "impers": "rysowano"
+    },
+    "imperative": {
+      "ty": "rysuj",
+      "my": "rysujmy",
+      "wy": "rysujcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 78,
+    "verb": "studiować",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "study (at university)",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G2 -uję/-ujesz",
+    "present": {
+      "ja": "studiuję",
+      "ty": "studiujesz",
+      "on": "studiuje",
+      "my": "studiujemy",
+      "wy": "studiujecie",
+      "oni": "studiują"
+    },
+    "past": {
+      "s1": {
+        "m": "studiowałem",
+        "f": "studiowałam",
+        "n": "studiowałom"
+      },
+      "s2": {
+        "m": "studiowałeś",
+        "f": "studiowałaś",
+        "n": "studiowałoś"
+      },
+      "s3": {
+        "m": "studiował",
+        "f": "studiowała",
+        "n": "studiowało"
+      },
+      "p1": {
+        "vr": "studiowaliśmy",
+        "nv": "studiowałyśmy"
+      },
+      "p2": {
+        "vr": "studiowaliście",
+        "nv": "studiowałyście"
+      },
+      "p3": {
+        "vr": "studiowali",
+        "nv": "studiowały"
+      },
+      "impers": "studiowano"
+    },
+    "imperative": {
+      "ty": "studiuj",
+      "my": "studiujmy",
+      "wy": "studiujcie"
+    },
+    "cefr": "A1",
+    "notes": "no perfective",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 79,
+    "verb": "telefonować",
+    "aspect": "imperfective",
+    "perfective": "zatelefonować",
+    "imperfective": null,
+    "english": "telephone",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G2 -uję/-ujesz",
+    "present": {
+      "ja": "telefonuję",
+      "ty": "telefonujesz",
+      "on": "telefonuje",
+      "my": "telefonujemy",
+      "wy": "telefonujecie",
+      "oni": "telefonują"
+    },
+    "past": {
+      "s1": {
+        "m": "telefonowałem",
+        "f": "telefonowałam",
+        "n": "telefonowałom"
+      },
+      "s2": {
+        "m": "telefonowałeś",
+        "f": "telefonowałaś",
+        "n": "telefonowałoś"
+      },
+      "s3": {
+        "m": "telefonował",
+        "f": "telefonowała",
+        "n": "telefonowało"
+      },
+      "p1": {
+        "vr": "telefonowaliśmy",
+        "nv": "telefonowałyśmy"
+      },
+      "p2": {
+        "vr": "telefonowaliście",
+        "nv": "telefonowałyście"
+      },
+      "p3": {
+        "vr": "telefonowali",
+        "nv": "telefonowały"
+      },
+      "impers": "telefonowano"
+    },
+    "imperative": {
+      "ty": "telefonuj",
+      "my": "telefonujmy",
+      "wy": "telefonujcie"
+    },
+    "cefr": "A1",
+    "notes": "register: more formal than dzwonić",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 80,
+    "verb": "ugotować",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "gotować",
+    "english": "cook",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G2 -uję/-ujesz",
+    "future": {
+      "ja": "ugotuję",
+      "ty": "ugotujesz",
+      "on": "ugotuje",
+      "my": "ugotujemy",
+      "wy": "ugotujecie",
+      "oni": "ugotują"
+    },
+    "past": {
+      "s1": {
+        "m": "ugotowałem",
+        "f": "ugotowałam",
+        "n": "ugotowałom"
+      },
+      "s2": {
+        "m": "ugotowałeś",
+        "f": "ugotowałaś",
+        "n": "ugotowałoś"
+      },
+      "s3": {
+        "m": "ugotował",
+        "f": "ugotowała",
+        "n": "ugotowało"
+      },
+      "p1": {
+        "vr": "ugotowaliśmy",
+        "nv": "ugotowałyśmy"
+      },
+      "p2": {
+        "vr": "ugotowaliście",
+        "nv": "ugotowałyście"
+      },
+      "p3": {
+        "vr": "ugotowali",
+        "nv": "ugotowały"
+      },
+      "impers": "ugotowano"
+    },
+    "imperative": {
+      "ty": "ugotuj",
+      "my": "ugotujmy",
+      "wy": "ugotujcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 81,
+    "verb": "zatelefonować",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "telefonować",
+    "english": "telephone",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G2 -uję/-ujesz",
+    "future": {
+      "ja": "zatelefonuję",
+      "ty": "zatelefonujesz",
+      "on": "zatelefonuje",
+      "my": "zatelefonujemy",
+      "wy": "zatelefonujecie",
+      "oni": "zatelefonują"
+    },
+    "past": {
+      "s1": {
+        "m": "zatelefonowałem",
+        "f": "zatelefonowałam",
+        "n": "zatelefonowałom"
+      },
+      "s2": {
+        "m": "zatelefonowałeś",
+        "f": "zatelefonowałaś",
+        "n": "zatelefonowałoś"
+      },
+      "s3": {
+        "m": "zatelefonował",
+        "f": "zatelefonowała",
+        "n": "zatelefonowało"
+      },
+      "p1": {
+        "vr": "zatelefonowaliśmy",
+        "nv": "zatelefonowałyśmy"
+      },
+      "p2": {
+        "vr": "zatelefonowaliście",
+        "nv": "zatelefonowałyście"
+      },
+      "p3": {
+        "vr": "zatelefonowali",
+        "nv": "zatelefonowały"
+      },
+      "impers": "zatelefonowano"
+    },
+    "imperative": {
+      "ty": "zatelefonuj",
+      "my": "zatelefonujmy",
+      "wy": "zatelefonujcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 82,
+    "verb": "znajdować",
+    "aspect": "imperfective",
+    "perfective": "znaleźć",
+    "imperfective": null,
+    "english": "find",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G2 -uję/-ujesz",
+    "present": {
+      "ja": "znajduję",
+      "ty": "znajdujesz",
+      "on": "znajduje",
+      "my": "znajdujemy",
+      "wy": "znajdujecie",
+      "oni": "znajdują"
+    },
+    "past": {
+      "s1": {
+        "m": "znajdowałem",
+        "f": "znajdowałam",
+        "n": "znajdowałom"
+      },
+      "s2": {
+        "m": "znajdowałeś",
+        "f": "znajdowałaś",
+        "n": "znajdowałoś"
+      },
+      "s3": {
+        "m": "znajdował",
+        "f": "znajdowała",
+        "n": "znajdowało"
+      },
+      "p1": {
+        "vr": "znajdowaliśmy",
+        "nv": "znajdowałyśmy"
+      },
+      "p2": {
+        "vr": "znajdowaliście",
+        "nv": "znajdowałyście"
+      },
+      "p3": {
+        "vr": "znajdowali",
+        "nv": "znajdowały"
+      },
+      "impers": "znajdowano"
+    },
+    "imperative": {
+      "ty": "znajduj",
+      "my": "znajdujmy",
+      "wy": "znajdujcie"
+    },
+    "cefr": "A1",
+    "notes": "suppletive partner",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 83,
+    "verb": "dostawać",
+    "aspect": "imperfective",
+    "perfective": "dostać",
+    "imperfective": null,
+    "english": "get, receive",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G3 -aję/-ajesz",
+    "present": {
+      "ja": "dostaję",
+      "ty": "dostajesz",
+      "on": "dostaje",
+      "my": "dostajemy",
+      "wy": "dostajecie",
+      "oni": "dostają"
+    },
+    "past": {
+      "s1": {
+        "m": "dostawałem",
+        "f": "dostawałam",
+        "n": "dostawałom"
+      },
+      "s2": {
+        "m": "dostawałeś",
+        "f": "dostawałaś",
+        "n": "dostawałoś"
+      },
+      "s3": {
+        "m": "dostawał",
+        "f": "dostawała",
+        "n": "dostawało"
+      },
+      "p1": {
+        "vr": "dostawaliśmy",
+        "nv": "dostawałyśmy"
+      },
+      "p2": {
+        "vr": "dostawaliście",
+        "nv": "dostawałyście"
+      },
+      "p3": {
+        "vr": "dostawali",
+        "nv": "dostawały"
+      },
+      "impers": "dostawano"
+    },
+    "imperative": {
+      "ty": "dostawaj",
+      "my": "dostawajmy",
+      "wy": "dostawajcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 84,
+    "verb": "sprzedawać",
+    "aspect": "imperfective",
+    "perfective": "sprzedać",
+    "imperfective": null,
+    "english": "sell",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G3 -aję/-ajesz",
+    "present": {
+      "ja": "sprzedaję",
+      "ty": "sprzedajesz",
+      "on": "sprzedaje",
+      "my": "sprzedajemy",
+      "wy": "sprzedajecie",
+      "oni": "sprzedają"
+    },
+    "past": {
+      "s1": {
+        "m": "sprzedawałem",
+        "f": "sprzedawałam",
+        "n": "sprzedawałom"
+      },
+      "s2": {
+        "m": "sprzedawałeś",
+        "f": "sprzedawałaś",
+        "n": "sprzedawałoś"
+      },
+      "s3": {
+        "m": "sprzedawał",
+        "f": "sprzedawała",
+        "n": "sprzedawało"
+      },
+      "p1": {
+        "vr": "sprzedawaliśmy",
+        "nv": "sprzedawałyśmy"
+      },
+      "p2": {
+        "vr": "sprzedawaliście",
+        "nv": "sprzedawałyście"
+      },
+      "p3": {
+        "vr": "sprzedawali",
+        "nv": "sprzedawały"
+      },
+      "impers": "sprzedawano"
+    },
+    "imperative": {
+      "ty": "sprzedawaj",
+      "my": "sprzedawajmy",
+      "wy": "sprzedawajcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 85,
+    "verb": "wstawać",
+    "aspect": "imperfective",
+    "perfective": "wstać",
+    "imperfective": null,
+    "english": "get up",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G3 -aję/-ajesz",
+    "present": {
+      "ja": "wstaję",
+      "ty": "wstajesz",
+      "on": "wstaje",
+      "my": "wstajemy",
+      "wy": "wstajecie",
+      "oni": "wstają"
+    },
+    "past": {
+      "s1": {
+        "m": "wstawałem",
+        "f": "wstawałam",
+        "n": "wstawałom"
+      },
+      "s2": {
+        "m": "wstawałeś",
+        "f": "wstawałaś",
+        "n": "wstawałoś"
+      },
+      "s3": {
+        "m": "wstawał",
+        "f": "wstawała",
+        "n": "wstawało"
+      },
+      "p1": {
+        "vr": "wstawaliśmy",
+        "nv": "wstawałyśmy"
+      },
+      "p2": {
+        "vr": "wstawaliście",
+        "nv": "wstawałyście"
+      },
+      "p3": {
+        "vr": "wstawali",
+        "nv": "wstawały"
+      },
+      "impers": "wstawano"
+    },
+    "imperative": {
+      "ty": "wstawaj",
+      "my": "wstawajmy",
+      "wy": "wstawajcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 86,
+    "verb": "zostawać",
+    "aspect": "imperfective",
+    "perfective": "zostać",
+    "imperfective": null,
+    "english": "stay",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G3 -aję/-ajesz",
+    "present": {
+      "ja": "zostaję",
+      "ty": "zostajesz",
+      "on": "zostaje",
+      "my": "zostajemy",
+      "wy": "zostajecie",
+      "oni": "zostają"
+    },
+    "past": {
+      "s1": {
+        "m": "zostawałem",
+        "f": "zostawałam",
+        "n": "zostawałom"
+      },
+      "s2": {
+        "m": "zostawałeś",
+        "f": "zostawałaś",
+        "n": "zostawałoś"
+      },
+      "s3": {
+        "m": "zostawał",
+        "f": "zostawała",
+        "n": "zostawało"
+      },
+      "p1": {
+        "vr": "zostawaliśmy",
+        "nv": "zostawałyśmy"
+      },
+      "p2": {
+        "vr": "zostawaliście",
+        "nv": "zostawałyście"
+      },
+      "p3": {
+        "vr": "zostawali",
+        "nv": "zostawały"
+      },
+      "impers": "zostawano"
+    },
+    "imperative": {
+      "ty": "zostawaj",
+      "my": "zostawajmy",
+      "wy": "zostawajcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 87,
+    "verb": "chodzić",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "walk, go (regularly)",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G4 -ę/-isz",
+    "present": {
+      "ja": "chodzę",
+      "ty": "chodzisz",
+      "on": "chodzi",
+      "my": "chodzimy",
+      "wy": "chodzicie",
+      "oni": "chodzą"
+    },
+    "past": {
+      "s1": {
+        "m": "chodziłem",
+        "f": "chodziłam",
+        "n": "chodziłom"
+      },
+      "s2": {
+        "m": "chodziłeś",
+        "f": "chodziłaś",
+        "n": "chodziłoś"
+      },
+      "s3": {
+        "m": "chodził",
+        "f": "chodziła",
+        "n": "chodziło"
+      },
+      "p1": {
+        "vr": "chodziliśmy",
+        "nv": "chodziłyśmy"
+      },
+      "p2": {
+        "vr": "chodziliście",
+        "nv": "chodziłyście"
+      },
+      "p3": {
+        "vr": "chodzili",
+        "nv": "chodziły"
+      },
+      "impers": "chodzono"
+    },
+    "imperative": {
+      "ty": "chodź",
+      "my": "chodźmy",
+      "wy": "chodźcie"
+    },
+    "cefr": "A1",
+    "notes": "multidirectional; pairs with iść (DB) across aspects",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 88,
+    "verb": "dzwonić",
+    "aspect": "imperfective",
+    "perfective": "zadzwonić",
+    "imperfective": null,
+    "english": "phone, ring",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G4 -ę/-isz",
+    "present": {
+      "ja": "dzwonię",
+      "ty": "dzwonisz",
+      "on": "dzwoni",
+      "my": "dzwonimy",
+      "wy": "dzwonicie",
+      "oni": "dzwonią"
+    },
+    "past": {
+      "s1": {
+        "m": "dzwoniłem",
+        "f": "dzwoniłam",
+        "n": "dzwoniłom"
+      },
+      "s2": {
+        "m": "dzwoniłeś",
+        "f": "dzwoniłaś",
+        "n": "dzwoniłoś"
+      },
+      "s3": {
+        "m": "dzwonił",
+        "f": "dzwoniła",
+        "n": "dzwoniło"
+      },
+      "p1": {
+        "vr": "dzwoniliśmy",
+        "nv": "dzwoniłyśmy"
+      },
+      "p2": {
+        "vr": "dzwoniliście",
+        "nv": "dzwoniłyście"
+      },
+      "p3": {
+        "vr": "dzwonili",
+        "nv": "dzwoniły"
+      },
+      "impers": "dzwoniono"
+    },
+    "imperative": {
+      "ty": "dzwoń",
+      "my": "dzwońmy",
+      "wy": "dzwońcie"
+    },
+    "cefr": "A1",
+    "notes": "the everyday 'phone' verb",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 89,
+    "verb": "jeździć",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "go by vehicle (regularly)",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G4 -ę/-isz",
+    "present": {
+      "ja": "jeżdżę",
+      "ty": "jeździsz",
+      "on": "jeździ",
+      "my": "jeździmy",
+      "wy": "jeździcie",
+      "oni": "jeżdżą"
+    },
+    "past": {
+      "s1": {
+        "m": "jeździłem",
+        "f": "jeździłam",
+        "n": "jeździłom"
+      },
+      "s2": {
+        "m": "jeździłeś",
+        "f": "jeździłaś",
+        "n": "jeździłoś"
+      },
+      "s3": {
+        "m": "jeździł",
+        "f": "jeździła",
+        "n": "jeździło"
+      },
+      "p1": {
+        "vr": "jeździliśmy",
+        "nv": "jeździłyśmy"
+      },
+      "p2": {
+        "vr": "jeździliście",
+        "nv": "jeździłyście"
+      },
+      "p3": {
+        "vr": "jeździli",
+        "nv": "jeździły"
+      },
+      "impers": "jeżdżono"
+    },
+    "imperative": {
+      "ty": "jedź",
+      "my": "jedźmy",
+      "wy": "jedźcie"
+    },
+    "cefr": "A1",
+    "notes": "multidirectional; imperative usually jedź (from jechać); imperative jedź; en.wiktionary lists marginal jeździj",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 90,
+    "verb": "lubić",
+    "aspect": "imperfective",
+    "perfective": "polubić",
+    "imperfective": null,
+    "english": "like",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G4 -ę/-isz",
+    "present": {
+      "ja": "lubię",
+      "ty": "lubisz",
+      "on": "lubi",
+      "my": "lubimy",
+      "wy": "lubicie",
+      "oni": "lubią"
+    },
+    "past": {
+      "s1": {
+        "m": "lubiłem",
+        "f": "lubiłam",
+        "n": "lubiłom"
+      },
+      "s2": {
+        "m": "lubiłeś",
+        "f": "lubiłaś",
+        "n": "lubiłoś"
+      },
+      "s3": {
+        "m": "lubił",
+        "f": "lubiła",
+        "n": "lubiło"
+      },
+      "p1": {
+        "vr": "lubiliśmy",
+        "nv": "lubiłyśmy"
+      },
+      "p2": {
+        "vr": "lubiliście",
+        "nv": "lubiłyście"
+      },
+      "p3": {
+        "vr": "lubili",
+        "nv": "lubiły"
+      },
+      "impers": "lubiano"
+    },
+    "imperative": {
+      "ty": "lub",
+      "my": "lubmy",
+      "wy": "lubcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 91,
+    "verb": "myśleć",
+    "aspect": "imperfective",
+    "perfective": "pomyśleć",
+    "imperfective": null,
+    "english": "think",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G4 -ę/-isz",
+    "present": {
+      "ja": "myślę",
+      "ty": "myślisz",
+      "on": "myśli",
+      "my": "myślimy",
+      "wy": "myślicie",
+      "oni": "myślą"
+    },
+    "past": {
+      "s1": {
+        "m": "myślałem",
+        "f": "myślałam",
+        "n": "myślałom"
+      },
+      "s2": {
+        "m": "myślałeś",
+        "f": "myślałaś",
+        "n": "myślałoś"
+      },
+      "s3": {
+        "m": "myślał",
+        "f": "myślała",
+        "n": "myślało"
+      },
+      "p1": {
+        "vr": "myśleliśmy",
+        "nv": "myślałyśmy"
+      },
+      "p2": {
+        "vr": "myśleliście",
+        "nv": "myślałyście"
+      },
+      "p3": {
+        "vr": "myśleli",
+        "nv": "myślały"
+      },
+      "impers": "myślano"
+    },
+    "imperative": {
+      "ty": "myśl",
+      "my": "myślmy",
+      "wy": "myślcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 92,
+    "verb": "nienawidzić",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "hate",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G4 -ę/-isz",
+    "present": {
+      "ja": "nienawidzę",
+      "ty": "nienawidzisz",
+      "on": "nienawidzi",
+      "my": "nienawidzimy",
+      "wy": "nienawidzicie",
+      "oni": "nienawidzą"
+    },
+    "past": {
+      "s1": {
+        "m": "nienawidziłem",
+        "f": "nienawidziłam",
+        "n": "nienawidziłom"
+      },
+      "s2": {
+        "m": "nienawidziłeś",
+        "f": "nienawidziłaś",
+        "n": "nienawidziłoś"
+      },
+      "s3": {
+        "m": "nienawidził",
+        "f": "nienawidziła",
+        "n": "nienawidziło"
+      },
+      "p1": {
+        "vr": "nienawidziliśmy",
+        "nv": "nienawidziłyśmy"
+      },
+      "p2": {
+        "vr": "nienawidziliście",
+        "nv": "nienawidziłyście"
+      },
+      "p3": {
+        "vr": "nienawidzili",
+        "nv": "nienawidziły"
+      },
+      "impers": "nienawidzono"
+    },
+    "imperative": {
+      "ty": "nienawidź",
+      "my": "nienawidźmy",
+      "wy": "nienawidźcie"
+    },
+    "cefr": "A1",
+    "notes": "no perfective",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 93,
+    "verb": "nosić",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "carry, wear",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G4 -ę/-isz",
+    "present": {
+      "ja": "noszę",
+      "ty": "nosisz",
+      "on": "nosi",
+      "my": "nosimy",
+      "wy": "nosicie",
+      "oni": "noszą"
+    },
+    "past": {
+      "s1": {
+        "m": "nosiłem",
+        "f": "nosiłam",
+        "n": "nosiłom"
+      },
+      "s2": {
+        "m": "nosiłeś",
+        "f": "nosiłaś",
+        "n": "nosiłoś"
+      },
+      "s3": {
+        "m": "nosił",
+        "f": "nosiła",
+        "n": "nosiło"
+      },
+      "p1": {
+        "vr": "nosiliśmy",
+        "nv": "nosiłyśmy"
+      },
+      "p2": {
+        "vr": "nosiliście",
+        "nv": "nosiłyście"
+      },
+      "p3": {
+        "vr": "nosili",
+        "nv": "nosiły"
+      },
+      "impers": "noszono"
+    },
+    "imperative": {
+      "ty": "noś",
+      "my": "nośmy",
+      "wy": "noście"
+    },
+    "cefr": "A1",
+    "notes": "no clean pf; donieść = deliver",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 94,
+    "verb": "odwiedzić",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "odwiedzać",
+    "english": "visit",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G4 -ę/-isz",
+    "future": {
+      "ja": "odwiedzę",
+      "ty": "odwiedzisz",
+      "on": "odwiedzi",
+      "my": "odwiedzimy",
+      "wy": "odwiedzicie",
+      "oni": "odwiedzą"
+    },
+    "past": {
+      "s1": {
+        "m": "odwiedziłem",
+        "f": "odwiedziłam",
+        "n": "odwiedziłom"
+      },
+      "s2": {
+        "m": "odwiedziłeś",
+        "f": "odwiedziłaś",
+        "n": "odwiedziłoś"
+      },
+      "s3": {
+        "m": "odwiedził",
+        "f": "odwiedziła",
+        "n": "odwiedziło"
+      },
+      "p1": {
+        "vr": "odwiedziliśmy",
+        "nv": "odwiedziłyśmy"
+      },
+      "p2": {
+        "vr": "odwiedziliście",
+        "nv": "odwiedziłyście"
+      },
+      "p3": {
+        "vr": "odwiedzili",
+        "nv": "odwiedziły"
+      },
+      "impers": "odwiedzono"
+    },
+    "imperative": {
+      "ty": "odwiedź",
+      "my": "odwiedźmy",
+      "wy": "odwiedźcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 95,
+    "verb": "polubić",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "lubić",
+    "english": "like",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G4 -ę/-isz",
+    "future": {
+      "ja": "polubię",
+      "ty": "polubisz",
+      "on": "polubi",
+      "my": "polubimy",
+      "wy": "polubicie",
+      "oni": "polubią"
+    },
+    "past": {
+      "s1": {
+        "m": "polubiłem",
+        "f": "polubiłam",
+        "n": "polubiłom"
+      },
+      "s2": {
+        "m": "polubiłeś",
+        "f": "polubiłaś",
+        "n": "polubiłoś"
+      },
+      "s3": {
+        "m": "polubił",
+        "f": "polubiła",
+        "n": "polubiło"
+      },
+      "p1": {
+        "vr": "polubiliśmy",
+        "nv": "polubiłyśmy"
+      },
+      "p2": {
+        "vr": "polubiliście",
+        "nv": "polubiłyście"
+      },
+      "p3": {
+        "vr": "polubili",
+        "nv": "polubiły"
+      },
+      "impers": "polubiono"
+    },
+    "imperative": {
+      "ty": "polub",
+      "my": "polubmy",
+      "wy": "polubcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 96,
+    "verb": "pomyśleć",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "myśleć",
+    "english": "think",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G4 -ę/-isz",
+    "future": {
+      "ja": "pomyślę",
+      "ty": "pomyślisz",
+      "on": "pomyśli",
+      "my": "pomyślimy",
+      "wy": "pomyślicie",
+      "oni": "pomyślą"
+    },
+    "past": {
+      "s1": {
+        "m": "pomyślałem",
+        "f": "pomyślałam",
+        "n": "pomyślałom"
+      },
+      "s2": {
+        "m": "pomyślałeś",
+        "f": "pomyślałaś",
+        "n": "pomyślałoś"
+      },
+      "s3": {
+        "m": "pomyślał",
+        "f": "pomyślała",
+        "n": "pomyślało"
+      },
+      "p1": {
+        "vr": "pomyśleliśmy",
+        "nv": "pomyślałyśmy"
+      },
+      "p2": {
+        "vr": "pomyśleliście",
+        "nv": "pomyślałyście"
+      },
+      "p3": {
+        "vr": "pomyśleli",
+        "nv": "pomyślały"
+      },
+      "impers": "pomyślano"
+    },
+    "imperative": {
+      "ty": "pomyśl",
+      "my": "pomyślmy",
+      "wy": "pomyślcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 97,
+    "verb": "poprosić",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "prosić",
+    "english": "request",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G4 -ę/-isz",
+    "future": {
+      "ja": "poproszę",
+      "ty": "poprosisz",
+      "on": "poprosi",
+      "my": "poprosimy",
+      "wy": "poprosicie",
+      "oni": "poproszą"
+    },
+    "past": {
+      "s1": {
+        "m": "poprosiłem",
+        "f": "poprosiłam",
+        "n": "poprosiłom"
+      },
+      "s2": {
+        "m": "poprosiłeś",
+        "f": "poprosiłaś",
+        "n": "poprosiłoś"
+      },
+      "s3": {
+        "m": "poprosił",
+        "f": "poprosiła",
+        "n": "poprosiło"
+      },
+      "p1": {
+        "vr": "poprosiliśmy",
+        "nv": "poprosiłyśmy"
+      },
+      "p2": {
+        "vr": "poprosiliście",
+        "nv": "poprosiłyście"
+      },
+      "p3": {
+        "vr": "poprosili",
+        "nv": "poprosiły"
+      },
+      "impers": "poproszono"
+    },
+    "imperative": {
+      "ty": "poproś",
+      "my": "poprośmy",
+      "wy": "poproście"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 98,
+    "verb": "posiedzieć",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "siedzieć",
+    "english": "sit",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G4 -ę/-isz",
+    "future": {
+      "ja": "posiedzę",
+      "ty": "posiedzisz",
+      "on": "posiedzi",
+      "my": "posiedzimy",
+      "wy": "posiedzicie",
+      "oni": "posiedzą"
+    },
+    "past": {
+      "s1": {
+        "m": "posiedziałem",
+        "f": "posiedziałam",
+        "n": "posiedziałom"
+      },
+      "s2": {
+        "m": "posiedziałeś",
+        "f": "posiedziałaś",
+        "n": "posiedziałoś"
+      },
+      "s3": {
+        "m": "posiedział",
+        "f": "posiedziała",
+        "n": "posiedziało"
+      },
+      "p1": {
+        "vr": "posiedzieliśmy",
+        "nv": "posiedziałyśmy"
+      },
+      "p2": {
+        "vr": "posiedzieliście",
+        "nv": "posiedziałyście"
+      },
+      "p3": {
+        "vr": "posiedzieli",
+        "nv": "posiedziały"
+      },
+      "impers": "posiedziano"
+    },
+    "imperative": {
+      "ty": "posiedź",
+      "my": "posiedźmy",
+      "wy": "posiedźcie"
+    },
+    "cefr": "A1",
+    "notes": "sit for a while",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 99,
+    "verb": "prosić",
+    "aspect": "imperfective",
+    "perfective": "poprosić",
+    "imperfective": null,
+    "english": "request",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G4 -ę/-isz",
+    "present": {
+      "ja": "proszę",
+      "ty": "prosisz",
+      "on": "prosi",
+      "my": "prosimy",
+      "wy": "prosicie",
+      "oni": "proszą"
+    },
+    "past": {
+      "s1": {
+        "m": "prosiłem",
+        "f": "prosiłam",
+        "n": "prosiłom"
+      },
+      "s2": {
+        "m": "prosiłeś",
+        "f": "prosiłaś",
+        "n": "prosiłoś"
+      },
+      "s3": {
+        "m": "prosił",
+        "f": "prosiła",
+        "n": "prosiło"
+      },
+      "p1": {
+        "vr": "prosiliśmy",
+        "nv": "prosiłyśmy"
+      },
+      "p2": {
+        "vr": "prosiliście",
+        "nv": "prosiłyście"
+      },
+      "p3": {
+        "vr": "prosili",
+        "nv": "prosiły"
+      },
+      "impers": "proszono"
+    },
+    "imperative": {
+      "ty": "proś",
+      "my": "prośmy",
+      "wy": "proście"
+    },
+    "cefr": "A1",
+    "notes": "invisible to the gloss method",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 100,
+    "verb": "przedstawić się",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "przedstawiać się",
+    "english": "introduce oneself",
+    "class": "regular",
+    "reflexive": "always",
+    "pattern": "G4 -ę/-isz",
+    "future": {
+      "ja": "przedstawię się",
+      "ty": "przedstawisz się",
+      "on": "przedstawi się",
+      "my": "przedstawimy się",
+      "wy": "przedstawicie się",
+      "oni": "przedstawią się"
+    },
+    "past": {
+      "s1": {
+        "m": "przedstawiłem się",
+        "f": "przedstawiłam się",
+        "n": "przedstawiłom się"
+      },
+      "s2": {
+        "m": "przedstawiłeś się",
+        "f": "przedstawiłaś się",
+        "n": "przedstawiłoś się"
+      },
+      "s3": {
+        "m": "przedstawił się",
+        "f": "przedstawiła się",
+        "n": "przedstawiło się"
+      },
+      "p1": {
+        "vr": "przedstawiliśmy się",
+        "nv": "przedstawiłyśmy się"
+      },
+      "p2": {
+        "vr": "przedstawiliście się",
+        "nv": "przedstawiłyście się"
+      },
+      "p3": {
+        "vr": "przedstawili się",
+        "nv": "przedstawiły się"
+      },
+      "impers": "przedstawiono się"
+    },
+    "imperative": {
+      "ty": "przedstaw się",
+      "my": "przedstawmy się",
+      "wy": "przedstawcie się"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 101,
+    "verb": "przeprosić",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "przepraszać",
+    "english": "apologize",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G4 -ę/-isz",
+    "future": {
+      "ja": "przeproszę",
+      "ty": "przeprosisz",
+      "on": "przeprosi",
+      "my": "przeprosimy",
+      "wy": "przeprosicie",
+      "oni": "przeproszą"
+    },
+    "past": {
+      "s1": {
+        "m": "przeprosiłem",
+        "f": "przeprosiłam",
+        "n": "przeprosiłom"
+      },
+      "s2": {
+        "m": "przeprosiłeś",
+        "f": "przeprosiłaś",
+        "n": "przeprosiłoś"
+      },
+      "s3": {
+        "m": "przeprosił",
+        "f": "przeprosiła",
+        "n": "przeprosiło"
+      },
+      "p1": {
+        "vr": "przeprosiliśmy",
+        "nv": "przeprosiłyśmy"
+      },
+      "p2": {
+        "vr": "przeprosiliście",
+        "nv": "przeprosiłyście"
+      },
+      "p3": {
+        "vr": "przeprosili",
+        "nv": "przeprosiły"
+      },
+      "impers": "przeproszono"
+    },
+    "imperative": {
+      "ty": "przeproś",
+      "my": "przeprośmy",
+      "wy": "przeproście"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 102,
+    "verb": "przespać",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "spać",
+    "english": "sleep",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G4 -ę/-isz",
+    "future": {
+      "ja": "prześpię",
+      "ty": "prześpisz",
+      "on": "prześpi",
+      "my": "prześpimy",
+      "wy": "prześpicie",
+      "oni": "prześpią"
+    },
+    "past": {
+      "s1": {
+        "m": "przespałem",
+        "f": "przespałam",
+        "n": "przespałom"
+      },
+      "s2": {
+        "m": "przespałeś",
+        "f": "przespałaś",
+        "n": "przespałoś"
+      },
+      "s3": {
+        "m": "przespał",
+        "f": "przespała",
+        "n": "przespało"
+      },
+      "p1": {
+        "vr": "przespaliśmy",
+        "nv": "przespałyśmy"
+      },
+      "p2": {
+        "vr": "przespaliście",
+        "nv": "przespałyście"
+      },
+      "p3": {
+        "vr": "przespali",
+        "nv": "przespały"
+      },
+      "impers": "przespano"
+    },
+    "imperative": {
+      "ty": "przespij",
+      "my": "przespijmy",
+      "wy": "przespijcie"
+    },
+    "cefr": "A1",
+    "notes": "imperative marginal: verify; imperative przespij; en.wiktionary lists prześpij",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 103,
+    "verb": "płacić",
+    "aspect": "imperfective",
+    "perfective": "zapłacić",
+    "imperfective": null,
+    "english": "pay",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G4 -ę/-isz",
+    "present": {
+      "ja": "płacę",
+      "ty": "płacisz",
+      "on": "płaci",
+      "my": "płacimy",
+      "wy": "płacicie",
+      "oni": "płacą"
+    },
+    "past": {
+      "s1": {
+        "m": "płaciłem",
+        "f": "płaciłam",
+        "n": "płaciłom"
+      },
+      "s2": {
+        "m": "płaciłeś",
+        "f": "płaciłaś",
+        "n": "płaciłoś"
+      },
+      "s3": {
+        "m": "płacił",
+        "f": "płaciła",
+        "n": "płaciło"
+      },
+      "p1": {
+        "vr": "płaciliśmy",
+        "nv": "płaciłyśmy"
+      },
+      "p2": {
+        "vr": "płaciliście",
+        "nv": "płaciłyście"
+      },
+      "p3": {
+        "vr": "płacili",
+        "nv": "płaciły"
+      },
+      "impers": "płacono"
+    },
+    "imperative": {
+      "ty": "płać",
+      "my": "płaćmy",
+      "wy": "płaćcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 104,
+    "verb": "siedzieć",
+    "aspect": "imperfective",
+    "perfective": "posiedzieć",
+    "imperfective": null,
+    "english": "sit",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G4 -ę/-isz",
+    "present": {
+      "ja": "siedzę",
+      "ty": "siedzisz",
+      "on": "siedzi",
+      "my": "siedzimy",
+      "wy": "siedzicie",
+      "oni": "siedzą"
+    },
+    "past": {
+      "s1": {
+        "m": "siedziałem",
+        "f": "siedziałam",
+        "n": "siedziałom"
+      },
+      "s2": {
+        "m": "siedziałeś",
+        "f": "siedziałaś",
+        "n": "siedziałoś"
+      },
+      "s3": {
+        "m": "siedział",
+        "f": "siedziała",
+        "n": "siedziało"
+      },
+      "p1": {
+        "vr": "siedzieliśmy",
+        "nv": "siedziałyśmy"
+      },
+      "p2": {
+        "vr": "siedzieliście",
+        "nv": "siedziałyście"
+      },
+      "p3": {
+        "vr": "siedzieli",
+        "nv": "siedziały"
+      },
+      "impers": "siedziano"
+    },
+    "imperative": {
+      "ty": "siedź",
+      "my": "siedźmy",
+      "wy": "siedźcie"
+    },
+    "cefr": "A1",
+    "notes": "przysiąść = sit down (alternate pf)",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 105,
+    "verb": "spać",
+    "aspect": "imperfective",
+    "perfective": "przespać",
+    "imperfective": null,
+    "english": "sleep",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G4 -ę/-isz",
+    "present": {
+      "ja": "śpię",
+      "ty": "śpisz",
+      "on": "śpi",
+      "my": "śpimy",
+      "wy": "śpicie",
+      "oni": "śpią"
+    },
+    "past": {
+      "s1": {
+        "m": "spałem",
+        "f": "spałam",
+        "n": "spałom"
+      },
+      "s2": {
+        "m": "spałeś",
+        "f": "spałaś",
+        "n": "spałoś"
+      },
+      "s3": {
+        "m": "spał",
+        "f": "spała",
+        "n": "spało"
+      },
+      "p1": {
+        "vr": "spaliśmy",
+        "nv": "spałyśmy"
+      },
+      "p2": {
+        "vr": "spaliście",
+        "nv": "spałyście"
+      },
+      "p3": {
+        "vr": "spali",
+        "nv": "spały"
+      },
+      "impers": "spano"
+    },
+    "imperative": {
+      "ty": "śpij",
+      "my": "śpijmy",
+      "wy": "śpijcie"
+    },
+    "cefr": "A1",
+    "notes": "zasnąć = fall asleep is a different lexeme",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 106,
+    "verb": "stać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "stand",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G4 -ę/-isz",
+    "present": {
+      "ja": "stoję",
+      "ty": "stoisz",
+      "on": "stoi",
+      "my": "stoimy",
+      "wy": "stoicie",
+      "oni": "stoją"
+    },
+    "past": {
+      "s1": {
+        "m": "stałem",
+        "f": "stałam",
+        "n": "stałom"
+      },
+      "s2": {
+        "m": "stałeś",
+        "f": "stałaś",
+        "n": "stałoś"
+      },
+      "s3": {
+        "m": "stał",
+        "f": "stała",
+        "n": "stało"
+      },
+      "p1": {
+        "vr": "staliśmy",
+        "nv": "stałyśmy"
+      },
+      "p2": {
+        "vr": "staliście",
+        "nv": "stałyście"
+      },
+      "p3": {
+        "vr": "stali",
+        "nv": "stały"
+      },
+      "impers": "stano"
+    },
+    "imperative": {
+      "ty": "stój",
+      "my": "stójmy",
+      "wy": "stójcie"
+    },
+    "cefr": "A1",
+    "notes": "no clean pf; a to o alternation",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 107,
+    "verb": "wychodzić",
+    "aspect": "imperfective",
+    "perfective": "wyjść",
+    "imperfective": null,
+    "english": "leave, go out",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G4 -ę/-isz",
+    "present": {
+      "ja": "wychodzę",
+      "ty": "wychodzisz",
+      "on": "wychodzi",
+      "my": "wychodzimy",
+      "wy": "wychodzicie",
+      "oni": "wychodzą"
+    },
+    "past": {
+      "s1": {
+        "m": "wychodziłem",
+        "f": "wychodziłam",
+        "n": "wychodziłom"
+      },
+      "s2": {
+        "m": "wychodziłeś",
+        "f": "wychodziłaś",
+        "n": "wychodziłoś"
+      },
+      "s3": {
+        "m": "wychodził",
+        "f": "wychodziła",
+        "n": "wychodziło"
+      },
+      "p1": {
+        "vr": "wychodziliśmy",
+        "nv": "wychodziłyśmy"
+      },
+      "p2": {
+        "vr": "wychodziliście",
+        "nv": "wychodziłyście"
+      },
+      "p3": {
+        "vr": "wychodzili",
+        "nv": "wychodziły"
+      },
+      "impers": "wychodzono"
+    },
+    "imperative": {
+      "ty": "wychodź",
+      "my": "wychodźmy",
+      "wy": "wychodźcie"
+    },
+    "cefr": "A1",
+    "notes": "suppletive partner",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 108,
+    "verb": "zadzwonić",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "dzwonić",
+    "english": "phone, ring",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G4 -ę/-isz",
+    "future": {
+      "ja": "zadzwonię",
+      "ty": "zadzwonisz",
+      "on": "zadzwoni",
+      "my": "zadzwonimy",
+      "wy": "zadzwonicie",
+      "oni": "zadzwonią"
+    },
+    "past": {
+      "s1": {
+        "m": "zadzwoniłem",
+        "f": "zadzwoniłam",
+        "n": "zadzwoniłom"
+      },
+      "s2": {
+        "m": "zadzwoniłeś",
+        "f": "zadzwoniłaś",
+        "n": "zadzwoniłoś"
+      },
+      "s3": {
+        "m": "zadzwonił",
+        "f": "zadzwoniła",
+        "n": "zadzwoniło"
+      },
+      "p1": {
+        "vr": "zadzwoniliśmy",
+        "nv": "zadzwoniłyśmy"
+      },
+      "p2": {
+        "vr": "zadzwoniliście",
+        "nv": "zadzwoniłyście"
+      },
+      "p3": {
+        "vr": "zadzwonili",
+        "nv": "zadzwoniły"
+      },
+      "impers": "zadzwoniono"
+    },
+    "imperative": {
+      "ty": "zadzwoń",
+      "my": "zadzwońmy",
+      "wy": "zadzwońcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 109,
+    "verb": "zamówić",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "zamawiać",
+    "english": "order",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G4 -ę/-isz",
+    "future": {
+      "ja": "zamówię",
+      "ty": "zamówisz",
+      "on": "zamówi",
+      "my": "zamówimy",
+      "wy": "zamówicie",
+      "oni": "zamówią"
+    },
+    "past": {
+      "s1": {
+        "m": "zamówiłem",
+        "f": "zamówiłam",
+        "n": "zamówiłom"
+      },
+      "s2": {
+        "m": "zamówiłeś",
+        "f": "zamówiłaś",
+        "n": "zamówiłoś"
+      },
+      "s3": {
+        "m": "zamówił",
+        "f": "zamówiła",
+        "n": "zamówiło"
+      },
+      "p1": {
+        "vr": "zamówiliśmy",
+        "nv": "zamówiłyśmy"
+      },
+      "p2": {
+        "vr": "zamówiliście",
+        "nv": "zamówiłyście"
+      },
+      "p3": {
+        "vr": "zamówili",
+        "nv": "zamówiły"
+      },
+      "impers": "zamówiono"
+    },
+    "imperative": {
+      "ty": "zamów",
+      "my": "zamówmy",
+      "wy": "zamówcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 110,
+    "verb": "zaprosić",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "zapraszać",
+    "english": "invite",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G4 -ę/-isz",
+    "future": {
+      "ja": "zaproszę",
+      "ty": "zaprosisz",
+      "on": "zaprosi",
+      "my": "zaprosimy",
+      "wy": "zaprosicie",
+      "oni": "zaproszą"
+    },
+    "past": {
+      "s1": {
+        "m": "zaprosiłem",
+        "f": "zaprosiłam",
+        "n": "zaprosiłom"
+      },
+      "s2": {
+        "m": "zaprosiłeś",
+        "f": "zaprosiłaś",
+        "n": "zaprosiłoś"
+      },
+      "s3": {
+        "m": "zaprosił",
+        "f": "zaprosiła",
+        "n": "zaprosiło"
+      },
+      "p1": {
+        "vr": "zaprosiliśmy",
+        "nv": "zaprosiłyśmy"
+      },
+      "p2": {
+        "vr": "zaprosiliście",
+        "nv": "zaprosiłyście"
+      },
+      "p3": {
+        "vr": "zaprosili",
+        "nv": "zaprosiły"
+      },
+      "impers": "zaproszono"
+    },
+    "imperative": {
+      "ty": "zaproś",
+      "my": "zaprośmy",
+      "wy": "zaproście"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 111,
+    "verb": "zapłacić",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "płacić",
+    "english": "pay",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G4 -ę/-isz",
+    "future": {
+      "ja": "zapłacę",
+      "ty": "zapłacisz",
+      "on": "zapłaci",
+      "my": "zapłacimy",
+      "wy": "zapłacicie",
+      "oni": "zapłacą"
+    },
+    "past": {
+      "s1": {
+        "m": "zapłaciłem",
+        "f": "zapłaciłam",
+        "n": "zapłaciłom"
+      },
+      "s2": {
+        "m": "zapłaciłeś",
+        "f": "zapłaciłaś",
+        "n": "zapłaciłoś"
+      },
+      "s3": {
+        "m": "zapłacił",
+        "f": "zapłaciła",
+        "n": "zapłaciło"
+      },
+      "p1": {
+        "vr": "zapłaciliśmy",
+        "nv": "zapłaciłyśmy"
+      },
+      "p2": {
+        "vr": "zapłaciliście",
+        "nv": "zapłaciłyście"
+      },
+      "p3": {
+        "vr": "zapłacili",
+        "nv": "zapłaciły"
+      },
+      "impers": "zapłacono"
+    },
+    "imperative": {
+      "ty": "zapłać",
+      "my": "zapłaćmy",
+      "wy": "zapłaćcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 112,
+    "verb": "leżeć",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "lie (down)",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G5 -ę/-ysz",
+    "present": {
+      "ja": "leżę",
+      "ty": "leżysz",
+      "on": "leży",
+      "my": "leżymy",
+      "wy": "leżycie",
+      "oni": "leżą"
+    },
+    "past": {
+      "s1": {
+        "m": "leżałem",
+        "f": "leżałam",
+        "n": "leżałom"
+      },
+      "s2": {
+        "m": "leżałeś",
+        "f": "leżałaś",
+        "n": "leżałoś"
+      },
+      "s3": {
+        "m": "leżał",
+        "f": "leżała",
+        "n": "leżało"
+      },
+      "p1": {
+        "vr": "leżeliśmy",
+        "nv": "leżałyśmy"
+      },
+      "p2": {
+        "vr": "leżeliście",
+        "nv": "leżałyście"
+      },
+      "p3": {
+        "vr": "leżeli",
+        "nv": "leżały"
+      },
+      "impers": "leżano"
+    },
+    "imperative": {
+      "ty": "leż",
+      "my": "leżmy",
+      "wy": "leżcie"
+    },
+    "cefr": "A1",
+    "notes": "poleżeć = lie for a while (optional add)",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 113,
+    "verb": "nauczyć się",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "uczyć się",
+    "english": "learn, study",
+    "class": "regular",
+    "reflexive": "always",
+    "pattern": "G5 -ę/-ysz",
+    "future": {
+      "ja": "nauczę się",
+      "ty": "nauczysz się",
+      "on": "nauczy się",
+      "my": "nauczymy się",
+      "wy": "nauczycie się",
+      "oni": "nauczą się"
+    },
+    "past": {
+      "s1": {
+        "m": "nauczyłem się",
+        "f": "nauczyłam się",
+        "n": "nauczyłom się"
+      },
+      "s2": {
+        "m": "nauczyłeś się",
+        "f": "nauczyłaś się",
+        "n": "nauczyłoś się"
+      },
+      "s3": {
+        "m": "nauczył się",
+        "f": "nauczyła się",
+        "n": "nauczyło się"
+      },
+      "p1": {
+        "vr": "nauczyliśmy się",
+        "nv": "nauczyłyśmy się"
+      },
+      "p2": {
+        "vr": "nauczyliście się",
+        "nv": "nauczyłyście się"
+      },
+      "p3": {
+        "vr": "nauczyli się",
+        "nv": "nauczyły się"
+      },
+      "impers": "nauczono się"
+    },
+    "imperative": {
+      "ty": "naucz się",
+      "my": "nauczmy się",
+      "wy": "nauczcie się"
+    },
+    "cefr": "A1",
+    "notes": "learn to mastery",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 114,
+    "verb": "obejrzeć",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "oglądać",
+    "english": "watch",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G5 -ę/-ysz",
+    "future": {
+      "ja": "obejrzę",
+      "ty": "obejrzysz",
+      "on": "obejrzy",
+      "my": "obejrzymy",
+      "wy": "obejrzycie",
+      "oni": "obejrzą"
+    },
+    "past": {
+      "s1": {
+        "m": "obejrzałem",
+        "f": "obejrzałam",
+        "n": "obejrzałom"
+      },
+      "s2": {
+        "m": "obejrzałeś",
+        "f": "obejrzałaś",
+        "n": "obejrzałoś"
+      },
+      "s3": {
+        "m": "obejrzał",
+        "f": "obejrzała",
+        "n": "obejrzało"
+      },
+      "p1": {
+        "vr": "obejrzeliśmy",
+        "nv": "obejrzałyśmy"
+      },
+      "p2": {
+        "vr": "obejrzeliście",
+        "nv": "obejrzałyście"
+      },
+      "p3": {
+        "vr": "obejrzeli",
+        "nv": "obejrzały"
+      },
+      "impers": "obejrzano"
+    },
+    "imperative": {
+      "ty": "obejrzyj",
+      "my": "obejrzyjmy",
+      "wy": "obejrzyjcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 115,
+    "verb": "patrzeć",
+    "aspect": "imperfective",
+    "perfective": "popatrzeć",
+    "imperfective": null,
+    "english": "look",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G5 -ę/-ysz",
+    "present": {
+      "ja": "patrzę",
+      "ty": "patrzysz",
+      "on": "patrzy",
+      "my": "patrzymy",
+      "wy": "patrzycie",
+      "oni": "patrzą"
+    },
+    "past": {
+      "s1": {
+        "m": "patrzałem",
+        "f": "patrzałam",
+        "n": "patrzałom"
+      },
+      "s2": {
+        "m": "patrzałeś",
+        "f": "patrzałaś",
+        "n": "patrzałoś"
+      },
+      "s3": {
+        "m": "patrzał",
+        "f": "patrzała",
+        "n": "patrzało"
+      },
+      "p1": {
+        "vr": "patrzeliśmy",
+        "nv": "patrzałyśmy"
+      },
+      "p2": {
+        "vr": "patrzeliście",
+        "nv": "patrzałyście"
+      },
+      "p3": {
+        "vr": "patrzeli",
+        "nv": "patrzały"
+      },
+      "impers": "patrzano"
+    },
+    "imperative": {
+      "ty": "patrz",
+      "my": "patrzmy",
+      "wy": "patrzcie"
+    },
+    "cefr": "A1",
+    "notes": "obejrzeć belongs to oglądać",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 116,
+    "verb": "popatrzeć",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "patrzeć",
+    "english": "look",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G5 -ę/-ysz",
+    "future": {
+      "ja": "popatrzę",
+      "ty": "popatrzysz",
+      "on": "popatrzy",
+      "my": "popatrzymy",
+      "wy": "popatrzycie",
+      "oni": "popatrzą"
+    },
+    "past": {
+      "s1": {
+        "m": "popatrzałem",
+        "f": "popatrzałam",
+        "n": "popatrzałom"
+      },
+      "s2": {
+        "m": "popatrzałeś",
+        "f": "popatrzałaś",
+        "n": "popatrzałoś"
+      },
+      "s3": {
+        "m": "popatrzał",
+        "f": "popatrzała",
+        "n": "popatrzało"
+      },
+      "p1": {
+        "vr": "popatrzeliśmy",
+        "nv": "popatrzałyśmy"
+      },
+      "p2": {
+        "vr": "popatrzeliście",
+        "nv": "popatrzałyście"
+      },
+      "p3": {
+        "vr": "popatrzeli",
+        "nv": "popatrzały"
+      },
+      "impers": "popatrzano"
+    },
+    "imperative": {
+      "ty": "popatrz",
+      "my": "popatrzmy",
+      "wy": "popatrzcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 117,
+    "verb": "położyć",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "kłaść",
+    "english": "put, lay, lie down",
+    "class": "regular",
+    "reflexive": "optional",
+    "pattern": "G5 -ę/-ysz",
+    "future": {
+      "ja": "położę",
+      "ty": "położysz",
+      "on": "położy",
+      "my": "położymy",
+      "wy": "położycie",
+      "oni": "położą"
+    },
+    "past": {
+      "s1": {
+        "m": "położyłem",
+        "f": "położyłam",
+        "n": "położyłom"
+      },
+      "s2": {
+        "m": "położyłeś",
+        "f": "położyłaś",
+        "n": "położyłoś"
+      },
+      "s3": {
+        "m": "położył",
+        "f": "położyła",
+        "n": "położyło"
+      },
+      "p1": {
+        "vr": "położyliśmy",
+        "nv": "położyłyśmy"
+      },
+      "p2": {
+        "vr": "położyliście",
+        "nv": "położyłyście"
+      },
+      "p3": {
+        "vr": "położyli",
+        "nv": "położyły"
+      },
+      "impers": "położono"
+    },
+    "imperative": {
+      "ty": "połóż",
+      "my": "połóżmy",
+      "wy": "połóżcie"
+    },
+    "cefr": "A1",
+    "notes": "położyć się = lie down",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 118,
+    "verb": "tańczyć",
+    "aspect": "imperfective",
+    "perfective": "zatańczyć",
+    "imperfective": null,
+    "english": "dance",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G5 -ę/-ysz",
+    "present": {
+      "ja": "tańczę",
+      "ty": "tańczysz",
+      "on": "tańczy",
+      "my": "tańczymy",
+      "wy": "tańczycie",
+      "oni": "tańczą"
+    },
+    "past": {
+      "s1": {
+        "m": "tańczyłem",
+        "f": "tańczyłam",
+        "n": "tańczyłom"
+      },
+      "s2": {
+        "m": "tańczyłeś",
+        "f": "tańczyłaś",
+        "n": "tańczyłoś"
+      },
+      "s3": {
+        "m": "tańczył",
+        "f": "tańczyła",
+        "n": "tańczyło"
+      },
+      "p1": {
+        "vr": "tańczyliśmy",
+        "nv": "tańczyłyśmy"
+      },
+      "p2": {
+        "vr": "tańczyliście",
+        "nv": "tańczyłyście"
+      },
+      "p3": {
+        "vr": "tańczyli",
+        "nv": "tańczyły"
+      },
+      "impers": "tańczono"
+    },
+    "imperative": {
+      "ty": "tańcz",
+      "my": "tańczmy",
+      "wy": "tańczcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 119,
+    "verb": "uczyć się",
+    "aspect": "imperfective",
+    "perfective": "nauczyć się",
+    "imperfective": null,
+    "english": "learn, study",
+    "class": "regular",
+    "reflexive": "always",
+    "pattern": "G5 -ę/-ysz",
+    "present": {
+      "ja": "uczę się",
+      "ty": "uczysz się",
+      "on": "uczy się",
+      "my": "uczymy się",
+      "wy": "uczycie się",
+      "oni": "uczą się"
+    },
+    "past": {
+      "s1": {
+        "m": "uczyłem się",
+        "f": "uczyłam się",
+        "n": "uczyłom się"
+      },
+      "s2": {
+        "m": "uczyłeś się",
+        "f": "uczyłaś się",
+        "n": "uczyłoś się"
+      },
+      "s3": {
+        "m": "uczył się",
+        "f": "uczyła się",
+        "n": "uczyło się"
+      },
+      "p1": {
+        "vr": "uczyliśmy się",
+        "nv": "uczyłyśmy się"
+      },
+      "p2": {
+        "vr": "uczyliście się",
+        "nv": "uczyłyście się"
+      },
+      "p3": {
+        "vr": "uczyli się",
+        "nv": "uczyły się"
+      },
+      "impers": "uczono się"
+    },
+    "imperative": {
+      "ty": "ucz się",
+      "my": "uczmy się",
+      "wy": "uczcie się"
+    },
+    "cefr": "A1",
+    "notes": "pouczyć się = study a bit",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 120,
+    "verb": "zatańczyć",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "tańczyć",
+    "english": "dance",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G5 -ę/-ysz",
+    "future": {
+      "ja": "zatańczę",
+      "ty": "zatańczysz",
+      "on": "zatańczy",
+      "my": "zatańczymy",
+      "wy": "zatańczycie",
+      "oni": "zatańczą"
+    },
+    "past": {
+      "s1": {
+        "m": "zatańczyłem",
+        "f": "zatańczyłam",
+        "n": "zatańczyłom"
+      },
+      "s2": {
+        "m": "zatańczyłeś",
+        "f": "zatańczyłaś",
+        "n": "zatańczyłoś"
+      },
+      "s3": {
+        "m": "zatańczył",
+        "f": "zatańczyła",
+        "n": "zatańczyło"
+      },
+      "p1": {
+        "vr": "zatańczyliśmy",
+        "nv": "zatańczyłyśmy"
+      },
+      "p2": {
+        "vr": "zatańczyliście",
+        "nv": "zatańczyłyście"
+      },
+      "p3": {
+        "vr": "zatańczyli",
+        "nv": "zatańczyły"
+      },
+      "impers": "zatańczono"
+    },
+    "imperative": {
+      "ty": "zatańcz",
+      "my": "zatańczmy",
+      "wy": "zatańczcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 121,
+    "verb": "myć",
+    "aspect": "imperfective",
+    "perfective": "umyć",
+    "imperfective": null,
+    "english": "wash",
+    "class": "regular",
+    "reflexive": "optional",
+    "pattern": "G6 -ję/-jesz",
+    "present": {
+      "ja": "myję",
+      "ty": "myjesz",
+      "on": "myje",
+      "my": "myjemy",
+      "wy": "myjecie",
+      "oni": "myją"
+    },
+    "past": {
+      "s1": {
+        "m": "myłem",
+        "f": "myłam",
+        "n": "myłom"
+      },
+      "s2": {
+        "m": "myłeś",
+        "f": "myłaś",
+        "n": "myłoś"
+      },
+      "s3": {
+        "m": "mył",
+        "f": "myła",
+        "n": "myło"
+      },
+      "p1": {
+        "vr": "myliśmy",
+        "nv": "myłyśmy"
+      },
+      "p2": {
+        "vr": "myliście",
+        "nv": "myłyście"
+      },
+      "p3": {
+        "vr": "myli",
+        "nv": "myły"
+      },
+      "impers": "myto"
+    },
+    "imperative": {
+      "ty": "myj",
+      "my": "myjmy",
+      "wy": "myjcie"
+    },
+    "cefr": "A1",
+    "notes": "myć się = wash oneself",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 122,
+    "verb": "przeżyć",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "żyć",
+    "english": "live, survive",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G6 -ję/-jesz",
+    "future": {
+      "ja": "przeżyję",
+      "ty": "przeżyjesz",
+      "on": "przeżyje",
+      "my": "przeżyjemy",
+      "wy": "przeżyjecie",
+      "oni": "przeżyją"
+    },
+    "past": {
+      "s1": {
+        "m": "przeżyłem",
+        "f": "przeżyłam",
+        "n": "przeżyłom"
+      },
+      "s2": {
+        "m": "przeżyłeś",
+        "f": "przeżyłaś",
+        "n": "przeżyłoś"
+      },
+      "s3": {
+        "m": "przeżył",
+        "f": "przeżyła",
+        "n": "przeżyło"
+      },
+      "p1": {
+        "vr": "przeżyliśmy",
+        "nv": "przeżyłyśmy"
+      },
+      "p2": {
+        "vr": "przeżyliście",
+        "nv": "przeżyłyście"
+      },
+      "p3": {
+        "vr": "przeżyli",
+        "nv": "przeżyły"
+      },
+      "impers": "przeżyto"
+    },
+    "imperative": {
+      "ty": "przeżyj",
+      "my": "przeżyjmy",
+      "wy": "przeżyjcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 123,
+    "verb": "umyć",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "myć",
+    "english": "wash",
+    "class": "regular",
+    "reflexive": "optional",
+    "pattern": "G6 -ję/-jesz",
+    "future": {
+      "ja": "umyję",
+      "ty": "umyjesz",
+      "on": "umyje",
+      "my": "umyjemy",
+      "wy": "umyjecie",
+      "oni": "umyją"
+    },
+    "past": {
+      "s1": {
+        "m": "umyłem",
+        "f": "umyłam",
+        "n": "umyłom"
+      },
+      "s2": {
+        "m": "umyłeś",
+        "f": "umyłaś",
+        "n": "umyłoś"
+      },
+      "s3": {
+        "m": "umył",
+        "f": "umyła",
+        "n": "umyło"
+      },
+      "p1": {
+        "vr": "umyliśmy",
+        "nv": "umyłyśmy"
+      },
+      "p2": {
+        "vr": "umyliście",
+        "nv": "umyłyście"
+      },
+      "p3": {
+        "vr": "umyli",
+        "nv": "umyły"
+      },
+      "impers": "umyto"
+    },
+    "imperative": {
+      "ty": "umyj",
+      "my": "umyjmy",
+      "wy": "umyjcie"
+    },
+    "cefr": "A1",
+    "notes": "umyć się = wash oneself",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 124,
+    "verb": "żyć",
+    "aspect": "imperfective",
+    "perfective": "przeżyć",
+    "imperfective": null,
+    "english": "live, be alive",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G6 -ję/-jesz",
+    "present": {
+      "ja": "żyję",
+      "ty": "żyjesz",
+      "on": "żyje",
+      "my": "żyjemy",
+      "wy": "żyjecie",
+      "oni": "żyją"
+    },
+    "past": {
+      "s1": {
+        "m": "żyłem",
+        "f": "żyłam",
+        "n": "żyłom"
+      },
+      "s2": {
+        "m": "żyłeś",
+        "f": "żyłaś",
+        "n": "żyłoś"
+      },
+      "s3": {
+        "m": "żył",
+        "f": "żyła",
+        "n": "żyło"
+      },
+      "p1": {
+        "vr": "żyliśmy",
+        "nv": "żyłyśmy"
+      },
+      "p2": {
+        "vr": "żyliście",
+        "nv": "żyłyście"
+      },
+      "p3": {
+        "vr": "żyli",
+        "nv": "żyły"
+      },
+      "impers": "żyto"
+    },
+    "imperative": {
+      "ty": "żyj",
+      "my": "żyjmy",
+      "wy": "żyjcie"
+    },
+    "cefr": "A1",
+    "notes": "pairs with mieszkać (reside)",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 125,
+    "verb": "umieć",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "know how, be able",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G7 -em/-esz",
+    "present": {
+      "ja": "umiem",
+      "ty": "umiesz",
+      "on": "umie",
+      "my": "umiemy",
+      "wy": "umiecie",
+      "oni": "umieją"
+    },
+    "past": {
+      "s1": {
+        "m": "umiałem",
+        "f": "umiałam",
+        "n": "umiałom"
+      },
+      "s2": {
+        "m": "umiałeś",
+        "f": "umiałaś",
+        "n": "umiałoś"
+      },
+      "s3": {
+        "m": "umiał",
+        "f": "umiała",
+        "n": "umiało"
+      },
+      "p1": {
+        "vr": "umieliśmy",
+        "nv": "umiałyśmy"
+      },
+      "p2": {
+        "vr": "umieliście",
+        "nv": "umiałyście"
+      },
+      "p3": {
+        "vr": "umieli",
+        "nv": "umiały"
+      },
+      "impers": "umiano"
+    },
+    "imperative": {
+      "ty": "umiej",
+      "my": "umiejmy",
+      "wy": "umiejcie"
+    },
+    "cefr": "A1",
+    "notes": "modal; no perfective; imperative rare",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 126,
+    "verb": "kłaść",
+    "aspect": "imperfective",
+    "perfective": "położyć",
+    "imperfective": null,
+    "english": "put, lay",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G8 -ę/-esz (hard)",
+    "present": {
+      "ja": "kładę",
+      "ty": "kładziesz",
+      "on": "kładzie",
+      "my": "kładziemy",
+      "wy": "kładziecie",
+      "oni": "kładą"
+    },
+    "past": {
+      "s1": {
+        "m": "kładłem",
+        "f": "kładłam",
+        "n": "kładłom"
+      },
+      "s2": {
+        "m": "kładłeś",
+        "f": "kładłaś",
+        "n": "kładłoś"
+      },
+      "s3": {
+        "m": "kładł",
+        "f": "kładła",
+        "n": "kładło"
+      },
+      "p1": {
+        "vr": "kładliśmy",
+        "nv": "kładłyśmy"
+      },
+      "p2": {
+        "vr": "kładliście",
+        "nv": "kładłyście"
+      },
+      "p3": {
+        "vr": "kładli",
+        "nv": "kładły"
+      },
+      "impers": "kładziono"
+    },
+    "imperative": {
+      "ty": "kładź",
+      "my": "kładźmy",
+      "wy": "kładźcie"
+    },
+    "cefr": "A1",
+    "notes": "d to dz alternation; suppletive partner",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 127,
+    "verb": "pokazać",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "pokazywać",
+    "english": "show",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G8 -ę/-esz (hard)",
+    "future": {
+      "ja": "pokażę",
+      "ty": "pokażesz",
+      "on": "pokaże",
+      "my": "pokażemy",
+      "wy": "pokażecie",
+      "oni": "pokażą"
+    },
+    "past": {
+      "s1": {
+        "m": "pokazałem",
+        "f": "pokazałam",
+        "n": "pokazałom"
+      },
+      "s2": {
+        "m": "pokazałeś",
+        "f": "pokazałaś",
+        "n": "pokazałoś"
+      },
+      "s3": {
+        "m": "pokazał",
+        "f": "pokazała",
+        "n": "pokazało"
+      },
+      "p1": {
+        "vr": "pokazaliśmy",
+        "nv": "pokazałyśmy"
+      },
+      "p2": {
+        "vr": "pokazaliście",
+        "nv": "pokazałyście"
+      },
+      "p3": {
+        "vr": "pokazali",
+        "nv": "pokazały"
+      },
+      "impers": "pokazano"
+    },
+    "imperative": {
+      "ty": "pokaż",
+      "my": "pokażmy",
+      "wy": "pokażcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 128,
+    "verb": "znaleźć",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "znajdować",
+    "english": "find",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G8 -ę/-esz (hard)",
+    "future": {
+      "ja": "znajdę",
+      "ty": "znajdziesz",
+      "on": "znajdzie",
+      "my": "znajdziemy",
+      "wy": "znajdziecie",
+      "oni": "znajdą"
+    },
+    "past": {
+      "s1": {
+        "m": "znalazłem",
+        "f": "znalazłam",
+        "n": "znalazłom"
+      },
+      "s2": {
+        "m": "znalazłeś",
+        "f": "znalazłaś",
+        "n": "znalazłoś"
+      },
+      "s3": {
+        "m": "znalazł",
+        "f": "znalazła",
+        "n": "znalazło"
+      },
+      "p1": {
+        "vr": "znaleźliśmy",
+        "nv": "znalazłyśmy"
+      },
+      "p2": {
+        "vr": "znaleźliście",
+        "nv": "znalazłyście"
+      },
+      "p3": {
+        "vr": "znaleźli",
+        "nv": "znalazły"
+      },
+      "impers": "znaleziono"
+    },
+    "imperative": {
+      "ty": "znajdź",
+      "my": "znajdźmy",
+      "wy": "znajdźcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 129,
+    "verb": "zaśmiać się",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "śmiać się",
+    "english": "laugh",
+    "class": "regular",
+    "reflexive": "always",
+    "pattern": "G9 -eję/-ejesz",
+    "future": {
+      "ja": "zaśmieję się",
+      "ty": "zaśmiejesz się",
+      "on": "zaśmieje się",
+      "my": "zaśmiejemy się",
+      "wy": "zaśmiejecie się",
+      "oni": "zaśmieją się"
+    },
+    "past": {
+      "s1": {
+        "m": "zaśmiałem się",
+        "f": "zaśmiałam się",
+        "n": "zaśmiałom się"
+      },
+      "s2": {
+        "m": "zaśmiałeś się",
+        "f": "zaśmiałaś się",
+        "n": "zaśmiałoś się"
+      },
+      "s3": {
+        "m": "zaśmiał się",
+        "f": "zaśmiała się",
+        "n": "zaśmiało się"
+      },
+      "p1": {
+        "vr": "zaśmialiśmy się",
+        "nv": "zaśmiałyśmy się"
+      },
+      "p2": {
+        "vr": "zaśmialiście się",
+        "nv": "zaśmiałyście się"
+      },
+      "p3": {
+        "vr": "zaśmiali się",
+        "nv": "zaśmiały się"
+      },
+      "impers": "zaśmiano się"
+    },
+    "imperative": {
+      "ty": "zaśmiej się",
+      "my": "zaśmiejmy się",
+      "wy": "zaśmiejcie się"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 130,
+    "verb": "śmiać się",
+    "aspect": "imperfective",
+    "perfective": "zaśmiać się",
+    "imperfective": null,
+    "english": "laugh",
+    "class": "regular",
+    "reflexive": "always",
+    "pattern": "G9 -eję/-ejesz",
+    "present": {
+      "ja": "śmieję się",
+      "ty": "śmiejesz się",
+      "on": "śmieje się",
+      "my": "śmiejemy się",
+      "wy": "śmiejecie się",
+      "oni": "śmieją się"
+    },
+    "past": {
+      "s1": {
+        "m": "śmiałem się",
+        "f": "śmiałam się",
+        "n": "śmiałom się"
+      },
+      "s2": {
+        "m": "śmiałeś się",
+        "f": "śmiałaś się",
+        "n": "śmiałoś się"
+      },
+      "s3": {
+        "m": "śmiał się",
+        "f": "śmiała się",
+        "n": "śmiało się"
+      },
+      "p1": {
+        "vr": "śmialiśmy się",
+        "nv": "śmiałyśmy się"
+      },
+      "p2": {
+        "vr": "śmialiście się",
+        "nv": "śmiałyście się"
+      },
+      "p3": {
+        "vr": "śmiali się",
+        "nv": "śmiały się"
+      },
+      "impers": "śmiano się"
+    },
+    "imperative": {
+      "ty": "śmiej się",
+      "my": "śmiejmy się",
+      "wy": "śmiejcie się"
+    },
+    "cefr": "A1",
+    "notes": "roześmiać się = burst out laughing (alternate)",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 131,
+    "verb": "boleć",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "hurt, ache",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G10 3rd person only",
+    "present": {
+      "ja": "bolę",
+      "ty": "bolisz",
+      "on": "boli",
+      "my": "bolimy",
+      "wy": "bolicie",
+      "oni": "bolą"
+    },
+    "past": {
+      "s1": {
+        "m": "bolałem",
+        "f": "bolałam",
+        "n": "bolałom"
+      },
+      "s2": {
+        "m": "bolałeś",
+        "f": "bolałaś",
+        "n": "bolałoś"
+      },
+      "s3": {
+        "m": "bolał",
+        "f": "bolała",
+        "n": "bolało"
+      },
+      "p1": {
+        "vr": "boleliśmy",
+        "nv": "bolałyśmy"
+      },
+      "p2": {
+        "vr": "boleliście",
+        "nv": "bolałyście"
+      },
+      "p3": {
+        "vr": "boleli",
+        "nv": "bolały"
+      },
+      "impers": "bolano"
+    },
+    "imperative": {
+      "ty": null,
+      "my": null,
+      "wy": null
+    },
+    "cefr": "A1",
+    "notes": "impersonal: boli mnie...; no imperative; no pf; 3rd-person impersonal use (boli); imperative dropped (table lists ból)",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 132,
+    "verb": "dziać się",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "happen",
+    "class": "regular",
+    "reflexive": "always",
+    "pattern": "G10 3rd person only",
+    "present": {
+      "ja": "dzieję się",
+      "ty": "dziejesz się",
+      "on": "dzieje się",
+      "my": "dziejemy się",
+      "wy": "dziejecie się",
+      "oni": "dzieją się"
+    },
+    "past": {
+      "s1": {
+        "m": "działem się",
+        "f": "działam się",
+        "n": "działom się"
+      },
+      "s2": {
+        "m": "działeś się",
+        "f": "działaś się",
+        "n": "działoś się"
+      },
+      "s3": {
+        "m": "dział się",
+        "f": "działa się",
+        "n": "działo się"
+      },
+      "p1": {
+        "vr": "dzialiśmy się",
+        "nv": "działyśmy się"
+      },
+      "p2": {
+        "vr": "dzialiście się",
+        "nv": "działyście się"
+      },
+      "p3": {
+        "vr": "dziali się",
+        "nv": "działy się"
+      },
+      "impers": "dziano się"
+    },
+    "imperative": {
+      "ty": "dziej się",
+      "my": "dziejmy się",
+      "wy": "dziejcie się"
+    },
+    "cefr": "A1",
+    "notes": "co się dzieje?; no imperative; no pf",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 133,
+    "verb": "padać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "rain, snow",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G10 3rd person only",
+    "present": {
+      "ja": "padam",
+      "ty": "padasz",
+      "on": "pada",
+      "my": "padamy",
+      "wy": "padacie",
+      "oni": "padają"
+    },
+    "past": {
+      "s1": {
+        "m": "padałem",
+        "f": "padałam",
+        "n": "padałom"
+      },
+      "s2": {
+        "m": "padałeś",
+        "f": "padałaś",
+        "n": "padałoś"
+      },
+      "s3": {
+        "m": "padał",
+        "f": "padała",
+        "n": "padało"
+      },
+      "p1": {
+        "vr": "padaliśmy",
+        "nv": "padałyśmy"
+      },
+      "p2": {
+        "vr": "padaliście",
+        "nv": "padałyście"
+      },
+      "p3": {
+        "vr": "padali",
+        "nv": "padały"
+      },
+      "impers": "padano"
+    },
+    "imperative": {
+      "ty": "padaj",
+      "my": "padajmy",
+      "wy": "padajcie"
+    },
+    "cefr": "A1",
+    "notes": "weather: pada deszcz / pada śnieg; imperative unused",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 134,
+    "verb": "przyjechać",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "przyjeżdżać",
+    "english": "arrive (by vehicle)",
+    "class": "irregular",
+    "reflexive": "no",
+    "pattern": "G11 irregular",
+    "future": {
+      "ja": "przyjadę",
+      "ty": "przyjedziesz",
+      "on": "przyjedzie",
+      "my": "przyjedziemy",
+      "wy": "przyjedziecie",
+      "oni": "przyjadą"
+    },
+    "past": {
+      "s1": {
+        "m": "przyjechałem",
+        "f": "przyjechałam",
+        "n": "przyjechałom"
+      },
+      "s2": {
+        "m": "przyjechałeś",
+        "f": "przyjechałaś",
+        "n": "przyjechałoś"
+      },
+      "s3": {
+        "m": "przyjechał",
+        "f": "przyjechała",
+        "n": "przyjechało"
+      },
+      "p1": {
+        "vr": "przyjechaliśmy",
+        "nv": "przyjechałyśmy"
+      },
+      "p2": {
+        "vr": "przyjechaliście",
+        "nv": "przyjechałyście"
+      },
+      "p3": {
+        "vr": "przyjechali",
+        "nv": "przyjechały"
+      },
+      "impers": "przyjechano"
+    },
+    "imperative": {
+      "ty": "przyjedź",
+      "my": "przyjedźmy",
+      "wy": "przyjedźcie"
+    },
+    "cefr": "A1",
+    "notes": "jechać-type stem (already irregular in DB)",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 135,
+    "verb": "ubrać się",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "ubierać się",
+    "english": "get dressed",
+    "class": "irregular",
+    "reflexive": "always",
+    "pattern": "G11 irregular",
+    "future": {
+      "ja": "ubiorę się",
+      "ty": "ubierzesz się",
+      "on": "ubierze się",
+      "my": "ubierzemy się",
+      "wy": "ubierzecie się",
+      "oni": "ubiorą się"
+    },
+    "past": {
+      "s1": {
+        "m": "ubrałem się",
+        "f": "ubrałam się",
+        "n": "ubrałom się"
+      },
+      "s2": {
+        "m": "ubrałeś się",
+        "f": "ubrałaś się",
+        "n": "ubrałoś się"
+      },
+      "s3": {
+        "m": "ubrał się",
+        "f": "ubrała się",
+        "n": "ubrało się"
+      },
+      "p1": {
+        "vr": "ubraliśmy się",
+        "nv": "ubrałyśmy się"
+      },
+      "p2": {
+        "vr": "ubraliście się",
+        "nv": "ubrałyście się"
+      },
+      "p3": {
+        "vr": "ubrali się",
+        "nv": "ubrały się"
+      },
+      "impers": "ubrano się"
+    },
+    "imperative": {
+      "ty": "ubierz się",
+      "my": "ubierzmy się",
+      "wy": "ubierzcie się"
+    },
+    "cefr": "A1",
+    "notes": "brać-type stem (already irregular in DB)",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 136,
+    "verb": "wyjść",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "wychodzić",
+    "english": "leave, go out",
+    "class": "irregular",
+    "reflexive": "no",
+    "pattern": "G11 irregular",
+    "future": {
+      "ja": "wyjdę",
+      "ty": "wyjdziesz",
+      "on": "wyjdzie",
+      "my": "wyjdziemy",
+      "wy": "wyjdziecie",
+      "oni": "wyjdą"
+    },
+    "past": {
+      "s1": {
+        "m": "wyszedłem",
+        "f": "wyszłam",
+        "n": "wyszłom"
+      },
+      "s2": {
+        "m": "wyszedłeś",
+        "f": "wyszłaś",
+        "n": "wyszłoś"
+      },
+      "s3": {
+        "m": "wyszedł",
+        "f": "wyszła",
+        "n": "wyszło"
+      },
+      "p1": {
+        "vr": "wyszliśmy",
+        "nv": "wyszłyśmy"
+      },
+      "p2": {
+        "vr": "wyszliście",
+        "nv": "wyszłyście"
+      },
+      "p3": {
+        "vr": "wyszli",
+        "nv": "wyszły"
+      },
+      "impers": null
+    },
+    "imperative": {
+      "ty": "wyjdź",
+      "my": "wyjdźmy",
+      "wy": "wyjdźcie"
+    },
+    "cefr": "A1",
+    "notes": "iść-type stem (already irregular in DB)",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 137,
+    "verb": "dostać",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "dostawać",
+    "english": "get, receive",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G12 -nę/-niesz",
+    "future": {
+      "ja": "dostanę",
+      "ty": "dostaniesz",
+      "on": "dostanie",
+      "my": "dostaniemy",
+      "wy": "dostaniecie",
+      "oni": "dostaną"
+    },
+    "past": {
+      "s1": {
+        "m": "dostałem",
+        "f": "dostałam",
+        "n": "dostałom"
+      },
+      "s2": {
+        "m": "dostałeś",
+        "f": "dostałaś",
+        "n": "dostałoś"
+      },
+      "s3": {
+        "m": "dostał",
+        "f": "dostała",
+        "n": "dostało"
+      },
+      "p1": {
+        "vr": "dostaliśmy",
+        "nv": "dostałyśmy"
+      },
+      "p2": {
+        "vr": "dostaliście",
+        "nv": "dostałyście"
+      },
+      "p3": {
+        "vr": "dostali",
+        "nv": "dostały"
+      },
+      "impers": "dostano"
+    },
+    "imperative": {
+      "ty": "dostań",
+      "my": "dostańmy",
+      "wy": "dostańcie"
+    },
+    "cefr": "A1",
+    "notes": "imperative marginal: verify; imperative dostań; colloquial dostan",
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 138,
+    "verb": "odpocząć",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "odpoczywać",
+    "english": "rest",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G12 -nę/-niesz",
+    "future": {
+      "ja": "odpocznę",
+      "ty": "odpoczniesz",
+      "on": "odpocznie",
+      "my": "odpoczniemy",
+      "wy": "odpoczniecie",
+      "oni": "odpoczną"
+    },
+    "past": {
+      "s1": {
+        "m": "odpocząłem",
+        "f": "odpoczęłam",
+        "n": "odpoczęłom"
+      },
+      "s2": {
+        "m": "odpocząłeś",
+        "f": "odpoczęłaś",
+        "n": "odpoczęłoś"
+      },
+      "s3": {
+        "m": "odpoczął",
+        "f": "odpoczęła",
+        "n": "odpoczęło"
+      },
+      "p1": {
+        "vr": "odpoczęliśmy",
+        "nv": "odpoczęłyśmy"
+      },
+      "p2": {
+        "vr": "odpoczęliście",
+        "nv": "odpoczęłyście"
+      },
+      "p3": {
+        "vr": "odpoczęli",
+        "nv": "odpoczęły"
+      },
+      "impers": "odpoczęto"
+    },
+    "imperative": {
+      "ty": "odpocznij",
+      "my": "odpocznijmy",
+      "wy": "odpocznijcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 139,
+    "verb": "wstać",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "wstawać",
+    "english": "get up",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G12 -nę/-niesz",
+    "future": {
+      "ja": "wstanę",
+      "ty": "wstaniesz",
+      "on": "wstanie",
+      "my": "wstaniemy",
+      "wy": "wstaniecie",
+      "oni": "wstaną"
+    },
+    "past": {
+      "s1": {
+        "m": "wstałem",
+        "f": "wstałam",
+        "n": "wstałom"
+      },
+      "s2": {
+        "m": "wstałeś",
+        "f": "wstałaś",
+        "n": "wstałoś"
+      },
+      "s3": {
+        "m": "wstał",
+        "f": "wstała",
+        "n": "wstało"
+      },
+      "p1": {
+        "vr": "wstaliśmy",
+        "nv": "wstałyśmy"
+      },
+      "p2": {
+        "vr": "wstaliście",
+        "nv": "wstałyście"
+      },
+      "p3": {
+        "vr": "wstali",
+        "nv": "wstały"
+      },
+      "impers": "wstano"
+    },
+    "imperative": {
+      "ty": "wstań",
+      "my": "wstańmy",
+      "wy": "wstańcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 140,
+    "verb": "zamknąć",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "zamykać",
+    "english": "close",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G12 -nę/-niesz",
+    "future": {
+      "ja": "zamknę",
+      "ty": "zamkniesz",
+      "on": "zamknie",
+      "my": "zamkniemy",
+      "wy": "zamkniecie",
+      "oni": "zamkną"
+    },
+    "past": {
+      "s1": {
+        "m": "zamknąłem",
+        "f": "zamknęłam",
+        "n": "zamknęłom"
+      },
+      "s2": {
+        "m": "zamknąłeś",
+        "f": "zamknęłaś",
+        "n": "zamknęłoś"
+      },
+      "s3": {
+        "m": "zamknął",
+        "f": "zamknęła",
+        "n": "zamknęło"
+      },
+      "p1": {
+        "vr": "zamknęliśmy",
+        "nv": "zamknęłyśmy"
+      },
+      "p2": {
+        "vr": "zamknęliście",
+        "nv": "zamknęłyście"
+      },
+      "p3": {
+        "vr": "zamknęli",
+        "nv": "zamknęły"
+      },
+      "impers": "zamknięto"
+    },
+    "imperative": {
+      "ty": "zamknij",
+      "my": "zamknijmy",
+      "wy": "zamknijcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 141,
+    "verb": "zapomnieć",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "zapominać",
+    "english": "forget",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G12 -nę/-niesz",
+    "future": {
+      "ja": "zapomnę",
+      "ty": "zapomnisz",
+      "on": "zapomni",
+      "my": "zapomnimy",
+      "wy": "zapomnicie",
+      "oni": "zapomną"
+    },
+    "past": {
+      "s1": {
+        "m": "zapomniałem",
+        "f": "zapomniałam",
+        "n": "zapomniałom"
+      },
+      "s2": {
+        "m": "zapomniałeś",
+        "f": "zapomniałaś",
+        "n": "zapomniałoś"
+      },
+      "s3": {
+        "m": "zapomniał",
+        "f": "zapomniała",
+        "n": "zapomniało"
+      },
+      "p1": {
+        "vr": "zapomnieliśmy",
+        "nv": "zapomniałyśmy"
+      },
+      "p2": {
+        "vr": "zapomnieliście",
+        "nv": "zapomniałyście"
+      },
+      "p3": {
+        "vr": "zapomnieli",
+        "nv": "zapomniały"
+      },
+      "impers": "zapomniano"
+    },
+    "imperative": {
+      "ty": "zapomnij",
+      "my": "zapomnijmy",
+      "wy": "zapomnijcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 142,
+    "verb": "zostać",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "zostawać",
+    "english": "stay",
+    "class": "regular",
+    "reflexive": "no",
+    "pattern": "G12 -nę/-niesz",
+    "future": {
+      "ja": "zostanę",
+      "ty": "zostaniesz",
+      "on": "zostanie",
+      "my": "zostaniemy",
+      "wy": "zostaniecie",
+      "oni": "zostaną"
+    },
+    "past": {
+      "s1": {
+        "m": "zostałem",
+        "f": "zostałam",
+        "n": "zostałom"
+      },
+      "s2": {
+        "m": "zostałeś",
+        "f": "zostałaś",
+        "n": "zostałoś"
+      },
+      "s3": {
+        "m": "został",
+        "f": "została",
+        "n": "zostało"
+      },
+      "p1": {
+        "vr": "zostaliśmy",
+        "nv": "zostałyśmy"
+      },
+      "p2": {
+        "vr": "zostaliście",
+        "nv": "zostałyście"
+      },
+      "p3": {
+        "vr": "zostali",
+        "nv": "zostały"
+      },
+      "impers": "zostano"
+    },
+    "imperative": {
+      "ty": "zostań",
+      "my": "zostańmy",
+      "wy": "zostańcie"
+    },
+    "cefr": "A1",
+    "notes": null,
+    "wikislownik_type": null,
+    "book_class": null
+  },
+  {
+    "id": 143,
+    "verb": "zrobić",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "robić",
+    "english": "to do, to make",
+    "class": "regular",
+    "reflexive": "no",
+    "future": {
+      "ja": "zrobię",
+      "ty": "zrobisz",
+      "on": "zrobi",
+      "my": "zrobimy",
+      "wy": "zrobicie",
+      "oni": "zrobią"
+    },
+    "past": {
+      "s1": {
+        "m": "zrobiłem",
+        "f": "zrobiłam",
+        "n": "zrobiłom"
+      },
+      "s2": {
+        "m": "zrobiłeś",
+        "f": "zrobiłaś",
+        "n": "zrobiłoś"
+      },
+      "s3": {
+        "m": "zrobił",
+        "f": "zrobiła",
+        "n": "zrobiło"
+      },
+      "p1": {
+        "vr": "zrobiliśmy",
+        "nv": "zrobiłyśmy"
+      },
+      "p2": {
+        "vr": "zrobiliście",
+        "nv": "zrobiłyście"
+      },
+      "p3": {
+        "vr": "zrobili",
+        "nv": "zrobiły"
+      },
+      "impers": "zrobiono"
+    },
+    "imperative": {
+      "ty": "zrób",
+      "my": "zróbmy",
+      "wy": "zróbcie"
+    },
+    "cefr": "A1",
+    "notes": "perfective partner of robić"
+  },
+  {
+    "id": 144,
+    "verb": "powiedzieć",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "mówić",
+    "english": "to speak, to say",
+    "class": "regular",
+    "reflexive": "no",
+    "future": {
+      "ja": "powiem",
+      "ty": "powiesz",
+      "on": "powie",
+      "my": "powiemy",
+      "wy": "powiecie",
+      "oni": "powiedzą"
+    },
+    "past": {
+      "s1": {
+        "m": "powiedziałem",
+        "f": "powiedziałam",
+        "n": "powiedziałom"
+      },
+      "s2": {
+        "m": "powiedziałeś",
+        "f": "powiedziałaś",
+        "n": "powiedziałoś"
+      },
+      "s3": {
+        "m": "powiedział",
+        "f": "powiedziała",
+        "n": "powiedziało"
+      },
+      "p1": {
+        "vr": "powiedzieliśmy",
+        "nv": "powiedziałyśmy"
+      },
+      "p2": {
+        "vr": "powiedzieliście",
+        "nv": "powiedziałyście"
+      },
+      "p3": {
+        "vr": "powiedzieli",
+        "nv": "powiedziały"
+      },
+      "impers": "powiedziano"
+    },
+    "imperative": {
+      "ty": "powiedz",
+      "my": "powiedzmy",
+      "wy": "powiedzcie"
+    },
+    "cefr": "A1",
+    "notes": "perfective partner of mówić"
+  },
+  {
+    "id": 145,
+    "verb": "zobaczyć",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "widzieć",
+    "english": "to see",
+    "class": "regular",
+    "reflexive": "no",
+    "future": {
+      "ja": "zobaczę",
+      "ty": "zobaczysz",
+      "on": "zobaczy",
+      "my": "zobaczymy",
+      "wy": "zobaczycie",
+      "oni": "zobaczą"
+    },
+    "past": {
+      "s1": {
+        "m": "zobaczyłem",
+        "f": "zobaczyłam",
+        "n": "zobaczyłom"
+      },
+      "s2": {
+        "m": "zobaczyłeś",
+        "f": "zobaczyłaś",
+        "n": "zobaczyłoś"
+      },
+      "s3": {
+        "m": "zobaczył",
+        "f": "zobaczyła",
+        "n": "zobaczyło"
+      },
+      "p1": {
+        "vr": "zobaczyliśmy",
+        "nv": "zobaczyłyśmy"
+      },
+      "p2": {
+        "vr": "zobaczyliście",
+        "nv": "zobaczyłyście"
+      },
+      "p3": {
+        "vr": "zobaczyli",
+        "nv": "zobaczyły"
+      },
+      "impers": "zobaczono"
+    },
+    "imperative": {
+      "ty": "zobacz",
+      "my": "zobaczmy",
+      "wy": "zobaczcie"
+    },
+    "cefr": "A1",
+    "notes": "perfective partner of widzieć"
+  },
+  {
+    "id": 146,
+    "verb": "przeczytać",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "czytać",
+    "english": "to read",
+    "class": "regular",
+    "reflexive": "no",
+    "future": {
+      "ja": "przeczytam",
+      "ty": "przeczytasz",
+      "on": "przeczyta",
+      "my": "przeczytamy",
+      "wy": "przeczytacie",
+      "oni": "przeczytają"
+    },
+    "past": {
+      "s1": {
+        "m": "przeczytałem",
+        "f": "przeczytałam",
+        "n": "przeczytałom"
+      },
+      "s2": {
+        "m": "przeczytałeś",
+        "f": "przeczytałaś",
+        "n": "przeczytałoś"
+      },
+      "s3": {
+        "m": "przeczytał",
+        "f": "przeczytała",
+        "n": "przeczytało"
+      },
+      "p1": {
+        "vr": "przeczytaliśmy",
+        "nv": "przeczytałyśmy"
+      },
+      "p2": {
+        "vr": "przeczytaliście",
+        "nv": "przeczytałyście"
+      },
+      "p3": {
+        "vr": "przeczytali",
+        "nv": "przeczytały"
+      },
+      "impers": "przeczytano"
+    },
+    "imperative": {
+      "ty": "przeczytaj",
+      "my": "przeczytajmy",
+      "wy": "przeczytajcie"
+    },
+    "cefr": "A1",
+    "notes": "perfective partner of czytać"
+  },
+  {
+    "id": 147,
+    "verb": "napisać",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "pisać",
+    "english": "to write",
+    "class": "regular",
+    "reflexive": "no",
+    "future": {
+      "ja": "napiszę",
+      "ty": "napiszesz",
+      "on": "napisze",
+      "my": "napiszemy",
+      "wy": "napiszecie",
+      "oni": "napiszą"
+    },
+    "past": {
+      "s1": {
+        "m": "napisałem",
+        "f": "napisałam",
+        "n": "napisałom"
+      },
+      "s2": {
+        "m": "napisałeś",
+        "f": "napisałaś",
+        "n": "napisałoś"
+      },
+      "s3": {
+        "m": "napisał",
+        "f": "napisała",
+        "n": "napisało"
+      },
+      "p1": {
+        "vr": "napisaliśmy",
+        "nv": "napisałyśmy"
+      },
+      "p2": {
+        "vr": "napisaliście",
+        "nv": "napisałyście"
+      },
+      "p3": {
+        "vr": "napisali",
+        "nv": "napisały"
+      },
+      "impers": "napisano"
+    },
+    "imperative": {
+      "ty": "napisz",
+      "my": "napiszmy",
+      "wy": "napiszcie"
+    },
+    "cefr": "A1",
+    "notes": "perfective partner of pisać"
+  },
+  {
+    "id": 148,
+    "verb": "kupić",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "kupować",
+    "english": "to buy",
+    "class": "regular",
+    "reflexive": "no",
+    "future": {
+      "ja": "kupię",
+      "ty": "kupisz",
+      "on": "kupi",
+      "my": "kupimy",
+      "wy": "kupicie",
+      "oni": "kupią"
+    },
+    "past": {
+      "s1": {
+        "m": "kupiłem",
+        "f": "kupiłam",
+        "n": "kupiłom"
+      },
+      "s2": {
+        "m": "kupiłeś",
+        "f": "kupiłaś",
+        "n": "kupiłoś"
+      },
+      "s3": {
+        "m": "kupił",
+        "f": "kupiła",
+        "n": "kupiło"
+      },
+      "p1": {
+        "vr": "kupiliśmy",
+        "nv": "kupiłyśmy"
+      },
+      "p2": {
+        "vr": "kupiliście",
+        "nv": "kupiłyście"
+      },
+      "p3": {
+        "vr": "kupili",
+        "nv": "kupiły"
+      },
+      "impers": "kupiono"
+    },
+    "imperative": {
+      "ty": "kup",
+      "my": "kupmy",
+      "wy": "kupcie"
+    },
+    "cefr": "A1",
+    "notes": "perfective partner of kupować"
+  },
+  {
+    "id": 149,
+    "verb": "dać",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "dawać",
+    "english": "to give",
+    "class": "regular",
+    "reflexive": "no",
+    "future": {
+      "ja": "dam",
+      "ty": "dasz",
+      "on": "da",
+      "my": "damy",
+      "wy": "dacie",
+      "oni": "dadzą"
+    },
+    "past": {
+      "s1": {
+        "m": "dałem",
+        "f": "dałam",
+        "n": "dałom"
+      },
+      "s2": {
+        "m": "dałeś",
+        "f": "dałaś",
+        "n": "dałoś"
+      },
+      "s3": {
+        "m": "dał",
+        "f": "dała",
+        "n": "dało"
+      },
+      "p1": {
+        "vr": "daliśmy",
+        "nv": "dałyśmy"
+      },
+      "p2": {
+        "vr": "daliście",
+        "nv": "dałyście"
+      },
+      "p3": {
+        "vr": "dali",
+        "nv": "dały"
+      },
+      "impers": "dano"
+    },
+    "imperative": {
+      "ty": "daj",
+      "my": "dajmy",
+      "wy": "dajcie"
+    },
+    "cefr": "A1",
+    "notes": "perfective partner of dawać"
+  },
+  {
+    "id": 150,
+    "verb": "pójść",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "iść",
+    "english": "to go",
+    "class": "irregular",
+    "reflexive": "no",
+    "future": {
+      "ja": "pójdę",
+      "ty": "pójdziesz",
+      "on": "pójdzie",
+      "my": "pójdziemy",
+      "wy": "pójdziecie",
+      "oni": "pójdą"
+    },
+    "past": {
+      "s1": {
+        "m": "poszedłem",
+        "f": "poszłam",
+        "n": "poszłom"
+      },
+      "s2": {
+        "m": "poszedłeś",
+        "f": "poszłaś",
+        "n": "poszłoś"
+      },
+      "s3": {
+        "m": "poszedł",
+        "f": "poszła",
+        "n": "poszło"
+      },
+      "p1": {
+        "vr": "poszliśmy",
+        "nv": "poszłyśmy"
+      },
+      "p2": {
+        "vr": "poszliście",
+        "nv": "poszłyście"
+      },
+      "p3": {
+        "vr": "poszli",
+        "nv": "poszły"
+      },
+      "impers": null
+    },
+    "imperative": {
+      "ty": "pójdź",
+      "my": "pójdźmy",
+      "wy": "pójdźcie"
+    },
+    "cefr": "A1",
+    "notes": "perfective partner of iść"
+  },
+  {
+    "id": 151,
+    "verb": "zjeść",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "jeść",
+    "english": "to eat",
+    "class": "irregular",
+    "reflexive": "no",
+    "future": {
+      "ja": "zjem",
+      "ty": "zjesz",
+      "on": "zje",
+      "my": "zjemy",
+      "wy": "zjecie",
+      "oni": "zjedzą"
+    },
+    "past": {
+      "s1": {
+        "m": "zjadłem",
+        "f": "zjadłam",
+        "n": "zjadłom"
+      },
+      "s2": {
+        "m": "zjadłeś",
+        "f": "zjadłaś",
+        "n": "zjadłoś"
+      },
+      "s3": {
+        "m": "zjadł",
+        "f": "zjadła",
+        "n": "zjadło"
+      },
+      "p1": {
+        "vr": "zjedliśmy",
+        "nv": "zjadłyśmy"
+      },
+      "p2": {
+        "vr": "zjedliście",
+        "nv": "zjadłyście"
+      },
+      "p3": {
+        "vr": "zjedli",
+        "nv": "zjadły"
+      },
+      "impers": "zjedzono"
+    },
+    "imperative": {
+      "ty": "zjedz",
+      "my": "zjedzmy",
+      "wy": "zjedzcie"
+    },
+    "cefr": "A1",
+    "notes": "perfective partner of jeść"
+  },
+  {
+    "id": 152,
+    "verb": "wypić",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "pić",
+    "english": "to drink",
+    "class": "regular",
+    "reflexive": "no",
+    "future": {
+      "ja": "wypiję",
+      "ty": "wypijesz",
+      "on": "wypije",
+      "my": "wypijemy",
+      "wy": "wypijecie",
+      "oni": "wypiją"
+    },
+    "past": {
+      "s1": {
+        "m": "wypiłem",
+        "f": "wypiłam",
+        "n": "wypiłom"
+      },
+      "s2": {
+        "m": "wypiłeś",
+        "f": "wypiłaś",
+        "n": "wypiłoś"
+      },
+      "s3": {
+        "m": "wypił",
+        "f": "wypiła",
+        "n": "wypiło"
+      },
+      "p1": {
+        "vr": "wypiliśmy",
+        "nv": "wypiłyśmy"
+      },
+      "p2": {
+        "vr": "wypiliście",
+        "nv": "wypiłyście"
+      },
+      "p3": {
+        "vr": "wypili",
+        "nv": "wypiły"
+      },
+      "impers": "wypito"
+    },
+    "imperative": {
+      "ty": "wypij",
+      "my": "wypijmy",
+      "wy": "wypijcie"
+    },
+    "cefr": "A1",
+    "notes": "perfective partner of pić"
+  },
+  {
+    "id": 153,
+    "verb": "przyjść",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "przychodzić",
+    "english": "to come",
+    "class": "regular",
+    "reflexive": "no",
+    "future": {
+      "ja": "przyjdę",
+      "ty": "przyjdziesz",
+      "on": "przyjdzie",
+      "my": "przyjdziemy",
+      "wy": "przyjdziecie",
+      "oni": "przyjdą"
+    },
+    "past": {
+      "s1": {
+        "m": "przyszedłem",
+        "f": "przyszłam",
+        "n": "przyszłom"
+      },
+      "s2": {
+        "m": "przyszedłeś",
+        "f": "przyszłaś",
+        "n": "przyszłoś"
+      },
+      "s3": {
+        "m": "przyszedł",
+        "f": "przyszła",
+        "n": "przyszło"
+      },
+      "p1": {
+        "vr": "przyszliśmy",
+        "nv": "przyszłyśmy"
+      },
+      "p2": {
+        "vr": "przyszliście",
+        "nv": "przyszłyście"
+      },
+      "p3": {
+        "vr": "przyszli",
+        "nv": "przyszły"
+      },
+      "impers": null
+    },
+    "imperative": {
+      "ty": "przyjdź",
+      "my": "przyjdźmy",
+      "wy": "przyjdźcie"
+    },
+    "cefr": "A1",
+    "notes": "perfective partner of przychodzić"
+  },
+  {
+    "id": 154,
+    "verb": "pojechać",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "jechać",
+    "english": "to go (by vehicle)",
+    "class": "irregular",
+    "reflexive": "no",
+    "future": {
+      "ja": "pojadę",
+      "ty": "pojedziesz",
+      "on": "pojedzie",
+      "my": "pojedziemy",
+      "wy": "pojedziecie",
+      "oni": "pojadą"
+    },
+    "past": {
+      "s1": {
+        "m": "pojechałem",
+        "f": "pojechałam",
+        "n": "pojechałom"
+      },
+      "s2": {
+        "m": "pojechałeś",
+        "f": "pojechałaś",
+        "n": "pojechałoś"
+      },
+      "s3": {
+        "m": "pojechał",
+        "f": "pojechała",
+        "n": "pojechało"
+      },
+      "p1": {
+        "vr": "pojechaliśmy",
+        "nv": "pojechałyśmy"
+      },
+      "p2": {
+        "vr": "pojechaliście",
+        "nv": "pojechałyście"
+      },
+      "p3": {
+        "vr": "pojechali",
+        "nv": "pojechały"
+      },
+      "impers": "pojechano"
+    },
+    "imperative": {
+      "ty": "pojedź",
+      "my": "pojedźmy",
+      "wy": "pojedźcie"
+    },
+    "cefr": "A1",
+    "notes": "perfective partner of jechać"
+  },
+  {
+    "id": 155,
+    "verb": "wziąć",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "brać",
+    "english": "to take",
+    "class": "irregular",
+    "reflexive": "no",
+    "future": {
+      "ja": "wezmę",
+      "ty": "weźmiesz",
+      "on": "weźmie",
+      "my": "weźmiemy",
+      "wy": "weźmiecie",
+      "oni": "wezmą"
+    },
+    "past": {
+      "s1": {
+        "m": "wziąłem",
+        "f": "wzięłam",
+        "n": "wzięłom"
+      },
+      "s2": {
+        "m": "wziąłeś",
+        "f": "wzięłaś",
+        "n": "wzięłoś"
+      },
+      "s3": {
+        "m": "wziął",
+        "f": "wzięła",
+        "n": "wzięło"
+      },
+      "p1": {
+        "vr": "wzięliśmy",
+        "nv": "wzięłyśmy"
+      },
+      "p2": {
+        "vr": "wzięliście",
+        "nv": "wzięłyście"
+      },
+      "p3": {
+        "vr": "wzięli",
+        "nv": "wzięły"
+      },
+      "impers": "wzięto"
+    },
+    "imperative": {
+      "ty": "weź",
+      "my": "weźmy",
+      "wy": "weźcie"
+    },
+    "cefr": "A1",
+    "notes": "perfective partner of brać"
+  },
+  {
+    "id": 156,
+    "verb": "pomóc",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "pomagać",
+    "english": "to help",
+    "class": "regular",
+    "reflexive": "no",
+    "future": {
+      "ja": "pomogę",
+      "ty": "pomożesz",
+      "on": "pomoże",
+      "my": "pomożemy",
+      "wy": "pomożecie",
+      "oni": "pomogą"
+    },
+    "past": {
+      "s1": {
+        "m": "pomogłem",
+        "f": "pomogłam",
+        "n": "pomogłom"
+      },
+      "s2": {
+        "m": "pomogłeś",
+        "f": "pomogłaś",
+        "n": "pomogłoś"
+      },
+      "s3": {
+        "m": "pomógł",
+        "f": "pomogła",
+        "n": "pomogło"
+      },
+      "p1": {
+        "vr": "pomogliśmy",
+        "nv": "pomogłyśmy"
+      },
+      "p2": {
+        "vr": "pomogliście",
+        "nv": "pomogłyście"
+      },
+      "p3": {
+        "vr": "pomogli",
+        "nv": "pomogły"
+      },
+      "impers": "pomożono"
+    },
+    "imperative": {
+      "ty": "pomóż",
+      "my": "pomóżmy",
+      "wy": "pomóżcie"
+    },
+    "cefr": "A1",
+    "notes": "perfective partner of pomagać"
+  },
+  {
+    "id": 157,
+    "verb": "usłyszeć",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "słyszeć",
+    "english": "to hear",
+    "class": "regular",
+    "reflexive": "no",
+    "future": {
+      "ja": "usłyszę",
+      "ty": "usłyszysz",
+      "on": "usłyszy",
+      "my": "usłyszymy",
+      "wy": "usłyszycie",
+      "oni": "usłyszą"
+    },
+    "past": {
+      "s1": {
+        "m": "usłyszałem",
+        "f": "usłyszałam",
+        "n": "usłyszałom"
+      },
+      "s2": {
+        "m": "usłyszałeś",
+        "f": "usłyszałaś",
+        "n": "usłyszałoś"
+      },
+      "s3": {
+        "m": "usłyszał",
+        "f": "usłyszała",
+        "n": "usłyszało"
+      },
+      "p1": {
+        "vr": "usłyszeliśmy",
+        "nv": "usłyszałyśmy"
+      },
+      "p2": {
+        "vr": "usłyszeliście",
+        "nv": "usłyszałyście"
+      },
+      "p3": {
+        "vr": "usłyszeli",
+        "nv": "usłyszały"
+      },
+      "impers": "usłyszano"
+    },
+    "imperative": {
+      "ty": "usłysz",
+      "my": "usłyszmy",
+      "wy": "usłyszcie"
+    },
+    "cefr": "A1",
+    "notes": "perfective partner of słyszeć"
+  },
+  {
+    "id": 158,
+    "verb": "zrozumieć",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "rozumieć",
+    "english": "to understand",
+    "class": "irregular",
+    "reflexive": "no",
+    "future": {
+      "ja": "zrozumiem",
+      "ty": "zrozumiesz",
+      "on": "zrozumie",
+      "my": "zrozumiemy",
+      "wy": "zrozumiecie",
+      "oni": "zrozumieją"
+    },
+    "past": {
+      "s1": {
+        "m": "zrozumiałem",
+        "f": "zrozumiałam",
+        "n": "zrozumiałom"
+      },
+      "s2": {
+        "m": "zrozumiałeś",
+        "f": "zrozumiałaś",
+        "n": "zrozumiałoś"
+      },
+      "s3": {
+        "m": "zrozumiał",
+        "f": "zrozumiała",
+        "n": "zrozumiało"
+      },
+      "p1": {
+        "vr": "zrozumieliśmy",
+        "nv": "zrozumiałyśmy"
+      },
+      "p2": {
+        "vr": "zrozumieliście",
+        "nv": "zrozumiałyście"
+      },
+      "p3": {
+        "vr": "zrozumieli",
+        "nv": "zrozumiały"
+      },
+      "impers": "zrozumiano"
+    },
+    "imperative": {
+      "ty": "zrozum",
+      "my": "zrozummy",
+      "wy": "zrozumcie"
+    },
+    "cefr": "A1",
+    "notes": "perfective partner of rozumieć"
+  },
+  {
+    "id": 159,
+    "verb": "zacząć",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "zaczynać",
+    "english": "to start, to begin",
+    "class": "regular",
+    "reflexive": "no",
+    "future": {
+      "ja": "zacznę",
+      "ty": "zaczniesz",
+      "on": "zacznie",
+      "my": "zaczniemy",
+      "wy": "zaczniecie",
+      "oni": "zaczną"
+    },
+    "past": {
+      "s1": {
+        "m": "zacząłem",
+        "f": "zaczęłam",
+        "n": "zaczęłom"
+      },
+      "s2": {
+        "m": "zacząłeś",
+        "f": "zaczęłaś",
+        "n": "zaczęłoś"
+      },
+      "s3": {
+        "m": "zaczął",
+        "f": "zaczęła",
+        "n": "zaczęło"
+      },
+      "p1": {
+        "vr": "zaczęliśmy",
+        "nv": "zaczęłyśmy"
+      },
+      "p2": {
+        "vr": "zaczęliście",
+        "nv": "zaczęłyście"
+      },
+      "p3": {
+        "vr": "zaczęli",
+        "nv": "zaczęły"
+      },
+      "impers": "zaczęto"
+    },
+    "imperative": {
+      "ty": "zacznij",
+      "my": "zacznijmy",
+      "wy": "zacznijcie"
+    },
+    "cefr": "A1",
+    "notes": "perfective partner of zaczynać"
+  },
+  {
+    "id": 160,
+    "verb": "skończyć",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "kończyć",
+    "english": "to finish, to end",
+    "class": "regular",
+    "reflexive": "no",
+    "future": {
+      "ja": "skończę",
+      "ty": "skończysz",
+      "on": "skończy",
+      "my": "skończymy",
+      "wy": "skończycie",
+      "oni": "skończą"
+    },
+    "past": {
+      "s1": {
+        "m": "skończyłem",
+        "f": "skończyłam",
+        "n": "skończyłom"
+      },
+      "s2": {
+        "m": "skończyłeś",
+        "f": "skończyłaś",
+        "n": "skończyłoś"
+      },
+      "s3": {
+        "m": "skończył",
+        "f": "skończyła",
+        "n": "skończyło"
+      },
+      "p1": {
+        "vr": "skończyliśmy",
+        "nv": "skończyłyśmy"
+      },
+      "p2": {
+        "vr": "skończyliście",
+        "nv": "skończyłyście"
+      },
+      "p3": {
+        "vr": "skończyli",
+        "nv": "skończyły"
+      },
+      "impers": "skończono"
+    },
+    "imperative": {
+      "ty": "skończ",
+      "my": "skończmy",
+      "wy": "skończcie"
+    },
+    "cefr": "A1",
+    "notes": "perfective partner of kończyć"
+  },
+  {
+    "id": 161,
+    "verb": "spotkać",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "spotykać",
+    "english": "to meet",
+    "class": "regular",
+    "reflexive": "no",
+    "future": {
+      "ja": "spotkam",
+      "ty": "spotkasz",
+      "on": "spotka",
+      "my": "spotkamy",
+      "wy": "spotkacie",
+      "oni": "spotkają"
+    },
+    "past": {
+      "s1": {
+        "m": "spotkałem",
+        "f": "spotkałam",
+        "n": "spotkałom"
+      },
+      "s2": {
+        "m": "spotkałeś",
+        "f": "spotkałaś",
+        "n": "spotkałoś"
+      },
+      "s3": {
+        "m": "spotkał",
+        "f": "spotkała",
+        "n": "spotkało"
+      },
+      "p1": {
+        "vr": "spotkaliśmy",
+        "nv": "spotkałyśmy"
+      },
+      "p2": {
+        "vr": "spotkaliście",
+        "nv": "spotkałyście"
+      },
+      "p3": {
+        "vr": "spotkali",
+        "nv": "spotkały"
+      },
+      "impers": "spotkano"
+    },
+    "imperative": {
+      "ty": "spotkaj",
+      "my": "spotkajmy",
+      "wy": "spotkajcie"
+    },
+    "cefr": "A1",
+    "notes": "perfective partner of spotykać"
+  },
+  {
+    "id": 162,
+    "verb": "poczekać",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "czekać",
+    "english": "to wait",
+    "class": "regular",
+    "reflexive": "no",
+    "future": {
+      "ja": "poczekam",
+      "ty": "poczekasz",
+      "on": "poczeka",
+      "my": "poczekamy",
+      "wy": "poczekacie",
+      "oni": "poczekają"
+    },
+    "past": {
+      "s1": {
+        "m": "poczekałem",
+        "f": "poczekałam",
+        "n": "poczekałom"
+      },
+      "s2": {
+        "m": "poczekałeś",
+        "f": "poczekałaś",
+        "n": "poczekałoś"
+      },
+      "s3": {
+        "m": "poczekał",
+        "f": "poczekała",
+        "n": "poczekało"
+      },
+      "p1": {
+        "vr": "poczekaliśmy",
+        "nv": "poczekałyśmy"
+      },
+      "p2": {
+        "vr": "poczekaliście",
+        "nv": "poczekałyście"
+      },
+      "p3": {
+        "vr": "poczekali",
+        "nv": "poczekały"
+      },
+      "impers": "poczekano"
+    },
+    "imperative": {
+      "ty": "poczekaj",
+      "my": "poczekajmy",
+      "wy": "poczekajcie"
+    },
+    "cefr": "A1",
+    "notes": "perfective partner of czekać"
+  },
+  {
+    "id": 163,
+    "verb": "zapytać",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "zapytywać",
+    "english": "to ask",
+    "class": "regular",
+    "reflexive": "no",
+    "future": {
+      "ja": "zapytam",
+      "ty": "zapytasz",
+      "on": "zapyta",
+      "my": "zapytamy",
+      "wy": "zapytacie",
+      "oni": "zapytają"
+    },
+    "past": {
+      "s1": {
+        "m": "zapytałem",
+        "f": "zapytałam",
+        "n": "zapytałom"
+      },
+      "s2": {
+        "m": "zapytałeś",
+        "f": "zapytałaś",
+        "n": "zapytałoś"
+      },
+      "s3": {
+        "m": "zapytał",
+        "f": "zapytała",
+        "n": "zapytało"
+      },
+      "p1": {
+        "vr": "zapytaliśmy",
+        "nv": "zapytałyśmy"
+      },
+      "p2": {
+        "vr": "zapytaliście",
+        "nv": "zapytałyście"
+      },
+      "p3": {
+        "vr": "zapytali",
+        "nv": "zapytały"
+      },
+      "impers": "zapytano"
+    },
+    "imperative": {
+      "ty": "zapytaj",
+      "my": "zapytajmy",
+      "wy": "zapytajcie"
+    },
+    "cefr": "A1",
+    "notes": "perfective partner of zapytywać"
+  },
+  {
+    "id": 164,
+    "verb": "odpowiedzieć",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "odpowiadać",
+    "english": "to answer",
+    "class": "regular",
+    "reflexive": "no",
+    "future": {
+      "ja": "odpowiem",
+      "ty": "odpowiesz",
+      "on": "odpowie",
+      "my": "odpowiemy",
+      "wy": "odpowiecie",
+      "oni": "odpowiedzą"
+    },
+    "past": {
+      "s1": {
+        "m": "odpowiedziałem",
+        "f": "odpowiedziałam",
+        "n": "odpowiedziałom"
+      },
+      "s2": {
+        "m": "odpowiedziałeś",
+        "f": "odpowiedziałaś",
+        "n": "odpowiedziałoś"
+      },
+      "s3": {
+        "m": "odpowiedział",
+        "f": "odpowiedziała",
+        "n": "odpowiedziało"
+      },
+      "p1": {
+        "vr": "odpowiedzieliśmy",
+        "nv": "odpowiedziałyśmy"
+      },
+      "p2": {
+        "vr": "odpowiedzieliście",
+        "nv": "odpowiedziałyście"
+      },
+      "p3": {
+        "vr": "odpowiedzieli",
+        "nv": "odpowiedziały"
+      },
+      "impers": "odpowiedziano"
+    },
+    "imperative": {
+      "ty": "odpowiedz",
+      "my": "odpowiedzmy",
+      "wy": "odpowiedzcie"
+    },
+    "cefr": "A1",
+    "notes": "perfective partner of odpowiadać"
+  },
+  {
+    "id": 165,
+    "verb": "otworzyć",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "otwierać",
+    "english": "to open",
+    "class": "regular",
+    "reflexive": "no",
+    "future": {
+      "ja": "otworzę",
+      "ty": "otworzysz",
+      "on": "otworzy",
+      "my": "otworzymy",
+      "wy": "otworzycie",
+      "oni": "otworzą"
+    },
+    "past": {
+      "s1": {
+        "m": "otworzyłem",
+        "f": "otworzyłam",
+        "n": "otworzyłom"
+      },
+      "s2": {
+        "m": "otworzyłeś",
+        "f": "otworzyłaś",
+        "n": "otworzyłoś"
+      },
+      "s3": {
+        "m": "otworzył",
+        "f": "otworzyła",
+        "n": "otworzyło"
+      },
+      "p1": {
+        "vr": "otworzyliśmy",
+        "nv": "otworzyłyśmy"
+      },
+      "p2": {
+        "vr": "otworzyliście",
+        "nv": "otworzyłyście"
+      },
+      "p3": {
+        "vr": "otworzyli",
+        "nv": "otworzyły"
+      },
+      "impers": "otwarto"
+    },
+    "imperative": {
+      "ty": "otwórz",
+      "my": "otwórzmy",
+      "wy": "otwórzcie"
+    },
+    "cefr": "A1",
+    "notes": "perfective partner of otwierać"
+  },
+  {
+    "id": 166,
+    "verb": "wrócić",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "wracać",
+    "english": "to come back, to return",
+    "class": "regular",
+    "reflexive": "no",
+    "future": {
+      "ja": "wrócę",
+      "ty": "wrócisz",
+      "on": "wróci",
+      "my": "wrócimy",
+      "wy": "wrócicie",
+      "oni": "wrócą"
+    },
+    "past": {
+      "s1": {
+        "m": "wróciłem",
+        "f": "wróciłam",
+        "n": "wróciłom"
+      },
+      "s2": {
+        "m": "wróciłeś",
+        "f": "wróciłaś",
+        "n": "wróciłoś"
+      },
+      "s3": {
+        "m": "wrócił",
+        "f": "wróciła",
+        "n": "wróciło"
+      },
+      "p1": {
+        "vr": "wróciliśmy",
+        "nv": "wróciłyśmy"
+      },
+      "p2": {
+        "vr": "wróciliście",
+        "nv": "wróciłyście"
+      },
+      "p3": {
+        "vr": "wrócili",
+        "nv": "wróciły"
+      },
+      "impers": "wrócono"
+    },
+    "imperative": {
+      "ty": "wróć",
+      "my": "wróćmy",
+      "wy": "wróćcie"
+    },
+    "cefr": "A1",
+    "notes": "perfective partner of wracać"
   }
 ]

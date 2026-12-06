@@ -22,6 +22,7 @@ flask_session/
 # One-time backups (git history replaces these)
 data/*.bak
 *.bak
+*.skips
 
 # Editors
 .vscode/
