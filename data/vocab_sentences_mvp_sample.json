@@ -830,9 +830,9 @@
     "idx": 2,
     "sentence": "Mówię przez ___.",
     "answers": [
-      "telefonem"
+      "telefon"
     ],
-    "case": "instrumental",
+    "case": "accusative",
     "number": "singular",
     "audio": null
   },
@@ -1097,6 +1097,996 @@
       "chleba"
     ],
     "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 401,
+    "idx": 1,
+    "sentence": "Kocham moją ___.",
+    "answers": [
+      "mamę"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 401,
+    "idx": 2,
+    "sentence": "Myślę o mojej ___.",
+    "answers": [
+      "mamie"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 114,
+    "idx": 1,
+    "sentence": "Nie znam ___ z pracy.",
+    "answers": [
+      "pana"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 114,
+    "idx": 2,
+    "sentence": "Idę na spotkanie z ___.",
+    "answers": [
+      "panem"
+    ],
+    "case": "instrumental",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 154,
+    "idx": 1,
+    "sentence": "Nie znam tej ___.",
+    "answers": [
+      "pani"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 154,
+    "idx": 2,
+    "sentence": "Idę na kawę z ___.",
+    "answers": [
+      "panią"
+    ],
+    "case": "instrumental",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 445,
+    "idx": 1,
+    "sentence": "Robię ___ w pokoju.",
+    "answers": [
+      "porządek"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 445,
+    "idx": 2,
+    "sentence": "W kuchni nie ma ___.",
+    "answers": [
+      "porządku"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 268,
+    "idx": 1,
+    "sentence": "Ta ___ boli.",
+    "answers": [
+      "prawda"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 268,
+    "idx": 2,
+    "sentence": "Mówię tylko ___.",
+    "answers": [
+      "prawdę"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 60,
+    "idx": 1,
+    "sentence": "Nie mam ___ na kawę.",
+    "answers": [
+      "czasu"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 60,
+    "idx": 2,
+    "sentence": "W ___ przerwy piję kawę.",
+    "answers": [
+      "czasie"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 56,
+    "idx": 1,
+    "sentence": "Cały ___ uczę się polskiego.",
+    "answers": [
+      "rok"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 56,
+    "idx": 2,
+    "sentence": "Mam dwadzieścia ___.",
+    "answers": [
+      "lat"
+    ],
+    "case": "genitive",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "noun_id": 198,
+    "idx": 1,
+    "sentence": "___ często jem lody.",
+    "answers": [
+      "latem"
+    ],
+    "case": "instrumental",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 198,
+    "idx": 2,
+    "sentence": "W ___ jeżdżę do Polski.",
+    "answers": [
+      "lecie"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 437,
+    "idx": 1,
+    "sentence": "Spotykamy się ___ w tygodniu.",
+    "answers": [
+      "raz"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 437,
+    "idx": 2,
+    "sentence": "Idę do kina ___ z mamą.",
+    "answers": [
+      "razem"
+    ],
+    "case": "instrumental",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 409,
+    "idx": 1,
+    "sentence": "Modlę się do ___.",
+    "answers": [
+      "boga"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 409,
+    "idx": 2,
+    "sentence": "Nie mówię o ___ w pracy.",
+    "answers": [
+      "bogu"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 57,
+    "idx": 1,
+    "sentence": "Mam dobry ___.",
+    "answers": [
+      "dzień"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 57,
+    "idx": 2,
+    "sentence": "Pod koniec ___ idę spać.",
+    "answers": [
+      "dnia"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 194,
+    "idx": 1,
+    "sentence": "___ jest piękne.",
+    "answers": [
+      "życie"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 194,
+    "idx": 2,
+    "sentence": "Jestem zadowolony ze swojego ___.",
+    "answers": [
+      "życia"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 446,
+    "idx": 1,
+    "sentence": "Widzę nową ___ na stole.",
+    "answers": [
+      "rzecz"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 446,
+    "idx": 2,
+    "sentence": "Ta ___ jest bardzo ważna.",
+    "answers": [
+      "rzecz"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 97,
+    "idx": 1,
+    "sentence": "Znam dobre ___ na obiad.",
+    "answers": [
+      "miejsce"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 97,
+    "idx": 2,
+    "sentence": "Siedzę na swoim ___.",
+    "answers": [
+      "miejscu"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 379,
+    "idx": 1,
+    "sentence": "Ta ___ jest dobra.",
+    "answers": [
+      "myśl"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 379,
+    "idx": 2,
+    "sentence": "Mam dobrą ___.",
+    "answers": [
+      "myśl"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 86,
+    "idx": 1,
+    "sentence": "W parku bawią się ___.",
+    "answers": [
+      "dzieci"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "noun_id": 86,
+    "idx": 2,
+    "sentence": "Idę do parku z ___.",
+    "answers": [
+      "dziećmi"
+    ],
+    "case": "instrumental",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "noun_id": 370,
+    "idx": 1,
+    "sentence": "Znam dobry ___ na to.",
+    "answers": [
+      "sposób"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 370,
+    "idx": 2,
+    "sentence": "Myślę o nowym ___.",
+    "answers": [
+      "sposobie"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 68,
+    "idx": 1,
+    "sentence": "Mam nową ___.",
+    "answers": [
+      "pracę"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 68,
+    "idx": 2,
+    "sentence": "Po ___ idę do domu.",
+    "answers": [
+      "pracy"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 448,
+    "idx": 1,
+    "sentence": "Masz ___.",
+    "answers": [
+      "rację"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 448,
+    "idx": 2,
+    "sentence": "Nie mam ___ w tej sprawie.",
+    "answers": [
+      "racji"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 449,
+    "idx": 1,
+    "sentence": "Jestem w dobrym ___.",
+    "answers": [
+      "stanie"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 449,
+    "idx": 2,
+    "sentence": "Jego ___ zdrowia jest dobry.",
+    "answers": [
+      "stan"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 266,
+    "idx": 1,
+    "sentence": "Mam dużą ___.",
+    "answers": [
+      "nadzieję"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 266,
+    "idx": 2,
+    "sentence": "Nie tracę ___ przed egzaminem.",
+    "answers": [
+      "nadziei"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 381,
+    "idx": 1,
+    "sentence": "Ten ___ jest trudny.",
+    "answers": [
+      "problem"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 381,
+    "idx": 2,
+    "sentence": "Myślę o tym ___.",
+    "answers": [
+      "problemie"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 402,
+    "idx": 1,
+    "sentence": "Kocham mojego ___.",
+    "answers": [
+      "tatę"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 402,
+    "idx": 2,
+    "sentence": "Gram w piłkę z ___.",
+    "answers": [
+      "tatą"
+    ],
+    "case": "instrumental",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 162,
+    "idx": 1,
+    "sentence": "Czasem pracuję ___.",
+    "answers": [
+      "nocą"
+    ],
+    "case": "instrumental",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 162,
+    "idx": 2,
+    "sentence": "Nie spałem całą ___.",
+    "answers": [
+      "noc"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 417,
+    "idx": 1,
+    "sentence": "Nie mam ___ na to.",
+    "answers": [
+      "pieniędzy"
+    ],
+    "case": "genitive",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "noun_id": 417,
+    "idx": 2,
+    "sentence": "___ nie dają szczęścia.",
+    "answers": [
+      "pieniądze"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "noun_id": 377,
+    "idx": 1,
+    "sentence": "Czekam na ___ tygodnia.",
+    "answers": [
+      "koniec"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 377,
+    "idx": 2,
+    "sentence": "Na ___ ulicy jest sklep.",
+    "answers": [
+      "końcu"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 447,
+    "idx": 1,
+    "sentence": "W moim domu jest ___.",
+    "answers": [
+      "spokój"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 447,
+    "idx": 2,
+    "sentence": "Po pracy potrzebuję ___.",
+    "answers": [
+      "spokoju"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 270,
+    "idx": 1,
+    "sentence": "Czekaj ___!",
+    "answers": [
+      "chwilę"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 270,
+    "idx": 2,
+    "sentence": "W jednej ___ wszystko się zmieniło.",
+    "answers": [
+      "chwili"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 89,
+    "idx": 1,
+    "sentence": "Moje ___ jest Adam.",
+    "answers": [
+      "imię"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 89,
+    "idx": 2,
+    "sentence": "Nie pamiętam twojego ___.",
+    "answers": [
+      "imienia"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 161,
+    "idx": 1,
+    "sentence": "Mam jeszcze jedną ___.",
+    "answers": [
+      "minutę"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 161,
+    "idx": 2,
+    "sentence": "Czekam pięć ___.",
+    "answers": [
+      "minut"
+    ],
+    "case": "genitive",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "noun_id": 375,
+    "idx": 1,
+    "sentence": "Studiuję ___.",
+    "answers": [
+      "prawo"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 375,
+    "idx": 2,
+    "sentence": "Czytam o tym ___.",
+    "answers": [
+      "prawie"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 450,
+    "idx": 1,
+    "sentence": "Nie znam ___ tej decyzji.",
+    "answers": [
+      "powodu"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 450,
+    "idx": 2,
+    "sentence": "Mam dobry ___ na to.",
+    "answers": [
+      "powód"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 736,
+    "idx": 1,
+    "sentence": "Nie rozumiem twojej ___.",
+    "answers": [
+      "mowy"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 736,
+    "idx": 2,
+    "sentence": "___ ciała mówi dużo.",
+    "answers": [
+      "mowa"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 81,
+    "idx": 1,
+    "sentence": "Mam ___ do ciebie.",
+    "answers": [
+      "sprawę"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 81,
+    "idx": 2,
+    "sentence": "W tej ___ nie pomogę.",
+    "answers": [
+      "sprawie"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 382,
+    "idx": 1,
+    "sentence": "Twój ___ jest świetny.",
+    "answers": [
+      "pomysł"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 382,
+    "idx": 2,
+    "sentence": "Mówimy o twoim ___.",
+    "answers": [
+      "pomyśle"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 392,
+    "idx": 1,
+    "sentence": "Dziękuję za ___.",
+    "answers": [
+      "pomoc"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 392,
+    "idx": 2,
+    "sentence": "Robię to z ___ brata.",
+    "answers": [
+      "pomocą"
+    ],
+    "case": "instrumental",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 403,
+    "idx": 1,
+    "sentence": "Ten ___ mieszka obok.",
+    "answers": [
+      "facet"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 403,
+    "idx": 2,
+    "sentence": "Idę na kawę z tym ___.",
+    "answers": [
+      "facetem"
+    ],
+    "case": "instrumental",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 326,
+    "idx": 1,
+    "sentence": "W moim ___ jest łóżko.",
+    "answers": [
+      "pokoju"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 326,
+    "idx": 2,
+    "sentence": "Sprzątam ___ w sobotę.",
+    "answers": [
+      "pokój"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 296,
+    "idx": 1,
+    "sentence": "Jej ___ są piękne.",
+    "answers": [
+      "oczy"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "noun_id": 296,
+    "idx": 2,
+    "sentence": "Widzę to własnymi ___.",
+    "answers": [
+      "oczami"
+    ],
+    "case": "instrumental",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "noun_id": 412,
+    "idx": 1,
+    "sentence": "Ta ___ jest głęboka.",
+    "answers": [
+      "rana"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 412,
+    "idx": 2,
+    "sentence": "Mam ___ na ręce.",
+    "answers": [
+      "ranę"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 65,
+    "idx": 1,
+    "sentence": "Pomagam mojej ___ w kuchni.",
+    "answers": [
+      "matce"
+    ],
+    "case": "dative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 65,
+    "idx": 2,
+    "sentence": "Mieszkam z moją ___.",
+    "answers": [
+      "matką"
+    ],
+    "case": "instrumental",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 54,
+    "idx": 1,
+    "sentence": "___ jest duży.",
+    "answers": [
+      "świat"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 54,
+    "idx": 2,
+    "sentence": "Na ___ jest wiele krajów.",
+    "answers": [
+      "świecie"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 276,
+    "idx": 1,
+    "sentence": "Piję białe ___ do obiadu.",
+    "answers": [
+      "wino"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 276,
+    "idx": 2,
+    "sentence": "W tym ___ jest dużo cukru.",
+    "answers": [
+      "winie"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 451,
+    "idx": 1,
+    "sentence": "___ jest częścią życia.",
+    "answers": [
+      "śmierć"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 451,
+    "idx": 2,
+    "sentence": "Nie boję się ___.",
+    "answers": [
+      "śmierci"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 372,
+    "idx": 1,
+    "sentence": "Podaj mi swój ___ telefonu.",
+    "answers": [
+      "numer"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 372,
+    "idx": 2,
+    "sentence": "Mieszkam pod tym ___.",
+    "answers": [
+      "numerem"
+    ],
+    "case": "instrumental",
     "number": "singular",
     "audio": null
   }

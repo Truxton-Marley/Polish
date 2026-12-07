@@ -26,8 +26,8 @@ imperative),
 phrases to follow) and
 **Culture** (reading pages whose text becomes their own quiz, starting
 with Tuwim's poem *Lokomotywa*, in the public domain since 2024) and
-**Vocab** (spaced repetition over the noun deck: due cards first, then
-new words a few at a time).
+**Vocab** (spaced repetition over the whole deck — nouns, verbs and
+adjectives together: due cards first, then new words a few at a time).
 
 
 **Code: MIT** (see [LICENSE](LICENSE)) · **Data: CC BY-SA 3.0** (see
@@ -59,18 +59,35 @@ new words a few at a time).
   derived at read time. A settings page sets a CEFR level
   (ceiling: while a level is set, quizzes serve only words whose
   CEFR label sits at or below it) and answer-count goals.
-- **Vocab deck** (`/vocab`): spaced repetition over every noun in the
-  current vocab list (the CEFR ceiling gates the deck like the drills).
-  New words open with an introduction — meaning, gender, the full
-  declension table — then all their authored sentences; reviews recall
-  from memory. Words with authored sentences serve them; the rest fall
-  back to the drill engine, a random frame the engine itself says fits
-  the word, so the case and number come from a real sentence
-  (singular-only words never draw plural exercises). Scheduling is
-  SM-2 with day granularity and binary grading; the state lives in
-  `vocab_cards` (absence of a row = "new"). Sessions are 20 cards,
-  10 new per session; answers update the same scoreboard facts as
-  drill answers.
+- **Vocab deck** (`/vocab`): spaced repetition over the whole vocab
+  list — nouns, verbs and adjectives together in one deck (the CEFR
+  ceiling gates all three kinds like the drills; the 3rd-person-only
+  G10 verbs sit it out). New words open with an introduction — meaning
+  plus the word's own paradigm: a declension table for nouns and
+  adjectives, the aspect's own tense table for verbs — then their
+  exercises; reviews recall from memory, with the full table one
+  click away. Words with authored sentences serve them — all of
+  them on the introduction round, one random pick on a review —
+  and the rest fall back to the drill engine, a random frame the
+  engine itself says fits the word (singular-only words never draw
+  plural exercises). Authored sentences exist for the nouns of
+  the first sentence batch, the first 50 verbs (present tense for
+  imperfectives, future simple for perfectives, one blank per
+  sentence, the reflexive się optional in the typed answer) and
+  the first 50 adjectives (one genitive singular and one
+  nominative plural each, agreeing with a noun the adjective
+  curates). Verbs without them quiz the tense their aspect
+  carries — present for imperfectives, future simple for
+  perfectives — two persons on introduction, one on review.
+  Adjectives without them quiz agreement with their
+  curated nouns: the genitive singular and the nominative plural,
+  the two shapes the adjective drills teach. Due cards come first, then
+  new words with the three kinds interleaved: nouns by frequency
+  rank, verbs and adjectives by CEFR then id. Scheduling is SM-2
+  with day granularity and binary grading; the state lives in
+  `vocab_cards` keyed by user, kind and word id (absence of a
+  row = "new"). Sessions are 20 cards, 10 new per session; answers
+  update the same scoreboard facts as drill answers.
 - **Culture pages**: reading pages (`/culture/<slug>`) with the text,
   a Polish description, an English glossary, and a fill-in-the-blank
   quiz generated from that same text: a line of the reading with one
@@ -103,7 +120,8 @@ db.py                       SQLite connection layer (one per request)
 progress.py                 derived numbers: mastery, streak, points
 settings.py                 stored settings: level ceiling, answer goals
 schema.sql                  word_progress / daily_activity / user_settings /
-                            vocab_cards (spaced-repetition state)
+                            vocab_cards (spaced-repetition state,
+                            keyed user, kind, word id)
 data/nouns_mvp_sample.json   844 nouns with full declensions (MVP sample,
                             a larger set is planned)
 data/verbs_mvp_sample.json   166 verb records: aspect pairs stored as
@@ -128,6 +146,21 @@ data/adjectives_mvp_sample.json  161 adjectives with full declensions
                             each record with its own 3-7 curated drill
                             nouns covering all gender columns. Excited
                             (podekscytowany) is queued for a later fetch.
+data/vocab_sentences_mvp_sample.json  authored vocab sentences, nouns:
+                            190 records, 2 per word (one blank,
+                            typed with the declined form; the answer
+                            must be a cell of the noun's table)
+data/vocab_sentences_verbs_mvp_sample.json  authored vocab sentences,
+                            verbs: 100 records, 2 for each of the
+                            first 50 verbs, person + tense naming the
+                            conjugated form (reflexive się optional)
+data/vocab_sentences_adjectives_mvp_sample.json  authored vocab
+                            sentences, adjectives: 100 records, 2
+                            for each of the first 50 adjectives, one
+                            genitive singular + one nominative plural,
+                            the agreed noun drawn from the adjective's
+                            curated lists; sentence strings are unique
+                            across all three sentence files
 data/ordinals_mvp_sample.json  ordinals 1-31 (the fifth content type):
                             masculine/feminine/neuter cells the time
                             and date drills need, compounds (21-29,
@@ -298,12 +331,15 @@ the older records until they are enriched.
   `{correct, answer, sentence}`.
 - `GET /vocab` — the spaced-repetition player (no data in the page;
   the browser fetches the session).
-- `GET /api/vocab/session` — the day's session: due cards first (most
-  overdue first), then new words (most frequent first), 20 cards with
-  at most 10 new. Cards carry their sentences but never the answers;
-  those live in a server-side registry, like a quiz's. The response
+- `GET /api/vocab/session` — the day's session across nouns, verbs
+  and adjectives: due cards first (most overdue first), then new
+  words — nouns by frequency rank, verbs and adjectives by CEFR
+  then id, the three kinds interleaved — 20 cards with at most 10
+  new. Cards carry their sentences but never the answers; those
+  live in a server-side registry, like a quiz's. The response
   also reports the deck stats (`deck`, `due`, `new`, `learning`).
-- `POST /api/vocab/answer` — `{session_id, noun_id, idx, response}` →
+- `POST /api/vocab/answer` — `{session_id, kind, word_id, idx,
+  response}` →
   `{correct, answer, sentence}`; when the card's last exercise is
   answered, the schedule is written and the response adds
   `card_done`, `next_due`, `interval` and the card's `outcome`

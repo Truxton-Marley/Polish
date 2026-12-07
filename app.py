@@ -88,12 +88,28 @@ with open("data/dictation_mvp_sample.json", encoding="utf-8") as f:
 # a random frame the engine itself says fits the word, so the case
 # and number come from a real sentence, never from a coin flip
 # over cells the word might not even have (singular-only words
-# never draw plural exercises).
+# never draw plural exercises). The same protocol now covers all
+# three kinds: the noun file, plus a verb file (answers carry the
+# conjugated form; the tense field says which of the record's two
+# tenses the sentence lives in) and an adjective file (case and
+# number name the agreement cell; noun_id names the agreed noun).
 with open("data/vocab_sentences_mvp_sample.json", encoding="utf-8") as f:
     VOCAB_SENTENCES = json.load(f)
 VOCAB_BY_NOUN = {}
 for _s in VOCAB_SENTENCES:
     VOCAB_BY_NOUN.setdefault(_s["noun_id"], []).append(_s)
+
+with open("data/vocab_sentences_verbs_mvp_sample.json", encoding="utf-8") as f:
+    VERB_SENTENCES = json.load(f)
+VOCAB_BY_VERB = {}
+for _s in VERB_SENTENCES:
+    VOCAB_BY_VERB.setdefault(_s["verb_id"], []).append(_s)
+
+with open("data/vocab_sentences_adjectives_mvp_sample.json", encoding="utf-8") as f:
+    ADJ_SENTENCES = json.load(f)
+VOCAB_BY_ADJ = {}
+for _s in ADJ_SENTENCES:
+    VOCAB_BY_ADJ.setdefault(_s["adjective_id"], []).append(_s)
 
 # Sentence templates the adjective drills use. The noun arrives
 # already declined, right after the blank, so the blank is only
@@ -150,6 +166,12 @@ QUIZZES = {}
 VOCAB_SESSIONS = {}
 VOCAB_SESSION_SIZE = 20        # cards per session, due cards first
 VOCAB_NEW_PER_SESSION = 10     # new words introduced per session
+
+# The deck's three parts of speech. SRS state, the session
+# protocol and the SM-2 ladder are identical for all of them; only
+# the card payloads (what the introduction shows) and the plan
+# builders (which exercises a card walks) differ per kind.
+VOCAB_KINDS = ("noun", "verb", "adjective")
 
 # The user's level (settings page) is a CEFR ceiling: while one is
 # set, a word joins a quiz only if its CEFR label sits at or below
@@ -1408,13 +1430,19 @@ def api_dictation(slug):
 
 
 # --- the vocab deck (słownik): spaced repetition ---
-# Anki meets the app: every noun in the current vocab list is a
-# card. New words arrive as an introduction (meaning, gender, the
-# full declension table) followed by their sentences; reviews ask
-# for the declension from memory. Words with authored sentences
-# serve them; the rest fall back to the drill engine. Scheduling
-# is SM-2 with day granularity and binary grading — the exercise
-# itself is the grade — and the SRS state lives in vocab_cards.
+# Anki meets the app: every word in the current vocab list — noun,
+# verb or adjective — is a card, all three kinds in one deck. New
+# cards arrive as an introduction (meaning plus the word's own
+# paradigm: the noun declension table, the verb's tense forms, the
+# adjective's agreement columns) followed by their exercises;
+# reviews ask for one form from memory. Nouns with authored
+# sentences serve them; the rest fall back to the drill engine.
+# Verbs drill their aspect's own tense (present for imperfectives,
+# the simple future for perfectives); adjectives drill agreement
+# with their curated noun pairs. Scheduling is the same SM-2 with
+# day granularity and binary grading for all kinds — the exercise
+# itself is the grade — and the SRS state lives in vocab_cards,
+# keyed (user_id, kind, word_id).
 
 def _vocab_next_interval(interval, ease, correct):
     """SM-2 with day granularity and binary grading. A miss empties
@@ -1431,13 +1459,15 @@ def _vocab_next_interval(interval, ease, correct):
     return max(1, round(interval * ease)), ease
 
 
-def _vocab_finalize_card(conn, user_id, noun_id, correct, now):
+def _vocab_finalize_card(conn, user_id, kind, word_id, correct, now):
     """Apply one finished card to the SRS table; return the
-    scheduling facts the browser shows (next due date, interval)."""
+    scheduling facts the browser shows (next due date, interval).
+    Rows are keyed (user_id, kind, word_id) — one schedule per
+    word per part of speech."""
     row = conn.execute(
         "SELECT interval, ease, reps, lapses FROM vocab_cards"
-        " WHERE user_id = ? AND noun_id = ?",
-        (user_id, noun_id)).fetchone()
+        " WHERE user_id = ? AND kind = ? AND word_id = ?",
+        (user_id, kind, word_id)).fetchone()
     if row is None:
         interval, ease, reps, lapses = 0, 2.5, 0, 0
     else:
@@ -1451,23 +1481,25 @@ def _vocab_finalize_card(conn, user_id, noun_id, correct, now):
     due = (date.today() + timedelta(days=new_interval)).isoformat()
     conn.execute(
         "INSERT INTO vocab_cards"
-        " (user_id, noun_id, due, interval, ease, reps, lapses, last_seen)"
-        " VALUES (?, ?, ?, ?, ?, ?, ?, ?)"
-        " ON CONFLICT(user_id, noun_id) DO UPDATE SET"
+        " (user_id, kind, word_id, due, interval, ease, reps, lapses, last_seen)"
+        " VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)"
+        " ON CONFLICT(user_id, kind, word_id) DO UPDATE SET"
         "  due=excluded.due, interval=excluded.interval,"
         "  ease=excluded.ease, reps=excluded.reps,"
         "  lapses=excluded.lapses, last_seen=excluded.last_seen",
-        (user_id, noun_id, due, new_interval, new_ease, reps, lapses, now))
+        (user_id, kind, word_id, due, new_interval, new_ease, reps,
+         lapses, now))
     return {"due": due, "interval": new_interval}
 
 
-def _vocab_card_plan(noun, is_new):
-    """One card's exercises: payloads for the browser, answer keys
-    for the session registry. A word with authored sentences serves
-    them — all of them on the introduction round, one random pick
-    on a review; a word without falls back to the drill engine, a
-    random frame that fits it, so the case and number come from a
-    real sentence (and never from cells the word doesn't have)."""
+def _vocab_noun_plan(noun, is_new):
+    """One noun card's exercises: payloads for the browser, answer
+    keys for the session registry. A word with authored sentences
+    serves them — all of them on the introduction round, one
+    random pick on a review; a word without falls back to the
+    drill engine, a random frame that fits it, so the case and
+    number come from a real sentence (and never from cells the
+    word doesn't have)."""
     authored = VOCAB_BY_NOUN.get(noun["id"], [])
     plans = []
     if authored:
@@ -1478,8 +1510,7 @@ def _vocab_card_plan(noun, is_new):
                 "before": s["sentence"].split("___")[0],
                 "after": s["sentence"].split("___")[1],
                 "label": s["case"] + " " + s["number"],
-                "case": s["case"],
-                "number": s["number"],
+                "placeholder": "type the " + s["case"] + "…",
                 "audio": s.get("audio"),
             }
             key = {
@@ -1504,73 +1535,266 @@ def _vocab_card_plan(noun, is_new):
         "before": q["before"],
         "after": q["after"],
         "label": q["label"],
-        "case": frame["case"],
-        "number": frame.get("number", "singular"),
+        "placeholder": "type the " + frame["case"] + "…",
         "audio": None,
     }
     return [(payload, key)]
 
 
+def _vocab_verb_plan(verb, is_new):
+    """One verb card's exercises, from the record's OWN tense only:
+    the present for imperfectives, the simple future for
+    perfectives — the deck grows the paradigm the record carries,
+    and the past and imperative stay drill-page material for now.
+    Authored sentences come first, under the same protocol the
+    nouns follow (all on the introduction round, one random pick
+    on a review); a verb without any falls back to the conjugation
+    drill, TWO different persons for a new card, one for a review.
+    The hint always shows the tested verb alone (the single-verb
+    hint policy the drills settled on)."""
+    authored = VOCAB_BY_VERB.get(verb["id"], [])
+    if authored:
+        chosen = authored if is_new else [random.choice(authored)]
+        plans = []
+        for s in chosen:
+            payload = {
+                "idx": s["idx"],
+                "before": s["sentence"].split("___")[0],
+                "after": s["sentence"].split("___")[1],
+                "label": ("future simple" if s["tense"] == "future"
+                          else "present tense"),
+                "placeholder": "type the conjugated form…",
+                "audio": s.get("audio"),
+            }
+            key = {
+                "accepted": s["answers"],
+                "answer": s["answers"][0],
+                "sentence": s["sentence"].replace("___", s["answers"][0]),
+            }
+            plans.append((payload, key))
+        return plans
+    tense = "future" if verb["aspect"] == "perfective" else "present"
+    count = 2 if is_new else 1
+    persons = random.sample(PERSONS, count)
+    plans = []
+    for i, person in enumerate(persons, 1):
+        q, key = build_verb_question(verb, person, "type", tense)
+        plans.append(({
+            "idx": i,
+            "before": q["before"],
+            "after": q["after"],
+            "label": q["label"],
+            "placeholder": "type the conjugated form…",
+            "audio": None,
+        }, key))
+    return plans
+
+
+def _vocab_adj_plan(adj, is_new, noun_by_id):
+    """One adjective card's exercises: agreement with its curated
+    nouns — the singular genitive ("Nie mam ___ samochodu.") and
+    the nominative plural ("Samochody są ___."), the two shapes
+    the adjective drills already teach. Authored sentences come
+    first, under the same protocol the nouns follow (all on the
+    introduction round, one random pick on a review); an adjective
+    without any falls back to the agreement drill: a new card gets
+    one of each shape when both sides have a fitting pair (the
+    same differ-within-a-card pedagogy the nouns follow), otherwise
+    two of what fits; a review asks for one. Pairs whose noun sits
+    above the CEFR ceiling sit out, exactly like in the drills."""
+    authored = VOCAB_BY_ADJ.get(adj["id"], [])
+    if authored:
+        chosen = authored if is_new else [random.choice(authored)]
+        plans = []
+        for s in chosen:
+            payload = {
+                "idx": s["idx"],
+                "before": s["sentence"].split("___")[0],
+                "after": s["sentence"].split("___")[1],
+                "label": s["case"] + " " + s["number"],
+                "placeholder": ("type the plural adjective…"
+                                if s["number"] == "plural"
+                                else "type the genitive adjective…"),
+                "audio": s.get("audio"),
+            }
+            key = {
+                "accepted": s["answers"],
+                "answer": s["answers"][0],
+                "sentence": s["sentence"].replace("___", s["answers"][0]),
+            }
+            plans.append((payload, key))
+        return plans
+    pairs = []
+    for nid in adj.get("noun_ids", []):
+        noun = noun_by_id.get(nid)
+        if noun and forms_for(noun, "genitive", "singular"):
+            pairs.append((noun, False))
+    for nid in adj.get("noun_ids_plural", []):
+        noun = noun_by_id.get(nid)
+        if noun and forms_for(noun, "nominative", "plural"):
+            pairs.append((noun, True))
+    if not pairs:
+        return []        # no noun fits the ceiling: the word sits this round out
+    singulars = [p for p in pairs if not p[1]]
+    plurals = [p for p in pairs if p[1]]
+    if is_new:
+        if singulars and plurals:
+            chosen = [random.choice(singulars), random.choice(plurals)]
+        elif len(pairs) >= 2:
+            chosen = random.sample(pairs, 2)
+        else:
+            chosen = pairs[:]
+    else:
+        chosen = [random.choice(pairs)]
+    plans = []
+    for i, (noun, plural) in enumerate(chosen, 1):
+        if plural:
+            q, key = build_adjective_question(adj, noun, None, "type",
+                                              plural=True)
+            placeholder = "type the plural adjective…"
+        else:
+            choices = adj.get("sentences") or ["nie-mam"]
+            q, key = build_adjective_question(adj, noun,
+                                              random.choice(choices), "type")
+            placeholder = "type the genitive adjective…"
+        plans.append(({
+            "idx": i,
+            "before": q["before"],
+            "after": q["after"],
+            "label": q["label"],
+            "placeholder": placeholder,
+            "audio": None,
+        }, key))
+    return plans
+
+
 @app.get("/vocab")
 def vocab_page():
-    """The vocab builder: spaced repetition over the whole noun
-    list. The page ships no data; the browser fetches the day's
-    session from /api/vocab/session."""
+    """The vocab builder: spaced repetition over the whole deck —
+    nouns, verbs and adjectives together. The page ships no data;
+    the browser fetches the day's session from
+    /api/vocab/session."""
     return render_template("vocab.html")
 
 
 @app.get("/api/vocab/session")
 def api_vocab_session():
-    """The day's spaced-repetition session: due cards first (most
-    overdue first), then new words (most frequent first — the deck
-    starts where the language starts). The response carries the
-    cards and their sentences but never the answers; those stay in
-    VOCAB_SESSIONS, exactly the way QUIZZES holds a quiz's answers."""
+    """The day's spaced-repetition session across the whole deck —
+    nouns, verbs and adjectives in one pile. Due cards come first
+    (most overdue first), then new words: the three kinds
+    interleave round-robin, so a session meets all of them. Nouns
+    arrive by frequency rank (the language's own order), verbs and
+    adjectives by CEFR then id — they carry no rank. The response
+    carries the cards and their exercises but never the answers;
+    those stay in VOCAB_SESSIONS, exactly the way QUIZZES holds a
+    quiz's answers."""
     user_id = session["user_id"]
     conn = db.get_db()
     level = settings.get_settings(conn, user_id)["level"]
-    words = [n for n in NOUNS if not level or cefr_fits(n.get("cefr"), level)]
-    by_id = {n["id"]: n for n in words}
+
+    nouns = [n for n in NOUNS if not level or cefr_fits(n.get("cefr"), level)]
+    verbs = [v for v in VERBS
+             if (not level or cefr_fits(v.get("cefr"), level))
+             and verb_drillable(v)]
+    adjectives = [a for a in ADJECTIVES
+                  if not level or cefr_fits(a.get("cefr"), level)]
+    noun_by_id = {n["id"]: n for n in nouns}
+    verb_by_id = {v["id"]: v for v in verbs}
+    adj_by_id = {a["id"]: a for a in adjectives}
+
     rows = conn.execute(
-        "SELECT noun_id, due, interval FROM vocab_cards WHERE user_id = ?",
-        (user_id,)).fetchall()
-    cards = {r["noun_id"]: r for r in rows if r["noun_id"] in by_id}
+        "SELECT kind, word_id, due, interval FROM vocab_cards"
+        " WHERE user_id = ?", (user_id,)).fetchall()
+    in_deck = ({("noun", n["id"]) for n in nouns}
+               | {("verb", v["id"]) for v in verbs}
+               | {("adjective", a["id"]) for a in adjectives})
+    cards = {(r["kind"], r["word_id"]): r for r in rows
+             if (r["kind"], r["word_id"]) in in_deck}
     today = date.today().isoformat()
 
-    due_ids = sorted((nid for nid, r in cards.items() if r["due"] <= today),
-                     key=lambda nid: (cards[nid]["due"], nid))
-    new_ids = sorted((nid for nid in by_id if nid not in cards),
-                     key=lambda nid: (by_id[nid].get("frequency_rank") is None,
-                                     by_id[nid].get("frequency_rank") or 0,
-                                     nid))
-    picked = due_ids[:VOCAB_SESSION_SIZE]
-    picked += new_ids[:min(VOCAB_NEW_PER_SESSION,
-                           VOCAB_SESSION_SIZE - len(picked))]
+    due_keys = sorted(
+        ((kind, wid) for (kind, wid), r in cards.items() if r["due"] <= today),
+        key=lambda kw: (cards[kw]["due"], kw[0], kw[1]))
+
+    def new_queue(kind, by_id, order):
+        return [(kind, wid) for wid in sorted(by_id, key=lambda w: order(by_id[w]))
+                if (kind, wid) not in cards]
+
+    queues = [
+        new_queue("noun", noun_by_id,
+                  lambda n: (n.get("frequency_rank") is None,
+                             n.get("frequency_rank") or 0, n["id"])),
+        new_queue("verb", verb_by_id,
+                  lambda v: (CEFR_ORDER.get(v.get("cefr"), 99), v["id"])),
+        new_queue("adjective", adj_by_id,
+                  lambda a: (CEFR_ORDER.get(a.get("cefr"), 99), a["id"])),
+    ]
+    new_total = sum(len(q) for q in queues)
+    # Round-robin across the three kinds: noun, verb, adjective,
+    # noun, verb... so the day's new words meet all three parts of
+    # speech instead of draining one queue at a time.
+    new_keys = []
+    while len(new_keys) < VOCAB_NEW_PER_SESSION and any(queues):
+        for q in queues:
+            if q and len(new_keys) < VOCAB_NEW_PER_SESSION:
+                new_keys.append(q.pop(0))
+
+    picked = due_keys[:VOCAB_SESSION_SIZE]
+    picked += new_keys[:min(VOCAB_NEW_PER_SESSION,
+                            VOCAB_SESSION_SIZE - len(picked))]
 
     cards_payload, registry = [], {}
-    for nid in picked:
-        noun = by_id[nid]
-        is_new = nid not in cards
-        plans = _vocab_card_plan(noun, is_new)
-        if not plans:
-            continue
-        card = {
-            "noun_id": nid,
-            "noun": noun["noun"],
-            "english": noun["english"],
-            "gender": noun["gender"],
-            "cefr": noun.get("cefr"),
-            "new": is_new,
-            "exercises": [p for p, _ in plans],
-        }
-        if is_new:
-            # The introduction studies the whole declension table;
-            # a review recalls from memory, so the table stays home.
-            card["declensions"] = noun["declensions"]
-            card["tags"] = noun["tags"]
-            card["band"] = noun.get("frequency_band")
+    for kind, wid in picked:
+        is_new = (kind, wid) not in cards
+        if kind == "noun":
+            word = noun_by_id[wid]
+            plans = _vocab_noun_plan(word, is_new)
+            if not plans:
+                continue
+            # Every card ships the full paradigm: the introduction
+            # shows the whole table up front, and from the exercise
+            # screen it is one click away. The toggle starts
+            # closed, so a review is still recalled from memory
+            # first — the peek is a study aid, not an auto-reveal.
+            card = {
+                "kind": "noun", "word_id": wid,
+                "word": word["noun"], "english": word["english"],
+                "gender": word["gender"],
+                "cefr": word.get("cefr"), "new": is_new,
+                "declensions": word["declensions"],
+                "exercises": [p for p, _ in plans],
+            }
+            if is_new:
+                card["tags"] = word["tags"]
+                card["band"] = word.get("frequency_band")
+        elif kind == "verb":
+            word = verb_by_id[wid]
+            plans = _vocab_verb_plan(word, is_new)
+            tense = "future" if word["aspect"] == "perfective" else "present"
+            card = {
+                "kind": "verb", "word_id": wid,
+                "word": word["verb"], "english": word["english"],
+                "aspect": word["aspect"],
+                "partner": word.get("perfective") or word.get("imperfective"),
+                "cefr": word.get("cefr"), "new": is_new,
+                "tense": tense,
+                "forms": word[tense],
+                "exercises": [p for p, _ in plans],
+            }
+        else:
+            word = adj_by_id[wid]
+            plans = _vocab_adj_plan(word, is_new, noun_by_id)
+            if not plans:
+                continue
+            card = {
+                "kind": "adjective", "word_id": wid,
+                "word": word["adjective"], "english": word["english"],
+                "cefr": word.get("cefr"), "new": is_new,
+                "declensions": word["declensions"],
+                "exercises": [p for p, _ in plans],
+            }
         cards_payload.append(card)
-        registry[nid] = {
+        registry[(kind, wid)] = {
             "new": is_new,
             "exercises": {p["idx"]: k for p, k in plans},
             "answered": {},
@@ -1583,17 +1807,19 @@ def api_vocab_session():
         "session_id": session_id,
         "cards": cards_payload,
         "stats": {
-            "deck": len(words),
-            "due": len(due_ids),
-            "new": len(new_ids),
-            "learning": len(words) - len(due_ids) - len(new_ids),
+            "deck": len(nouns) + len(verbs) + len(adjectives),
+            "due": len(due_keys),
+            "new": new_total,
+            "learning": (len(nouns) + len(verbs) + len(adjectives)
+                         - len(due_keys) - new_total),
         },
     })
 
 
 @app.post("/api/vocab/answer")
 def api_vocab_answer():
-    """POST /api/vocab/answer {session_id, noun_id, idx, response}
+    """POST /api/vocab/answer {session_id, kind, word_id, idx,
+    response}
 
     One exercise of one card. Each exercise is answered exactly
     once — a miss reveals the answer, and the schedule IS the
@@ -1602,7 +1828,7 @@ def api_vocab_answer():
     card's outcome is all-correct-first-try or it isn't."""
     data = request.get_json(silent=True) or {}
     state = VOCAB_SESSIONS.get(data.get("session_id"))
-    card = (state or {}).get(data.get("noun_id"))
+    card = (state or {}).get((data.get("kind"), data.get("word_id")))
     if card is None or data.get("idx") not in card["exercises"]:
         return jsonify({"error": "unknown vocab card or exercise"}), 404
     idx = data["idx"]
@@ -1622,8 +1848,12 @@ def api_vocab_answer():
     today = date.today().isoformat()
 
     # The same two facts every drill answer records — vocab answers
-    # are full citizens of the scoreboard.
-    _record_word_answer(conn, user_id, data["noun_id"], correct, now)
+    # are full citizens of the scoreboard. Only nouns map onto
+    # word_progress (its per-word table is the noun deck); verbs
+    # and adjectives count toward the day, exactly like their
+    # drill answers.
+    if data["kind"] == "noun":
+        _record_word_answer(conn, user_id, data["word_id"], correct, now)
     _record_daily(conn, user_id, today, correct)
 
     payload = {
@@ -1632,7 +1862,8 @@ def api_vocab_answer():
         "sentence": key["sentence"],
     }
     if len(card["answered"]) == len(card["exercises"]):
-        sched = _vocab_finalize_card(conn, user_id, data["noun_id"],
+        sched = _vocab_finalize_card(conn, user_id, data["kind"],
+                                    data["word_id"],
                                     card["all_correct"], now)
         payload["card_done"] = True
         payload["next_due"] = sched["due"]

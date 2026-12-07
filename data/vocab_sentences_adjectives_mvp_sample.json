@@ -1,0 +1,1202 @@
+[
+  {
+    "adjective_id": 1,
+    "noun_id": 32,
+    "idx": 1,
+    "sentence": "Nie mam ___ domu.",
+    "answers": [
+      "nowego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 1,
+    "noun_id": 9,
+    "idx": 2,
+    "sentence": "Koledzy są ___.",
+    "answers": [
+      "nowi"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 2,
+    "noun_id": 10,
+    "idx": 1,
+    "sentence": "Szukam ___ przyjaciela.",
+    "answers": [
+      "dobrego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 2,
+    "noun_id": 10,
+    "idx": 2,
+    "sentence": "Przyjaciele są ___.",
+    "answers": [
+      "dobrzy"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 3,
+    "noun_id": 1,
+    "idx": 1,
+    "sentence": "Boję się ___ psa.",
+    "answers": [
+      "małego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 3,
+    "noun_id": 86,
+    "idx": 2,
+    "sentence": "Dzieci są ___.",
+    "answers": [
+      "małe"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 4,
+    "noun_id": 173,
+    "idx": 1,
+    "sentence": "Nie mam ___ kurtki.",
+    "answers": [
+      "dużej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 4,
+    "noun_id": 8,
+    "idx": 2,
+    "sentence": "Chłopaki są ___.",
+    "answers": [
+      "duzi"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 5,
+    "noun_id": 33,
+    "idx": 1,
+    "sentence": "To zdjęcie ___ samochodu.",
+    "answers": [
+      "starego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 5,
+    "noun_id": 101,
+    "idx": 2,
+    "sentence": "Dziadkowie są ___.",
+    "answers": [
+      "starzy"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 6,
+    "noun_id": 2,
+    "idx": 1,
+    "sentence": "Szukam ___ kota w schronisku.",
+    "answers": [
+      "młodego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 6,
+    "noun_id": 301,
+    "idx": 2,
+    "sentence": "Chłopcy są ___.",
+    "answers": [
+      "młodzi"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 7,
+    "noun_id": 78,
+    "idx": 1,
+    "sentence": "Nie mam ___ sukienki.",
+    "answers": [
+      "ładnej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 7,
+    "noun_id": 219,
+    "idx": 2,
+    "sentence": "Kwiaty są ___.",
+    "answers": [
+      "ładne"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 9,
+    "noun_id": 74,
+    "idx": 1,
+    "sentence": "Potrzebuję ___ wody.",
+    "answers": [
+      "ciepłej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 9,
+    "noun_id": 25,
+    "idx": 2,
+    "sentence": "Ludzie są ___.",
+    "answers": [
+      "ciepli"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 10,
+    "noun_id": 191,
+    "idx": 1,
+    "sentence": "Nie piję ___ piwa.",
+    "answers": [
+      "zimnego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 10,
+    "noun_id": 57,
+    "idx": 2,
+    "sentence": "Dni są ___.",
+    "answers": [
+      "zimne"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 11,
+    "noun_id": 121,
+    "idx": 1,
+    "sentence": "Szukam ___ biletu.",
+    "answers": [
+      "taniego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 11,
+    "noun_id": 326,
+    "idx": 2,
+    "sentence": "Pokoje są ___.",
+    "answers": [
+      "tanie"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 12,
+    "noun_id": 38,
+    "idx": 1,
+    "sentence": "Nie mam ___ telefonu.",
+    "answers": [
+      "drogiego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 12,
+    "noun_id": 418,
+    "idx": 2,
+    "sentence": "Prezenty są ___.",
+    "answers": [
+      "drogie"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 13,
+    "noun_id": 351,
+    "idx": 1,
+    "sentence": "Boję się ___ egzaminu.",
+    "answers": [
+      "trudnego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 13,
+    "noun_id": 96,
+    "idx": 2,
+    "sentence": "Pytania są ___.",
+    "answers": [
+      "trudne"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 14,
+    "noun_id": 352,
+    "idx": 1,
+    "sentence": "Nie mam ___ zadania.",
+    "answers": [
+      "łatwego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 14,
+    "noun_id": 352,
+    "idx": 2,
+    "sentence": "Zadania są ___.",
+    "answers": [
+      "łatwe"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 15,
+    "noun_id": 353,
+    "idx": 1,
+    "sentence": "Szukam ___ filmu.",
+    "answers": [
+      "ciekawego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 15,
+    "noun_id": 70,
+    "idx": 2,
+    "sentence": "Książki są ___.",
+    "answers": [
+      "ciekawe"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 16,
+    "noun_id": 262,
+    "idx": 1,
+    "sentence": "Nie mam ___ lampy.",
+    "answers": [
+      "czarnej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 16,
+    "noun_id": 33,
+    "idx": 2,
+    "sentence": "Samochody są ___.",
+    "answers": [
+      "czarne"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 17,
+    "noun_id": 324,
+    "idx": 1,
+    "sentence": "Dzieci robią bałwana z ___ śniegu.",
+    "answers": [
+      "białego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 17,
+    "noun_id": 340,
+    "idx": 2,
+    "sentence": "Ściany są ___.",
+    "answers": [
+      "białe"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 18,
+    "noun_id": 78,
+    "idx": 1,
+    "sentence": "Potrzebuję ___ sukienki.",
+    "answers": [
+      "czerwonej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 18,
+    "noun_id": 78,
+    "idx": 2,
+    "sentence": "Sukienki są ___.",
+    "answers": [
+      "czerwone"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 19,
+    "noun_id": 170,
+    "idx": 1,
+    "sentence": "Szukam ___ koszuli.",
+    "answers": [
+      "niebieskiej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 19,
+    "noun_id": 181,
+    "idx": 2,
+    "sentence": "Okna są ___.",
+    "answers": [
+      "niebieskie"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 20,
+    "noun_id": 73,
+    "idx": 1,
+    "sentence": "Nie piję ___ herbaty.",
+    "answers": [
+      "zielonej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 20,
+    "noun_id": 289,
+    "idx": 2,
+    "sentence": "Drzewa są ___.",
+    "answers": [
+      "zielone"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 21,
+    "noun_id": 325,
+    "idx": 1,
+    "sentence": "Szukam ___ taksówki.",
+    "answers": [
+      "żółtej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 21,
+    "noun_id": 173,
+    "idx": 2,
+    "sentence": "Kurtki są ___.",
+    "answers": [
+      "żółte"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 22,
+    "noun_id": 31,
+    "idx": 1,
+    "sentence": "Nie mam ___ stołu.",
+    "answers": [
+      "brązowego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 22,
+    "noun_id": 225,
+    "idx": 2,
+    "sentence": "Buty są ___.",
+    "answers": [
+      "brązowe"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 23,
+    "noun_id": 93,
+    "idx": 1,
+    "sentence": "Nie lubię ___ nieba.",
+    "answers": [
+      "szarego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 23,
+    "noun_id": 224,
+    "idx": 2,
+    "sentence": "Swetry są ___.",
+    "answers": [
+      "szare"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 24,
+    "noun_id": 53,
+    "idx": 1,
+    "sentence": "Nie mam ___ soku.",
+    "answers": [
+      "pomarańczowego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 24,
+    "noun_id": 241,
+    "idx": 2,
+    "sentence": "Pomarańcze są ___.",
+    "answers": [
+      "pomarańczowe"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 25,
+    "noun_id": 765,
+    "idx": 1,
+    "sentence": "Nie mam ___ koszulki.",
+    "answers": [
+      "różowej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 25,
+    "noun_id": 765,
+    "idx": 2,
+    "sentence": "Koszulki są ___.",
+    "answers": [
+      "różowe"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 26,
+    "noun_id": 219,
+    "idx": 1,
+    "sentence": "Szukam ___ kwiatu dla mamy.",
+    "answers": [
+      "fioletowego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 26,
+    "noun_id": 340,
+    "idx": 2,
+    "sentence": "Ściany w kuchni są ___.",
+    "answers": [
+      "fioletowe"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 27,
+    "noun_id": 319,
+    "idx": 1,
+    "sentence": "Nie mam ___ pierścionka.",
+    "answers": [
+      "złotego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 27,
+    "noun_id": 41,
+    "idx": 2,
+    "sentence": "Zegarki są ___.",
+    "answers": [
+      "złote"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 28,
+    "noun_id": 166,
+    "idx": 1,
+    "sentence": "Nie lubię ___ pogody.",
+    "answers": [
+      "pochmurnej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 28,
+    "noun_id": 57,
+    "idx": 2,
+    "sentence": "Jesienne dni są ___.",
+    "answers": [
+      "pochmurne"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 29,
+    "noun_id": 343,
+    "idx": 1,
+    "sentence": "Nie lubię ___ poranka.",
+    "answers": [
+      "mglistego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 29,
+    "noun_id": 197,
+    "idx": 2,
+    "sentence": "Jeziora są ___.",
+    "answers": [
+      "mgliste"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 30,
+    "noun_id": 440,
+    "idx": 1,
+    "sentence": "Nie lubię ___ weekendu.",
+    "answers": [
+      "deszczowego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 30,
+    "noun_id": 440,
+    "idx": 2,
+    "sentence": "Weekendy w Polsce są ___.",
+    "answers": [
+      "deszczowe"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 31,
+    "noun_id": 163,
+    "idx": 1,
+    "sentence": "Nie lubię ___ zimy.",
+    "answers": [
+      "śnieżnej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 31,
+    "noun_id": 57,
+    "idx": 2,
+    "sentence": "Zimowe dni są ___.",
+    "answers": [
+      "śnieżne"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 32,
+    "noun_id": 249,
+    "idx": 1,
+    "sentence": "Szukam ___ plaży.",
+    "answers": [
+      "słonecznej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 32,
+    "noun_id": 249,
+    "idx": 2,
+    "sentence": "Plaże są ___.",
+    "answers": [
+      "słoneczne"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 33,
+    "noun_id": 217,
+    "idx": 1,
+    "sentence": "Potrzebuję ___ prysznica.",
+    "answers": [
+      "gorącego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 33,
+    "noun_id": 75,
+    "idx": 2,
+    "sentence": "Zupy są ___.",
+    "answers": [
+      "gorące"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 34,
+    "noun_id": 26,
+    "idx": 1,
+    "sentence": "Nie znam ___ mężczyzny.",
+    "answers": [
+      "wysokiego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 34,
+    "noun_id": 337,
+    "idx": 2,
+    "sentence": "Góry są ___.",
+    "answers": [
+      "wysokie"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 35,
+    "noun_id": 328,
+    "idx": 1,
+    "sentence": "To zdjęcie ___ budynku.",
+    "answers": [
+      "wysokiego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 35,
+    "noun_id": 328,
+    "idx": 2,
+    "sentence": "Budynki są ___.",
+    "answers": [
+      "wysokie"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 36,
+    "noun_id": 574,
+    "idx": 1,
+    "sentence": "Potrzebuję ___ spaceru.",
+    "answers": [
+      "krótkiego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 36,
+    "noun_id": 171,
+    "idx": 2,
+    "sentence": "Spódnice są ___.",
+    "answers": [
+      "krótkie"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 37,
+    "noun_id": 353,
+    "idx": 1,
+    "sentence": "Nie lubię ___ filmu.",
+    "answers": [
+      "długiego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 37,
+    "noun_id": 353,
+    "idx": 2,
+    "sentence": "Filmy są ___.",
+    "answers": [
+      "długie"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 38,
+    "noun_id": 70,
+    "idx": 1,
+    "sentence": "Nie czytam ___ książki.",
+    "answers": [
+      "grubej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 38,
+    "noun_id": 2,
+    "idx": 2,
+    "sentence": "Koty są ___.",
+    "answers": [
+      "grube"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 39,
+    "noun_id": 70,
+    "idx": 1,
+    "sentence": "Szukam ___ książki.",
+    "answers": [
+      "grubej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 39,
+    "noun_id": 309,
+    "idx": 2,
+    "sentence": "Moje palce są ___.",
+    "answers": [
+      "grube"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 40,
+    "noun_id": 1,
+    "idx": 1,
+    "sentence": "Dziecko boi się ___ psa.",
+    "answers": [
+      "chudego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 40,
+    "noun_id": 62,
+    "idx": 2,
+    "sentence": "Dziewczyny są ___.",
+    "answers": [
+      "chude"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 41,
+    "noun_id": 174,
+    "idx": 1,
+    "sentence": "Nie mam ___ walizki.",
+    "answers": [
+      "ciężkiej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 41,
+    "noun_id": 128,
+    "idx": 2,
+    "sentence": "Plecaki są ___.",
+    "answers": [
+      "ciężkie"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 42,
+    "noun_id": 77,
+    "idx": 1,
+    "sentence": "Potrzebuję ___ torby.",
+    "answers": [
+      "lekkiej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 42,
+    "noun_id": 77,
+    "idx": 2,
+    "sentence": "Torby są ___.",
+    "answers": [
+      "lekkie"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 43,
+    "noun_id": 148,
+    "idx": 1,
+    "sentence": "Nie lubię ___ wiatru.",
+    "answers": [
+      "silnego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 43,
+    "noun_id": 1,
+    "idx": 2,
+    "sentence": "Psy są ___.",
+    "answers": [
+      "silne"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 44,
+    "noun_id": 35,
+    "idx": 1,
+    "sentence": "Szukam ___ pociągu.",
+    "answers": [
+      "szybkiego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 44,
+    "noun_id": 3,
+    "idx": 2,
+    "sentence": "Konie są ___.",
+    "answers": [
+      "szybkie"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 45,
+    "noun_id": 37,
+    "idx": 1,
+    "sentence": "Potrzebuję ___ roweru.",
+    "answers": [
+      "szybkiego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 45,
+    "noun_id": 37,
+    "idx": 2,
+    "sentence": "Rowery są ___.",
+    "answers": [
+      "szybkie"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 46,
+    "noun_id": 229,
+    "idx": 1,
+    "sentence": "Nie lubię ___ tramwaju.",
+    "answers": [
+      "wolnego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 46,
+    "noun_id": 229,
+    "idx": 2,
+    "sentence": "Tramwaje są ___.",
+    "answers": [
+      "wolne"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 47,
+    "noun_id": 173,
+    "idx": 1,
+    "sentence": "Nie lubię ___ kurtki.",
+    "answers": [
+      "ciasnej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 47,
+    "noun_id": 225,
+    "idx": 2,
+    "sentence": "Moje buty są ___.",
+    "answers": [
+      "ciasne"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 48,
+    "noun_id": 143,
+    "idx": 1,
+    "sentence": "Potrzebuję ___ kubka kawy.",
+    "answers": [
+      "pełnego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 48,
+    "noun_id": 143,
+    "idx": 2,
+    "sentence": "Kubki są ___.",
+    "answers": [
+      "pełne"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 49,
+    "noun_id": 774,
+    "idx": 1,
+    "sentence": "Szukam ___ ręcznika.",
+    "answers": [
+      "czystego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 49,
+    "noun_id": 538,
+    "idx": 2,
+    "sentence": "Ubrania są ___.",
+    "answers": [
+      "czyste"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 50,
+    "noun_id": 156,
+    "idx": 1,
+    "sentence": "Nie lubię ___ kuchni.",
+    "answers": [
+      "brudnej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 50,
+    "noun_id": 774,
+    "idx": 2,
+    "sentence": "Ręczniki są ___.",
+    "answers": [
+      "brudne"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 51,
+    "noun_id": 50,
+    "idx": 1,
+    "sentence": "Nie jem ___ chleba.",
+    "answers": [
+      "suchego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 51,
+    "noun_id": 774,
+    "idx": 2,
+    "sentence": "Ręczniki na plaży są ___.",
+    "answers": [
+      "suche"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  }
+]

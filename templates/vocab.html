@@ -40,7 +40,10 @@
   .decl th, .decl td { border: 1px solid #e2e8f0; padding: 5px 8px;
                        text-align: left; font-size: .88rem; }
   .decl th { background: #f1f5f9; font-weight: 600; }
-  .decl td b { color: #b91c1c; }
+  /* No column is privileged: singular and plural are equally part
+     of the word, so both render in the same plain style. */
+  .peek { margin: 0 0 12px; font-size: .85rem; }
+  .peek a { color: #6b7280; text-decoration: underline; cursor: pointer; }
   .feedback { min-height: 28px; margin: 4px 0 8px; font-weight: 600; }
   .feedback.ok  { color: #16a34a; }
   .feedback.bad { color: #dc2626; }
@@ -56,8 +59,9 @@
   <p style="margin:0 0 10px;"><a href="/" style="color:#b91c1c;text-decoration:none;">&larr; Home</a></p>
   <h1>Vocab <span class="tag">słownik</span>
       <span class="chip" id="todayChip" style="cursor: default;">today: —</span></h1>
-  <p class="subtitle">Spaced repetition over the noun deck: new words arrive with their
-     declensions, reviews ask for them from memory.</p>
+  <p class="subtitle">Spaced repetition over the whole deck — nouns, verbs and
+     adjectives: new words arrive with their paradigms, reviews ask for them
+     from memory — with the full table one click away.</p>
   <div class="chips" id="stats"></div>
   <div class="progress"><div class="progress-bar" id="bar" style="width:0%"></div></div>
   <p class="hint" id="counter" style="margin:0 0 14px;"></p>
@@ -70,8 +74,8 @@
 //    Like the drill page, this ships no data and no answers: the
 //    browser asks for the day's session, and only
 //    /api/vocab/answer can say what's right. The server also
-//    decides the ORDER: due cards first, then new words by
-//    frequency. Here we only walk the list.
+//    decides the ORDER: due cards first, then new words with the
+//    three kinds interleaved. Here we only walk the list.
 // ---------------------------------------------------------------
 const stage = document.getElementById("stage");
 const bar = document.getElementById("bar");
@@ -93,8 +97,8 @@ async function answer(card, ex, response) {
   const res = await fetch("/api/vocab/answer", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ session_id: sid, noun_id: card.noun_id,
-                           idx: ex.idx, response }),
+    body: JSON.stringify({ session_id: sid, kind: card.kind,
+                           word_id: card.word_id, idx: ex.idx, response }),
   });
   if (!res.ok) throw new Error(`answer request failed: ${res.status}`);
   return res.json();
@@ -137,9 +141,10 @@ function updateStats(stats) {
 // ---------------------------------------------------------------
 // 3. CARD FLOW
 //    NEW cards open with the introduction (word, meaning, the
-//    whole declension table), then walk their exercises. REVIEW
-//    cards skip the introduction: recall from memory. Either way
-//    each exercise is typed once, revealed, and moved past.
+//    word's own paradigm — declension table, verb forms or
+//    agreement columns), then walk their exercises. REVIEW cards
+//    skip the introduction: recall from memory. Either way each
+//    exercise is typed once, revealed, and moved past.
 // ---------------------------------------------------------------
 function renderCard() {
   const card = cards[ci];
@@ -150,24 +155,69 @@ function renderCard() {
   else { ei = 0; renderExercise(card); }
 }
 
-function renderIntro(card) {
+// The word's full table, per part of speech: nouns decline in two
+// numbers, verbs conjugate in their aspect's own tense, adjectives
+// agree in four singular columns and two plural ones. Shared by
+// the new-word introduction and the exercise-screen peek toggle.
+function tableFor(card) {
   const CASES = ["nominative", "genitive", "dative", "accusative",
                  "instrumental", "locative", "vocative"];
+  if (card.kind === "verb") {
+    const rows = ["ja", "ty", "on", "my", "wy", "oni"].map(p => `
+      <tr><th>${p}</th><td>${card.forms[p]}</td></tr>`).join("");
+    const tense = card.tense === "future" ? "future simple" : "present tense";
+    return `<table class="decl">
+      <tr><th></th><th>${tense}</th></tr>${rows}
+    </table>`;
+  }
+  if (card.kind === "adjective") {
+    const sgCols = ["masculine", "masculine_inanimate", "feminine", "neuter"];
+    const plCols = ["masculine_personal", "nonmasculine_personal"];
+    const head = cols => `<tr><th></th>` +
+      cols.map(c => `<th>${c.replace(/_/g, " ")}</th>`).join("") + `</tr>`;
+    const rows = (num, cols) => CASES.map(c => `<tr><th>${c}</th>` +
+      cols.map(col => `<td>${card.declensions[num][col][c].join(" / ")}</td>`).join("") +
+      `</tr>`).join("");
+    return `<p class="hint" style="margin:0;">singular</p>
+      <table class="decl">${head(sgCols)}${rows("singular", sgCols)}</table>
+      <p class="hint" style="margin:0;">plural</p>
+      <table class="decl">${head(plCols)}${rows("plural", plCols)}</table>`;
+  }
   const rows = CASES.map(c => `
     <tr><th>${c}</th>
-        <td><b>${card.declensions.singular[c].join(" / ")}</b></td>
+        <td>${card.declensions.singular[c].join(" / ")}</td>
         <td>${card.declensions.plural[c].length
               ? card.declensions.plural[c].join(" / ") : "—"}</td></tr>`).join("");
-  const tags = (card.tags || []).map(t => `<span class="tag">${t}</span>`).join("");
-  const band = card.band ? `<span class="tag">${card.band.replace(/_/g, " ")}</span>` : "";
-  const level = card.cefr ? `<span class="tag">${card.cefr}</span>` : "";
-  stage.innerHTML = `
-    <p class="word">${card.noun}</p>
-    <p class="gender">${card.gender.replace(/_/g, " ")} · ${card.english}
-       ${level}${band}${tags}</p>
-    <table class="decl">
+  return `<table class="decl">
       <tr><th></th><th>singular</th><th>plural</th></tr>${rows}
-    </table>
+    </table>`;
+}
+
+// What the peek link is called: verbs conjugate, the rest decline.
+const peekLabel = card => card.kind === "verb"
+  ? "full conjugation" : "full declension";
+const peekHide = card => card.kind === "verb"
+  ? "hide conjugation" : "hide declension";
+
+function renderIntro(card) {
+  const level = card.cefr ? `<span class="tag">${card.cefr}</span>` : "";
+  let meta = "";
+  if (card.kind === "noun") {
+    const tags = (card.tags || []).map(t => `<span class="tag">${t}</span>`).join("");
+    const band = card.band ? `<span class="tag">${card.band.replace(/_/g, " ")}</span>` : "";
+    meta = `<p class="gender">${card.gender.replace(/_/g, " ")} · ${card.english}
+       ${level}${band}${tags}</p>`;
+  } else if (card.kind === "verb") {
+    const partner = card.partner ? `<span class="tag">pair: ${card.partner}</span>` : "";
+    meta = `<p class="gender">${card.aspect.replace(/_/g, " ")} · ${card.english}
+       ${level}${partner}</p>`;
+  } else {
+    meta = `<p class="gender">adjective · ${card.english} ${level}</p>`;
+  }
+  stage.innerHTML = `
+    <p class="word">${card.word}</p>
+    ${meta}
+    ${tableFor(card)}
     <button class="btn" id="start">Start</button>`;
   document.getElementById("start").addEventListener("click", () => {
     ei = 0;
@@ -180,20 +230,37 @@ function renderExercise(card) {
   const ex = card.exercises[ei];
   const blank = `<span class="blank" id="blank">___</span>`;
   const prompt = `${ex.before} ${blank}${ex.after ? " " + ex.after : ""}`;
-  const hint = `(${card.english}: <b>${card.noun}</b>) · ${ex.label}`;
+  const hint = `(${card.english}: <b>${card.word}</b>) · ${ex.label}`;
   document.getElementById("counter").textContent =
     `Card ${ci + 1} of ${cards.length}` +
-    (card.new ? ` · new word · sentence ${ei + 1} of ${card.exercises.length}` : " · review");
+    (card.new ? ` · new word · exercise ${ei + 1} of ${card.exercises.length}` : " · review");
 
   stage.innerHTML = `
     <p class="prompt">${prompt}</p>
     <p class="hint">${hint}</p>
-    <input type="text" id="response" placeholder="type the ${ex.case}…" autocomplete="off" />
+    <p class="peek"><a id="peek">${peekLabel(card)}</a></p>
+    <div id="peek-table" hidden></div>
+    <input type="text" id="response" placeholder="${ex.placeholder}" autocomplete="off" />
     <p class="feedback" id="feedback"></p>
     <p class="sched" id="sched" hidden></p>
     <button class="btn" id="next" disabled>Next</button>`;
   const input = document.getElementById("response");
   input.focus();
+  // The paradigm is one click away during testing: recall first,
+  // but the full table never has to be out of reach. It opens in
+  // place, so the typed answer and focus are never disturbed.
+  const peek = document.getElementById("peek");
+  const peekTable = document.getElementById("peek-table");
+  peek.addEventListener("click", () => {
+    if (peekTable.hidden) {
+      peekTable.innerHTML = tableFor(card);
+      peekTable.hidden = false;
+      peek.textContent = peekHide(card);
+    } else {
+      peekTable.hidden = true;
+      peek.textContent = peekLabel(card);
+    }
+  });
   let inFlight = false;
   const submit = async () => {
     if (input.disabled || inFlight) return;
