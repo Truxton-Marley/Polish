@@ -1198,5 +1198,1205 @@
     "case": "nominative",
     "number": "plural",
     "audio": null
+  },
+  {
+    "adjective_id": 8,
+    "noun_id": 416,
+    "idx": 1,
+    "sentence": "Nie jem ___ jedzenia.",
+    "answers": [
+      "smacznego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 8,
+    "noun_id": 49,
+    "idx": 2,
+    "sentence": "obiady były ___.",
+    "answers": [
+      "smaczne"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 52,
+    "noun_id": 330,
+    "idx": 1,
+    "sentence": "Wejście do ___ sklepu jest tam.",
+    "answers": [
+      "otwartego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 52,
+    "noun_id": 181,
+    "idx": 2,
+    "sentence": "okna są ___.",
+    "answers": [
+      "otwarte"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 53,
+    "noun_id": 181,
+    "idx": 1,
+    "sentence": "Nie mogę zamknąć ___ okna.",
+    "answers": [
+      "zamkniętego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 53,
+    "noun_id": 330,
+    "idx": 2,
+    "sentence": "sklepy są ___.",
+    "answers": [
+      "zamknięte"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 54,
+    "noun_id": 33,
+    "idx": 1,
+    "sentence": "Nie używam ___ samochodu.",
+    "answers": [
+      "zepsutego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 54,
+    "noun_id": 38,
+    "idx": 2,
+    "sentence": "telefony są ___.",
+    "answers": [
+      "zepsute"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 55,
+    "noun_id": 134,
+    "idx": 1,
+    "sentence": "Boję się ___ lasu.",
+    "answers": [
+      "ciemnego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 55,
+    "noun_id": 150,
+    "idx": 2,
+    "sentence": "wieczory są ___.",
+    "answers": [
+      "ciemne"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 56,
+    "noun_id": 262,
+    "idx": 1,
+    "sentence": "Światło ___ lampy jest mocne.",
+    "answers": [
+      "jasnej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 56,
+    "noun_id": 326,
+    "idx": 2,
+    "sentence": "pokoje są ___.",
+    "answers": [
+      "jasne"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 57,
+    "noun_id": 76,
+    "idx": 1,
+    "sentence": "Nie mam ___ butelki.",
+    "answers": [
+      "pustej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 57,
+    "noun_id": 79,
+    "idx": 2,
+    "sentence": "ulice są ___.",
+    "answers": [
+      "puste"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 58,
+    "noun_id": 154,
+    "idx": 1,
+    "sentence": "Znam ___ pani.",
+    "answers": [
+      "miłej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 58,
+    "noun_id": 9,
+    "idx": 2,
+    "sentence": "koledzy są ___.",
+    "answers": [
+      "mili"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 59,
+    "noun_id": 86,
+    "idx": 1,
+    "sentence": "Uśmiech ___ dziecka mnie cieszy.",
+    "answers": [
+      "szczęśliwego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 59,
+    "noun_id": 63,
+    "idx": 2,
+    "sentence": "rodziny są ___.",
+    "answers": [
+      "szczęśliwe"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 60,
+    "noun_id": 57,
+    "idx": 1,
+    "sentence": "Wspomnienie ___ dnia zostaje.",
+    "answers": [
+      "szczęśliwego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 60,
+    "noun_id": 213,
+    "idx": 2,
+    "sentence": "kandydaci są ___.",
+    "answers": [
+      "szczęśliwi"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 61,
+    "noun_id": 62,
+    "idx": 1,
+    "sentence": "Nie znam ___ dziewczyny.",
+    "answers": [
+      "smutnej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 61,
+    "noun_id": 62,
+    "idx": 2,
+    "sentence": "dziewczyny są ___.",
+    "answers": [
+      "smutne"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 62,
+    "noun_id": 16,
+    "idx": 1,
+    "sentence": "Nie znoszę ___ szefa.",
+    "answers": [
+      "złego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 62,
+    "noun_id": 4,
+    "idx": 2,
+    "sentence": "bracia są ___.",
+    "answers": [
+      "źli"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 63,
+    "noun_id": 166,
+    "idx": 1,
+    "sentence": "Nie znoszę ___ pogody.",
+    "answers": [
+      "złej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 63,
+    "noun_id": 353,
+    "idx": 2,
+    "sentence": "filmy były ___.",
+    "answers": [
+      "złe"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 64,
+    "noun_id": 82,
+    "idx": 1,
+    "sentence": "Nie znam ___ odpowiedzi.",
+    "answers": [
+      "złej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 64,
+    "noun_id": 365,
+    "idx": 2,
+    "sentence": "hasła są ___.",
+    "answers": [
+      "złe"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 65,
+    "noun_id": 61,
+    "idx": 1,
+    "sentence": "Znam ___ kobiety.",
+    "answers": [
+      "pięknej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 65,
+    "noun_id": 219,
+    "idx": 2,
+    "sentence": "kwiaty są ___.",
+    "answers": [
+      "piękne"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 66,
+    "noun_id": 328,
+    "idx": 1,
+    "sentence": "Mieszkam niedaleko ___ budynku.",
+    "answers": [
+      "brzydkiego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 66,
+    "noun_id": 87,
+    "idx": 2,
+    "sentence": "miasta są ___.",
+    "answers": [
+      "brzydkie"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 67,
+    "noun_id": 21,
+    "idx": 1,
+    "sentence": "Znam ___ aktora.",
+    "answers": [
+      "przystojnego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 67,
+    "noun_id": 8,
+    "idx": 2,
+    "sentence": "chłopaki są ___.",
+    "answers": [
+      "przystojni"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 68,
+    "noun_id": 2,
+    "idx": 1,
+    "sentence": "Zdjęcie ___ kota jest słodkie.",
+    "answers": [
+      "uroczego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 68,
+    "noun_id": 86,
+    "idx": 2,
+    "sentence": "dzieci są ___.",
+    "answers": [
+      "urocze"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 69,
+    "noun_id": 155,
+    "idx": 1,
+    "sentence": "Uśmiech ___ dziewczynki jest słodki.",
+    "answers": [
+      "uroczej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 69,
+    "noun_id": 2,
+    "idx": 2,
+    "sentence": "koty są ___.",
+    "answers": [
+      "urocze"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 70,
+    "noun_id": 495,
+    "idx": 1,
+    "sentence": "Słyszałem ___ żartu.",
+    "answers": [
+      "zabawnego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 70,
+    "noun_id": 353,
+    "idx": 2,
+    "sentence": "filmy są ___.",
+    "answers": [
+      "zabawne"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 71,
+    "noun_id": 104,
+    "idx": 1,
+    "sentence": "Znam ___ kelnera.",
+    "answers": [
+      "przyjaznego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 71,
+    "noun_id": 1,
+    "idx": 2,
+    "sentence": "psy są ___.",
+    "answers": [
+      "przyjazne"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 72,
+    "noun_id": 14,
+    "idx": 1,
+    "sentence": "Nie lubię ___ ucznia.",
+    "answers": [
+      "niegrzecznego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 72,
+    "noun_id": 86,
+    "idx": 2,
+    "sentence": "dzieci są bardzo ___.",
+    "answers": [
+      "niegrzeczne"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 73,
+    "noun_id": 19,
+    "idx": 1,
+    "sentence": "Znam ___ kierowcy.",
+    "answers": [
+      "ostrożnego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 73,
+    "noun_id": 13,
+    "idx": 2,
+    "sentence": "___ studenci patrzą w obie strony.",
+    "answers": [
+      "ostrożni"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 74,
+    "noun_id": 13,
+    "idx": 1,
+    "sentence": "Znam ___ studenta.",
+    "answers": [
+      "sprytnego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 74,
+    "noun_id": 2,
+    "idx": 2,
+    "sentence": "___ koty mrużą oczy.",
+    "answers": [
+      "sprytne"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 75,
+    "noun_id": 207,
+    "idx": 1,
+    "sentence": "Znam ___ pisarza.",
+    "answers": [
+      "inteligentnego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 75,
+    "noun_id": 13,
+    "idx": 2,
+    "sentence": "studenci wydają się ___.",
+    "answers": [
+      "inteligentni"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 76,
+    "noun_id": 301,
+    "idx": 1,
+    "sentence": "Znam ___ chłopca.",
+    "answers": [
+      "nieśmiałego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 76,
+    "noun_id": 62,
+    "idx": 2,
+    "sentence": "___ dziewczyny siedzą cicho.",
+    "answers": [
+      "nieśmiałe"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 77,
+    "noun_id": 2,
+    "idx": 1,
+    "sentence": "Znam ___ kota.",
+    "answers": [
+      "leniwego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 77,
+    "noun_id": 513,
+    "idx": 2,
+    "sentence": "pracownicy są ___.",
+    "answers": [
+      "leniwi"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 78,
+    "noun_id": 12,
+    "idx": 1,
+    "sentence": "Szukam ___ lekarza.",
+    "answers": [
+      "zajętego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 78,
+    "noun_id": 16,
+    "idx": 2,
+    "sentence": "szefowie są ___.",
+    "answers": [
+      "zajęci"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 79,
+    "noun_id": 97,
+    "idx": 1,
+    "sentence": "Szukam ___ miejsca.",
+    "answers": [
+      "wolnego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 79,
+    "noun_id": 57,
+    "idx": 2,
+    "sentence": "dni są ___.",
+    "answers": [
+      "wolne"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 80,
+    "noun_id": 49,
+    "idx": 1,
+    "sentence": "Nie zjadłem ___ obiadu.",
+    "answers": [
+      "gotowego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 80,
+    "noun_id": 14,
+    "idx": 2,
+    "sentence": "uczniowie są ___.",
+    "answers": [
+      "gotowi"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 81,
+    "noun_id": 82,
+    "idx": 1,
+    "sentence": "Nie jestem pewny ___ odpowiedzi.",
+    "answers": [
+      "pewnej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 81,
+    "noun_id": 13,
+    "idx": 2,
+    "sentence": "studenci czują się ___.",
+    "answers": [
+      "pewni"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 82,
+    "noun_id": 86,
+    "idx": 1,
+    "sentence": "Nie lubię ___ dziecka.",
+    "answers": [
+      "głodnego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 82,
+    "noun_id": 14,
+    "idx": 2,
+    "sentence": "___ uczniowie jedzą w stołówce.",
+    "answers": [
+      "głodni"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 83,
+    "noun_id": 13,
+    "idx": 1,
+    "sentence": "Nie znam ___ studenta.",
+    "answers": [
+      "spragnionego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 83,
+    "noun_id": 86,
+    "idx": 2,
+    "sentence": "___ dzieci proszą o wodę.",
+    "answers": [
+      "spragnione"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 84,
+    "noun_id": 513,
+    "idx": 1,
+    "sentence": "Nie znam ___ pracownika.",
+    "answers": [
+      "zmęczonego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 84,
+    "noun_id": 13,
+    "idx": 2,
+    "sentence": "studenci są ___ i senni.",
+    "answers": [
+      "zmęczeni"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 85,
+    "noun_id": 151,
+    "idx": 1,
+    "sentence": "Nie odwiedzam ___ babci.",
+    "answers": [
+      "chorej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 85,
+    "noun_id": 4,
+    "idx": 2,
+    "sentence": "___ bracia leżą w łóżku.",
+    "answers": [
+      "chorzy"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 86,
+    "noun_id": 416,
+    "idx": 1,
+    "sentence": "Szukam ___ jedzenia.",
+    "answers": [
+      "zdrowego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 86,
+    "noun_id": 86,
+    "idx": 2,
+    "sentence": "dzieci wydają się ___.",
+    "answers": [
+      "zdrowe"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 87,
+    "noun_id": 624,
+    "idx": 1,
+    "sentence": "Lubię widok ___ wyspy.",
+    "answers": [
+      "samotnej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 87,
+    "noun_id": 25,
+    "idx": 2,
+    "sentence": "ludzie są ___.",
+    "answers": [
+      "samotni"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 88,
+    "noun_id": 13,
+    "idx": 1,
+    "sentence": "Szukam ___ studenta.",
+    "answers": [
+      "zainteresowanego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 88,
+    "noun_id": 13,
+    "idx": 2,
+    "sentence": "___ studenci czytają wszystko.",
+    "answers": [
+      "zainteresowani"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 89,
+    "noun_id": 63,
+    "idx": 1,
+    "sentence": "Nie znam ___ rodziny.",
+    "answers": [
+      "biednej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 89,
+    "noun_id": 203,
+    "idx": 2,
+    "sentence": "rolnicy są ___.",
+    "answers": [
+      "biedni"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 90,
+    "noun_id": 18,
+    "idx": 1,
+    "sentence": "Szukam ___ klienta.",
+    "answers": [
+      "bogatego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 90,
+    "noun_id": 481,
+    "idx": 2,
+    "sentence": "firmy są ___.",
+    "answers": [
+      "bogate"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 91,
+    "noun_id": 11,
+    "idx": 1,
+    "sentence": "Nie lubię ___ nauczyciela.",
+    "answers": [
+      "surowego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 91,
+    "noun_id": 667,
+    "idx": 2,
+    "sentence": "trenerzy są ___.",
+    "answers": [
+      "surowi"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 92,
+    "noun_id": 4,
+    "idx": 1,
+    "sentence": "Znam ___ brata.",
+    "answers": [
+      "żonatego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 92,
+    "noun_id": 5,
+    "idx": 2,
+    "sentence": "synowie są ___.",
+    "answers": [
+      "żonaci"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 93,
+    "noun_id": 382,
+    "idx": 1,
+    "sentence": "Nie mam ___ pomysłu.",
+    "answers": [
+      "świetnego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 93,
+    "noun_id": 357,
+    "idx": 2,
+    "sentence": "koncerty były ___.",
+    "answers": [
+      "świetne"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 94,
+    "noun_id": 70,
+    "idx": 1,
+    "sentence": "Nie czytałem ___ książki.",
+    "answers": [
+      "doskonałej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 94,
+    "noun_id": 576,
+    "idx": 2,
+    "sentence": "kolacje były ___.",
+    "answers": [
+      "doskonałe"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 95,
+    "noun_id": 492,
+    "idx": 1,
+    "sentence": "Nie znam ___ wyniku.",
+    "answers": [
+      "doskonałego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 95,
+    "noun_id": 97,
+    "idx": 2,
+    "sentence": "miejsca są ___.",
+    "answers": [
+      "doskonałe"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 96,
+    "noun_id": 32,
+    "idx": 1,
+    "sentence": "Szukam ___ domu.",
+    "answers": [
+      "idealnego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 96,
+    "noun_id": 516,
+    "idx": 2,
+    "sentence": "partnerzy są ___.",
+    "answers": [
+      "idealni"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 97,
+    "noun_id": 398,
+    "idx": 1,
+    "sentence": "Znam ___ historii.",
+    "answers": [
+      "niesamowitej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 97,
+    "noun_id": 585,
+    "idx": 2,
+    "sentence": "mecze były ___.",
+    "answers": [
+      "niesamowite"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 98,
+    "noun_id": 444,
+    "idx": 1,
+    "sentence": "Wspomnienie ___ imprezy zostaje.",
+    "answers": [
+      "fantastycznej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 98,
+    "noun_id": 353,
+    "idx": 2,
+    "sentence": "___ filmy robią wrażenie.",
+    "answers": [
+      "fantastyczne"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 99,
+    "noun_id": 343,
+    "idx": 1,
+    "sentence": "Nie pamiętam ___ poranka.",
+    "answers": [
+      "cudownego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 99,
+    "noun_id": 150,
+    "idx": 2,
+    "sentence": "wieczory były ___.",
+    "answers": [
+      "cudowne"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
+  },
+  {
+    "adjective_id": 100,
+    "noun_id": 389,
+    "idx": 1,
+    "sentence": "Nie znoszę ___ bólu.",
+    "answers": [
+      "okropnego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "adjective_id": 100,
+    "noun_id": 751,
+    "idx": 2,
+    "sentence": "hałasy są ___.",
+    "answers": [
+      "okropne"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null
   }
 ]

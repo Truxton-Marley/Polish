@@ -54196,5 +54196,8081 @@
     "frequency_band": "unlisted",
     "id": 844,
     "cefr": "A1"
+  },
+  {
+    "id": 845,
+    "noun": "aplikacja",
+    "gender": "feminine",
+    "english": "app",
+    "genitive_sg": "aplikacji",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "aplikacja"
+        ],
+        "genitive": [
+          "aplikacji"
+        ],
+        "dative": [
+          "aplikacji"
+        ],
+        "accusative": [
+          "aplikację"
+        ],
+        "instrumental": [
+          "aplikacją"
+        ],
+        "locative": [
+          "aplikacji"
+        ],
+        "vocative": [
+          "aplikacjo"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "aplikacje"
+        ],
+        "genitive": [
+          "aplikacji /   aplikacyj"
+        ],
+        "dative": [
+          "aplikacjom"
+        ],
+        "accusative": [
+          "aplikacje"
+        ],
+        "instrumental": [
+          "aplikacjami"
+        ],
+        "locative": [
+          "aplikacjach"
+        ],
+        "vocative": [
+          "aplikacje"
+        ]
+      }
+    },
+    "tags": [
+      "object"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 846,
+    "noun": "bateria",
+    "gender": "feminine",
+    "english": "battery",
+    "genitive_sg": "baterii",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "bateria"
+        ],
+        "genitive": [
+          "baterii"
+        ],
+        "dative": [
+          "baterii"
+        ],
+        "accusative": [
+          "baterię"
+        ],
+        "instrumental": [
+          "baterią"
+        ],
+        "locative": [
+          "baterii"
+        ],
+        "vocative": [
+          "baterio"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "baterie"
+        ],
+        "genitive": [
+          "baterii"
+        ],
+        "dative": [
+          "bateriom"
+        ],
+        "accusative": [
+          "baterie"
+        ],
+        "instrumental": [
+          "bateriami"
+        ],
+        "locative": [
+          "bateriach"
+        ],
+        "vocative": [
+          "baterie"
+        ]
+      }
+    },
+    "tags": [
+      "object"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 847,
+    "noun": "benzyna",
+    "gender": "feminine",
+    "english": "petrol",
+    "genitive_sg": "benzyny",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "benzyna"
+        ],
+        "genitive": [
+          "benzyny"
+        ],
+        "dative": [
+          "benzynie"
+        ],
+        "accusative": [
+          "benzynę"
+        ],
+        "instrumental": [
+          "benzyną"
+        ],
+        "locative": [
+          "benzynie"
+        ],
+        "vocative": [
+          "benzyno"
+        ]
+      },
+      "plural": {
+        "nominative": [],
+        "genitive": [],
+        "dative": [],
+        "accusative": [],
+        "instrumental": [],
+        "locative": [],
+        "vocative": []
+      }
+    },
+    "tags": [
+      "object"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 848,
+    "noun": "budżet",
+    "gender": "masculine_inanimate",
+    "english": "budget",
+    "genitive_sg": "budżetu",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "budżet"
+        ],
+        "genitive": [
+          "budżetu"
+        ],
+        "dative": [
+          "budżetowi"
+        ],
+        "accusative": [
+          "budżet"
+        ],
+        "instrumental": [
+          "budżetem"
+        ],
+        "locative": [
+          "budżecie"
+        ],
+        "vocative": [
+          "budżecie"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "budżety"
+        ],
+        "genitive": [
+          "budżetów"
+        ],
+        "dative": [
+          "budżetom"
+        ],
+        "accusative": [
+          "budżety"
+        ],
+        "instrumental": [
+          "budżetami"
+        ],
+        "locative": [
+          "budżetach"
+        ],
+        "vocative": [
+          "budżety"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 849,
+    "noun": "czat",
+    "gender": "masculine_inanimate",
+    "english": "chat",
+    "genitive_sg": "czatu / czata",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "czat"
+        ],
+        "genitive": [
+          "czatu / czata"
+        ],
+        "dative": [
+          "czatowi"
+        ],
+        "accusative": [
+          "czat"
+        ],
+        "instrumental": [
+          "czatem"
+        ],
+        "locative": [
+          "czacie"
+        ],
+        "vocative": [
+          "czacie"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "czaty"
+        ],
+        "genitive": [
+          "czatów"
+        ],
+        "dative": [
+          "czatom"
+        ],
+        "accusative": [
+          "czaty"
+        ],
+        "instrumental": [
+          "czatami"
+        ],
+        "locative": [
+          "czatach"
+        ],
+        "vocative": [
+          "czaty"
+        ]
+      }
+    },
+    "tags": [
+      "activity"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 850,
+    "noun": "duma",
+    "gender": "feminine",
+    "english": "pride",
+    "genitive_sg": "dumy",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "duma"
+        ],
+        "genitive": [
+          "dumy"
+        ],
+        "dative": [
+          "dumie"
+        ],
+        "accusative": [
+          "dumę"
+        ],
+        "instrumental": [
+          "dumą"
+        ],
+        "locative": [
+          "dumie"
+        ],
+        "vocative": [
+          "dumo"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "dumy"
+        ],
+        "genitive": [
+          "dum"
+        ],
+        "dative": [
+          "dumom"
+        ],
+        "accusative": [
+          "dumy"
+        ],
+        "instrumental": [
+          "dumami"
+        ],
+        "locative": [
+          "dumach"
+        ],
+        "vocative": [
+          "dumy"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 851,
+    "noun": "ekran",
+    "gender": "masculine_inanimate",
+    "english": "screen",
+    "genitive_sg": "ekranu",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "ekran"
+        ],
+        "genitive": [
+          "ekranu"
+        ],
+        "dative": [
+          "ekranowi"
+        ],
+        "accusative": [
+          "ekran"
+        ],
+        "instrumental": [
+          "ekranem"
+        ],
+        "locative": [
+          "ekranie"
+        ],
+        "vocative": [
+          "ekranie"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "ekrany"
+        ],
+        "genitive": [
+          "ekranów"
+        ],
+        "dative": [
+          "ekranom"
+        ],
+        "accusative": [
+          "ekrany"
+        ],
+        "instrumental": [
+          "ekranami"
+        ],
+        "locative": [
+          "ekranach"
+        ],
+        "vocative": [
+          "ekrany"
+        ]
+      }
+    },
+    "tags": [
+      "object"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 852,
+    "noun": "kartkówka",
+    "gender": "feminine",
+    "english": "quiz",
+    "genitive_sg": "kartkówki",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "kartkówka"
+        ],
+        "genitive": [
+          "kartkówki"
+        ],
+        "dative": [
+          "kartkówce"
+        ],
+        "accusative": [
+          "kartkówkę"
+        ],
+        "instrumental": [
+          "kartkówką"
+        ],
+        "locative": [
+          "kartkówce"
+        ],
+        "vocative": [
+          "kartkówko"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "kartkówki"
+        ],
+        "genitive": [
+          "kartkówek"
+        ],
+        "dative": [
+          "kartkówkom"
+        ],
+        "accusative": [
+          "kartkówki"
+        ],
+        "instrumental": [
+          "kartkówkami"
+        ],
+        "locative": [
+          "kartkówkach"
+        ],
+        "vocative": [
+          "kartkówki"
+        ]
+      }
+    },
+    "tags": [
+      "activity"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 853,
+    "noun": "klimat",
+    "gender": "masculine_inanimate",
+    "english": "climate",
+    "genitive_sg": "klimatu",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "klimat"
+        ],
+        "genitive": [
+          "klimatu"
+        ],
+        "dative": [
+          "klimatowi"
+        ],
+        "accusative": [
+          "klimat"
+        ],
+        "instrumental": [
+          "klimatem"
+        ],
+        "locative": [
+          "klimacie"
+        ],
+        "vocative": [
+          "klimacie"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "klimaty"
+        ],
+        "genitive": [
+          "klimatów"
+        ],
+        "dative": [
+          "klimatom"
+        ],
+        "accusative": [
+          "klimaty"
+        ],
+        "instrumental": [
+          "klimatami"
+        ],
+        "locative": [
+          "klimatach"
+        ],
+        "vocative": [
+          "klimaty"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 854,
+    "noun": "konto",
+    "gender": "neuter",
+    "english": "account",
+    "genitive_sg": "konta",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "konto"
+        ],
+        "genitive": [
+          "konta"
+        ],
+        "dative": [
+          "kontu"
+        ],
+        "accusative": [
+          "konto"
+        ],
+        "instrumental": [
+          "kontem"
+        ],
+        "locative": [
+          "koncie"
+        ],
+        "vocative": [
+          "konto"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "konta"
+        ],
+        "genitive": [
+          "kont"
+        ],
+        "dative": [
+          "kontom"
+        ],
+        "accusative": [
+          "konta"
+        ],
+        "instrumental": [
+          "kontami"
+        ],
+        "locative": [
+          "kontach"
+        ],
+        "vocative": [
+          "konta"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 855,
+    "noun": "koperta",
+    "gender": "feminine",
+    "english": "envelope",
+    "genitive_sg": "koperty",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "koperta"
+        ],
+        "genitive": [
+          "koperty"
+        ],
+        "dative": [
+          "kopercie"
+        ],
+        "accusative": [
+          "kopertę"
+        ],
+        "instrumental": [
+          "kopertą"
+        ],
+        "locative": [
+          "kopercie"
+        ],
+        "vocative": [
+          "koperto"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "koperty"
+        ],
+        "genitive": [
+          "kopert"
+        ],
+        "dative": [
+          "kopertom"
+        ],
+        "accusative": [
+          "koperty"
+        ],
+        "instrumental": [
+          "kopertami"
+        ],
+        "locative": [
+          "kopertach"
+        ],
+        "vocative": [
+          "koperty"
+        ]
+      }
+    },
+    "tags": [
+      "object"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 856,
+    "noun": "link",
+    "gender": "masculine_inanimate",
+    "english": "link",
+    "genitive_sg": "linku",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "link"
+        ],
+        "genitive": [
+          "linku"
+        ],
+        "dative": [
+          "linkowi"
+        ],
+        "accusative": [
+          "link /   linka"
+        ],
+        "instrumental": [
+          "linkiem"
+        ],
+        "locative": [
+          "linku"
+        ],
+        "vocative": [
+          "linku"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "linki"
+        ],
+        "genitive": [
+          "linków"
+        ],
+        "dative": [
+          "linkom"
+        ],
+        "accusative": [
+          "linki"
+        ],
+        "instrumental": [
+          "linkami"
+        ],
+        "locative": [
+          "linkach"
+        ],
+        "vocative": [
+          "linki"
+        ]
+      }
+    },
+    "tags": [
+      "object"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 857,
+    "noun": "lodówka",
+    "gender": "feminine",
+    "english": "fridge",
+    "genitive_sg": "lodówki",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "lodówka"
+        ],
+        "genitive": [
+          "lodówki"
+        ],
+        "dative": [
+          "lodówce"
+        ],
+        "accusative": [
+          "lodówkę"
+        ],
+        "instrumental": [
+          "lodówką"
+        ],
+        "locative": [
+          "lodówce"
+        ],
+        "vocative": [
+          "lodówko"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "lodówki"
+        ],
+        "genitive": [
+          "lodówek"
+        ],
+        "dative": [
+          "lodówkom"
+        ],
+        "accusative": [
+          "lodówki"
+        ],
+        "instrumental": [
+          "lodówkami"
+        ],
+        "locative": [
+          "lodówkach"
+        ],
+        "vocative": [
+          "lodówki"
+        ]
+      }
+    },
+    "tags": [
+      "object"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 858,
+    "noun": "moneta",
+    "gender": "feminine",
+    "english": "coin",
+    "genitive_sg": "monety",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "moneta"
+        ],
+        "genitive": [
+          "monety"
+        ],
+        "dative": [
+          "monecie"
+        ],
+        "accusative": [
+          "monetę"
+        ],
+        "instrumental": [
+          "monetą"
+        ],
+        "locative": [
+          "monecie"
+        ],
+        "vocative": [
+          "moneto"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "monety"
+        ],
+        "genitive": [
+          "monet"
+        ],
+        "dative": [
+          "monetom"
+        ],
+        "accusative": [
+          "monety"
+        ],
+        "instrumental": [
+          "monetami"
+        ],
+        "locative": [
+          "monetach"
+        ],
+        "vocative": [
+          "monety"
+        ]
+      }
+    },
+    "tags": [
+      "object"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 859,
+    "noun": "opóźnienie",
+    "gender": "neuter",
+    "english": "delay",
+    "genitive_sg": "opóźnienia",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "opóźnienie"
+        ],
+        "genitive": [
+          "opóźnienia"
+        ],
+        "dative": [
+          "opóźnieniu"
+        ],
+        "accusative": [
+          "opóźnienie"
+        ],
+        "instrumental": [
+          "opóźnieniem"
+        ],
+        "locative": [
+          "opóźnieniu"
+        ],
+        "vocative": [
+          "opóźnienie"
+        ]
+      },
+      "plural": {
+        "nominative": [],
+        "genitive": [],
+        "dative": [],
+        "accusative": [],
+        "instrumental": [],
+        "locative": [],
+        "vocative": []
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 860,
+    "noun": "paragon",
+    "gender": "masculine_inanimate",
+    "english": "receipt",
+    "genitive_sg": "paragonu",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "paragon"
+        ],
+        "genitive": [
+          "paragonu"
+        ],
+        "dative": [
+          "paragonowi"
+        ],
+        "accusative": [
+          "paragon"
+        ],
+        "instrumental": [
+          "paragonem"
+        ],
+        "locative": [
+          "paragonie"
+        ],
+        "vocative": [
+          "paragonie"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "paragony"
+        ],
+        "genitive": [
+          "paragonów"
+        ],
+        "dative": [
+          "paragonom"
+        ],
+        "accusative": [
+          "paragony"
+        ],
+        "instrumental": [
+          "paragonami"
+        ],
+        "locative": [
+          "paragonach"
+        ],
+        "vocative": [
+          "paragony"
+        ]
+      }
+    },
+    "tags": [
+      "object"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 861,
+    "noun": "pasażer",
+    "gender": "masculine_personal",
+    "english": "passenger",
+    "genitive_sg": "pasażera",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "pasażer"
+        ],
+        "genitive": [
+          "pasażera"
+        ],
+        "dative": [
+          "pasażerowi"
+        ],
+        "accusative": [
+          "pasażera"
+        ],
+        "instrumental": [
+          "pasażerem"
+        ],
+        "locative": [
+          "pasażerze"
+        ],
+        "vocative": [
+          "pasażerze"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "pasażerowie"
+        ],
+        "genitive": [
+          "pasażerów"
+        ],
+        "dative": [
+          "pasażerom"
+        ],
+        "accusative": [
+          "pasażerów"
+        ],
+        "instrumental": [
+          "pasażerami"
+        ],
+        "locative": [
+          "pasażerach"
+        ],
+        "vocative": [
+          "pasażerowie"
+        ]
+      }
+    },
+    "tags": [
+      "person"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 862,
+    "noun": "pensja",
+    "gender": "feminine",
+    "english": "salary",
+    "genitive_sg": "pensji",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "pensja"
+        ],
+        "genitive": [
+          "pensji"
+        ],
+        "dative": [
+          "pensji"
+        ],
+        "accusative": [
+          "pensję"
+        ],
+        "instrumental": [
+          "pensją"
+        ],
+        "locative": [
+          "pensji"
+        ],
+        "vocative": [
+          "pensjo"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "pensje"
+        ],
+        "genitive": [
+          "pensji /   pensyj"
+        ],
+        "dative": [
+          "pensjom"
+        ],
+        "accusative": [
+          "pensje"
+        ],
+        "instrumental": [
+          "pensjami"
+        ],
+        "locative": [
+          "pensjach"
+        ],
+        "vocative": [
+          "pensje"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 863,
+    "noun": "peron",
+    "gender": "masculine_inanimate",
+    "english": "platform",
+    "genitive_sg": "peronu",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "peron"
+        ],
+        "genitive": [
+          "peronu"
+        ],
+        "dative": [
+          "peronowi"
+        ],
+        "accusative": [
+          "peron"
+        ],
+        "instrumental": [
+          "peronem"
+        ],
+        "locative": [
+          "peronie"
+        ],
+        "vocative": [
+          "peronie"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "perony"
+        ],
+        "genitive": [
+          "peronów"
+        ],
+        "dative": [
+          "peronom"
+        ],
+        "accusative": [
+          "perony"
+        ],
+        "instrumental": [
+          "peronami"
+        ],
+        "locative": [
+          "peronach"
+        ],
+        "vocative": [
+          "perony"
+        ]
+      }
+    },
+    "tags": [
+      "place"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 864,
+    "noun": "profil",
+    "gender": "masculine_inanimate",
+    "english": "profile",
+    "genitive_sg": "profilu",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "profil"
+        ],
+        "genitive": [
+          "profilu"
+        ],
+        "dative": [
+          "profilowi"
+        ],
+        "accusative": [
+          "profil"
+        ],
+        "instrumental": [
+          "profilem"
+        ],
+        "locative": [
+          "profilu"
+        ],
+        "vocative": [
+          "profilu"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "profile"
+        ],
+        "genitive": [
+          "profilów / profili"
+        ],
+        "dative": [
+          "profilom"
+        ],
+        "accusative": [
+          "profile"
+        ],
+        "instrumental": [
+          "profilami"
+        ],
+        "locative": [
+          "profilach"
+        ],
+        "vocative": [
+          "profile"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 865,
+    "noun": "przepis",
+    "gender": "masculine_inanimate",
+    "english": "recipe",
+    "genitive_sg": "przepisu",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "przepis"
+        ],
+        "genitive": [
+          "przepisu"
+        ],
+        "dative": [
+          "przepisowi"
+        ],
+        "accusative": [
+          "przepis"
+        ],
+        "instrumental": [
+          "przepisem"
+        ],
+        "locative": [
+          "przepisie"
+        ],
+        "vocative": [
+          "przepisie"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "przepisy"
+        ],
+        "genitive": [
+          "przepisów"
+        ],
+        "dative": [
+          "przepisom"
+        ],
+        "accusative": [
+          "przepisy"
+        ],
+        "instrumental": [
+          "przepisami"
+        ],
+        "locative": [
+          "przepisach"
+        ],
+        "vocative": [
+          "przepisy"
+        ]
+      }
+    },
+    "tags": [
+      "object"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 866,
+    "noun": "przystanek",
+    "gender": "masculine_inanimate",
+    "english": "bus stop",
+    "genitive_sg": "przystanku / przystanka",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "przystanek"
+        ],
+        "genitive": [
+          "przystanku / przystanka"
+        ],
+        "dative": [
+          "przystankowi"
+        ],
+        "accusative": [
+          "przystanek"
+        ],
+        "instrumental": [
+          "przystankiem"
+        ],
+        "locative": [
+          "przystanku"
+        ],
+        "vocative": [
+          "przystanku"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "przystanki"
+        ],
+        "genitive": [
+          "przystanków"
+        ],
+        "dative": [
+          "przystankom"
+        ],
+        "accusative": [
+          "przystanki"
+        ],
+        "instrumental": [
+          "przystankami"
+        ],
+        "locative": [
+          "przystankach"
+        ],
+        "vocative": [
+          "przystanki"
+        ]
+      }
+    },
+    "tags": [
+      "place"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 867,
+    "noun": "radość",
+    "gender": "feminine",
+    "english": "joy",
+    "genitive_sg": "radości",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "radość"
+        ],
+        "genitive": [
+          "radości"
+        ],
+        "dative": [
+          "radości"
+        ],
+        "accusative": [
+          "radość"
+        ],
+        "instrumental": [
+          "radością"
+        ],
+        "locative": [
+          "radości"
+        ],
+        "vocative": [
+          "radości"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "radości"
+        ],
+        "genitive": [
+          "radości"
+        ],
+        "dative": [
+          "radościom"
+        ],
+        "accusative": [
+          "radości"
+        ],
+        "instrumental": [
+          "radościami"
+        ],
+        "locative": [
+          "radościach"
+        ],
+        "vocative": [
+          "radości"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 868,
+    "noun": "recepcja",
+    "gender": "feminine",
+    "english": "reception",
+    "genitive_sg": "recepcji",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "recepcja"
+        ],
+        "genitive": [
+          "recepcji"
+        ],
+        "dative": [
+          "recepcji"
+        ],
+        "accusative": [
+          "recepcję"
+        ],
+        "instrumental": [
+          "recepcją"
+        ],
+        "locative": [
+          "recepcji"
+        ],
+        "vocative": [
+          "recepcjo"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "recepcje"
+        ],
+        "genitive": [
+          "recepcji /   recepcyj"
+        ],
+        "dative": [
+          "recepcjom"
+        ],
+        "accusative": [
+          "recepcje"
+        ],
+        "instrumental": [
+          "recepcjami"
+        ],
+        "locative": [
+          "recepcjach"
+        ],
+        "vocative": [
+          "recepcje"
+        ]
+      }
+    },
+    "tags": [
+      "place"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 869,
+    "noun": "reklama",
+    "gender": "feminine",
+    "english": "advertisement",
+    "genitive_sg": "reklamy",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "reklama"
+        ],
+        "genitive": [
+          "reklamy"
+        ],
+        "dative": [
+          "reklamie"
+        ],
+        "accusative": [
+          "reklamę"
+        ],
+        "instrumental": [
+          "reklamą"
+        ],
+        "locative": [
+          "reklamie"
+        ],
+        "vocative": [
+          "reklamo"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "reklamy"
+        ],
+        "genitive": [
+          "reklam"
+        ],
+        "dative": [
+          "reklamom"
+        ],
+        "accusative": [
+          "reklamy"
+        ],
+        "instrumental": [
+          "reklamami"
+        ],
+        "locative": [
+          "reklamach"
+        ],
+        "vocative": [
+          "reklamy"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 870,
+    "noun": "reklamacja",
+    "gender": "feminine",
+    "english": "complaint",
+    "genitive_sg": "reklamacji",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "reklamacja"
+        ],
+        "genitive": [
+          "reklamacji"
+        ],
+        "dative": [
+          "reklamacji"
+        ],
+        "accusative": [
+          "reklamację"
+        ],
+        "instrumental": [
+          "reklamacją"
+        ],
+        "locative": [
+          "reklamacji"
+        ],
+        "vocative": [
+          "reklamacjo"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "reklamacje"
+        ],
+        "genitive": [
+          "reklamacji /   reklamacyj"
+        ],
+        "dative": [
+          "reklamacjom"
+        ],
+        "accusative": [
+          "reklamacje"
+        ],
+        "instrumental": [
+          "reklamacjami"
+        ],
+        "locative": [
+          "reklamacjach"
+        ],
+        "vocative": [
+          "reklamacje"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 871,
+    "noun": "szampon",
+    "gender": "masculine_inanimate",
+    "english": "shampoo",
+    "genitive_sg": "szamponu",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "szampon"
+        ],
+        "genitive": [
+          "szamponu"
+        ],
+        "dative": [
+          "szamponowi"
+        ],
+        "accusative": [
+          "szampon"
+        ],
+        "instrumental": [
+          "szamponem"
+        ],
+        "locative": [
+          "szamponie"
+        ],
+        "vocative": [
+          "szamponie"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "szampony"
+        ],
+        "genitive": [
+          "szamponów"
+        ],
+        "dative": [
+          "szamponom"
+        ],
+        "accusative": [
+          "szampony"
+        ],
+        "instrumental": [
+          "szamponami"
+        ],
+        "locative": [
+          "szamponach"
+        ],
+        "vocative": [
+          "szampony"
+        ]
+      }
+    },
+    "tags": [
+      "object"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 872,
+    "noun": "tradycja",
+    "gender": "feminine",
+    "english": "tradition",
+    "genitive_sg": "tradycji",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "tradycja"
+        ],
+        "genitive": [
+          "tradycji"
+        ],
+        "dative": [
+          "tradycji"
+        ],
+        "accusative": [
+          "tradycję"
+        ],
+        "instrumental": [
+          "tradycją"
+        ],
+        "locative": [
+          "tradycji"
+        ],
+        "vocative": [
+          "tradycjo"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "tradycje"
+        ],
+        "genitive": [
+          "tradycji"
+        ],
+        "dative": [
+          "tradycjom"
+        ],
+        "accusative": [
+          "tradycje"
+        ],
+        "instrumental": [
+          "tradycjami"
+        ],
+        "locative": [
+          "tradycjach"
+        ],
+        "vocative": [
+          "tradycje"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 873,
+    "noun": "winda",
+    "gender": "feminine",
+    "english": "elevator",
+    "genitive_sg": "windy",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "winda"
+        ],
+        "genitive": [
+          "windy"
+        ],
+        "dative": [
+          "windzie"
+        ],
+        "accusative": [
+          "windę"
+        ],
+        "instrumental": [
+          "windą"
+        ],
+        "locative": [
+          "windzie"
+        ],
+        "vocative": [
+          "windo"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "windy"
+        ],
+        "genitive": [
+          "wind"
+        ],
+        "dative": [
+          "windom"
+        ],
+        "accusative": [
+          "windy"
+        ],
+        "instrumental": [
+          "windami"
+        ],
+        "locative": [
+          "windach"
+        ],
+        "vocative": [
+          "windy"
+        ]
+      }
+    },
+    "tags": [
+      "object"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 874,
+    "noun": "wykład",
+    "gender": "masculine_inanimate",
+    "english": "lecture",
+    "genitive_sg": "wykładu",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "wykład"
+        ],
+        "genitive": [
+          "wykładu"
+        ],
+        "dative": [
+          "wykładowi"
+        ],
+        "accusative": [
+          "wykład"
+        ],
+        "instrumental": [
+          "wykładem"
+        ],
+        "locative": [
+          "wykładzie"
+        ],
+        "vocative": [
+          "wykładzie"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "wykłady"
+        ],
+        "genitive": [
+          "wykładów"
+        ],
+        "dative": [
+          "wykładom"
+        ],
+        "accusative": [
+          "wykłady"
+        ],
+        "instrumental": [
+          "wykładami"
+        ],
+        "locative": [
+          "wykładach"
+        ],
+        "vocative": [
+          "wykłady"
+        ]
+      }
+    },
+    "tags": [
+      "activity"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 875,
+    "noun": "wątpliwość",
+    "gender": "feminine",
+    "english": "doubt",
+    "genitive_sg": "wątpliwości",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "wątpliwość"
+        ],
+        "genitive": [
+          "wątpliwości"
+        ],
+        "dative": [
+          "wątpliwości"
+        ],
+        "accusative": [
+          "wątpliwość"
+        ],
+        "instrumental": [
+          "wątpliwością"
+        ],
+        "locative": [
+          "wątpliwości"
+        ],
+        "vocative": [
+          "wątpliwości"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "wątpliwości"
+        ],
+        "genitive": [
+          "wątpliwości"
+        ],
+        "dative": [
+          "wątpliwościom"
+        ],
+        "accusative": [
+          "wątpliwości"
+        ],
+        "instrumental": [
+          "wątpliwościami"
+        ],
+        "locative": [
+          "wątpliwościach"
+        ],
+        "vocative": [
+          "wątpliwości"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 876,
+    "noun": "zazdrość",
+    "gender": "feminine",
+    "english": "envy",
+    "genitive_sg": "zazdrości",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "zazdrość"
+        ],
+        "genitive": [
+          "zazdrości"
+        ],
+        "dative": [
+          "zazdrości"
+        ],
+        "accusative": [
+          "zazdrość"
+        ],
+        "instrumental": [
+          "zazdrością"
+        ],
+        "locative": [
+          "zazdrości"
+        ],
+        "vocative": [
+          "zazdrości"
+        ]
+      },
+      "plural": {
+        "nominative": [],
+        "genitive": [],
+        "dative": [],
+        "accusative": [],
+        "instrumental": [],
+        "locative": [],
+        "vocative": []
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 877,
+    "noun": "środowisko",
+    "gender": "neuter",
+    "english": "environment",
+    "genitive_sg": "środowiska",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "środowisko"
+        ],
+        "genitive": [
+          "środowiska"
+        ],
+        "dative": [
+          "środowisku"
+        ],
+        "accusative": [
+          "środowisko"
+        ],
+        "instrumental": [
+          "środowiskiem"
+        ],
+        "locative": [
+          "środowisku"
+        ],
+        "vocative": [
+          "środowisko"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "środowiska"
+        ],
+        "genitive": [
+          "środowisk"
+        ],
+        "dative": [
+          "środowiskom"
+        ],
+        "accusative": [
+          "środowiska"
+        ],
+        "instrumental": [
+          "środowiskami"
+        ],
+        "locative": [
+          "środowiskach"
+        ],
+        "vocative": [
+          "środowiska"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 878,
+    "noun": "administracja",
+    "gender": "feminine",
+    "english": "administration",
+    "genitive_sg": "administracji",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "administracja"
+        ],
+        "genitive": [
+          "administracji"
+        ],
+        "dative": [
+          "administracji"
+        ],
+        "accusative": [
+          "administrację"
+        ],
+        "instrumental": [
+          "administracją"
+        ],
+        "locative": [
+          "administracji"
+        ],
+        "vocative": [
+          "administracjo"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "administracje"
+        ],
+        "genitive": [
+          "administracji"
+        ],
+        "dative": [
+          "administracjom"
+        ],
+        "accusative": [
+          "administracje"
+        ],
+        "instrumental": [
+          "administracjami"
+        ],
+        "locative": [
+          "administracjach"
+        ],
+        "vocative": [
+          "administracje"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 879,
+    "noun": "akademia",
+    "gender": "feminine",
+    "english": "academy",
+    "genitive_sg": "akademii",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "akademia"
+        ],
+        "genitive": [
+          "akademii"
+        ],
+        "dative": [
+          "akademii"
+        ],
+        "accusative": [
+          "akademię"
+        ],
+        "instrumental": [
+          "akademią"
+        ],
+        "locative": [
+          "akademii"
+        ],
+        "vocative": [
+          "akademio"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "akademie"
+        ],
+        "genitive": [
+          "akademii"
+        ],
+        "dative": [
+          "akademiom"
+        ],
+        "accusative": [
+          "akademie"
+        ],
+        "instrumental": [
+          "akademiami"
+        ],
+        "locative": [
+          "akademiach"
+        ],
+        "vocative": [
+          "akademie"
+        ]
+      }
+    },
+    "tags": [
+      "place"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 880,
+    "noun": "akceptacja",
+    "gender": "feminine",
+    "english": "acceptance",
+    "genitive_sg": "akceptacji",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "akceptacja"
+        ],
+        "genitive": [
+          "akceptacji"
+        ],
+        "dative": [
+          "akceptacji"
+        ],
+        "accusative": [
+          "akceptację"
+        ],
+        "instrumental": [
+          "akceptacją"
+        ],
+        "locative": [
+          "akceptacji"
+        ],
+        "vocative": [
+          "akceptacjo"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "akceptacje"
+        ],
+        "genitive": [
+          "akceptacji /   akceptacyj"
+        ],
+        "dative": [
+          "akceptacjom"
+        ],
+        "accusative": [
+          "akceptacje"
+        ],
+        "instrumental": [
+          "akceptacjami"
+        ],
+        "locative": [
+          "akceptacjach"
+        ],
+        "vocative": [
+          "akceptacje"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 881,
+    "noun": "analiza",
+    "gender": "feminine",
+    "english": "analysis",
+    "genitive_sg": "analizy",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "analiza"
+        ],
+        "genitive": [
+          "analizy"
+        ],
+        "dative": [
+          "analizie"
+        ],
+        "accusative": [
+          "analizę"
+        ],
+        "instrumental": [
+          "analizą"
+        ],
+        "locative": [
+          "analizie"
+        ],
+        "vocative": [
+          "analizo"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "analizy"
+        ],
+        "genitive": [
+          "analiz"
+        ],
+        "dative": [
+          "analizom"
+        ],
+        "accusative": [
+          "analizy"
+        ],
+        "instrumental": [
+          "analizami"
+        ],
+        "locative": [
+          "analizach"
+        ],
+        "vocative": [
+          "analizy"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 882,
+    "noun": "apetyt",
+    "gender": "masculine_inanimate",
+    "english": "appetite",
+    "genitive_sg": "apetytu",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "apetyt"
+        ],
+        "genitive": [
+          "apetytu"
+        ],
+        "dative": [
+          "apetytowi"
+        ],
+        "accusative": [
+          "apetyt"
+        ],
+        "instrumental": [
+          "apetytem"
+        ],
+        "locative": [
+          "apetycie"
+        ],
+        "vocative": [
+          "apetycie"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "apetyty"
+        ],
+        "genitive": [
+          "apetytów"
+        ],
+        "dative": [
+          "apetytom"
+        ],
+        "accusative": [
+          "apetyty"
+        ],
+        "instrumental": [
+          "apetytami"
+        ],
+        "locative": [
+          "apetytach"
+        ],
+        "vocative": [
+          "apetyty"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 883,
+    "noun": "aprobata",
+    "gender": "feminine",
+    "english": "approval",
+    "genitive_sg": "aprobaty",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "aprobata"
+        ],
+        "genitive": [
+          "aprobaty"
+        ],
+        "dative": [
+          "aprobacie"
+        ],
+        "accusative": [
+          "aprobatę"
+        ],
+        "instrumental": [
+          "aprobatą"
+        ],
+        "locative": [
+          "aprobacie"
+        ],
+        "vocative": [
+          "aprobato"
+        ]
+      },
+      "plural": {
+        "nominative": [],
+        "genitive": [],
+        "dative": [],
+        "accusative": [],
+        "instrumental": [],
+        "locative": [],
+        "vocative": []
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 884,
+    "noun": "aspekt",
+    "gender": "masculine_inanimate",
+    "english": "aspect",
+    "genitive_sg": "aspektu",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "aspekt"
+        ],
+        "genitive": [
+          "aspektu"
+        ],
+        "dative": [
+          "aspektowi"
+        ],
+        "accusative": [
+          "aspekt"
+        ],
+        "instrumental": [
+          "aspektem"
+        ],
+        "locative": [
+          "aspekcie"
+        ],
+        "vocative": [
+          "aspekcie"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "aspekty"
+        ],
+        "genitive": [
+          "aspektów"
+        ],
+        "dative": [
+          "aspektom"
+        ],
+        "accusative": [
+          "aspekty"
+        ],
+        "instrumental": [
+          "aspektami"
+        ],
+        "locative": [
+          "aspektach"
+        ],
+        "vocative": [
+          "aspekty"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 885,
+    "noun": "atmosfera",
+    "gender": "feminine",
+    "english": "atmosphere",
+    "genitive_sg": "atmosfery",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "atmosfera"
+        ],
+        "genitive": [
+          "atmosfery"
+        ],
+        "dative": [
+          "atmosferze"
+        ],
+        "accusative": [
+          "atmosferę"
+        ],
+        "instrumental": [
+          "atmosferą"
+        ],
+        "locative": [
+          "atmosferze"
+        ],
+        "vocative": [
+          "atmosfero"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "atmosfery"
+        ],
+        "genitive": [
+          "atmosfer"
+        ],
+        "dative": [
+          "atmosferom"
+        ],
+        "accusative": [
+          "atmosfery"
+        ],
+        "instrumental": [
+          "atmosferami"
+        ],
+        "locative": [
+          "atmosferach"
+        ],
+        "vocative": [
+          "atmosfery"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 886,
+    "noun": "atrakcja",
+    "gender": "feminine",
+    "english": "attraction",
+    "genitive_sg": "atrakcji",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "atrakcja"
+        ],
+        "genitive": [
+          "atrakcji"
+        ],
+        "dative": [
+          "atrakcji"
+        ],
+        "accusative": [
+          "atrakcję"
+        ],
+        "instrumental": [
+          "atrakcją"
+        ],
+        "locative": [
+          "atrakcji"
+        ],
+        "vocative": [
+          "atrakcjo"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "atrakcje"
+        ],
+        "genitive": [
+          "atrakcji /   atrakcyj"
+        ],
+        "dative": [
+          "atrakcjom"
+        ],
+        "accusative": [
+          "atrakcje"
+        ],
+        "instrumental": [
+          "atrakcjami"
+        ],
+        "locative": [
+          "atrakcjach"
+        ],
+        "vocative": [
+          "atrakcje"
+        ]
+      }
+    },
+    "tags": [
+      "place"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 887,
+    "noun": "autorytet",
+    "gender": "masculine_inanimate",
+    "english": "authority",
+    "genitive_sg": "autorytetu",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "autorytet"
+        ],
+        "genitive": [
+          "autorytetu"
+        ],
+        "dative": [
+          "autorytetowi"
+        ],
+        "accusative": [
+          "autorytet"
+        ],
+        "instrumental": [
+          "autorytetem"
+        ],
+        "locative": [
+          "autorytecie"
+        ],
+        "vocative": [
+          "autorytecie"
+        ]
+      },
+      "plural": {
+        "nominative": [],
+        "genitive": [],
+        "dative": [],
+        "accusative": [],
+        "instrumental": [],
+        "locative": [],
+        "vocative": []
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 888,
+    "noun": "bandaż",
+    "gender": "masculine_inanimate",
+    "english": "bandage",
+    "genitive_sg": "bandażu / bandaża",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "bandaż"
+        ],
+        "genitive": [
+          "bandażu / bandaża"
+        ],
+        "dative": [
+          "bandażowi"
+        ],
+        "accusative": [
+          "bandaż"
+        ],
+        "instrumental": [
+          "bandażem"
+        ],
+        "locative": [
+          "bandażu"
+        ],
+        "vocative": [
+          "bandażu"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "bandaże"
+        ],
+        "genitive": [
+          "bandaży"
+        ],
+        "dative": [
+          "bandażom"
+        ],
+        "accusative": [
+          "bandaże"
+        ],
+        "instrumental": [
+          "bandażami"
+        ],
+        "locative": [
+          "bandażach"
+        ],
+        "vocative": [
+          "bandaże"
+        ]
+      }
+    },
+    "tags": [
+      "object"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 889,
+    "noun": "biografia",
+    "gender": "feminine",
+    "english": "biography",
+    "genitive_sg": "biografii",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "biografia"
+        ],
+        "genitive": [
+          "biografii"
+        ],
+        "dative": [
+          "biografii"
+        ],
+        "accusative": [
+          "biografię"
+        ],
+        "instrumental": [
+          "biografią"
+        ],
+        "locative": [
+          "biografii"
+        ],
+        "vocative": [
+          "biografio"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "biografie"
+        ],
+        "genitive": [
+          "biografii /   biografij"
+        ],
+        "dative": [
+          "biografiom"
+        ],
+        "accusative": [
+          "biografie"
+        ],
+        "instrumental": [
+          "biografiami"
+        ],
+        "locative": [
+          "biografiach"
+        ],
+        "vocative": [
+          "biografie"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 890,
+    "noun": "bitwa",
+    "gender": "feminine",
+    "english": "battle",
+    "genitive_sg": "bitwy",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "bitwa"
+        ],
+        "genitive": [
+          "bitwy"
+        ],
+        "dative": [
+          "bitwie"
+        ],
+        "accusative": [
+          "bitwę"
+        ],
+        "instrumental": [
+          "bitwą"
+        ],
+        "locative": [
+          "bitwie"
+        ],
+        "vocative": [
+          "bitwo"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "bitwy"
+        ],
+        "genitive": [
+          "bitew / bitw"
+        ],
+        "dative": [
+          "bitwom"
+        ],
+        "accusative": [
+          "bitwy"
+        ],
+        "instrumental": [
+          "bitwami"
+        ],
+        "locative": [
+          "bitwach"
+        ],
+        "vocative": [
+          "bitwy"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 891,
+    "noun": "broda",
+    "gender": "feminine",
+    "english": "beard",
+    "genitive_sg": "brody",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "broda"
+        ],
+        "genitive": [
+          "brody"
+        ],
+        "dative": [
+          "brodzie"
+        ],
+        "accusative": [
+          "brodę"
+        ],
+        "instrumental": [
+          "brodą"
+        ],
+        "locative": [
+          "brodzie"
+        ],
+        "vocative": [
+          "brodo"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "brody"
+        ],
+        "genitive": [
+          "bród"
+        ],
+        "dative": [
+          "brodom"
+        ],
+        "accusative": [
+          "brody"
+        ],
+        "instrumental": [
+          "brodami"
+        ],
+        "locative": [
+          "brodach"
+        ],
+        "vocative": [
+          "brody"
+        ]
+      }
+    },
+    "tags": [
+      "body"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 892,
+    "noun": "ceremonia",
+    "gender": "feminine",
+    "english": "ceremony",
+    "genitive_sg": "ceremonii",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "ceremonia"
+        ],
+        "genitive": [
+          "ceremonii"
+        ],
+        "dative": [
+          "ceremonii"
+        ],
+        "accusative": [
+          "ceremonię"
+        ],
+        "instrumental": [
+          "ceremonią"
+        ],
+        "locative": [
+          "ceremonii"
+        ],
+        "vocative": [
+          "ceremonio"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "ceremonie"
+        ],
+        "genitive": [
+          "ceremonii /   ceremonij"
+        ],
+        "dative": [
+          "ceremoniom"
+        ],
+        "accusative": [
+          "ceremonie"
+        ],
+        "instrumental": [
+          "ceremoniami"
+        ],
+        "locative": [
+          "ceremoniach"
+        ],
+        "vocative": [
+          "ceremonie"
+        ]
+      }
+    },
+    "tags": [
+      "activity"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 893,
+    "noun": "dekada",
+    "gender": "feminine",
+    "english": "decade",
+    "genitive_sg": "dekady",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "dekada"
+        ],
+        "genitive": [
+          "dekady"
+        ],
+        "dative": [
+          "dekadzie"
+        ],
+        "accusative": [
+          "dekadę"
+        ],
+        "instrumental": [
+          "dekadą"
+        ],
+        "locative": [
+          "dekadzie"
+        ],
+        "vocative": [
+          "dekado"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "dekady"
+        ],
+        "genitive": [
+          "dekad"
+        ],
+        "dative": [
+          "dekadom"
+        ],
+        "accusative": [
+          "dekady"
+        ],
+        "instrumental": [
+          "dekadami"
+        ],
+        "locative": [
+          "dekadach"
+        ],
+        "vocative": [
+          "dekady"
+        ]
+      }
+    },
+    "tags": [
+      "time"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 894,
+    "noun": "dostęp",
+    "gender": "masculine_inanimate",
+    "english": "access",
+    "genitive_sg": "dostępu",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "dostęp"
+        ],
+        "genitive": [
+          "dostępu"
+        ],
+        "dative": [
+          "dostępowi"
+        ],
+        "accusative": [
+          "dostęp"
+        ],
+        "instrumental": [
+          "dostępem"
+        ],
+        "locative": [
+          "dostępie"
+        ],
+        "vocative": [
+          "dostępie"
+        ]
+      },
+      "plural": {
+        "nominative": [],
+        "genitive": [],
+        "dative": [],
+        "accusative": [],
+        "instrumental": [],
+        "locative": [],
+        "vocative": []
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 895,
+    "noun": "gniew",
+    "gender": "masculine_inanimate",
+    "english": "anger",
+    "genitive_sg": "gniewu",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "gniew"
+        ],
+        "genitive": [
+          "gniewu"
+        ],
+        "dative": [
+          "gniewowi"
+        ],
+        "accusative": [
+          "gniew"
+        ],
+        "instrumental": [
+          "gniewem"
+        ],
+        "locative": [
+          "gniewie"
+        ],
+        "vocative": [
+          "gniewie"
+        ]
+      },
+      "plural": {
+        "nominative": [],
+        "genitive": [],
+        "dative": [],
+        "accusative": [],
+        "instrumental": [],
+        "locative": [],
+        "vocative": []
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 896,
+    "noun": "granica",
+    "gender": "feminine",
+    "english": "border",
+    "genitive_sg": "granicy",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "granica"
+        ],
+        "genitive": [
+          "granicy"
+        ],
+        "dative": [
+          "granicy"
+        ],
+        "accusative": [
+          "granicę"
+        ],
+        "instrumental": [
+          "granicą"
+        ],
+        "locative": [
+          "granicy"
+        ],
+        "vocative": [
+          "granico"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "granice"
+        ],
+        "genitive": [
+          "granic"
+        ],
+        "dative": [
+          "granicom"
+        ],
+        "accusative": [
+          "granice"
+        ],
+        "instrumental": [
+          "granicami"
+        ],
+        "locative": [
+          "granicach"
+        ],
+        "vocative": [
+          "granice"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 897,
+    "noun": "karetka",
+    "gender": "feminine",
+    "english": "ambulance",
+    "genitive_sg": "karetki",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "karetka"
+        ],
+        "genitive": [
+          "karetki"
+        ],
+        "dative": [
+          "karetce"
+        ],
+        "accusative": [
+          "karetkę"
+        ],
+        "instrumental": [
+          "karetką"
+        ],
+        "locative": [
+          "karetce"
+        ],
+        "vocative": [
+          "karetko"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "karetki"
+        ],
+        "genitive": [
+          "karetek"
+        ],
+        "dative": [
+          "karetkom"
+        ],
+        "accusative": [
+          "karetki"
+        ],
+        "instrumental": [
+          "karetkami"
+        ],
+        "locative": [
+          "karetkach"
+        ],
+        "vocative": [
+          "karetki"
+        ]
+      }
+    },
+    "tags": [
+      "vehicle"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 898,
+    "noun": "kombinacja",
+    "gender": "feminine",
+    "english": "combination",
+    "genitive_sg": "kombinacji",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "kombinacja"
+        ],
+        "genitive": [
+          "kombinacji"
+        ],
+        "dative": [
+          "kombinacji"
+        ],
+        "accusative": [
+          "kombinację"
+        ],
+        "instrumental": [
+          "kombinacją"
+        ],
+        "locative": [
+          "kombinacji"
+        ],
+        "vocative": [
+          "kombinacjo"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "kombinacje"
+        ],
+        "genitive": [
+          "kombinacji"
+        ],
+        "dative": [
+          "kombinacjom"
+        ],
+        "accusative": [
+          "kombinacje"
+        ],
+        "instrumental": [
+          "kombinacjami"
+        ],
+        "locative": [
+          "kombinacjach"
+        ],
+        "vocative": [
+          "kombinacje"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 899,
+    "noun": "koncepcja",
+    "gender": "feminine",
+    "english": "concept",
+    "genitive_sg": "koncepcji",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "koncepcja"
+        ],
+        "genitive": [
+          "koncepcji"
+        ],
+        "dative": [
+          "koncepcji"
+        ],
+        "accusative": [
+          "koncepcję"
+        ],
+        "instrumental": [
+          "koncepcją"
+        ],
+        "locative": [
+          "koncepcji"
+        ],
+        "vocative": [
+          "koncepcjo"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "koncepcje"
+        ],
+        "genitive": [
+          "koncepcji /   koncepcyj"
+        ],
+        "dative": [
+          "koncepcjom"
+        ],
+        "accusative": [
+          "koncepcje"
+        ],
+        "instrumental": [
+          "koncepcjami"
+        ],
+        "locative": [
+          "koncepcjach"
+        ],
+        "vocative": [
+          "koncepcje"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 900,
+    "noun": "konflikt",
+    "gender": "masculine_inanimate",
+    "english": "conflict",
+    "genitive_sg": "konfliktu",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "konflikt"
+        ],
+        "genitive": [
+          "konfliktu"
+        ],
+        "dative": [
+          "konfliktowi"
+        ],
+        "accusative": [
+          "konflikt"
+        ],
+        "instrumental": [
+          "konfliktem"
+        ],
+        "locative": [
+          "konflikcie"
+        ],
+        "vocative": [
+          "konflikcie"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "konflikty"
+        ],
+        "genitive": [
+          "konfliktów"
+        ],
+        "dative": [
+          "konfliktom"
+        ],
+        "accusative": [
+          "konflikty"
+        ],
+        "instrumental": [
+          "konfliktami"
+        ],
+        "locative": [
+          "konfliktach"
+        ],
+        "vocative": [
+          "konflikty"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 901,
+    "noun": "konsument",
+    "gender": "masculine_personal",
+    "english": "consumer",
+    "genitive_sg": "konsumenta",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "konsument"
+        ],
+        "genitive": [
+          "konsumenta"
+        ],
+        "dative": [
+          "konsumentowi"
+        ],
+        "accusative": [
+          "konsumenta"
+        ],
+        "instrumental": [
+          "konsumentem"
+        ],
+        "locative": [
+          "konsumencie"
+        ],
+        "vocative": [
+          "konsumencie"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "konsumenci"
+        ],
+        "genitive": [
+          "konsumentów"
+        ],
+        "dative": [
+          "konsumentom"
+        ],
+        "accusative": [
+          "konsumentów"
+        ],
+        "instrumental": [
+          "konsumentami"
+        ],
+        "locative": [
+          "konsumentach"
+        ],
+        "vocative": [
+          "konsumenci"
+        ]
+      }
+    },
+    "tags": [
+      "person"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 902,
+    "noun": "księgowy",
+    "gender": "masculine_personal",
+    "english": "accountant",
+    "genitive_sg": "księgowego",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "księgowy"
+        ],
+        "genitive": [
+          "księgowego"
+        ],
+        "dative": [
+          "księgowemu"
+        ],
+        "accusative": [
+          "księgowego"
+        ],
+        "instrumental": [
+          "księgowym"
+        ],
+        "locative": [
+          "księgowym"
+        ],
+        "vocative": [
+          "księgowy"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "księgowi"
+        ],
+        "genitive": [
+          "księgowych"
+        ],
+        "dative": [
+          "księgowym"
+        ],
+        "accusative": [
+          "księgowych"
+        ],
+        "instrumental": [
+          "księgowymi"
+        ],
+        "locative": [
+          "księgowych"
+        ],
+        "vocative": [
+          "księgowi"
+        ]
+      }
+    },
+    "tags": [
+      "person"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 903,
+    "noun": "nieobecność",
+    "gender": "feminine",
+    "english": "absence",
+    "genitive_sg": "nieobecności",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "nieobecność"
+        ],
+        "genitive": [
+          "nieobecności"
+        ],
+        "dative": [
+          "nieobecności"
+        ],
+        "accusative": [
+          "nieobecność"
+        ],
+        "instrumental": [
+          "nieobecnością"
+        ],
+        "locative": [
+          "nieobecności"
+        ],
+        "vocative": [
+          "nieobecności"
+        ]
+      },
+      "plural": {
+        "nominative": [],
+        "genitive": [],
+        "dative": [],
+        "accusative": [],
+        "instrumental": [],
+        "locative": [],
+        "vocative": []
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 904,
+    "noun": "niepokój",
+    "gender": "masculine_inanimate",
+    "english": "anxiety",
+    "genitive_sg": "niepokoju",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "niepokój"
+        ],
+        "genitive": [
+          "niepokoju"
+        ],
+        "dative": [
+          "niepokojowi"
+        ],
+        "accusative": [
+          "niepokój"
+        ],
+        "instrumental": [
+          "niepokojem"
+        ],
+        "locative": [
+          "niepokoju"
+        ],
+        "vocative": [
+          "niepokoju"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "niepokoje"
+        ],
+        "genitive": [
+          "niepokojów / niepokoi"
+        ],
+        "dative": [
+          "niepokojom"
+        ],
+        "accusative": [
+          "niepokoje"
+        ],
+        "instrumental": [
+          "niepokojami"
+        ],
+        "locative": [
+          "niepokojach"
+        ],
+        "vocative": [
+          "niepokoje"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 905,
+    "noun": "nuda",
+    "gender": "feminine",
+    "english": "boredom",
+    "genitive_sg": "nudy",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "nuda"
+        ],
+        "genitive": [
+          "nudy"
+        ],
+        "dative": [
+          "nudzie"
+        ],
+        "accusative": [
+          "nudę"
+        ],
+        "instrumental": [
+          "nudą"
+        ],
+        "locative": [
+          "nudzie"
+        ],
+        "vocative": [
+          "nudo"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "nudy"
+        ],
+        "genitive": [
+          "nudów"
+        ],
+        "dative": [
+          "nudom"
+        ],
+        "accusative": [
+          "nudy"
+        ],
+        "instrumental": [
+          "nudami"
+        ],
+        "locative": [
+          "nudach"
+        ],
+        "vocative": [
+          "nudy"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 906,
+    "noun": "obfitość",
+    "gender": "feminine",
+    "english": "abundance",
+    "genitive_sg": "obfitości",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "obfitość"
+        ],
+        "genitive": [
+          "obfitości"
+        ],
+        "dative": [
+          "obfitości"
+        ],
+        "accusative": [
+          "obfitość"
+        ],
+        "instrumental": [
+          "obfitością"
+        ],
+        "locative": [
+          "obfitości"
+        ],
+        "vocative": [
+          "obfitości"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "obfitości"
+        ],
+        "genitive": [
+          "obfitości"
+        ],
+        "dative": [
+          "obfitościom"
+        ],
+        "accusative": [
+          "obfitości"
+        ],
+        "instrumental": [
+          "obfitościami"
+        ],
+        "locative": [
+          "obfitościach"
+        ],
+        "vocative": [
+          "obfitości"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 907,
+    "noun": "opłata",
+    "gender": "feminine",
+    "english": "charge",
+    "genitive_sg": "opłaty",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "opłata"
+        ],
+        "genitive": [
+          "opłaty"
+        ],
+        "dative": [
+          "opłacie"
+        ],
+        "accusative": [
+          "opłatę"
+        ],
+        "instrumental": [
+          "opłatą"
+        ],
+        "locative": [
+          "opłacie"
+        ],
+        "vocative": [
+          "opłato"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "opłaty"
+        ],
+        "genitive": [
+          "opłat"
+        ],
+        "dative": [
+          "opłatom"
+        ],
+        "accusative": [
+          "opłaty"
+        ],
+        "instrumental": [
+          "opłatami"
+        ],
+        "locative": [
+          "opłatach"
+        ],
+        "vocative": [
+          "opłaty"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 908,
+    "noun": "osiągnięcie",
+    "gender": "neuter",
+    "english": "achievement",
+    "genitive_sg": "osiągnięcia",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "osiągnięcie"
+        ],
+        "genitive": [
+          "osiągnięcia"
+        ],
+        "dative": [
+          "osiągnięciu"
+        ],
+        "accusative": [
+          "osiągnięcie"
+        ],
+        "instrumental": [
+          "osiągnięciem"
+        ],
+        "locative": [
+          "osiągnięciu"
+        ],
+        "vocative": [
+          "osiągnięcie"
+        ]
+      },
+      "plural": {
+        "nominative": [],
+        "genitive": [],
+        "dative": [],
+        "accusative": [],
+        "instrumental": [],
+        "locative": [],
+        "vocative": []
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 909,
+    "noun": "piekarnia",
+    "gender": "feminine",
+    "english": "bakery",
+    "genitive_sg": "piekarni",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "piekarnia"
+        ],
+        "genitive": [
+          "piekarni"
+        ],
+        "dative": [
+          "piekarni"
+        ],
+        "accusative": [
+          "piekarnię"
+        ],
+        "instrumental": [
+          "piekarnią"
+        ],
+        "locative": [
+          "piekarni"
+        ],
+        "vocative": [
+          "piekarnio"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "piekarnie"
+        ],
+        "genitive": [
+          "piekarni / piekarń"
+        ],
+        "dative": [
+          "piekarniom"
+        ],
+        "accusative": [
+          "piekarnie"
+        ],
+        "instrumental": [
+          "piekarniami"
+        ],
+        "locative": [
+          "piekarniach"
+        ],
+        "vocative": [
+          "piekarnie"
+        ]
+      }
+    },
+    "tags": [
+      "place"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 910,
+    "noun": "podejście",
+    "gender": "neuter",
+    "english": "approach",
+    "genitive_sg": "podejścia",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "podejście"
+        ],
+        "genitive": [
+          "podejścia"
+        ],
+        "dative": [
+          "podejściu"
+        ],
+        "accusative": [
+          "podejście"
+        ],
+        "instrumental": [
+          "podejściem"
+        ],
+        "locative": [
+          "podejściu"
+        ],
+        "vocative": [
+          "podejście"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "podejścia"
+        ],
+        "genitive": [
+          "podejść"
+        ],
+        "dative": [
+          "podejściom"
+        ],
+        "accusative": [
+          "podejścia"
+        ],
+        "instrumental": [
+          "podejściami"
+        ],
+        "locative": [
+          "podejściach"
+        ],
+        "vocative": [
+          "podejścia"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 911,
+    "noun": "podstawa",
+    "gender": "feminine",
+    "english": "basis",
+    "genitive_sg": "podstawy",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "podstawa"
+        ],
+        "genitive": [
+          "podstawy"
+        ],
+        "dative": [
+          "podstawie"
+        ],
+        "accusative": [
+          "podstawę"
+        ],
+        "instrumental": [
+          "podstawą"
+        ],
+        "locative": [
+          "podstawie"
+        ],
+        "vocative": [
+          "podstawo"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "podstawy"
+        ],
+        "genitive": [
+          "podstaw"
+        ],
+        "dative": [
+          "podstawom"
+        ],
+        "accusative": [
+          "podstawy"
+        ],
+        "instrumental": [
+          "podstawami"
+        ],
+        "locative": [
+          "podstawach"
+        ],
+        "vocative": [
+          "podstawy"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 912,
+    "noun": "pojemność",
+    "gender": "feminine",
+    "english": "capacity",
+    "genitive_sg": "pojemności",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "pojemność"
+        ],
+        "genitive": [
+          "pojemności"
+        ],
+        "dative": [
+          "pojemności"
+        ],
+        "accusative": [
+          "pojemność"
+        ],
+        "instrumental": [
+          "pojemnością"
+        ],
+        "locative": [
+          "pojemności"
+        ],
+        "vocative": [
+          "pojemności"
+        ]
+      },
+      "plural": {
+        "nominative": [],
+        "genitive": [],
+        "dative": [],
+        "accusative": [],
+        "instrumental": [],
+        "locative": [],
+        "vocative": []
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 913,
+    "noun": "porozumienie",
+    "gender": "neuter",
+    "english": "agreement",
+    "genitive_sg": "porozumienia",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "porozumienie"
+        ],
+        "genitive": [
+          "porozumienia"
+        ],
+        "dative": [
+          "porozumieniu"
+        ],
+        "accusative": [
+          "porozumienie"
+        ],
+        "instrumental": [
+          "porozumieniem"
+        ],
+        "locative": [
+          "porozumieniu"
+        ],
+        "vocative": [
+          "porozumienie"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "porozumienia"
+        ],
+        "genitive": [
+          "porozumień"
+        ],
+        "dative": [
+          "porozumieniom"
+        ],
+        "accusative": [
+          "porozumienia"
+        ],
+        "instrumental": [
+          "porozumieniami"
+        ],
+        "locative": [
+          "porozumieniach"
+        ],
+        "vocative": [
+          "porozumienia"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 914,
+    "noun": "przekonanie",
+    "gender": "neuter",
+    "english": "belief",
+    "genitive_sg": "przekonania",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "przekonanie"
+        ],
+        "genitive": [
+          "przekonania"
+        ],
+        "dative": [
+          "przekonaniu"
+        ],
+        "accusative": [
+          "przekonanie"
+        ],
+        "instrumental": [
+          "przekonaniem"
+        ],
+        "locative": [
+          "przekonaniu"
+        ],
+        "vocative": [
+          "przekonanie"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "przekonania"
+        ],
+        "genitive": [
+          "przekonań"
+        ],
+        "dative": [
+          "przekonaniom"
+        ],
+        "accusative": [
+          "przekonania"
+        ],
+        "instrumental": [
+          "przekonaniami"
+        ],
+        "locative": [
+          "przekonaniach"
+        ],
+        "vocative": [
+          "przekonania"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 915,
+    "noun": "rolnictwo",
+    "gender": "neuter",
+    "english": "agriculture",
+    "genitive_sg": "rolnictwa",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "rolnictwo"
+        ],
+        "genitive": [
+          "rolnictwa"
+        ],
+        "dative": [
+          "rolnictwu"
+        ],
+        "accusative": [
+          "rolnictwo"
+        ],
+        "instrumental": [
+          "rolnictwem"
+        ],
+        "locative": [
+          "rolnictwie"
+        ],
+        "vocative": [
+          "rolnictwo"
+        ]
+      },
+      "plural": {
+        "nominative": [],
+        "genitive": [],
+        "dative": [],
+        "accusative": [],
+        "instrumental": [],
+        "locative": [],
+        "vocative": []
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 916,
+    "noun": "równowaga",
+    "gender": "feminine",
+    "english": "balance",
+    "genitive_sg": "równowagi",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "równowaga"
+        ],
+        "genitive": [
+          "równowagi"
+        ],
+        "dative": [
+          "równowadze"
+        ],
+        "accusative": [
+          "równowagę"
+        ],
+        "instrumental": [
+          "równowagą"
+        ],
+        "locative": [
+          "równowadze"
+        ],
+        "vocative": [
+          "równowago"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "równowagi"
+        ],
+        "genitive": [
+          "równowag"
+        ],
+        "dative": [
+          "równowagom"
+        ],
+        "accusative": [
+          "równowagi"
+        ],
+        "instrumental": [
+          "równowagami"
+        ],
+        "locative": [
+          "równowagach"
+        ],
+        "vocative": [
+          "równowagi"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 917,
+    "noun": "uznanie",
+    "gender": "neuter",
+    "english": "appreciation",
+    "genitive_sg": "uznania",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "uznanie"
+        ],
+        "genitive": [
+          "uznania"
+        ],
+        "dative": [
+          "uznaniu"
+        ],
+        "accusative": [
+          "uznanie"
+        ],
+        "instrumental": [
+          "uznaniem"
+        ],
+        "locative": [
+          "uznaniu"
+        ],
+        "vocative": [
+          "uznanie"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "uznania"
+        ],
+        "genitive": [
+          "uznań"
+        ],
+        "dative": [
+          "uznaniom"
+        ],
+        "accusative": [
+          "uznania"
+        ],
+        "instrumental": [
+          "uznaniami"
+        ],
+        "locative": [
+          "uznaniach"
+        ],
+        "vocative": [
+          "uznania"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 918,
+    "noun": "wniosek",
+    "gender": "masculine_inanimate",
+    "english": "application",
+    "genitive_sg": "wniosku",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "wniosek"
+        ],
+        "genitive": [
+          "wniosku"
+        ],
+        "dative": [
+          "wnioskowi"
+        ],
+        "accusative": [
+          "wniosek"
+        ],
+        "instrumental": [
+          "wnioskiem"
+        ],
+        "locative": [
+          "wniosku"
+        ],
+        "vocative": [
+          "wniosku"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "wnioski"
+        ],
+        "genitive": [
+          "wniosków"
+        ],
+        "dative": [
+          "wnioskom"
+        ],
+        "accusative": [
+          "wnioski"
+        ],
+        "instrumental": [
+          "wnioskami"
+        ],
+        "locative": [
+          "wnioskach"
+        ],
+        "vocative": [
+          "wnioski"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 919,
+    "noun": "wstęp",
+    "gender": "masculine_inanimate",
+    "english": "admission",
+    "genitive_sg": "wstępu",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "wstęp"
+        ],
+        "genitive": [
+          "wstępu"
+        ],
+        "dative": [
+          "wstępowi"
+        ],
+        "accusative": [
+          "wstęp"
+        ],
+        "instrumental": [
+          "wstępem"
+        ],
+        "locative": [
+          "wstępie"
+        ],
+        "vocative": [
+          "wstępie"
+        ]
+      },
+      "plural": {
+        "nominative": [],
+        "genitive": [],
+        "dative": [],
+        "accusative": [],
+        "instrumental": [],
+        "locative": [],
+        "vocative": []
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 920,
+    "noun": "zaufanie",
+    "gender": "neuter",
+    "english": "confidence",
+    "genitive_sg": "zaufania",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "zaufanie"
+        ],
+        "genitive": [
+          "zaufania"
+        ],
+        "dative": [
+          "zaufaniu"
+        ],
+        "accusative": [
+          "zaufanie"
+        ],
+        "instrumental": [
+          "zaufaniem"
+        ],
+        "locative": [
+          "zaufaniu"
+        ],
+        "vocative": [
+          "zaufanie"
+        ]
+      },
+      "plural": {
+        "nominative": [],
+        "genitive": [],
+        "dative": [],
+        "accusative": [],
+        "instrumental": [],
+        "locative": [],
+        "vocative": []
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 921,
+    "noun": "znajomy",
+    "gender": "masculine_personal",
+    "english": "acquaintance",
+    "genitive_sg": "znajomego",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "znajomy"
+        ],
+        "genitive": [
+          "znajomego"
+        ],
+        "dative": [
+          "znajomemu"
+        ],
+        "accusative": [
+          "znajomego"
+        ],
+        "instrumental": [
+          "znajomym"
+        ],
+        "locative": [
+          "znajomym"
+        ],
+        "vocative": [
+          "znajomy"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "znajomi"
+        ],
+        "genitive": [
+          "znajomych"
+        ],
+        "dative": [
+          "znajomym"
+        ],
+        "accusative": [
+          "znajomych"
+        ],
+        "instrumental": [
+          "znajomymi"
+        ],
+        "locative": [
+          "znajomych"
+        ],
+        "vocative": [
+          "znajomi"
+        ]
+      }
+    },
+    "tags": [
+      "person"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 922,
+    "noun": "świadomość",
+    "gender": "feminine",
+    "english": "awareness",
+    "genitive_sg": "świadomości",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "świadomość"
+        ],
+        "genitive": [
+          "świadomości"
+        ],
+        "dative": [
+          "świadomości"
+        ],
+        "accusative": [
+          "świadomość"
+        ],
+        "instrumental": [
+          "świadomością"
+        ],
+        "locative": [
+          "świadomości"
+        ],
+        "vocative": [
+          "świadomości"
+        ]
+      },
+      "plural": {
+        "nominative": [],
+        "genitive": [],
+        "dative": [],
+        "accusative": [],
+        "instrumental": [],
+        "locative": [],
+        "vocative": []
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "B1"
+  },
+  {
+    "id": 923,
+    "noun": "alternatywa",
+    "gender": "feminine",
+    "english": "alternative",
+    "genitive_sg": "alternatywy",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "alternatywa"
+        ],
+        "genitive": [
+          "alternatywy"
+        ],
+        "dative": [
+          "alternatywie"
+        ],
+        "accusative": [
+          "alternatywę"
+        ],
+        "instrumental": [
+          "alternatywą"
+        ],
+        "locative": [
+          "alternatywie"
+        ],
+        "vocative": [
+          "alternatywo"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "alternatywy"
+        ],
+        "genitive": [
+          "alternatyw"
+        ],
+        "dative": [
+          "alternatywom"
+        ],
+        "accusative": [
+          "alternatywy"
+        ],
+        "instrumental": [
+          "alternatywami"
+        ],
+        "locative": [
+          "alternatywach"
+        ],
+        "vocative": [
+          "alternatywy"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 924,
+    "noun": "ambicja",
+    "gender": "feminine",
+    "english": "ambition",
+    "genitive_sg": "ambicji",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "ambicja"
+        ],
+        "genitive": [
+          "ambicji"
+        ],
+        "dative": [
+          "ambicji"
+        ],
+        "accusative": [
+          "ambicję"
+        ],
+        "instrumental": [
+          "ambicją"
+        ],
+        "locative": [
+          "ambicji"
+        ],
+        "vocative": [
+          "ambicjo"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "ambicje"
+        ],
+        "genitive": [
+          "ambicji /   ambicyj"
+        ],
+        "dative": [
+          "ambicjom"
+        ],
+        "accusative": [
+          "ambicje"
+        ],
+        "instrumental": [
+          "ambicjami"
+        ],
+        "locative": [
+          "ambicjach"
+        ],
+        "vocative": [
+          "ambicje"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 925,
+    "noun": "architekt",
+    "gender": "masculine_personal",
+    "english": "architect",
+    "genitive_sg": "architekta",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "architekt"
+        ],
+        "genitive": [
+          "architekta"
+        ],
+        "dative": [
+          "architektowi"
+        ],
+        "accusative": [
+          "architekta"
+        ],
+        "instrumental": [
+          "architektem"
+        ],
+        "locative": [
+          "architekcie"
+        ],
+        "vocative": [
+          "architekcie"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "architekci"
+        ],
+        "genitive": [
+          "architektów"
+        ],
+        "dative": [
+          "architektom"
+        ],
+        "accusative": [
+          "architektów"
+        ],
+        "instrumental": [
+          "architektami"
+        ],
+        "locative": [
+          "architektach"
+        ],
+        "vocative": [
+          "architekci"
+        ]
+      }
+    },
+    "tags": [
+      "person"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 926,
+    "noun": "architektura",
+    "gender": "feminine",
+    "english": "architecture",
+    "genitive_sg": "architektury",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "architektura"
+        ],
+        "genitive": [
+          "architektury"
+        ],
+        "dative": [
+          "architekturze"
+        ],
+        "accusative": [
+          "architekturę"
+        ],
+        "instrumental": [
+          "architekturą"
+        ],
+        "locative": [
+          "architekturze"
+        ],
+        "vocative": [
+          "architekturo"
+        ]
+      },
+      "plural": {
+        "nominative": [],
+        "genitive": [],
+        "dative": [],
+        "accusative": [],
+        "instrumental": [],
+        "locative": [],
+        "vocative": []
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 927,
+    "noun": "astronauta",
+    "gender": "masculine_personal",
+    "english": "astronaut",
+    "genitive_sg": "astronauty",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "astronauta"
+        ],
+        "genitive": [
+          "astronauty"
+        ],
+        "dative": [
+          "astronaucie"
+        ],
+        "accusative": [
+          "astronautę"
+        ],
+        "instrumental": [
+          "astronautą"
+        ],
+        "locative": [
+          "astronaucie"
+        ],
+        "vocative": [
+          "astronauto"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "astronauci"
+        ],
+        "genitive": [
+          "astronautów"
+        ],
+        "dative": [
+          "astronautom"
+        ],
+        "accusative": [
+          "astronautów"
+        ],
+        "instrumental": [
+          "astronautami"
+        ],
+        "locative": [
+          "astronautach"
+        ],
+        "vocative": [
+          "astronauci"
+        ]
+      }
+    },
+    "tags": [
+      "person"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 928,
+    "noun": "asystent",
+    "gender": "masculine_personal",
+    "english": "assistant",
+    "genitive_sg": "asystenta",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "asystent"
+        ],
+        "genitive": [
+          "asystenta"
+        ],
+        "dative": [
+          "asystentowi"
+        ],
+        "accusative": [
+          "asystenta"
+        ],
+        "instrumental": [
+          "asystentem"
+        ],
+        "locative": [
+          "asystencie"
+        ],
+        "vocative": [
+          "asystencie"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "asystenci"
+        ],
+        "genitive": [
+          "asystentów"
+        ],
+        "dative": [
+          "asystentom"
+        ],
+        "accusative": [
+          "asystentów"
+        ],
+        "instrumental": [
+          "asystentami"
+        ],
+        "locative": [
+          "asystentach"
+        ],
+        "vocative": [
+          "asystenci"
+        ]
+      }
+    },
+    "tags": [
+      "person"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 929,
+    "noun": "atleta",
+    "gender": "masculine_personal",
+    "english": "athlete",
+    "genitive_sg": "atlety",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "atleta"
+        ],
+        "genitive": [
+          "atlety"
+        ],
+        "dative": [
+          "atlecie"
+        ],
+        "accusative": [
+          "atletę"
+        ],
+        "instrumental": [
+          "atletą"
+        ],
+        "locative": [
+          "atlecie"
+        ],
+        "vocative": [
+          "atleto"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "atleci"
+        ],
+        "genitive": [
+          "atletów"
+        ],
+        "dative": [
+          "atletom"
+        ],
+        "accusative": [
+          "atletów"
+        ],
+        "instrumental": [
+          "atletami"
+        ],
+        "locative": [
+          "atletach"
+        ],
+        "vocative": [
+          "atleci"
+        ]
+      }
+    },
+    "tags": [
+      "person"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 930,
+    "noun": "atom",
+    "gender": "masculine_inanimate",
+    "english": "atom",
+    "genitive_sg": "atomu",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "atom"
+        ],
+        "genitive": [
+          "atomu"
+        ],
+        "dative": [
+          "atomowi"
+        ],
+        "accusative": [
+          "atom"
+        ],
+        "instrumental": [
+          "atomem"
+        ],
+        "locative": [
+          "atomie"
+        ],
+        "vocative": [
+          "atomie"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "atomy"
+        ],
+        "genitive": [
+          "atomów"
+        ],
+        "dative": [
+          "atomom"
+        ],
+        "accusative": [
+          "atomy"
+        ],
+        "instrumental": [
+          "atomami"
+        ],
+        "locative": [
+          "atomach"
+        ],
+        "vocative": [
+          "atomy"
+        ]
+      }
+    },
+    "tags": [
+      "object"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 931,
+    "noun": "autor",
+    "gender": "masculine_personal",
+    "english": "author",
+    "genitive_sg": "autora",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "autor"
+        ],
+        "genitive": [
+          "autora"
+        ],
+        "dative": [
+          "autorowi"
+        ],
+        "accusative": [
+          "autora"
+        ],
+        "instrumental": [
+          "autorem"
+        ],
+        "locative": [
+          "autorze"
+        ],
+        "vocative": [
+          "autorze"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "autorzy / autorowie"
+        ],
+        "genitive": [
+          "autorów"
+        ],
+        "dative": [
+          "autorom"
+        ],
+        "accusative": [
+          "autorów"
+        ],
+        "instrumental": [
+          "autorami"
+        ],
+        "locative": [
+          "autorach"
+        ],
+        "vocative": [
+          "autorzy / autorowie"
+        ]
+      }
+    },
+    "tags": [
+      "person"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 932,
+    "noun": "balon",
+    "gender": "masculine_inanimate",
+    "english": "balloon",
+    "genitive_sg": "balonu",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "balon"
+        ],
+        "genitive": [
+          "balonu"
+        ],
+        "dative": [
+          "balonowi"
+        ],
+        "accusative": [
+          "balon"
+        ],
+        "instrumental": [
+          "balonem"
+        ],
+        "locative": [
+          "balonie"
+        ],
+        "vocative": [
+          "balonie"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "balony"
+        ],
+        "genitive": [
+          "balonów"
+        ],
+        "dative": [
+          "balonom"
+        ],
+        "accusative": [
+          "balony"
+        ],
+        "instrumental": [
+          "balonami"
+        ],
+        "locative": [
+          "balonach"
+        ],
+        "vocative": [
+          "balony"
+        ]
+      }
+    },
+    "tags": [
+      "object"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 933,
+    "noun": "bankowość",
+    "gender": "feminine",
+    "english": "banking",
+    "genitive_sg": "bankowości",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "bankowość"
+        ],
+        "genitive": [
+          "bankowości"
+        ],
+        "dative": [
+          "bankowości"
+        ],
+        "accusative": [
+          "bankowość"
+        ],
+        "instrumental": [
+          "bankowością"
+        ],
+        "locative": [
+          "bankowości"
+        ],
+        "vocative": [
+          "bankowości"
+        ]
+      },
+      "plural": {
+        "nominative": [],
+        "genitive": [],
+        "dative": [],
+        "accusative": [],
+        "instrumental": [],
+        "locative": [],
+        "vocative": []
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 934,
+    "noun": "biblioteczka",
+    "gender": "feminine",
+    "english": "bookcase",
+    "genitive_sg": "biblioteczki",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "biblioteczka"
+        ],
+        "genitive": [
+          "biblioteczki"
+        ],
+        "dative": [
+          "biblioteczce"
+        ],
+        "accusative": [
+          "biblioteczkę"
+        ],
+        "instrumental": [
+          "biblioteczką"
+        ],
+        "locative": [
+          "biblioteczce"
+        ],
+        "vocative": [
+          "biblioteczko"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "biblioteczki"
+        ],
+        "genitive": [
+          "biblioteczek"
+        ],
+        "dative": [
+          "biblioteczkom"
+        ],
+        "accusative": [
+          "biblioteczki"
+        ],
+        "instrumental": [
+          "biblioteczkami"
+        ],
+        "locative": [
+          "biblioteczkach"
+        ],
+        "vocative": [
+          "biblioteczki"
+        ]
+      }
+    },
+    "tags": [
+      "object"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 935,
+    "noun": "biologia",
+    "gender": "feminine",
+    "english": "biology",
+    "genitive_sg": "biologii",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "biologia"
+        ],
+        "genitive": [
+          "biologii"
+        ],
+        "dative": [
+          "biologii"
+        ],
+        "accusative": [
+          "biologię"
+        ],
+        "instrumental": [
+          "biologią"
+        ],
+        "locative": [
+          "biologii"
+        ],
+        "vocative": [
+          "biologio"
+        ]
+      },
+      "plural": {
+        "nominative": [],
+        "genitive": [
+          "biologij}}"
+        ],
+        "dative": [],
+        "accusative": [],
+        "instrumental": [],
+        "locative": [],
+        "vocative": []
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 936,
+    "noun": "biznesmen",
+    "gender": "masculine_personal",
+    "english": "businessman",
+    "genitive_sg": "biznesmena",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "biznesmen"
+        ],
+        "genitive": [
+          "biznesmena"
+        ],
+        "dative": [
+          "biznesmenowi"
+        ],
+        "accusative": [
+          "biznesmena"
+        ],
+        "instrumental": [
+          "biznesmenem"
+        ],
+        "locative": [
+          "biznesmenie"
+        ],
+        "vocative": [
+          "biznesmenie"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "biznesmeni"
+        ],
+        "genitive": [
+          "biznesmenów"
+        ],
+        "dative": [
+          "biznesmenom"
+        ],
+        "accusative": [
+          "biznesmenów"
+        ],
+        "instrumental": [
+          "biznesmenami"
+        ],
+        "locative": [
+          "biznesmenach"
+        ],
+        "vocative": [
+          "biznesmeni"
+        ]
+      }
+    },
+    "tags": [
+      "person"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 937,
+    "noun": "bryza",
+    "gender": "feminine",
+    "english": "breeze",
+    "genitive_sg": "bryzy",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "bryza"
+        ],
+        "genitive": [
+          "bryzy"
+        ],
+        "dative": [
+          "bryzie"
+        ],
+        "accusative": [
+          "bryzę"
+        ],
+        "instrumental": [
+          "bryzą"
+        ],
+        "locative": [
+          "bryzie"
+        ],
+        "vocative": [
+          "bryzo"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "bryzy"
+        ],
+        "genitive": [
+          "bryz"
+        ],
+        "dative": [
+          "bryzom"
+        ],
+        "accusative": [
+          "bryzy"
+        ],
+        "instrumental": [
+          "bryzami"
+        ],
+        "locative": [
+          "bryzach"
+        ],
+        "vocative": [
+          "bryzy"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 938,
+    "noun": "cios",
+    "gender": "masculine_inanimate",
+    "english": "blow",
+    "genitive_sg": "ciosu",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "cios"
+        ],
+        "genitive": [
+          "ciosu"
+        ],
+        "dative": [
+          "ciosowi"
+        ],
+        "accusative": [
+          "cios"
+        ],
+        "instrumental": [
+          "ciosem"
+        ],
+        "locative": [
+          "ciosie"
+        ],
+        "vocative": [
+          "ciosie"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "ciosy"
+        ],
+        "genitive": [
+          "ciosów"
+        ],
+        "dative": [
+          "ciosom"
+        ],
+        "accusative": [
+          "ciosy"
+        ],
+        "instrumental": [
+          "ciosami"
+        ],
+        "locative": [
+          "ciosach"
+        ],
+        "vocative": [
+          "ciosy"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 939,
+    "noun": "dodatek",
+    "gender": "masculine_inanimate",
+    "english": "addition",
+    "genitive_sg": "dodatku",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "dodatek"
+        ],
+        "genitive": [
+          "dodatku"
+        ],
+        "dative": [
+          "dodatkowi"
+        ],
+        "accusative": [
+          "dodatek"
+        ],
+        "instrumental": [
+          "dodatkiem"
+        ],
+        "locative": [
+          "dodatku"
+        ],
+        "vocative": [
+          "dodatku"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "dodatki"
+        ],
+        "genitive": [
+          "dodatków"
+        ],
+        "dative": [
+          "dodatkom"
+        ],
+        "accusative": [
+          "dodatki"
+        ],
+        "instrumental": [
+          "dodatkami"
+        ],
+        "locative": [
+          "dodatkach"
+        ],
+        "vocative": [
+          "dodatki"
+        ]
+      }
+    },
+    "tags": [
+      "object"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 940,
+    "noun": "gałąź",
+    "gender": "feminine",
+    "english": "branch",
+    "genitive_sg": "gałęzi",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "gałąź"
+        ],
+        "genitive": [
+          "gałęzi"
+        ],
+        "dative": [
+          "gałęzi"
+        ],
+        "accusative": [
+          "gałąź"
+        ],
+        "instrumental": [
+          "gałęzią"
+        ],
+        "locative": [
+          "gałęzi"
+        ],
+        "vocative": [
+          "gałęzi"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "gałęzie"
+        ],
+        "genitive": [
+          "gałęzi"
+        ],
+        "dative": [
+          "gałęziom"
+        ],
+        "accusative": [
+          "gałęzie"
+        ],
+        "instrumental": [
+          "gałęziami / gałęźmi"
+        ],
+        "locative": [
+          "gałęziach"
+        ],
+        "vocative": [
+          "gałęzie"
+        ]
+      }
+    },
+    "tags": [
+      "plant"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 941,
+    "noun": "grill",
+    "gender": "masculine_inanimate",
+    "english": "barbecue",
+    "genitive_sg": "grilla",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "grill"
+        ],
+        "genitive": [
+          "grilla"
+        ],
+        "dative": [
+          "grillowi"
+        ],
+        "accusative": [
+          "grill / grilla"
+        ],
+        "instrumental": [
+          "grillem"
+        ],
+        "locative": [
+          "grillu"
+        ],
+        "vocative": [
+          "grillu"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "grille"
+        ],
+        "genitive": [
+          "grillów/grilli ''Wielki słownik poprawnej polszczyzny pod red. A. Markowskiego''",
+          "PWN",
+          "Warszawa 2004 oraz Saloni Z.",
+          "Gruszczyński W.",
+          "Woliński M.",
+          "Wołosz R.",
+          "''Słownik gramatyczny języka polskiego''",
+          "WP",
+          "Warszawa 2007",
+          "za: hasło ''[http://grzegorz.jagodzinski.prv.pl/popraw/slow03.html#grill grill]'' w Grzegorz Jagodziński",
+          "''Słownik poprawnej polszczyzny'' [dostęp: 2012.06.22]"
+        ],
+        "dative": [
+          "grillom"
+        ],
+        "accusative": [
+          "grille"
+        ],
+        "instrumental": [
+          "grillami"
+        ],
+        "locative": [
+          "grillach"
+        ],
+        "vocative": [
+          "grille"
+        ]
+      }
+    },
+    "tags": [
+      "object"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 942,
+    "noun": "hamulec",
+    "gender": "masculine_inanimate",
+    "english": "brake",
+    "genitive_sg": "hamulca",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "hamulec"
+        ],
+        "genitive": [
+          "hamulca"
+        ],
+        "dative": [
+          "hamulcowi"
+        ],
+        "accusative": [
+          "hamulec"
+        ],
+        "instrumental": [
+          "hamulcem"
+        ],
+        "locative": [
+          "hamulcu"
+        ],
+        "vocative": [
+          "hamulcu"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "hamulce"
+        ],
+        "genitive": [
+          "hamulców"
+        ],
+        "dative": [
+          "hamulcom"
+        ],
+        "accusative": [
+          "hamulce"
+        ],
+        "instrumental": [
+          "hamulcami"
+        ],
+        "locative": [
+          "hamulcach"
+        ],
+        "vocative": [
+          "hamulce"
+        ]
+      }
+    },
+    "tags": [
+      "object"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 943,
+    "noun": "ilość",
+    "gender": "feminine",
+    "english": "amount",
+    "genitive_sg": "ilości",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "ilość"
+        ],
+        "genitive": [
+          "ilości"
+        ],
+        "dative": [
+          "ilości"
+        ],
+        "accusative": [
+          "ilość"
+        ],
+        "instrumental": [
+          "ilością"
+        ],
+        "locative": [
+          "ilości"
+        ],
+        "vocative": [
+          "ilości"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "ilości"
+        ],
+        "genitive": [
+          "ilości"
+        ],
+        "dative": [
+          "ilościom"
+        ],
+        "accusative": [
+          "ilości"
+        ],
+        "instrumental": [
+          "ilościami"
+        ],
+        "locative": [
+          "ilościach"
+        ],
+        "vocative": [
+          "ilości"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 944,
+    "noun": "istota",
+    "gender": "feminine",
+    "english": "being",
+    "genitive_sg": "istoty",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "istota"
+        ],
+        "genitive": [
+          "istoty"
+        ],
+        "dative": [
+          "istocie"
+        ],
+        "accusative": [
+          "istotę"
+        ],
+        "instrumental": [
+          "istotą"
+        ],
+        "locative": [
+          "istocie"
+        ],
+        "vocative": [
+          "istoto"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "istoty"
+        ],
+        "genitive": [
+          "istot"
+        ],
+        "dative": [
+          "istotom"
+        ],
+        "accusative": [
+          "istoty"
+        ],
+        "instrumental": [
+          "istotami"
+        ],
+        "locative": [
+          "istotach"
+        ],
+        "vocative": [
+          "istoty"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 945,
+    "noun": "kampus",
+    "gender": "masculine_inanimate",
+    "english": "campus",
+    "genitive_sg": "kampusu",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "kampus"
+        ],
+        "genitive": [
+          "kampusu"
+        ],
+        "dative": [
+          "kampusowi"
+        ],
+        "accusative": [
+          "kampus"
+        ],
+        "instrumental": [
+          "kampusem"
+        ],
+        "locative": [
+          "kampusie"
+        ],
+        "vocative": [
+          "kampusie"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "kampusy"
+        ],
+        "genitive": [
+          "kampusów"
+        ],
+        "dative": [
+          "kampusom"
+        ],
+        "accusative": [
+          "kampusy"
+        ],
+        "instrumental": [
+          "kampusami"
+        ],
+        "locative": [
+          "kampusach"
+        ],
+        "vocative": [
+          "kampusy"
+        ]
+      }
+    },
+    "tags": [
+      "place"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 946,
+    "noun": "korzyść",
+    "gender": "feminine",
+    "english": "benefit",
+    "genitive_sg": "korzyści",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "korzyść"
+        ],
+        "genitive": [
+          "korzyści"
+        ],
+        "dative": [
+          "korzyści"
+        ],
+        "accusative": [
+          "korzyść"
+        ],
+        "instrumental": [
+          "korzyścią"
+        ],
+        "locative": [
+          "korzyści"
+        ],
+        "vocative": [
+          "korzyści"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "korzyści"
+        ],
+        "genitive": [
+          "korzyści"
+        ],
+        "dative": [
+          "korzyściom"
+        ],
+        "accusative": [
+          "korzyści"
+        ],
+        "instrumental": [
+          "korzyściami"
+        ],
+        "locative": [
+          "korzyściach"
+        ],
+        "vocative": [
+          "korzyści"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 947,
+    "noun": "kostka",
+    "gender": "feminine",
+    "english": "ankle",
+    "genitive_sg": "kostki",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "kostka"
+        ],
+        "genitive": [
+          "kostki"
+        ],
+        "dative": [
+          "kostce"
+        ],
+        "accusative": [
+          "kostkę"
+        ],
+        "instrumental": [
+          "kostką"
+        ],
+        "locative": [
+          "kostce"
+        ],
+        "vocative": [
+          "kostko"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "kostki"
+        ],
+        "genitive": [
+          "kostek"
+        ],
+        "dative": [
+          "kostkom"
+        ],
+        "accusative": [
+          "kostki"
+        ],
+        "instrumental": [
+          "kostkami"
+        ],
+        "locative": [
+          "kostkach"
+        ],
+        "vocative": [
+          "kostki"
+        ]
+      }
+    },
+    "tags": [
+      "object"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 948,
+    "noun": "krzak",
+    "gender": "masculine_inanimate",
+    "english": "bush",
+    "genitive_sg": "krzaka / krzaku",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "krzak"
+        ],
+        "genitive": [
+          "krzaka / krzaku"
+        ],
+        "dative": [
+          "krzakowi"
+        ],
+        "accusative": [
+          "krzak"
+        ],
+        "instrumental": [
+          "krzakiem"
+        ],
+        "locative": [
+          "krzaku"
+        ],
+        "vocative": [
+          "krzaku"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "krzaki"
+        ],
+        "genitive": [
+          "krzaków"
+        ],
+        "dative": [
+          "krzakom"
+        ],
+        "accusative": [
+          "krzaki"
+        ],
+        "instrumental": [
+          "krzakami"
+        ],
+        "locative": [
+          "krzakach"
+        ],
+        "vocative": [
+          "krzaki"
+        ]
+      }
+    },
+    "tags": [
+      "plant"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 949,
+    "noun": "kłótnia",
+    "gender": "feminine",
+    "english": "argument",
+    "genitive_sg": "kłótni",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "kłótnia"
+        ],
+        "genitive": [
+          "kłótni"
+        ],
+        "dative": [
+          "kłótni"
+        ],
+        "accusative": [
+          "kłótnię"
+        ],
+        "instrumental": [
+          "kłótnią"
+        ],
+        "locative": [
+          "kłótni"
+        ],
+        "vocative": [
+          "kłótnio"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "kłótnie"
+        ],
+        "genitive": [
+          "kłótni"
+        ],
+        "dative": [
+          "kłótniom"
+        ],
+        "accusative": [
+          "kłótnie"
+        ],
+        "instrumental": [
+          "kłótniami"
+        ],
+        "locative": [
+          "kłótniach"
+        ],
+        "vocative": [
+          "kłótnie"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 950,
+    "noun": "marka",
+    "gender": "feminine",
+    "english": "brand",
+    "genitive_sg": "marki",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "marka"
+        ],
+        "genitive": [
+          "marki"
+        ],
+        "dative": [
+          "marce"
+        ],
+        "accusative": [
+          "markę"
+        ],
+        "instrumental": [
+          "marką"
+        ],
+        "locative": [
+          "marce"
+        ],
+        "vocative": [
+          "marko"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "marki"
+        ],
+        "genitive": [
+          "marek"
+        ],
+        "dative": [
+          "markom"
+        ],
+        "accusative": [
+          "marki"
+        ],
+        "instrumental": [
+          "markami"
+        ],
+        "locative": [
+          "markach"
+        ],
+        "vocative": [
+          "marki"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 951,
+    "noun": "narzeczona",
+    "gender": "feminine",
+    "english": "bride",
+    "genitive_sg": "narzeczonej",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "narzeczona"
+        ],
+        "genitive": [
+          "narzeczonej"
+        ],
+        "dative": [
+          "narzeczonej"
+        ],
+        "accusative": [
+          "narzeczoną"
+        ],
+        "instrumental": [
+          "narzeczoną"
+        ],
+        "locative": [
+          "narzeczonej"
+        ],
+        "vocative": [
+          "narzeczono"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "narzeczone"
+        ],
+        "genitive": [
+          "narzeczonych"
+        ],
+        "dative": [
+          "narzeczonym"
+        ],
+        "accusative": [
+          "narzeczone"
+        ],
+        "instrumental": [
+          "narzeczonymi"
+        ],
+        "locative": [
+          "narzeczonych"
+        ],
+        "vocative": [
+          "narzeczone"
+        ]
+      }
+    },
+    "tags": [
+      "person"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 952,
+    "noun": "pasek",
+    "gender": "masculine_inanimate",
+    "english": "belt",
+    "genitive_sg": "paska",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "pasek"
+        ],
+        "genitive": [
+          "paska"
+        ],
+        "dative": [
+          "paskowi"
+        ],
+        "accusative": [
+          "pasek"
+        ],
+        "instrumental": [
+          "paskiem"
+        ],
+        "locative": [
+          "pasku"
+        ],
+        "vocative": [
+          "pasku"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "paski"
+        ],
+        "genitive": [
+          "pasków"
+        ],
+        "dative": [
+          "paskom"
+        ],
+        "accusative": [
+          "paski"
+        ],
+        "instrumental": [
+          "paskami"
+        ],
+        "locative": [
+          "paskach"
+        ],
+        "vocative": [
+          "paski"
+        ]
+      }
+    },
+    "tags": [
+      "object"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 953,
+    "noun": "piękno",
+    "gender": "neuter",
+    "english": "beauty",
+    "genitive_sg": "piękna",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "piękno"
+        ],
+        "genitive": [
+          "piękna"
+        ],
+        "dative": [
+          "pięknu"
+        ],
+        "accusative": [
+          "piękno"
+        ],
+        "instrumental": [
+          "pięknem"
+        ],
+        "locative": [
+          "pięknie"
+        ],
+        "vocative": [
+          "piękno"
+        ]
+      },
+      "plural": {
+        "nominative": [],
+        "genitive": [
+          "}}"
+        ],
+        "dative": [],
+        "accusative": [],
+        "instrumental": [],
+        "locative": [],
+        "vocative": []
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 954,
+    "noun": "początkujący",
+    "gender": "masculine_personal",
+    "english": "beginner",
+    "genitive_sg": "początkującego",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "początkujący"
+        ],
+        "genitive": [
+          "początkującego"
+        ],
+        "dative": [
+          "początkującemu"
+        ],
+        "accusative": [
+          "początkującego"
+        ],
+        "instrumental": [
+          "początkującym"
+        ],
+        "locative": [
+          "początkującym"
+        ],
+        "vocative": [
+          "początkujący"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "początkujący"
+        ],
+        "genitive": [
+          "początkujących"
+        ],
+        "dative": [
+          "początkującym"
+        ],
+        "accusative": [
+          "początkujących"
+        ],
+        "instrumental": [
+          "początkującymi"
+        ],
+        "locative": [
+          "początkujących"
+        ],
+        "vocative": [
+          "początkujący"
+        ]
+      }
+    },
+    "tags": [
+      "person"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 955,
+    "noun": "postawa",
+    "gender": "feminine",
+    "english": "attitude",
+    "genitive_sg": "postawy",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "postawa"
+        ],
+        "genitive": [
+          "postawy"
+        ],
+        "dative": [
+          "postawie"
+        ],
+        "accusative": [
+          "postawę"
+        ],
+        "instrumental": [
+          "postawą"
+        ],
+        "locative": [
+          "postawie"
+        ],
+        "vocative": [
+          "postawo"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "postawy"
+        ],
+        "genitive": [
+          "postaw"
+        ],
+        "dative": [
+          "postawom"
+        ],
+        "accusative": [
+          "postawy"
+        ],
+        "instrumental": [
+          "postawami"
+        ],
+        "locative": [
+          "postawach"
+        ],
+        "vocative": [
+          "postawy"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 956,
+    "noun": "przejście",
+    "gender": "neuter",
+    "english": "aisle",
+    "genitive_sg": "przejścia",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "przejście"
+        ],
+        "genitive": [
+          "przejścia"
+        ],
+        "dative": [
+          "przejściu"
+        ],
+        "accusative": [
+          "przejście"
+        ],
+        "instrumental": [
+          "przejściem"
+        ],
+        "locative": [
+          "przejściu"
+        ],
+        "vocative": [
+          "przejście"
+        ]
+      },
+      "plural": {
+        "nominative": [],
+        "genitive": [],
+        "dative": [],
+        "accusative": [],
+        "instrumental": [],
+        "locative": [],
+        "vocative": []
+      }
+    },
+    "tags": [
+      "place"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 957,
+    "noun": "przodek",
+    "gender": "masculine_personal",
+    "english": "ancestor",
+    "genitive_sg": "przodka",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "przodek"
+        ],
+        "genitive": [
+          "przodka"
+        ],
+        "dative": [
+          "przodkowi"
+        ],
+        "accusative": [
+          "przodka"
+        ],
+        "instrumental": [
+          "przodkiem"
+        ],
+        "locative": [
+          "przodku"
+        ],
+        "vocative": [
+          "przodku"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "przodkowie"
+        ],
+        "genitive": [
+          "przodków"
+        ],
+        "dative": [
+          "przodkom"
+        ],
+        "accusative": [
+          "przodków"
+        ],
+        "instrumental": [
+          "przodkami"
+        ],
+        "locative": [
+          "przodkach"
+        ],
+        "vocative": [
+          "przodkowie"
+        ]
+      }
+    },
+    "tags": [
+      "person"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 958,
+    "noun": "przygoda",
+    "gender": "feminine",
+    "english": "adventure",
+    "genitive_sg": "przygody",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "przygoda"
+        ],
+        "genitive": [
+          "przygody"
+        ],
+        "dative": [
+          "przygodzie"
+        ],
+        "accusative": [
+          "przygodę"
+        ],
+        "instrumental": [
+          "przygodą"
+        ],
+        "locative": [
+          "przygodzie"
+        ],
+        "vocative": [
+          "przygodo"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "przygody"
+        ],
+        "genitive": [
+          "przygód"
+        ],
+        "dative": [
+          "przygodom"
+        ],
+        "accusative": [
+          "przygody"
+        ],
+        "instrumental": [
+          "przygodami"
+        ],
+        "locative": [
+          "przygodach"
+        ],
+        "vocative": [
+          "przygody"
+        ]
+      }
+    },
+    "tags": [
+      "activity"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 959,
+    "noun": "przymiotnik",
+    "gender": "masculine_inanimate",
+    "english": "adjective",
+    "genitive_sg": "przymiotnika",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "przymiotnik"
+        ],
+        "genitive": [
+          "przymiotnika"
+        ],
+        "dative": [
+          "przymiotnikowi"
+        ],
+        "accusative": [
+          "przymiotnik"
+        ],
+        "instrumental": [
+          "przymiotnikiem"
+        ],
+        "locative": [
+          "przymiotniku"
+        ],
+        "vocative": [
+          "przymiotniku"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "przymiotniki"
+        ],
+        "genitive": [
+          "przymiotników"
+        ],
+        "dative": [
+          "przymiotnikom"
+        ],
+        "accusative": [
+          "przymiotniki"
+        ],
+        "instrumental": [
+          "przymiotnikami"
+        ],
+        "locative": [
+          "przymiotnikach"
+        ],
+        "vocative": [
+          "przymiotniki"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 960,
+    "noun": "próba",
+    "gender": "feminine",
+    "english": "attempt",
+    "genitive_sg": "próby",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "próba"
+        ],
+        "genitive": [
+          "próby"
+        ],
+        "dative": [
+          "próbie"
+        ],
+        "accusative": [
+          "próbę"
+        ],
+        "instrumental": [
+          "próbą"
+        ],
+        "locative": [
+          "próbie"
+        ],
+        "vocative": [
+          "próbo"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "próby"
+        ],
+        "genitive": [
+          "prób"
+        ],
+        "dative": [
+          "próbom"
+        ],
+        "accusative": [
+          "próby"
+        ],
+        "instrumental": [
+          "próbami"
+        ],
+        "locative": [
+          "próbach"
+        ],
+        "vocative": [
+          "próby"
+        ]
+      }
+    },
+    "tags": [
+      "activity"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 961,
+    "noun": "publiczność",
+    "gender": "feminine",
+    "english": "audience",
+    "genitive_sg": "publiczności",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "publiczność"
+        ],
+        "genitive": [
+          "publiczności"
+        ],
+        "dative": [
+          "publiczności"
+        ],
+        "accusative": [
+          "publiczność"
+        ],
+        "instrumental": [
+          "publicznością"
+        ],
+        "locative": [
+          "publiczności"
+        ],
+        "vocative": [
+          "publiczności"
+        ]
+      },
+      "plural": {
+        "nominative": [],
+        "genitive": [],
+        "dative": [],
+        "accusative": [],
+        "instrumental": [],
+        "locative": [],
+        "vocative": []
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 962,
+    "noun": "robak",
+    "gender": "masculine_animate",
+    "english": "bug",
+    "genitive_sg": "robaka",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "robak"
+        ],
+        "genitive": [
+          "robaka"
+        ],
+        "dative": [
+          "robakowi"
+        ],
+        "accusative": [
+          "robaka"
+        ],
+        "instrumental": [
+          "robakiem"
+        ],
+        "locative": [
+          "robaku"
+        ],
+        "vocative": [
+          "robaku"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "robaki"
+        ],
+        "genitive": [
+          "robaków"
+        ],
+        "dative": [
+          "robakom"
+        ],
+        "accusative": [
+          "robaki"
+        ],
+        "instrumental": [
+          "robakami"
+        ],
+        "locative": [
+          "robakach"
+        ],
+        "vocative": [
+          "robaki"
+        ]
+      }
+    },
+    "tags": [
+      "animal"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 963,
+    "noun": "rocznica",
+    "gender": "feminine",
+    "english": "anniversary",
+    "genitive_sg": "rocznicy",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "rocznica"
+        ],
+        "genitive": [
+          "rocznicy"
+        ],
+        "dative": [
+          "rocznicy"
+        ],
+        "accusative": [
+          "rocznicę"
+        ],
+        "instrumental": [
+          "rocznicą"
+        ],
+        "locative": [
+          "rocznicy"
+        ],
+        "vocative": [
+          "rocznico"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "rocznice"
+        ],
+        "genitive": [
+          "rocznic"
+        ],
+        "dative": [
+          "rocznicom"
+        ],
+        "accusative": [
+          "rocznice"
+        ],
+        "instrumental": [
+          "rocznicami"
+        ],
+        "locative": [
+          "rocznicach"
+        ],
+        "vocative": [
+          "rocznice"
+        ]
+      }
+    },
+    "tags": [
+      "time"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 964,
+    "noun": "rozrywka",
+    "gender": "feminine",
+    "english": "amusement",
+    "genitive_sg": "rozrywki",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "rozrywka"
+        ],
+        "genitive": [
+          "rozrywki"
+        ],
+        "dative": [
+          "rozrywce"
+        ],
+        "accusative": [
+          "rozrywkę"
+        ],
+        "instrumental": [
+          "rozrywką"
+        ],
+        "locative": [
+          "rozrywce"
+        ],
+        "vocative": [
+          "rozrywko"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "rozrywki"
+        ],
+        "genitive": [
+          "rozrywek"
+        ],
+        "dative": [
+          "rozrywkom"
+        ],
+        "accusative": [
+          "rozrywki"
+        ],
+        "instrumental": [
+          "rozrywkami"
+        ],
+        "locative": [
+          "rozrywkach"
+        ],
+        "vocative": [
+          "rozrywki"
+        ]
+      }
+    },
+    "tags": [
+      "activity"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 965,
+    "noun": "stanik",
+    "gender": "masculine_inanimate",
+    "english": "bra",
+    "genitive_sg": "stanika",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "stanik"
+        ],
+        "genitive": [
+          "stanika"
+        ],
+        "dative": [
+          "stanikowi"
+        ],
+        "accusative": [
+          "stanik"
+        ],
+        "instrumental": [
+          "stanikiem"
+        ],
+        "locative": [
+          "staniku"
+        ],
+        "vocative": [
+          "staniku"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "staniki"
+        ],
+        "genitive": [
+          "staników"
+        ],
+        "dative": [
+          "stanikom"
+        ],
+        "accusative": [
+          "staniki"
+        ],
+        "instrumental": [
+          "stanikami"
+        ],
+        "locative": [
+          "stanikach"
+        ],
+        "vocative": [
+          "staniki"
+        ]
+      }
+    },
+    "tags": [
+      "object"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 966,
+    "noun": "stowarzyszenie",
+    "gender": "neuter",
+    "english": "association",
+    "genitive_sg": "stowarzyszenia",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "stowarzyszenie"
+        ],
+        "genitive": [
+          "stowarzyszenia"
+        ],
+        "dative": [
+          "stowarzyszeniu"
+        ],
+        "accusative": [
+          "stowarzyszenie"
+        ],
+        "instrumental": [
+          "stowarzyszeniem"
+        ],
+        "locative": [
+          "stowarzyszeniu"
+        ],
+        "vocative": [
+          "stowarzyszenie"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "stowarzyszenia"
+        ],
+        "genitive": [
+          "stowarzyszeń"
+        ],
+        "dative": [
+          "stowarzyszeniom"
+        ],
+        "accusative": [
+          "stowarzyszenia"
+        ],
+        "instrumental": [
+          "stowarzyszeniami"
+        ],
+        "locative": [
+          "stowarzyszeniach"
+        ],
+        "vocative": [
+          "stowarzyszenia"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 967,
+    "noun": "stołówka",
+    "gender": "feminine",
+    "english": "cafeteria",
+    "genitive_sg": "stołówki",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "stołówka"
+        ],
+        "genitive": [
+          "stołówki"
+        ],
+        "dative": [
+          "stołówce"
+        ],
+        "accusative": [
+          "stołówkę"
+        ],
+        "instrumental": [
+          "stołówką"
+        ],
+        "locative": [
+          "stołówce"
+        ],
+        "vocative": [
+          "stołówko"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "stołówki"
+        ],
+        "genitive": [
+          "stołówek"
+        ],
+        "dative": [
+          "stołówkom"
+        ],
+        "accusative": [
+          "stołówki"
+        ],
+        "instrumental": [
+          "stołówkami"
+        ],
+        "locative": [
+          "stołówkach"
+        ],
+        "vocative": [
+          "stołówki"
+        ]
+      }
+    },
+    "tags": [
+      "place"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 968,
+    "noun": "tablica",
+    "gender": "feminine",
+    "english": "blackboard",
+    "genitive_sg": "tablicy",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "tablica"
+        ],
+        "genitive": [
+          "tablicy"
+        ],
+        "dative": [
+          "tablicy"
+        ],
+        "accusative": [
+          "tablicę"
+        ],
+        "instrumental": [
+          "tablicą"
+        ],
+        "locative": [
+          "tablicy"
+        ],
+        "vocative": [
+          "tablico"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "tablice"
+        ],
+        "genitive": [
+          "tablic"
+        ],
+        "dative": [
+          "tablicom"
+        ],
+        "accusative": [
+          "tablice"
+        ],
+        "instrumental": [
+          "tablicami"
+        ],
+        "locative": [
+          "tablicach"
+        ],
+        "vocative": [
+          "tablice"
+        ]
+      }
+    },
+    "tags": [
+      "object"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 969,
+    "noun": "tło",
+    "gender": "neuter",
+    "english": "background",
+    "genitive_sg": "tła",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "tło"
+        ],
+        "genitive": [
+          "tła"
+        ],
+        "dative": [
+          "tłu"
+        ],
+        "accusative": [
+          "tło"
+        ],
+        "instrumental": [
+          "tłem"
+        ],
+        "locative": [
+          "tle"
+        ],
+        "vocative": [
+          "tło"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "tła"
+        ],
+        "genitive": [
+          "teł"
+        ],
+        "dative": [
+          "tłom"
+        ],
+        "accusative": [
+          "tła"
+        ],
+        "instrumental": [
+          "tłami"
+        ],
+        "locative": [
+          "tłach"
+        ],
+        "vocative": [
+          "tła"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 970,
+    "noun": "ugryzienie",
+    "gender": "neuter",
+    "english": "bite",
+    "genitive_sg": "ugryzienia",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "ugryzienie"
+        ],
+        "genitive": [
+          "ugryzienia"
+        ],
+        "dative": [
+          "ugryzieniu"
+        ],
+        "accusative": [
+          "ugryzienie"
+        ],
+        "instrumental": [
+          "ugryzieniem"
+        ],
+        "locative": [
+          "ugryzieniu"
+        ],
+        "vocative": [
+          "ugryzienie"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "ugryzienia"
+        ],
+        "genitive": [
+          "ugryzień"
+        ],
+        "dative": [
+          "ugryzieniom"
+        ],
+        "accusative": [
+          "ugryzienia"
+        ],
+        "instrumental": [
+          "ugryzieniami"
+        ],
+        "locative": [
+          "ugryzieniach"
+        ],
+        "vocative": [
+          "ugryzienia"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 971,
+    "noun": "ustalenie",
+    "gender": "neuter",
+    "english": "arrangement",
+    "genitive_sg": "ustalenia",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "ustalenie"
+        ],
+        "genitive": [
+          "ustalenia"
+        ],
+        "dative": [
+          "ustaleniu"
+        ],
+        "accusative": [
+          "ustalenie"
+        ],
+        "instrumental": [
+          "ustaleniem"
+        ],
+        "locative": [
+          "ustaleniu"
+        ],
+        "vocative": [
+          "ustalenie"
+        ]
+      },
+      "plural": {
+        "nominative": [],
+        "genitive": [],
+        "dative": [],
+        "accusative": [],
+        "instrumental": [],
+        "locative": [],
+        "vocative": []
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 972,
+    "noun": "wygląd",
+    "gender": "masculine_inanimate",
+    "english": "appearance",
+    "genitive_sg": "wyglądu",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "wygląd"
+        ],
+        "genitive": [
+          "wyglądu"
+        ],
+        "dative": [
+          "wyglądowi"
+        ],
+        "accusative": [
+          "wygląd"
+        ],
+        "instrumental": [
+          "wyglądem"
+        ],
+        "locative": [
+          "wyglądzie"
+        ],
+        "vocative": [
+          "wyglądzie"
+        ]
+      },
+      "plural": {
+        "nominative": [],
+        "genitive": [],
+        "dative": [],
+        "accusative": [],
+        "instrumental": [],
+        "locative": [],
+        "vocative": []
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 973,
+    "noun": "zachowanie",
+    "gender": "neuter",
+    "english": "behaviour",
+    "genitive_sg": "zachowania",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "zachowanie"
+        ],
+        "genitive": [
+          "zachowania"
+        ],
+        "dative": [
+          "zachowaniu"
+        ],
+        "accusative": [
+          "zachowanie"
+        ],
+        "instrumental": [
+          "zachowaniem"
+        ],
+        "locative": [
+          "zachowaniu"
+        ],
+        "vocative": [
+          "zachowanie"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "zachowania"
+        ],
+        "genitive": [
+          "zachowań"
+        ],
+        "dative": [
+          "zachowaniom"
+        ],
+        "accusative": [
+          "zachowania"
+        ],
+        "instrumental": [
+          "zachowaniami"
+        ],
+        "locative": [
+          "zachowaniach"
+        ],
+        "vocative": [
+          "zachowania"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 974,
+    "noun": "zaleta",
+    "gender": "feminine",
+    "english": "advantage",
+    "genitive_sg": "zalety",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "zaleta"
+        ],
+        "genitive": [
+          "zalety"
+        ],
+        "dative": [
+          "zalecie"
+        ],
+        "accusative": [
+          "zaletę"
+        ],
+        "instrumental": [
+          "zaletą"
+        ],
+        "locative": [
+          "zalecie"
+        ],
+        "vocative": [
+          "zaleto"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "zalety"
+        ],
+        "genitive": [
+          "zalet"
+        ],
+        "dative": [
+          "zaletom"
+        ],
+        "accusative": [
+          "zalety"
+        ],
+        "instrumental": [
+          "zaletami"
+        ],
+        "locative": [
+          "zaletach"
+        ],
+        "vocative": [
+          "zalety"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 975,
+    "noun": "zatoka",
+    "gender": "feminine",
+    "english": "bay",
+    "genitive_sg": "zatoki",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "zatoka"
+        ],
+        "genitive": [
+          "zatoki"
+        ],
+        "dative": [
+          "zatoce"
+        ],
+        "accusative": [
+          "zatokę"
+        ],
+        "instrumental": [
+          "zatoką"
+        ],
+        "locative": [
+          "zatoce"
+        ],
+        "vocative": [
+          "zatoko"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "zatoki"
+        ],
+        "genitive": [
+          "zatok"
+        ],
+        "dative": [
+          "zatokom"
+        ],
+        "accusative": [
+          "zatoki"
+        ],
+        "instrumental": [
+          "zatokami"
+        ],
+        "locative": [
+          "zatokach"
+        ],
+        "vocative": [
+          "zatoki"
+        ]
+      }
+    },
+    "tags": [
+      "place"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 976,
+    "noun": "ławka",
+    "gender": "feminine",
+    "english": "bench",
+    "genitive_sg": "ławki",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "ławka"
+        ],
+        "genitive": [
+          "ławki"
+        ],
+        "dative": [
+          "ławce"
+        ],
+        "accusative": [
+          "ławkę"
+        ],
+        "instrumental": [
+          "ławką"
+        ],
+        "locative": [
+          "ławce"
+        ],
+        "vocative": [
+          "ławko"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "ławki"
+        ],
+        "genitive": [
+          "ławek"
+        ],
+        "dative": [
+          "ławkom"
+        ],
+        "accusative": [
+          "ławki"
+        ],
+        "instrumental": [
+          "ławkami"
+        ],
+        "locative": [
+          "ławkach"
+        ],
+        "vocative": [
+          "ławki"
+        ]
+      }
+    },
+    "tags": [
+      "object"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 977,
+    "noun": "śmietnik",
+    "gender": "masculine_inanimate",
+    "english": "bin",
+    "genitive_sg": "śmietnika",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "śmietnik"
+        ],
+        "genitive": [
+          "śmietnika"
+        ],
+        "dative": [
+          "śmietnikowi"
+        ],
+        "accusative": [
+          "śmietnik"
+        ],
+        "instrumental": [
+          "śmietnikiem"
+        ],
+        "locative": [
+          "śmietniku"
+        ],
+        "vocative": [
+          "śmietniku"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "śmietniki"
+        ],
+        "genitive": [
+          "śmietników"
+        ],
+        "dative": [
+          "śmietnikom"
+        ],
+        "accusative": [
+          "śmietniki"
+        ],
+        "instrumental": [
+          "śmietnikami"
+        ],
+        "locative": [
+          "śmietnikach"
+        ],
+        "vocative": [
+          "śmietniki"
+        ]
+      }
+    },
+    "tags": [
+      "object"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 978,
+    "noun": "średnia",
+    "gender": "feminine",
+    "english": "average",
+    "genitive_sg": "średniej",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "średnia"
+        ],
+        "genitive": [
+          "średniej"
+        ],
+        "dative": [
+          "średniej"
+        ],
+        "accusative": [
+          "średnią"
+        ],
+        "instrumental": [
+          "średnią"
+        ],
+        "locative": [
+          "średniej"
+        ],
+        "vocative": [
+          "średnia"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "średnie"
+        ],
+        "genitive": [
+          "średnich"
+        ],
+        "dative": [
+          "średnim"
+        ],
+        "accusative": [
+          "średnie"
+        ],
+        "instrumental": [
+          "średnimi"
+        ],
+        "locative": [
+          "średnich"
+        ],
+        "vocative": [
+          "średnie"
+        ]
+      }
+    },
+    "tags": [
+      "abstract"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 979,
+    "noun": "żarówka",
+    "gender": "feminine",
+    "english": "bulb",
+    "genitive_sg": "żarówki",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "żarówka"
+        ],
+        "genitive": [
+          "żarówki"
+        ],
+        "dative": [
+          "żarówce"
+        ],
+        "accusative": [
+          "żarówkę"
+        ],
+        "instrumental": [
+          "żarówką"
+        ],
+        "locative": [
+          "żarówce"
+        ],
+        "vocative": [
+          "żarówko"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "żarówki"
+        ],
+        "genitive": [
+          "żarówek"
+        ],
+        "dative": [
+          "żarówkom"
+        ],
+        "accusative": [
+          "żarówki"
+        ],
+        "instrumental": [
+          "żarówkami"
+        ],
+        "locative": [
+          "żarówkach"
+        ],
+        "vocative": [
+          "żarówki"
+        ]
+      }
+    },
+    "tags": [
+      "object"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
   }
 ]

@@ -16,6 +16,8 @@
   .chip { display: inline-flex; align-items: center; padding: 3px 10px;
           font-size: .8rem; border: 1px solid #e2e8f0; border-radius: 999px;
           background: #f8fafc; color: #374151; }
+  .chip-btn { cursor: pointer; font: inherit; }
+  .chip-btn:hover { background: #fee2e2; }
   .progress { height: 6px; background: #e5e7eb; border-radius: 3px; margin-bottom: 20px; }
   .progress-bar { height: 100%; background: #dc2626; border-radius: 3px; transition: width .3s; }
   .prompt { font-size: 1.15rem; margin-bottom: 6px; }
@@ -47,9 +49,13 @@
   .feedback { min-height: 28px; margin: 4px 0 8px; font-weight: 600; }
   .feedback.ok  { color: #16a34a; }
   .feedback.bad { color: #dc2626; }
-  .sched { margin: 0 0 14px; padding: 8px 12px; border-radius: 8px; font-size: .92rem; }
-  .sched.good { background: #f0fdf4; color: #15803d; border: 1px solid #bbf7d0; }
-  .sched.again { background: #fef2f2; color: #b91c1c; border: 1px solid #fecaca; }
+  .cell-input { width: 110px; padding: 4px 8px; font-size: .95rem; border: 1px solid #d1d5db;
+                border-radius: 6px; }
+  .cell-input.correct { background: #dcfce7; border-color: #16a34a; }
+  .cell-input.wrong   { background: #fee2e2; border-color: #dc2626; }
+  .cell-done { font-weight: 600; }
+  .cell-done.ok  { color: #16a34a; }
+  .cell-done.bad { color: #dc2626; }
   .result { text-align: center; }
   .result .score { font-size: 3rem; font-weight: 700; }
 </style>
@@ -63,6 +69,7 @@
      adjectives: new words arrive with their paradigms, reviews ask for them
      from memory — with the full table one click away.</p>
   <div class="chips" id="stats"></div>
+  <div class="chips"><button class="chip chip-btn" id="reviewBtn">review seen words</button></div>
   <div class="progress"><div class="progress-bar" id="bar" style="width:0%"></div></div>
   <p class="hint" id="counter" style="margin:0 0 14px;"></p>
   <div id="stage">Loading…</div>
@@ -80,15 +87,17 @@
 const stage = document.getElementById("stage");
 const bar = document.getElementById("bar");
 let sid = null;
+let mode = "deck";   // "deck" (the day's session) or "review" (seen words)
 let cards = [];
+let paradigmDone = {};   // per card: blanked cell key -> {correct, answer}
 let ci = 0;          // card index
 let ei = 0;          // exercise index within the card
 let totalEx = 0;     // exercises answered
 let firstTry = 0;    // of those, correct on the first attempt
 let todayAnswered = 0, todayCorrect = 0;
 
-async function fetchSession() {
-  const res = await fetch("/api/vocab/session");
+async function fetchSession(url) {
+  const res = await fetch(url);
   if (!res.ok) throw new Error(`session request failed: ${res.status}`);
   return res.json();
 }
@@ -131,11 +140,13 @@ function updateTodayChip() {
     `today: ${todayCorrect}/${todayAnswered}`;
 }
 
-function updateStats(stats) {
-  document.getElementById("stats").innerHTML = [
-    ["deck", stats.deck], ["due", stats.due],
-    ["new", stats.new], ["learning", stats.learning],
-  ].map(([k, v]) => `<span class="chip">${k}: <b>&nbsp;${v}</b></span>`).join("");
+function updateStats(stats, mode) {
+  const rows = mode === "review"
+    ? [["pool", stats.pool]]
+    : [["deck", stats.deck], ["due", stats.due],
+       ["new", stats.new], ["learning", stats.learning]];
+  document.getElementById("stats").innerHTML = rows
+    .map(([k, v]) => `<span class="chip">${k}: <b>&nbsp;${v}</b></span>`).join("");
 }
 
 // ---------------------------------------------------------------
@@ -148,6 +159,7 @@ function updateStats(stats) {
 // ---------------------------------------------------------------
 function renderCard() {
   const card = cards[ci];
+  paradigmDone = {};
   bar.style.width = (ci / cards.length * 100) + "%";
   document.getElementById("counter").textContent =
     `Card ${ci + 1} of ${cards.length}` + (card.new ? " · new word" : " · review");
@@ -155,13 +167,14 @@ function renderCard() {
   else { ei = 0; renderExercise(card); }
 }
 
+const CASES = ["nominative", "genitive", "dative", "accusative",
+               "instrumental", "locative", "vocative"];
+
 // The word's full table, per part of speech: nouns decline in two
 // numbers, verbs conjugate in their aspect's own tense, adjectives
 // agree in four singular columns and two plural ones. Shared by
 // the new-word introduction and the exercise-screen peek toggle.
 function tableFor(card) {
-  const CASES = ["nominative", "genitive", "dative", "accusative",
-                 "instrumental", "locative", "vocative"];
   if (card.kind === "verb") {
     const rows = ["ja", "ty", "on", "my", "wy", "oni"].map(p => `
       <tr><th>${p}</th><td>${card.forms[p]}</td></tr>`).join("");
@@ -199,6 +212,25 @@ const peekLabel = card => card.kind === "verb"
 const peekHide = card => card.kind === "verb"
   ? "hide conjugation" : "hide declension";
 
+// The paradigm is one click away on every exercise screen, paradigm
+// tests included: recall first, but the full table is never out of
+// reach. It opens in place, so the typed answer and focus are never
+// disturbed.
+function wirePeek(card) {
+  const peek = document.getElementById("peek");
+  const peekTable = document.getElementById("peek-table");
+  peek.addEventListener("click", () => {
+    if (peekTable.hidden) {
+      peekTable.innerHTML = tableFor(card);
+      peekTable.hidden = false;
+      peek.textContent = peekHide(card);
+    } else {
+      peekTable.hidden = true;
+      peek.textContent = peekLabel(card);
+    }
+  });
+}
+
 function renderIntro(card) {
   const level = card.cefr ? `<span class="tag">${card.cefr}</span>` : "";
   let meta = "";
@@ -226,8 +258,81 @@ function renderIntro(card) {
   document.getElementById("start").focus();
 }
 
+// Paradigm test: the word's table with the picked cells blanked out.
+// One input sits in the active cell; answered cells stay filled as
+// the card walks its paradigm exercises one by one.
+function renderParadigm(card, ex) {
+  const blanks = {};
+  card.exercises.forEach(e => { if (e.paradigm) blanks[e.paradigm.cell] = e; });
+  const cur = ex.paradigm.cell;
+  const cell = (key, content) => {
+    if (paradigmDone[key]) {
+      const d = paradigmDone[key];
+      return `<span class="cell-done ${d.correct ? "ok" : "bad"}">${d.answer}</span>`;
+    }
+    if (key === cur)
+      return `<input type="text" id="response" class="cell-input" placeholder="${ex.placeholder}" autocomplete="off" />`;
+    if (key in blanks) return `<span class="blank">___</span>`;
+    return content;
+  };
+  let table;
+  if (card.kind === "verb") {
+    const rows = ["ja", "ty", "on", "my", "wy", "oni"].map(p => `
+      <tr><th>${p}</th><td>${cell(p, card.forms[p])}</td></tr>`).join("");
+    const tense = card.tense === "future" ? "future simple" : "present tense";
+    table = `<table class="decl">
+      <tr><th></th><th>${tense}</th></tr>${rows}
+    </table>`;
+  } else if (card.kind === "adjective") {
+    const sgCols = ["masculine", "masculine_inanimate", "feminine", "neuter"];
+    const plCols = ["masculine_personal", "nonmasculine_personal"];
+    const head = cols => `<tr><th></th>` +
+      cols.map(c => `<th>${c.replace(/_/g, " ")}</th>`).join("") + `</tr>`;
+    const rows = (num, cols) => CASES.map(c => `<tr><th>${c}</th>` +
+      cols.map(col => `<td>${cell(`${num}:${col}:${c}`,
+        card.declensions[num][col][c].join(" / "))}</td>`).join("") +
+      `</tr>`).join("");
+    table = `<p class="hint" style="margin:0;">singular</p>
+      <table class="decl">${head(sgCols)}${rows("singular", sgCols)}</table>
+      <p class="hint" style="margin:0;">plural</p>
+      <table class="decl">${head(plCols)}${rows("plural", plCols)}</table>`;
+  } else {
+    const rows = CASES.map(c => `
+      <tr><th>${c}</th>
+          <td>${cell(`singular:${c}`, card.declensions.singular[c].join(" / "))}</td>
+          <td>${cell(`plural:${c}`, card.declensions.plural[c].length
+                ? card.declensions.plural[c].join(" / ") : "—")}</td></tr>`).join("");
+    table = `<table class="decl">
+      <tr><th></th><th>singular</th><th>plural</th></tr>${rows}
+    </table>`;
+  }
+  document.getElementById("counter").textContent =
+    `Card ${ci + 1} of ${cards.length}` +
+    (card.new ? ` · new word · paradigm: ${ex.label}` : " · review");
+  stage.innerHTML = `
+    <p class="hint">(${card.english}: <b>${card.word}</b>) · ${ex.label}</p>
+    <p class="peek"><a id="peek">${peekLabel(card)}</a></p>
+    <div id="peek-table" hidden></div>
+    ${table}
+    <p class="feedback" id="feedback"></p>
+    <button class="btn" id="next" disabled>Next</button>`;
+  const input = document.getElementById("response");
+  input.focus();
+  wirePeek(card);
+  let inFlight = false;
+  const submit = async () => {
+    if (input.disabled || inFlight) return;
+    inFlight = true;
+    input.disabled = true;
+    const result = await answer(card, ex, input.value);
+    reveal(card, ex, result, input.value);
+  };
+  input.addEventListener("keydown", e => { if (e.key === "Enter") submit(); });
+}
+
 function renderExercise(card) {
   const ex = card.exercises[ei];
+  if (ex.paradigm) return renderParadigm(card, ex);
   const blank = `<span class="blank" id="blank">___</span>`;
   const prompt = `${ex.before} ${blank}${ex.after ? " " + ex.after : ""}`;
   const hint = `(${card.english}: <b>${card.word}</b>) · ${ex.label}`;
@@ -242,25 +347,10 @@ function renderExercise(card) {
     <div id="peek-table" hidden></div>
     <input type="text" id="response" placeholder="${ex.placeholder}" autocomplete="off" />
     <p class="feedback" id="feedback"></p>
-    <p class="sched" id="sched" hidden></p>
     <button class="btn" id="next" disabled>Next</button>`;
   const input = document.getElementById("response");
   input.focus();
-  // The paradigm is one click away during testing: recall first,
-  // but the full table never has to be out of reach. It opens in
-  // place, so the typed answer and focus are never disturbed.
-  const peek = document.getElementById("peek");
-  const peekTable = document.getElementById("peek-table");
-  peek.addEventListener("click", () => {
-    if (peekTable.hidden) {
-      peekTable.innerHTML = tableFor(card);
-      peekTable.hidden = false;
-      peek.textContent = peekHide(card);
-    } else {
-      peekTable.hidden = true;
-      peek.textContent = peekLabel(card);
-    }
-  });
+  wirePeek(card);
   let inFlight = false;
   const submit = async () => {
     if (input.disabled || inFlight) return;
@@ -287,26 +377,21 @@ function reveal(card, ex, result, picked) {
 
   // The blank fills with the right form either way, and the full
   // sentence is heard once — clip if there is one, TTS otherwise.
-  document.getElementById("blank").textContent = result.answer;
-  playSentence(result.sentence, ex.audio);
-  const replay = document.createElement("button");
-  replay.className = "listen";
-  replay.textContent = "🔊";
-  replay.title = "Listen again";
-  replay.setAttribute("aria-label", "Listen again");
-  replay.addEventListener("click", () => playSentence(result.sentence, ex.audio));
-  document.getElementById("blank").closest("p.prompt").appendChild(replay);
-
-  // When the card's last exercise is answered the server writes
-  // the schedule; that's the moment to show when it returns.
-  if (result.card_done) {
-    const sched = document.getElementById("sched");
-    sched.hidden = false;
-    sched.className = "sched " + result.outcome;
-    sched.textContent =
-      (result.outcome === "good" ? "Card learned for now. "
-       : "Card reset. ") +
-      `Next review: ${result.next_due} · in ${result.interval} day${result.interval !== 1 ? "s" : ""}.`;
+  // A paradigm cell fills its own input instead of the sentence blank.
+  if (ex.paradigm) {
+    input.value = result.answer;
+    paradigmDone[ex.paradigm.cell] = { correct: ok, answer: result.answer };
+    playSentence(result.sentence, ex.audio);
+  } else {
+    document.getElementById("blank").textContent = result.answer;
+    playSentence(result.sentence, ex.audio);
+    const replay = document.createElement("button");
+    replay.className = "listen";
+    replay.textContent = "🔊";
+    replay.title = "Listen again";
+    replay.setAttribute("aria-label", "Listen again");
+    replay.addEventListener("click", () => playSentence(result.sentence, ex.audio));
+    document.getElementById("blank").closest("p.prompt").appendChild(replay);
   }
 
   const next = document.getElementById("next");
@@ -345,7 +430,10 @@ function renderSummary() {
          new ones arrive tomorrow.</p>
       <button class="btn" id="again">New session</button>
     </div>`;
-  document.getElementById("again").addEventListener("click", () => location.reload());
+  // from a review, "New session" goes back to the day's deck session
+  document.getElementById("again").addEventListener("click", () => {
+    location.href = mode === "review" ? "/vocab" : location.href;
+  });
 }
 
 // ---------------------------------------------------------------
@@ -357,19 +445,42 @@ fetch("/api/progress").then(r => r.json()).then(pr => {
   updateTodayChip();
 }).catch(() => {});   // chip just stays "—" if this fails
 
-fetchSession().then(data => {
+// Both entry points (the day's session and the review drill) play
+// in the same player; they only differ in where the cards come from.
+function startSession(data) {
   sid = data.session_id;
+  mode = data.mode || "deck";
   cards = data.cards;
-  updateStats(data.stats);
+  ci = 0;
+  ei = 0;
+  updateStats(data.stats, mode);
   if (!cards.length) {
-    stage.innerHTML = `<p class="hint">Nothing due right now — come back tomorrow,
-      or raise the level ceiling in <a href="/settings">settings</a>.</p>`;
+    stage.innerHTML = mode === "review"
+      ? `<p class="hint">Nothing to review yet. Start today's session first.</p>`
+      : `<p class="hint">Nothing due right now — come back tomorrow,
+        or raise the level ceiling in <a href="/settings">settings</a>.</p>`;
     bar.style.width = "100%";
     return;
   }
   renderCard();
-}).catch(err => {
-  stage.innerHTML = `<p class="feedback bad">Could not load the session: ${err.message}</p>`;
+}
+
+// /vocab?mode=review opens the player straight into the review
+// drill (the home page links there); without the param it opens the
+// day's session, as before.
+const initialMode = new URLSearchParams(location.search).get("mode") === "review"
+  ? "review" : "deck";
+fetchSession(initialMode === "review" ? "/api/vocab/review" : "/api/vocab/session")
+  .then(startSession)
+  .catch(err => {
+    stage.innerHTML = `<p class="feedback bad">Could not load the session: ${err.message}</p>`;
+  });
+
+document.getElementById("reviewBtn").addEventListener("click", () => {
+  history.replaceState(null, "", "/vocab?mode=review");
+  fetchSession("/api/vocab/review").then(startSession).catch(err => {
+    stage.innerHTML = `<p class="feedback bad">Could not load the review: ${err.message}</p>`;
+  });
 });
 </script>
 </body>

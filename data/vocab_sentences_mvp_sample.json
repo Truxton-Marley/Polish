@@ -2089,5 +2089,1105 @@
     "case": "instrumental",
     "number": "singular",
     "audio": null
+  },
+  {
+    "noun_id": 452,
+    "idx": 1,
+    "sentence": "To jest dobre ___.",
+    "answers": [
+      "tłumaczenie"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 452,
+    "idx": 2,
+    "sentence": "Nie rozumiem tego ___.",
+    "answers": [
+      "tłumaczenia"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 62,
+    "idx": 1,
+    "sentence": "Ta ___ uśmiecha się.",
+    "answers": [
+      "dziewczyna"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 62,
+    "idx": 2,
+    "sentence": "Chcę poznać ___.",
+    "answers": [
+      "dziewczynę"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 96,
+    "idx": 1,
+    "sentence": "To ważne ___.",
+    "answers": [
+      "pytanie"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 96,
+    "idx": 2,
+    "sentence": "Chcę zadać ___.",
+    "answers": [
+      "pytanie"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 61,
+    "idx": 1,
+    "sentence": "Ta ___ pracuje tutaj.",
+    "answers": [
+      "kobieta"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 61,
+    "idx": 2,
+    "sentence": "Nie znam ___.",
+    "answers": [
+      "kobiety"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 178,
+    "idx": 1,
+    "sentence": "To moja ___.",
+    "answers": [
+      "ręka"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 178,
+    "idx": 2,
+    "sentence": "Na ___ mam zegarek.",
+    "answers": [
+      "ręce"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 267,
+    "idx": 1,
+    "sentence": "To prawdziwa ___.",
+    "answers": [
+      "miłość"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 267,
+    "idx": 2,
+    "sentence": "Czuję ___.",
+    "answers": [
+      "miłość"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 273,
+    "idx": 1,
+    "sentence": "Ta ___ trwa godzinę.",
+    "answers": [
+      "gra"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 273,
+    "idx": 2,
+    "sentence": "Gram w ___.",
+    "answers": [
+      "grę"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 64,
+    "idx": 1,
+    "sentence": "Moja ___ gotuje.",
+    "answers": [
+      "żona"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 64,
+    "idx": 2,
+    "sentence": "Kocham ___.",
+    "answers": [
+      "żonę"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 160,
+    "idx": 1,
+    "sentence": "Ta ___ jest długa.",
+    "answers": [
+      "droga"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 160,
+    "idx": 2,
+    "sentence": "Znam tę ___.",
+    "answers": [
+      "drogę"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 188,
+    "idx": 1,
+    "sentence": "Moje ___ bije mocno.",
+    "answers": [
+      "serce"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 188,
+    "idx": 2,
+    "sentence": "Czuję ___ w piersi.",
+    "answers": [
+      "serce"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 453,
+    "idx": 1,
+    "sentence": "To trudne ___.",
+    "answers": [
+      "pojęcie"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 453,
+    "idx": 2,
+    "sentence": "Nie rozumiem ___.",
+    "answers": [
+      "pojęcia"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 610,
+    "idx": 1,
+    "sentence": "To ___ butów.",
+    "answers": [
+      "para"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 610,
+    "idx": 2,
+    "sentence": "Kupuję ___.",
+    "answers": [
+      "parę"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 180,
+    "idx": 1,
+    "sentence": "Ta ___ jest ważna.",
+    "answers": [
+      "wiadomość"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 180,
+    "idx": 2,
+    "sentence": "Nie słyszałem ___.",
+    "answers": [
+      "wiadomości"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 85,
+    "idx": 1,
+    "sentence": "Która ___?",
+    "answers": [
+      "godzina"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 85,
+    "idx": 2,
+    "sentence": "Nie mam ___ czasu.",
+    "answers": [
+      "godziny"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 380,
+    "idx": 1,
+    "sentence": "To dobry ___.",
+    "answers": [
+      "plan"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 380,
+    "idx": 2,
+    "sentence": "Bez ___ nie zaczynam.",
+    "answers": [
+      "planu"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 187,
+    "idx": 1,
+    "sentence": "Całe ___ mnie boli.",
+    "answers": [
+      "ciało"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 187,
+    "idx": 2,
+    "sentence": "Widzę ___ w lustrze.",
+    "answers": [
+      "ciało"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 94,
+    "idx": 1,
+    "sentence": "Jakie ___!",
+    "answers": [
+      "słowo"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 94,
+    "idx": 2,
+    "sentence": "Znaczenie ___ jest ważne.",
+    "answers": [
+      "słowa"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 63,
+    "idx": 1,
+    "sentence": "To cała ___.",
+    "answers": [
+      "rodzina"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 63,
+    "idx": 2,
+    "sentence": "Mam ___.",
+    "answers": [
+      "rodzinę"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 341,
+    "idx": 1,
+    "sentence": "Ta ___ jest zielona.",
+    "answers": [
+      "ziemia"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 341,
+    "idx": 2,
+    "sentence": "Upadłem na ___.",
+    "answers": [
+      "ziemię"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 294,
+    "idx": 1,
+    "sentence": "To wielkie ___.",
+    "answers": [
+      "szczęście"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 294,
+    "idx": 2,
+    "sentence": "Życzę ___.",
+    "answers": [
+      "szczęścia"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 454,
+    "idx": 1,
+    "sentence": "To miły ___.",
+    "answers": [
+      "powrót"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 454,
+    "idx": 2,
+    "sentence": "Cieszę się na ___.",
+    "answers": [
+      "powrót"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 410,
+    "idx": 1,
+    "sentence": "Ten ___!",
+    "answers": [
+      "diabeł"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 410,
+    "idx": 2,
+    "sentence": "Widziałem ___.",
+    "answers": [
+      "diabła"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 434,
+    "idx": 1,
+    "sentence": "Gdzie ___?",
+    "answers": [
+      "wyjście"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 434,
+    "idx": 2,
+    "sentence": "Znajdź ___.",
+    "answers": [
+      "wyjście"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 310,
+    "idx": 1,
+    "sentence": "Przelewam ___.",
+    "answers": [
+      "krew"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 310,
+    "idx": 2,
+    "sentence": "Boję się ___.",
+    "answers": [
+      "krwi"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 69,
+    "idx": 1,
+    "sentence": "Ta ___ jest stara.",
+    "answers": [
+      "szkoła"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 69,
+    "idx": 2,
+    "sentence": "Uczę się w ___.",
+    "answers": [
+      "szkole"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 455,
+    "idx": 1,
+    "sentence": "___ przyjechała.",
+    "answers": [
+      "policja"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 455,
+    "idx": 2,
+    "sentence": "Dzwonię na ___.",
+    "answers": [
+      "policję"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 393,
+    "idx": 1,
+    "sentence": "To dobra ___.",
+    "answers": [
+      "rada"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 393,
+    "idx": 2,
+    "sentence": "Poproszę o ___.",
+    "answers": [
+      "radę"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 363,
+    "idx": 1,
+    "sentence": "To ostatnia ___.",
+    "answers": [
+      "strona"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 363,
+    "idx": 2,
+    "sentence": "Czytam to na ___.",
+    "answers": [
+      "stronie"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 371,
+    "idx": 1,
+    "sentence": "To tylko ___.",
+    "answers": [
+      "część"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 371,
+    "idx": 2,
+    "sentence": "Zjedz ___!",
+    "answers": [
+      "część"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 177,
+    "idx": 1,
+    "sentence": "Kręci mi się ___.",
+    "answers": [
+      "głowa"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 177,
+    "idx": 2,
+    "sentence": "Mam czapkę na ___.",
+    "answers": [
+      "głowie"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 419,
+    "idx": 1,
+    "sentence": "To nasz ___.",
+    "answers": [
+      "skarb"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 419,
+    "idx": 2,
+    "sentence": "Znalazłem ___.",
+    "answers": [
+      "skarb"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 150,
+    "idx": 1,
+    "sentence": "Jaki ___!",
+    "answers": [
+      "wieczór"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 150,
+    "idx": 2,
+    "sentence": "Spędziłem ___ w domu.",
+    "answers": [
+      "wieczór"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 176,
+    "idx": 1,
+    "sentence": "Ma ___.",
+    "answers": [
+      "twarz"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 176,
+    "idx": 2,
+    "sentence": "Widzę uśmiech na ___.",
+    "answers": [
+      "twarzy"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 378,
+    "idx": 1,
+    "sentence": "To ___ wsi.",
+    "answers": [
+      "środek"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 378,
+    "idx": 2,
+    "sentence": "Wracam do ___.",
+    "answers": [
+      "środka"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 193,
+    "idx": 1,
+    "sentence": "To nasze ___.",
+    "answers": [
+      "spotkanie"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 193,
+    "idx": 2,
+    "sentence": "Mamy ___ o 15.",
+    "answers": [
+      "spotkanie"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 405,
+    "idx": 1,
+    "sentence": "To ___ szpitala.",
+    "answers": [
+      "doktor"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 405,
+    "idx": 2,
+    "sentence": "Proszę ___.",
+    "answers": [
+      "doktora"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 456,
+    "idx": 1,
+    "sentence": "To ciekawy ___.",
+    "answers": [
+      "temat"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 456,
+    "idx": 2,
+    "sentence": "Bez ___ nie ma rozmowy.",
+    "answers": [
+      "tematu"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 87,
+    "idx": 1,
+    "sentence": "To duże ___.",
+    "answers": [
+      "miasto"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 87,
+    "idx": 2,
+    "sentence": "Spaceruję po ___.",
+    "answers": [
+      "mieście"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 457,
+    "idx": 1,
+    "sentence": "To ciężka ___.",
+    "answers": [
+      "robota"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 457,
+    "idx": 2,
+    "sentence": "Mam ___ w biurze.",
+    "answers": [
+      "robotę"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 59,
+    "idx": 1,
+    "sentence": "Styczeń to ___.",
+    "answers": [
+      "miesiąc"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 59,
+    "idx": 2,
+    "sentence": "W ciągu ___.",
+    "answers": [
+      "miesiąca"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 563,
+    "idx": 1,
+    "sentence": "Gdzie jest ___.",
+    "answers": [
+      "wejście"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 563,
+    "idx": 2,
+    "sentence": "Wejdź przez ___.",
+    "answers": [
+      "wejście"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 458,
+    "idx": 1,
+    "sentence": "To był ___.",
+    "answers": [
+      "wypadek"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 458,
+    "idx": 2,
+    "sentence": "Miałem ___.",
+    "answers": [
+      "wypadek"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 58,
+    "idx": 1,
+    "sentence": "Jeden ___ ma siedem dni.",
+    "answers": [
+      "tydzień"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 58,
+    "idx": 2,
+    "sentence": "Do końca ___.",
+    "answers": [
+      "tygodnia"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 386,
+    "idx": 1,
+    "sentence": "To wielka ___.",
+    "answers": [
+      "szansa"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 386,
+    "idx": 2,
+    "sentence": "Widzę ___!",
+    "answers": [
+      "szansę"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 74,
+    "idx": 1,
+    "sentence": "Piję ___.",
+    "answers": [
+      "wodę"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 74,
+    "idx": 2,
+    "sentence": "Butelka ___ jest pusta.",
+    "answers": [
+      "wody"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 506,
+    "idx": 1,
+    "sentence": "To ___ statku.",
+    "answers": [
+      "kapitan"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 506,
+    "idx": 2,
+    "sentence": "Znam ___.",
+    "answers": [
+      "kapitana"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 542,
+    "idx": 1,
+    "sentence": "To piękne ___.",
+    "answers": [
+      "zdjęcie"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 542,
+    "idx": 2,
+    "sentence": "Robię ___.",
+    "answers": [
+      "zdjęcie"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 459,
+    "idx": 1,
+    "sentence": "To ważna ___.",
+    "answers": [
+      "uwaga"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 459,
+    "idx": 2,
+    "sentence": "Dzięki za ___.",
+    "answers": [
+      "uwagę"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 353,
+    "idx": 1,
+    "sentence": "Ten ___ był świetny.",
+    "answers": [
+      "film"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 353,
+    "idx": 2,
+    "sentence": "Lubię ___.",
+    "answers": [
+      "film"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 337,
+    "idx": 1,
+    "sentence": "Ta ___ jest wysoka.",
+    "answers": [
+      "góra"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null
+  },
+  {
+    "noun_id": 337,
+    "idx": 2,
+    "sentence": "Widzę ___.",
+    "answers": [
+      "górę"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null
   }
 ]

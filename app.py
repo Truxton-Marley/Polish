@@ -166,6 +166,8 @@ QUIZZES = {}
 VOCAB_SESSIONS = {}
 VOCAB_SESSION_SIZE = 20        # cards per session, due cards first
 VOCAB_NEW_PER_SESSION = 10     # new words introduced per session
+VOCAB_REVIEW_SIZE = 10         # cards per review drill, most overdue first
+VOCAB_PARADIGM_CELLS = 3       # blanked paradigm cells per new card
 
 # The deck's three parts of speech. SRS state, the session
 # protocol and the SM-2 ladder are identical for all of them; only
@@ -1274,8 +1276,8 @@ REFERENCE_TEMPLATES = {
     "nominative,plural,masculine":              "references/nominative_plural.html",
     "nominative,plural,masculine_personal":     "references/nominative_masculine_personal.html",
     "nominative,plural,masculine_nonpersonal":  "references/nominative_masculine_nonpersonal.html",
-    "nominative,plural,feminine":              "references/nominative_plural.html",
-    "nominative,plural,neuter":                "references/nominative_plural.html",
+    "nominative,plural,feminine":              "references/nominative_feminine.html",
+    "nominative,plural,neuter":                "references/nominative_neuter.html",
     "locative":              "references/locative_all.html",
     "locative,feminine":     "references/locative_feminine.html",
     "locative,masculine":    "references/locative_masculine.html",
@@ -1492,6 +1494,35 @@ def _vocab_finalize_card(conn, user_id, kind, word_id, correct, now):
     return {"due": due, "interval": new_interval}
 
 
+VOCAB_CASES = ["nominative", "genitive", "dative", "accusative",
+               "instrumental", "locative", "vocative"]
+
+
+def _paradigm_plans(cells, start_idx):
+    """Paradigm-test exercises for a new card: each picked cell becomes
+    one exercise, blanked in the word's table on the exercise screen.
+    cells are (cell_key, label, forms) — the payload carries only the
+    cell's location, never the forms; those stay in the registry key."""
+    plans = []
+    for i, (cell_key, label, forms) in enumerate(cells, start_idx):
+        payload = {
+            "idx": i,
+            "paradigm": {"cell": cell_key},
+            "before": "",
+            "after": "",
+            "label": label,
+            "placeholder": "type the form…",
+            "audio": None,
+        }
+        key = {
+            "accepted": forms,
+            "answer": forms[0],
+            "sentence": forms[0],
+        }
+        plans.append((payload, key))
+    return plans
+
+
 def _vocab_noun_plan(noun, is_new):
     """One noun card's exercises: payloads for the browser, answer
     keys for the session registry. A word with authored sentences
@@ -1499,7 +1530,8 @@ def _vocab_noun_plan(noun, is_new):
     random pick on a review; a word without falls back to the
     drill engine, a random frame that fits it, so the case and
     number come from a real sentence (and never from cells the
-    word doesn't have)."""
+    word doesn't have). A new card also gets a paradigm test:
+    a few blanked cells of its own declension table."""
     authored = VOCAB_BY_NOUN.get(noun["id"], [])
     plans = []
     if authored:
@@ -1519,26 +1551,35 @@ def _vocab_noun_plan(noun, is_new):
                 "sentence": s["sentence"].replace("___", s["answers"][0]),
             }
             plans.append((payload, key))
-        return plans
-    fitting = [f for f in FRAMES
-               if forms_for(noun, f["case"], f.get("number", "singular"))
-               and frame_accepts(f, noun)]
-    if not fitting:
-        return []       # nothing sensible to ask: the word sits this round out
-    frame = random.choice(fitting)
-    built = build_question(noun, frame, "type")
-    if not built:
-        return []
-    q, key = built
-    payload = {
-        "idx": 1,
-        "before": q["before"],
-        "after": q["after"],
-        "label": q["label"],
-        "placeholder": "type the " + frame["case"] + "…",
-        "audio": None,
-    }
-    return [(payload, key)]
+    else:
+        fitting = [f for f in FRAMES
+                   if forms_for(noun, f["case"], f.get("number", "singular"))
+                   and frame_accepts(f, noun)]
+        if not fitting:
+            return []   # nothing sensible to ask: the word sits this round out
+        frame = random.choice(fitting)
+        built = build_question(noun, frame, "type")
+        if not built:
+            return []
+        q, key = built
+        payload = {
+            "idx": 1,
+            "before": q["before"],
+            "after": q["after"],
+            "label": q["label"],
+            "placeholder": "type the " + frame["case"] + "…",
+            "audio": None,
+        }
+        plans.append((payload, key))
+    if is_new:
+        cells = [(f"{number}:{case}", f"{case} {number}",
+                  noun["declensions"][number].get(case) or [])
+                 for number in ("singular", "plural")
+                 for case in VOCAB_CASES]
+        cells = [c for c in cells if c[2]]
+        picked = random.sample(cells, min(VOCAB_PARADIGM_CELLS, len(cells)))
+        plans += _paradigm_plans(picked, len(plans) + 1)
+    return plans
 
 
 def _vocab_verb_plan(verb, is_new):
@@ -1551,11 +1592,12 @@ def _vocab_verb_plan(verb, is_new):
     on a review); a verb without any falls back to the conjugation
     drill, TWO different persons for a new card, one for a review.
     The hint always shows the tested verb alone (the single-verb
-    hint policy the drills settled on)."""
+    hint policy the drills settled on). A new card also gets a
+    paradigm test: a few blanked cells of its own conjugation."""
     authored = VOCAB_BY_VERB.get(verb["id"], [])
+    plans = []
     if authored:
         chosen = authored if is_new else [random.choice(authored)]
-        plans = []
         for s in chosen:
             payload = {
                 "idx": s["idx"],
@@ -1572,21 +1614,26 @@ def _vocab_verb_plan(verb, is_new):
                 "sentence": s["sentence"].replace("___", s["answers"][0]),
             }
             plans.append((payload, key))
-        return plans
-    tense = "future" if verb["aspect"] == "perfective" else "present"
-    count = 2 if is_new else 1
-    persons = random.sample(PERSONS, count)
-    plans = []
-    for i, person in enumerate(persons, 1):
-        q, key = build_verb_question(verb, person, "type", tense)
-        plans.append(({
-            "idx": i,
-            "before": q["before"],
-            "after": q["after"],
-            "label": q["label"],
-            "placeholder": "type the conjugated form…",
-            "audio": None,
-        }, key))
+    else:
+        tense = "future" if verb["aspect"] == "perfective" else "present"
+        count = 2 if is_new else 1
+        persons = random.sample(PERSONS, count)
+        for i, person in enumerate(persons, 1):
+            q, key = build_verb_question(verb, person, "type", tense)
+            plans.append(({
+                "idx": i,
+                "before": q["before"],
+                "after": q["after"],
+                "label": q["label"],
+                "placeholder": "type the conjugated form…",
+                "audio": None,
+            }, key))
+    if is_new:
+        tense = "future" if verb["aspect"] == "perfective" else "present"
+        forms = verb[tense]
+        persons = random.sample(PERSONS, min(VOCAB_PARADIGM_CELLS, len(PERSONS)))
+        cells = [(p, f"{p} · {tense}", [forms[p]]) for p in persons]
+        plans += _paradigm_plans(cells, len(plans) + 1)
     return plans
 
 
@@ -1601,11 +1648,13 @@ def _vocab_adj_plan(adj, is_new, noun_by_id):
     one of each shape when both sides have a fitting pair (the
     same differ-within-a-card pedagogy the nouns follow), otherwise
     two of what fits; a review asks for one. Pairs whose noun sits
-    above the CEFR ceiling sit out, exactly like in the drills."""
+    above the CEFR ceiling sit out, exactly like in the drills.
+    A new card also gets a paradigm test: a few blanked cells of
+    its own agreement table."""
     authored = VOCAB_BY_ADJ.get(adj["id"], [])
+    plans = []
     if authored:
         chosen = authored if is_new else [random.choice(authored)]
-        plans = []
         for s in chosen:
             payload = {
                 "idx": s["idx"],
@@ -1623,49 +1672,126 @@ def _vocab_adj_plan(adj, is_new, noun_by_id):
                 "sentence": s["sentence"].replace("___", s["answers"][0]),
             }
             plans.append((payload, key))
-        return plans
-    pairs = []
-    for nid in adj.get("noun_ids", []):
-        noun = noun_by_id.get(nid)
-        if noun and forms_for(noun, "genitive", "singular"):
-            pairs.append((noun, False))
-    for nid in adj.get("noun_ids_plural", []):
-        noun = noun_by_id.get(nid)
-        if noun and forms_for(noun, "nominative", "plural"):
-            pairs.append((noun, True))
-    if not pairs:
-        return []        # no noun fits the ceiling: the word sits this round out
-    singulars = [p for p in pairs if not p[1]]
-    plurals = [p for p in pairs if p[1]]
-    if is_new:
-        if singulars and plurals:
-            chosen = [random.choice(singulars), random.choice(plurals)]
-        elif len(pairs) >= 2:
-            chosen = random.sample(pairs, 2)
-        else:
-            chosen = pairs[:]
     else:
-        chosen = [random.choice(pairs)]
-    plans = []
-    for i, (noun, plural) in enumerate(chosen, 1):
-        if plural:
-            q, key = build_adjective_question(adj, noun, None, "type",
-                                              plural=True)
-            placeholder = "type the plural adjective…"
+        pairs = []
+        for nid in adj.get("noun_ids", []):
+            noun = noun_by_id.get(nid)
+            if noun and forms_for(noun, "genitive", "singular"):
+                pairs.append((noun, False))
+        for nid in adj.get("noun_ids_plural", []):
+            noun = noun_by_id.get(nid)
+            if noun and forms_for(noun, "nominative", "plural"):
+                pairs.append((noun, True))
+        if not pairs:
+            return []    # no noun fits the ceiling: the word sits this round out
+        singulars = [p for p in pairs if not p[1]]
+        plurals = [p for p in pairs if p[1]]
+        if is_new:
+            if singulars and plurals:
+                chosen = [random.choice(singulars), random.choice(plurals)]
+            elif len(pairs) >= 2:
+                chosen = random.sample(pairs, 2)
+            else:
+                chosen = pairs[:]
         else:
-            choices = adj.get("sentences") or ["nie-mam"]
-            q, key = build_adjective_question(adj, noun,
-                                              random.choice(choices), "type")
-            placeholder = "type the genitive adjective…"
-        plans.append(({
-            "idx": i,
-            "before": q["before"],
-            "after": q["after"],
-            "label": q["label"],
-            "placeholder": placeholder,
-            "audio": None,
-        }, key))
+            chosen = [random.choice(pairs)]
+        for i, (noun, plural) in enumerate(chosen, 1):
+            if plural:
+                q, key = build_adjective_question(adj, noun, None, "type",
+                                                  plural=True)
+                placeholder = "type the plural adjective…"
+            else:
+                choices = adj.get("sentences") or ["nie-mam"]
+                q, key = build_adjective_question(adj, noun,
+                                                  random.choice(choices), "type")
+                placeholder = "type the genitive adjective…"
+            plans.append(({
+                "idx": i,
+                "before": q["before"],
+                "after": q["after"],
+                "label": q["label"],
+                "placeholder": placeholder,
+                "audio": None,
+            }, key))
+    if is_new:
+        sg_cols = ["masculine", "masculine_inanimate", "feminine", "neuter"]
+        pl_cols = ["masculine_personal", "nonmasculine_personal"]
+        cells = []
+        for number, cols in (("singular", sg_cols), ("plural", pl_cols)):
+            for col in cols:
+                for case in VOCAB_CASES:
+                    forms = (adj["declensions"].get(number, {})
+                             .get(col, {}).get(case) or [])
+                    if forms:
+                        cells.append((f"{number}:{col}:{case}",
+                                      f"{case} {number} {col}", forms))
+        picked = random.sample(cells, min(VOCAB_PARADIGM_CELLS, len(cells)))
+        plans += _paradigm_plans(picked, len(plans) + 1)
     return plans
+
+
+def _vocab_build_card(kind, wid, is_new, noun_by_id, verb_by_id,
+                      adj_by_id, mode):
+    """One picked word's card payload for the browser plus its
+    answer-key entry for the session registry. Returns None when the
+    word has no sensible exercise this round (it sits out). Shared by
+    the day's session and the review drill; mode rides on the
+    registry entry so /api/vocab/answer knows which rules apply."""
+    if kind == "noun":
+        word = noun_by_id[wid]
+        plans = _vocab_noun_plan(word, is_new)
+        if not plans:
+            return None
+        # Every card ships the full paradigm: the introduction
+        # shows the whole table up front, and from the exercise
+        # screen it is one click away. The toggle starts
+        # closed, so a review is still recalled from memory
+        # first — the peek is a study aid, not an auto-reveal.
+        card = {
+            "kind": "noun", "word_id": wid,
+            "word": word["noun"], "english": word["english"],
+            "gender": word["gender"],
+            "cefr": word.get("cefr"), "new": is_new,
+            "declensions": word["declensions"],
+            "exercises": [p for p, _ in plans],
+        }
+        if is_new:
+            card["tags"] = word["tags"]
+            card["band"] = word.get("frequency_band")
+    elif kind == "verb":
+        word = verb_by_id[wid]
+        plans = _vocab_verb_plan(word, is_new)
+        tense = "future" if word["aspect"] == "perfective" else "present"
+        card = {
+            "kind": "verb", "word_id": wid,
+            "word": word["verb"], "english": word["english"],
+            "aspect": word["aspect"],
+            "partner": word.get("perfective") or word.get("imperfective"),
+            "cefr": word.get("cefr"), "new": is_new,
+            "tense": tense,
+            "forms": word[tense],
+            "exercises": [p for p, _ in plans],
+        }
+    else:
+        word = adj_by_id[wid]
+        plans = _vocab_adj_plan(word, is_new, noun_by_id)
+        if not plans:
+            return None
+        card = {
+            "kind": "adjective", "word_id": wid,
+            "word": word["adjective"], "english": word["english"],
+            "cefr": word.get("cefr"), "new": is_new,
+            "declensions": word["declensions"],
+            "exercises": [p for p, _ in plans],
+        }
+    entry = {
+        "mode": mode,
+        "new": is_new,
+        "exercises": {p["idx"]: k for p, k in plans},
+        "answered": {},
+        "all_correct": True,
+    }
+    return card, entry
 
 
 @app.get("/vocab")
@@ -1673,7 +1799,8 @@ def vocab_page():
     """The vocab builder: spaced repetition over the whole deck —
     nouns, verbs and adjectives together. The page ships no data;
     the browser fetches the day's session from
-    /api/vocab/session."""
+    /api/vocab/session (or the review drill from
+    /api/vocab/review)."""
     return render_template("vocab.html")
 
 
@@ -1746,60 +1873,13 @@ def api_vocab_session():
     cards_payload, registry = [], {}
     for kind, wid in picked:
         is_new = (kind, wid) not in cards
-        if kind == "noun":
-            word = noun_by_id[wid]
-            plans = _vocab_noun_plan(word, is_new)
-            if not plans:
-                continue
-            # Every card ships the full paradigm: the introduction
-            # shows the whole table up front, and from the exercise
-            # screen it is one click away. The toggle starts
-            # closed, so a review is still recalled from memory
-            # first — the peek is a study aid, not an auto-reveal.
-            card = {
-                "kind": "noun", "word_id": wid,
-                "word": word["noun"], "english": word["english"],
-                "gender": word["gender"],
-                "cefr": word.get("cefr"), "new": is_new,
-                "declensions": word["declensions"],
-                "exercises": [p for p, _ in plans],
-            }
-            if is_new:
-                card["tags"] = word["tags"]
-                card["band"] = word.get("frequency_band")
-        elif kind == "verb":
-            word = verb_by_id[wid]
-            plans = _vocab_verb_plan(word, is_new)
-            tense = "future" if word["aspect"] == "perfective" else "present"
-            card = {
-                "kind": "verb", "word_id": wid,
-                "word": word["verb"], "english": word["english"],
-                "aspect": word["aspect"],
-                "partner": word.get("perfective") or word.get("imperfective"),
-                "cefr": word.get("cefr"), "new": is_new,
-                "tense": tense,
-                "forms": word[tense],
-                "exercises": [p for p, _ in plans],
-            }
-        else:
-            word = adj_by_id[wid]
-            plans = _vocab_adj_plan(word, is_new, noun_by_id)
-            if not plans:
-                continue
-            card = {
-                "kind": "adjective", "word_id": wid,
-                "word": word["adjective"], "english": word["english"],
-                "cefr": word.get("cefr"), "new": is_new,
-                "declensions": word["declensions"],
-                "exercises": [p for p, _ in plans],
-            }
+        built = _vocab_build_card(kind, wid, is_new, noun_by_id,
+                                  verb_by_id, adj_by_id, "deck")
+        if not built:
+            continue
+        card, entry = built
         cards_payload.append(card)
-        registry[(kind, wid)] = {
-            "new": is_new,
-            "exercises": {p["idx"]: k for p, k in plans},
-            "answered": {},
-            "all_correct": True,
-        }
+        registry[(kind, wid)] = entry
 
     session_id = uuid.uuid4().hex
     VOCAB_SESSIONS[session_id] = registry
@@ -1816,6 +1896,61 @@ def api_vocab_session():
     })
 
 
+@app.get("/api/vocab/review")
+def api_vocab_review():
+    """Free review of the words already in the deck: the user's
+    vocab_cards rows intersected with the in-deck set (the CEFR
+    ceiling applies, same as the day's session), most overdue first,
+    capped at VOCAB_REVIEW_SIZE. Cards are built on the review path
+    (one exercise, no introduction) and registered with mode
+    "review". Answered cards are scheduled like deck cards, so each
+    review rotates the pool. An empty pool is a normal 200 with
+    zero cards, not an error."""
+    user_id = session["user_id"]
+    conn = db.get_db()
+    level = settings.get_settings(conn, user_id)["level"]
+
+    nouns = [n for n in NOUNS if not level or cefr_fits(n.get("cefr"), level)]
+    verbs = [v for v in VERBS
+             if (not level or cefr_fits(v.get("cefr"), level))
+             and verb_drillable(v)]
+    adjectives = [a for a in ADJECTIVES
+                  if not level or cefr_fits(a.get("cefr"), level)]
+    noun_by_id = {n["id"]: n for n in nouns}
+    verb_by_id = {v["id"]: v for v in verbs}
+    adj_by_id = {a["id"]: a for a in adjectives}
+    in_deck = ({("noun", n["id"]) for n in nouns}
+               | {("verb", v["id"]) for v in verbs}
+               | {("adjective", a["id"]) for a in adjectives})
+
+    rows = conn.execute(
+        "SELECT kind, word_id, due FROM vocab_cards"
+        " WHERE user_id = ?", (user_id,)).fetchall()
+    cards = {(r["kind"], r["word_id"]): r for r in rows
+             if (r["kind"], r["word_id"]) in in_deck}
+    picked = sorted(cards, key=lambda kw: (cards[kw]["due"], kw[0], kw[1]))
+    picked = picked[:VOCAB_REVIEW_SIZE]
+
+    cards_payload, registry = [], {}
+    for kind, wid in picked:
+        built = _vocab_build_card(kind, wid, False, noun_by_id,
+                                  verb_by_id, adj_by_id, "review")
+        if not built:
+            continue
+        card, entry = built
+        cards_payload.append(card)
+        registry[(kind, wid)] = entry
+
+    session_id = uuid.uuid4().hex
+    VOCAB_SESSIONS[session_id] = registry
+    return jsonify({
+        "session_id": session_id,
+        "mode": "review",
+        "cards": cards_payload,
+        "stats": {"pool": len(cards)},
+    })
+
+
 @app.post("/api/vocab/answer")
 def api_vocab_answer():
     """POST /api/vocab/answer {session_id, kind, word_id, idx,
@@ -1825,7 +1960,9 @@ def api_vocab_answer():
     once — a miss reveals the answer, and the schedule IS the
     relearning (tomorrow, on the one-day lapse interval). When the
     card's last exercise is answered the SRS row is written: the
-    card's outcome is all-correct-first-try or it isn't."""
+    card's outcome is all-correct-first-try or it isn't. Review
+    cards schedule exactly the same way, so a review pass moves the
+    card out of the most-overdue end of the review pool."""
     data = request.get_json(silent=True) or {}
     state = VOCAB_SESSIONS.get(data.get("session_id"))
     card = (state or {}).get((data.get("kind"), data.get("word_id")))
@@ -1862,9 +1999,12 @@ def api_vocab_answer():
         "sentence": key["sentence"],
     }
     if len(card["answered"]) == len(card["exercises"]):
+        # the schedule is written when the card's last exercise is
+        # answered, in both modes: a review pass advances the card
+        # like a deck pass, so the review pool rotates to fresh words
         sched = _vocab_finalize_card(conn, user_id, data["kind"],
-                                    data["word_id"],
-                                    card["all_correct"], now)
+                                     data["word_id"],
+                                     card["all_correct"], now)
         payload["card_done"] = True
         payload["next_due"] = sched["due"]
         payload["interval"] = sched["interval"]
