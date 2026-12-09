@@ -75,6 +75,7 @@
   <div id="stage">Loading…</div>
 </main>
 
+<script src="/static/js/repeat-queue.js"></script>
 <script>
 // ---------------------------------------------------------------
 // 1. SESSION FETCH
@@ -88,9 +89,8 @@ const stage = document.getElementById("stage");
 const bar = document.getElementById("bar");
 let sid = null;
 let mode = "deck";   // "deck" (the day's session) or "review" (seen words)
-let cards = [];
+let cards = null;    // a RepeatQueue (static/js/repeat-queue.js)
 let paradigmDone = {};   // per card: blanked cell key -> {correct, answer}
-let ci = 0;          // card index
 let ei = 0;          // exercise index within the card
 let totalEx = 0;     // exercises answered
 let firstTry = 0;    // of those, correct on the first attempt
@@ -158,11 +158,12 @@ function updateStats(stats, mode) {
 //    exercise is typed once, revealed, and moved past.
 // ---------------------------------------------------------------
 function renderCard() {
-  const card = cards[ci];
+  const card = cards.current;
   paradigmDone = {};
-  bar.style.width = (ci / cards.length * 100) + "%";
+  bar.style.width = ((cards.total - cards.remaining) / cards.total * 100) + "%";
   document.getElementById("counter").textContent =
-    `Card ${ci + 1} of ${cards.length}` + (card.new ? " · new word" : " · review");
+    `Card ${cards.total - cards.remaining + 1} of ${cards.total}` +
+    (card.repeat ? " · repeat" : card.new ? " · new word" : " · review");
   if (card.new) renderIntro(card);
   else { ei = 0; renderExercise(card); }
 }
@@ -307,8 +308,8 @@ function renderParadigm(card, ex) {
     </table>`;
   }
   document.getElementById("counter").textContent =
-    `Card ${ci + 1} of ${cards.length}` +
-    (card.new ? ` · new word · paradigm: ${ex.label}` : " · review");
+    `Card ${cards.total - cards.remaining + 1} of ${cards.total}` +
+    (card.repeat ? " · repeat" : card.new ? ` · new word · paradigm: ${ex.label}` : " · review");
   stage.innerHTML = `
     <p class="hint">(${card.english}: <b>${card.word}</b>) · ${ex.label}</p>
     <p class="peek"><a id="peek">${peekLabel(card)}</a></p>
@@ -324,7 +325,13 @@ function renderParadigm(card, ex) {
     if (input.disabled || inFlight) return;
     inFlight = true;
     input.disabled = true;
-    const result = await answer(card, ex, input.value);
+    // Repeats never go back to the server: the exercise was already
+    // answered and scheduled once, and the answer is no longer secret,
+    // so the repeat is checked locally against the cached answer.
+    const result = card.repeat
+      ? { correct: normalizeAnswer(input.value) === normalizeAnswer(ex.answer),
+          answer: ex.answer, sentence: ex.sentence }
+      : await answer(card, ex, input.value);
     reveal(card, ex, result, input.value);
   };
   input.addEventListener("keydown", e => { if (e.key === "Enter") submit(); });
@@ -337,8 +344,10 @@ function renderExercise(card) {
   const prompt = `${ex.before} ${blank}${ex.after ? " " + ex.after : ""}`;
   const hint = `(${card.english}: <b>${card.word}</b>) · ${ex.label}`;
   document.getElementById("counter").textContent =
-    `Card ${ci + 1} of ${cards.length}` +
-    (card.new ? ` · new word · exercise ${ei + 1} of ${card.exercises.length}` : " · review");
+    `Card ${cards.total - cards.remaining + 1} of ${cards.total}` +
+    (card.repeat ? " · repeat"
+      : card.new ? ` · new word · exercise ${ei + 1} of ${card.exercises.length}`
+      : " · review");
 
   stage.innerHTML = `
     <p class="prompt">${prompt}</p>
@@ -356,7 +365,12 @@ function renderExercise(card) {
     if (input.disabled || inFlight) return;
     inFlight = true;
     input.disabled = true;
-    const result = await answer(card, ex, input.value);
+    // Repeats are checked locally (see renderParadigm's submit):
+    // the server already recorded this exercise on its first try.
+    const result = card.repeat
+      ? { correct: normalizeAnswer(input.value) === normalizeAnswer(ex.answer),
+          answer: ex.answer, sentence: ex.sentence }
+      : await answer(card, ex, input.value);
     reveal(card, ex, result, input.value);
   };
   input.addEventListener("keydown", e => { if (e.key === "Enter") submit(); });
@@ -364,10 +378,17 @@ function renderExercise(card) {
 
 function reveal(card, ex, result, picked) {
   const ok = result.correct;
-  totalEx++;
-  if (ok) firstTry++;
-  todayAnswered++; if (ok) todayCorrect++;
-  updateTodayChip();
+  // Cache the revealed answer/sentence: a repeat of this exercise
+  // checks locally against these and never re-POSTs.
+  ex.answer = result.answer;
+  ex.sentence = result.sentence;
+  if (card.repeat) ex.repOk = ok; else ex.firstOk = ok;
+  if (!card.repeat) {          // first attempts are the only ones scored
+    totalEx++;
+    if (ok) firstTry++;
+    todayAnswered++; if (ok) todayCorrect++;
+    updateTodayChip();
+  }
 
   const input = document.getElementById("response");
   input.classList.add(ok ? "correct" : "wrong");
@@ -409,8 +430,23 @@ function reveal(card, ex, result, picked) {
     advanced = true;
     document.removeEventListener("keydown", enterToAdvance);
     ei++;
-    if (ei < card.exercises.length) renderExercise(card);
-    else { ci++; cards[ci] ? renderCard() : renderSummary(); }
+    if (ei < card.exercises.length) { renderExercise(card); return; }
+    // Card finished. A first pass with any missed exercise sends a
+    // repeat card — only the missed exercises — to the back of the
+    // queue, so misses come back at the end (drill.html's queue does
+    // the same for questions). Repeats are client-side only: the SRS
+    // row was already written when the card's last exercise was
+    // answered for real.
+    cards.take();
+    if (!card.repeat) {
+      const missed = card.exercises.filter(e => e.firstOk === false);
+      if (missed.length)
+        cards.requeue({ ...card, repeat: true, new: false, exercises: missed });
+    } else if (card.exercises.some(e => !e.repOk)) {
+      card.exercises.forEach(e => { e.repOk = false; });
+      cards.requeue(card);
+    }
+    cards.done ? renderSummary() : renderCard();
   };
   next.addEventListener("click", advance);
   next.focus();
@@ -450,11 +486,10 @@ fetch("/api/progress").then(r => r.json()).then(pr => {
 function startSession(data) {
   sid = data.session_id;
   mode = data.mode || "deck";
-  cards = data.cards;
-  ci = 0;
+  cards = new RepeatQueue(data.cards);
   ei = 0;
   updateStats(data.stats, mode);
-  if (!cards.length) {
+  if (cards.done) {
     stage.innerHTML = mode === "review"
       ? `<p class="hint">Nothing to review yet. Start today's session first.</p>`
       : `<p class="hint">Nothing due right now — come back tomorrow,

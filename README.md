@@ -27,7 +27,8 @@ phrases to follow) and
 **Culture** (reading pages whose text becomes their own quiz, starting
 with Tuwim's poem *Lokomotywa*, in the public domain since 2024) and
 **Vocab** (spaced repetition over the whole deck — nouns, verbs and
-adjectives together: due cards first, then new words a few at a time).
+adjectives together: due cards first, then new words a few at a time,
+plus a free review drill over the words already started).
 
 
 **Code: MIT** (see [LICENSE](LICENSE)) · **Data: CC BY-SA 3.0** (see
@@ -66,7 +67,9 @@ adjectives together: due cards first, then new words a few at a time).
   plus the word's own paradigm: a declension table for nouns and
   adjectives, the aspect's own tense table for verbs — then their
   exercises; reviews recall from memory, with the full table one
-  click away. Words with authored sentences serve them — all of
+  click away. New cards also get a paradigm test: three cells of the
+  word's own table (declension or conjugation) are blanked and typed
+  in. Words with authored sentences serve them — all of
   them on the introduction round, one random pick on a review —
   and the rest fall back to the drill engine, a random frame the
   engine itself says fits the word (singular-only words never draw
@@ -87,7 +90,11 @@ adjectives together: due cards first, then new words a few at a time).
   with day granularity and binary grading; the state lives in
   `vocab_cards` keyed by user, kind and word id (absence of a
   row = "new"). Sessions are 20 cards, 10 new per session; answers
-  update the same scoreboard facts as drill answers.
+  update the same scoreboard facts as drill answers. The page also
+  offers a free review drill (`GET /api/vocab/review`) over the
+  words already started: most overdue first, 10 cards, one exercise
+  each. Review answers schedule the card exactly like deck answers,
+  so each review rotates the pool to less-overdue words.
 - **Culture pages**: reading pages (`/culture/<slug>`) with the text,
   a Polish description, an English glossary, and a fill-in-the-blank
   quiz generated from that same text: a line of the reading with one
@@ -122,14 +129,14 @@ settings.py                 stored settings: level ceiling, answer goals
 schema.sql                  word_progress / daily_activity / user_settings /
                             vocab_cards (spaced-repetition state,
                             keyed user, kind, word id)
-data/nouns_mvp_sample.json   844 nouns with full declensions (MVP sample,
+data/nouns_mvp_sample.json   979 nouns with full declensions (MVP sample,
                             a larger set is planned)
-data/verbs_mvp_sample.json   166 verb records: aspect pairs stored as
-                            separate entries (96 imperfective +
+data/verbs_mvp_sample.json   261 verb records: aspect pairs stored as
+                            separate entries (191 imperfective +
                             70 perfective), with present/future
                             conjugations, gendered past tense,
                             and the 2sg imperative
-data/adjectives_mvp_sample.json  161 adjectives with full declensions
+data/adjectives_mvp_sample.json  239 adjectives with full declensions
                             (singular × 4 gender columns, plural ×
                             2 class columns, 7 cases each) and two
                             curated noun-pair lists: noun_ids for the
@@ -176,7 +183,8 @@ templates/home.html         landing page (tabs: grammar / time / culture /
                             dictation / vocab, plus progress scoreboard)
 templates/drill.html        the drill page (fetches /api/quiz client-side)
 templates/vocab.html        the spaced-repetition player (fetches
-                            /api/vocab/session client-side)
+                            /api/vocab/session or /api/vocab/review
+                            client-side)
 templates/culture.html      one culture item: the text, glossary, quiz link
 templates/settings.html     level + goals form (classic POST + redirect)
 templates/references/       one reference panel per drill (TODO placeholders)
@@ -330,7 +338,8 @@ the older records until they are enriched.
 - `POST /api/answer` — `{quiz_id, question_id, response}` →
   `{correct, answer, sentence}`.
 - `GET /vocab` — the spaced-repetition player (no data in the page;
-  the browser fetches the session).
+  the browser fetches the session). `GET /vocab?mode=review` opens
+  the player straight into the review drill.
 - `GET /api/vocab/session` — the day's session across nouns, verbs
   and adjectives: due cards first (most overdue first), then new
   words — nouns by frequency rank, verbs and adjectives by CEFR
@@ -338,6 +347,12 @@ the older records until they are enriched.
   new. Cards carry their sentences but never the answers; those
   live in a server-side registry, like a quiz's. The response
   also reports the deck stats (`deck`, `due`, `new`, `learning`).
+- `GET /api/vocab/review` — the review drill over the words the user
+  has already started (their `vocab_cards` rows, gated by the CEFR
+  ceiling like the deck): most overdue first, capped at 10 cards,
+  one exercise each, no introductions. Same payload shape as a
+  session, plus `mode: "review"` and a `pool` stat; an empty pool is
+  a 200 with zero cards.
 - `POST /api/vocab/answer` — `{session_id, kind, word_id, idx,
   response}` →
   `{correct, answer, sentence}`; when the card's last exercise is
@@ -346,6 +361,8 @@ the older records until they are enriched.
   (all-correct-first-try or not). Each exercise is answered exactly
   once: a miss reveals the answer, and the schedule is the
   relearning. Unknown session/card/exercise 404s; a repeat answer 400s.
+  Review-session cards schedule identically, so the review pool
+  rotates.
 
 ## Adding a new case section
 

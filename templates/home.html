@@ -49,7 +49,7 @@
 <body>
 <main class="wrap">
   <h1>Polish Grammar <span class="tag">gramatyka</span></h1>
-  <p class="page-subtitle">Grammar and exercises for 1,171 words: 844 nouns, 161 adjectives, and 166 verbs.</p>
+  <p class="page-subtitle">Grammar and exercises for {{ words + adjectives + verbs }} words: {{ words }} nouns, {{ adjectives }} adjectives, and {{ verbs }} verbs.</p>
 
   <!-- Scoreboard: every number here is DERIVED at read time from
        the facts in SQLite. Nothing below is stored as a number. -->
@@ -348,6 +348,12 @@
           sentences serve them; the rest draw a drill-engine
           sentence in a case that fits them.
         </p>
+        <div class="drills" style="grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); margin-bottom: 10px;">
+          <a class="stat"><b>{{ v.deck }}</b><small>words in the deck</small></a>
+          <a class="stat"><b>{{ v.due }}</b><small>due now</small></a>
+          <a class="stat"><b>{{ v.new }}</b><small>not started</small></a>
+          <a class="stat"><b>{{ v.learning }}</b><small>learning</small></a>
+        </div>
         <div class="drills">
           <a href="/vocab">Start today's session <small>due cards first, then new words · 20 cards, 10 new</small></a>
           <a href="/vocab?mode=review">Review seen words <small>free drill over the words you have started · 10 cards, most overdue first</small></a>

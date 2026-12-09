@@ -2208,5 +2208,1091 @@
     "person": "wy",
     "tense": "future",
     "audio": null
+  },
+  {
+    "verb_id": 292,
+    "idx": 1,
+    "sentence": "Ty ___ tę osobę.",
+    "answers": [
+      "identyfikujesz"
+    ],
+    "person": "ty",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 292,
+    "idx": 2,
+    "sentence": "Ja ___ sprawę.",
+    "answers": [
+      "identyfikuję"
+    ],
+    "person": "ja",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 293,
+    "idx": 1,
+    "sentence": "On mi bardzo ___.",
+    "answers": [
+      "imponuje"
+    ],
+    "person": "on",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 293,
+    "idx": 2,
+    "sentence": "Ty mi też ___.",
+    "answers": [
+      "imponujesz"
+    ],
+    "person": "ty",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 294,
+    "idx": 1,
+    "sentence": "Plotka ___ po mieście.",
+    "answers": [
+      "krąży"
+    ],
+    "person": "on",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 294,
+    "idx": 2,
+    "sentence": "Rumory ___ w biurze.",
+    "answers": [
+      "krążą"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 295,
+    "idx": 1,
+    "sentence": "On nigdy nie ___.",
+    "answers": [
+      "kłamie"
+    ],
+    "person": "on",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 295,
+    "idx": 2,
+    "sentence": "Oni często ___.",
+    "answers": [
+      "kłamią"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 296,
+    "idx": 1,
+    "sentence": "Samolot właśnie ___.",
+    "answers": [
+      "ląduje"
+    ],
+    "person": "on",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 296,
+    "idx": 2,
+    "sentence": "My ___ za dwie minuty.",
+    "answers": [
+      "lądujemy"
+    ],
+    "person": "my",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 297,
+    "idx": 1,
+    "sentence": "Wojsko ___ sąsiedni kraj.",
+    "answers": [
+      "najeżdża"
+    ],
+    "person": "on",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 297,
+    "idx": 2,
+    "sentence": "___ nas wrogowie.",
+    "answers": [
+      "najeżdżają"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 298,
+    "idx": 1,
+    "sentence": "Przewodnik ___ grupę.",
+    "answers": [
+      "oprowadza"
+    ],
+    "person": "on",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 298,
+    "idx": 2,
+    "sentence": "Ja ___ gości po muzeum.",
+    "answers": [
+      "oprowadzam"
+    ],
+    "person": "ja",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 299,
+    "idx": 1,
+    "sentence": "Kelner ___ kawę.",
+    "answers": [
+      "podaje"
+    ],
+    "person": "on",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 299,
+    "idx": 2,
+    "sentence": "Ty mi ___ sól.",
+    "answers": [
+      "podajesz"
+    ],
+    "person": "ty",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 300,
+    "idx": 1,
+    "sentence": "Ty ___ zupę.",
+    "answers": [
+      "podgrzewasz"
+    ],
+    "person": "ty",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 300,
+    "idx": 2,
+    "sentence": "My ___ obiad.",
+    "answers": [
+      "podgrzewamy"
+    ],
+    "person": "my",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 301,
+    "idx": 1,
+    "sentence": "On mi ___ pieniądze.",
+    "answers": [
+      "pożycza"
+    ],
+    "person": "on",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 301,
+    "idx": 2,
+    "sentence": "Ty ___ mi długopis.",
+    "answers": [
+      "pożyczasz"
+    ],
+    "person": "ty",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 302,
+    "idx": 1,
+    "sentence": "Ona ___ dziecko.",
+    "answers": [
+      "przytula"
+    ],
+    "person": "on",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 302,
+    "idx": 2,
+    "sentence": "My ___ się do siebie.",
+    "answers": [
+      "przytulamy"
+    ],
+    "person": "my",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 303,
+    "idx": 1,
+    "sentence": "Ty ___ do drzwi.",
+    "answers": [
+      "pukasz"
+    ],
+    "person": "ty",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 303,
+    "idx": 2,
+    "sentence": "Ktoś ___ głośno.",
+    "answers": [
+      "puka"
+    ],
+    "person": "on",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 304,
+    "idx": 1,
+    "sentence": "On ___ zwierzę.",
+    "answers": [
+      "rani"
+    ],
+    "person": "on",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 304,
+    "idx": 2,
+    "sentence": "Nie ___ innych ludzi.",
+    "answers": [
+      "ranisz"
+    ],
+    "person": "ty",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 305,
+    "idx": 1,
+    "sentence": "Ja zawsze ___.",
+    "answers": [
+      "spieszę się",
+      "spieszę"
+    ],
+    "person": "ja",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 305,
+    "idx": 2,
+    "sentence": "Ty też ___.",
+    "answers": [
+      "spieszysz się",
+      "spieszysz"
+    ],
+    "person": "ty",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 306,
+    "idx": 1,
+    "sentence": "Palenie ___ zdrowiu.",
+    "answers": [
+      "szkodzi"
+    ],
+    "person": "on",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 306,
+    "idx": 2,
+    "sentence": "Oni ___ środowisku.",
+    "answers": [
+      "szkodzą"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 307,
+    "idx": 1,
+    "sentence": "On ___ dziecko za rękę.",
+    "answers": [
+      "trzyma"
+    ],
+    "person": "on",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 307,
+    "idx": 2,
+    "sentence": "My ___ się razem.",
+    "answers": [
+      "trzymamy"
+    ],
+    "person": "my",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 308,
+    "idx": 1,
+    "sentence": "My ___ z tym projektem.",
+    "answers": [
+      "wiążemy się",
+      "wiążemy"
+    ],
+    "person": "my",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 308,
+    "idx": 2,
+    "sentence": "Oni ___ z tą firmą.",
+    "answers": [
+      "wiążą się",
+      "wiążą"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 309,
+    "idx": 1,
+    "sentence": "On ___ mi drogę.",
+    "answers": [
+      "wskazuje"
+    ],
+    "person": "on",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 309,
+    "idx": 2,
+    "sentence": "Ty ___ każdy szczegół.",
+    "answers": [
+      "wskazujesz"
+    ],
+    "person": "ty",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 310,
+    "idx": 1,
+    "sentence": "Profesor ___ na uniwersytecie.",
+    "answers": [
+      "wykłada"
+    ],
+    "person": "on",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 310,
+    "idx": 2,
+    "sentence": "Ja ___ o historii.",
+    "answers": [
+      "wykładam"
+    ],
+    "person": "ja",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 311,
+    "idx": 1,
+    "sentence": "On ___ nowe pomysły.",
+    "answers": [
+      "wymyśla"
+    ],
+    "person": "on",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 311,
+    "idx": 2,
+    "sentence": "My ___ dobre rozwiązania.",
+    "answers": [
+      "wymyślamy"
+    ],
+    "person": "my",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 312,
+    "idx": 1,
+    "sentence": "Ja ___ po górach.",
+    "answers": [
+      "wędruję"
+    ],
+    "person": "ja",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 312,
+    "idx": 2,
+    "sentence": "Oni ___ po lesie.",
+    "answers": [
+      "wędrują"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 313,
+    "idx": 1,
+    "sentence": "My ___ pieniądze na wycieczkę.",
+    "answers": [
+      "zbieramy"
+    ],
+    "person": "my",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 313,
+    "idx": 2,
+    "sentence": "Ona ___ kwiaty w ogrodzie.",
+    "answers": [
+      "zbiera"
+    ],
+    "person": "on",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 314,
+    "idx": 1,
+    "sentence": "Ja ___ do celu.",
+    "answers": [
+      "zmierzam"
+    ],
+    "person": "ja",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 314,
+    "idx": 2,
+    "sentence": "Oni ___ na południe.",
+    "answers": [
+      "zmierzają"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 315,
+    "idx": 1,
+    "sentence": "On ___ często.",
+    "answers": [
+      "żartuje"
+    ],
+    "person": "on",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 315,
+    "idx": 2,
+    "sentence": "My ___ z tego.",
+    "answers": [
+      "żartujemy"
+    ],
+    "person": "my",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 101,
+    "idx": 1,
+    "sentence": "Ty ___ sąsiada jutro.",
+    "answers": [
+      "przeprosisz"
+    ],
+    "person": "ty",
+    "tense": "future",
+    "audio": null
+  },
+  {
+    "verb_id": 101,
+    "idx": 2,
+    "sentence": "Ja ___ kolegę za spóźnienie.",
+    "answers": [
+      "przeproszę"
+    ],
+    "person": "ja",
+    "tense": "future",
+    "audio": null
+  },
+  {
+    "verb_id": 102,
+    "idx": 1,
+    "sentence": "On ___ do południa.",
+    "answers": [
+      "prześpi"
+    ],
+    "person": "on",
+    "tense": "future",
+    "audio": null
+  },
+  {
+    "verb_id": 102,
+    "idx": 2,
+    "sentence": "My ___ całą noc.",
+    "answers": [
+      "prześpimy"
+    ],
+    "person": "my",
+    "tense": "future",
+    "audio": null
+  },
+  {
+    "verb_id": 103,
+    "idx": 1,
+    "sentence": "Ja ___ za kawę.",
+    "answers": [
+      "płacę"
+    ],
+    "person": "ja",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 103,
+    "idx": 2,
+    "sentence": "Ty ___ rachunek.",
+    "answers": [
+      "płacisz"
+    ],
+    "person": "ty",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 104,
+    "idx": 1,
+    "sentence": "Ja ___ na krześle.",
+    "answers": [
+      "siedzę"
+    ],
+    "person": "ja",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 104,
+    "idx": 2,
+    "sentence": "Oni ___ na kanapie.",
+    "answers": [
+      "siedzą"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 105,
+    "idx": 1,
+    "sentence": "Ja ___ bardzo dobrze.",
+    "answers": [
+      "śpię"
+    ],
+    "person": "ja",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 105,
+    "idx": 2,
+    "sentence": "Dziecko ___ w łóżeczku.",
+    "answers": [
+      "śpi"
+    ],
+    "person": "on",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 106,
+    "idx": 1,
+    "sentence": "Ja ___ w kolejce.",
+    "answers": [
+      "stoję"
+    ],
+    "person": "ja",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 106,
+    "idx": 2,
+    "sentence": "Oni ___ przy oknie.",
+    "answers": [
+      "stoją"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 107,
+    "idx": 1,
+    "sentence": "Ja ___ z domu o ósmej.",
+    "answers": [
+      "wychodzę"
+    ],
+    "person": "ja",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 107,
+    "idx": 2,
+    "sentence": "Ona ___ do pracy pieszo.",
+    "answers": [
+      "wychodzi"
+    ],
+    "person": "on",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 108,
+    "idx": 1,
+    "sentence": "Ty ___ do mamy wieczorem.",
+    "answers": [
+      "zadzwonisz"
+    ],
+    "person": "ty",
+    "tense": "future",
+    "audio": null
+  },
+  {
+    "verb_id": 108,
+    "idx": 2,
+    "sentence": "My ___ jutro rano.",
+    "answers": [
+      "zadzwonimy"
+    ],
+    "person": "my",
+    "tense": "future",
+    "audio": null
+  },
+  {
+    "verb_id": 109,
+    "idx": 1,
+    "sentence": "Ja ___ pizzę na wynos.",
+    "answers": [
+      "zamówię"
+    ],
+    "person": "ja",
+    "tense": "future",
+    "audio": null
+  },
+  {
+    "verb_id": 109,
+    "idx": 2,
+    "sentence": "Oni ___ obiad w restauracji.",
+    "answers": [
+      "zamówią"
+    ],
+    "person": "oni",
+    "tense": "future",
+    "audio": null
+  },
+  {
+    "verb_id": 110,
+    "idx": 1,
+    "sentence": "Ja ___ kolegę na kawę.",
+    "answers": [
+      "zaproszę"
+    ],
+    "person": "ja",
+    "tense": "future",
+    "audio": null
+  },
+  {
+    "verb_id": 110,
+    "idx": 2,
+    "sentence": "Ty ___ siostrę na urodziny.",
+    "answers": [
+      "zaprosisz"
+    ],
+    "person": "ty",
+    "tense": "future",
+    "audio": null
+  },
+  {
+    "verb_id": 111,
+    "idx": 1,
+    "sentence": "Ja ___ za bilet.",
+    "answers": [
+      "zapłacę"
+    ],
+    "person": "ja",
+    "tense": "future",
+    "audio": null
+  },
+  {
+    "verb_id": 111,
+    "idx": 2,
+    "sentence": "On ___ rachunek kartą.",
+    "answers": [
+      "zapłaci"
+    ],
+    "person": "on",
+    "tense": "future",
+    "audio": null
+  },
+  {
+    "verb_id": 112,
+    "idx": 1,
+    "sentence": "Ja ___ na łóżku.",
+    "answers": [
+      "leżę"
+    ],
+    "person": "ja",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 112,
+    "idx": 2,
+    "sentence": "Kot ___ na kanapie.",
+    "answers": [
+      "leży"
+    ],
+    "person": "on",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 113,
+    "idx": 1,
+    "sentence": "Ja ___ pływać.",
+    "answers": [
+      "nauczę się",
+      "nauczę"
+    ],
+    "person": "ja",
+    "tense": "future",
+    "audio": null
+  },
+  {
+    "verb_id": 113,
+    "idx": 2,
+    "sentence": "Oni ___ grać na gitarze.",
+    "answers": [
+      "nauczą się",
+      "nauczą"
+    ],
+    "person": "oni",
+    "tense": "future",
+    "audio": null
+  },
+  {
+    "verb_id": 114,
+    "idx": 1,
+    "sentence": "Ja ___ ten film jutro.",
+    "answers": [
+      "obejrzę"
+    ],
+    "person": "ja",
+    "tense": "future",
+    "audio": null
+  },
+  {
+    "verb_id": 114,
+    "idx": 2,
+    "sentence": "Ty ___ cały serial.",
+    "answers": [
+      "obejrzysz"
+    ],
+    "person": "ty",
+    "tense": "future",
+    "audio": null
+  },
+  {
+    "verb_id": 115,
+    "idx": 1,
+    "sentence": "Ja ___ na obraz.",
+    "answers": [
+      "patrzę"
+    ],
+    "person": "ja",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 115,
+    "idx": 2,
+    "sentence": "Oni ___ przez okno.",
+    "answers": [
+      "patrzą"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 117,
+    "idx": 1,
+    "sentence": "Ja ___ książkę na półkę.",
+    "answers": [
+      "położę"
+    ],
+    "person": "ja",
+    "tense": "future",
+    "audio": null
+  },
+  {
+    "verb_id": 117,
+    "idx": 2,
+    "sentence": "Ty ___ to tutaj.",
+    "answers": [
+      "położysz"
+    ],
+    "person": "ty",
+    "tense": "future",
+    "audio": null
+  },
+  {
+    "verb_id": 118,
+    "idx": 1,
+    "sentence": "Ja ___ walca.",
+    "answers": [
+      "tańczę"
+    ],
+    "person": "ja",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 118,
+    "idx": 2,
+    "sentence": "Ona ___ bardzo dobrze.",
+    "answers": [
+      "tańczy"
+    ],
+    "person": "on",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 119,
+    "idx": 1,
+    "sentence": "Ja ___ języka polskiego.",
+    "answers": [
+      "uczę się",
+      "uczę"
+    ],
+    "person": "ja",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 119,
+    "idx": 2,
+    "sentence": "Oni ___ razem do egzaminu.",
+    "answers": [
+      "uczą się",
+      "uczą"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 121,
+    "idx": 1,
+    "sentence": "Ja ___ zęby rano.",
+    "answers": [
+      "myję"
+    ],
+    "person": "ja",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 121,
+    "idx": 2,
+    "sentence": "Ty ___ naczynia po obiedzie.",
+    "answers": [
+      "myjesz"
+    ],
+    "person": "ty",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 122,
+    "idx": 1,
+    "sentence": "Ja ___ to jeszcze raz.",
+    "answers": [
+      "przeżyję"
+    ],
+    "person": "ja",
+    "tense": "future",
+    "audio": null
+  },
+  {
+    "verb_id": 122,
+    "idx": 2,
+    "sentence": "Oni ___ trudny czas.",
+    "answers": [
+      "przeżyją"
+    ],
+    "person": "oni",
+    "tense": "future",
+    "audio": null
+  },
+  {
+    "verb_id": 123,
+    "idx": 1,
+    "sentence": "Ja ___ samochód w weekend.",
+    "answers": [
+      "umyję"
+    ],
+    "person": "ja",
+    "tense": "future",
+    "audio": null
+  },
+  {
+    "verb_id": 123,
+    "idx": 2,
+    "sentence": "Ty ___ okna.",
+    "answers": [
+      "umyjesz"
+    ],
+    "person": "ty",
+    "tense": "future",
+    "audio": null
+  },
+  {
+    "verb_id": 124,
+    "idx": 1,
+    "sentence": "Ja ___ długo i szczęśliwie.",
+    "answers": [
+      "żyję"
+    ],
+    "person": "ja",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 124,
+    "idx": 2,
+    "sentence": "Oni ___ w zgodzie.",
+    "answers": [
+      "żyją"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 125,
+    "idx": 1,
+    "sentence": "Ja ___ jeździć na rowerze.",
+    "answers": [
+      "umiem"
+    ],
+    "person": "ja",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 125,
+    "idx": 2,
+    "sentence": "Ona ___ dobrze gotować.",
+    "answers": [
+      "umie"
+    ],
+    "person": "on",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 126,
+    "idx": 1,
+    "sentence": "Ja ___ książkę na stole.",
+    "answers": [
+      "kładę"
+    ],
+    "person": "ja",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 126,
+    "idx": 2,
+    "sentence": "Oni ___ rzeczy na łóżko.",
+    "answers": [
+      "kładą"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "audio": null
+  },
+  {
+    "verb_id": 127,
+    "idx": 1,
+    "sentence": "Ja ___ ci to jutro.",
+    "answers": [
+      "pokażę"
+    ],
+    "person": "ja",
+    "tense": "future",
+    "audio": null
+  },
+  {
+    "verb_id": 127,
+    "idx": 2,
+    "sentence": "Ty ___ mi swoje zdjęcie.",
+    "answers": [
+      "pokażesz"
+    ],
+    "person": "ty",
+    "tense": "future",
+    "audio": null
   }
 ]

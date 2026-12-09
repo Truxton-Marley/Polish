@@ -74,6 +74,7 @@
   <div id="stage">Loading…</div>
 </main>
 
+<script src="/static/js/repeat-queue.js"></script>
 <script>
 // ---------------------------------------------------------------
 // 1. QUIZ FETCH
@@ -137,7 +138,7 @@ const bar = document.getElementById("bar");
 let score = 0;      // answers correct on the FIRST attempt
 let quizLength = 0;
 let quizId = null;
-let queue = [];
+let queue = null;   // a RepeatQueue (static/js/repeat-queue.js)
 // Today's running total, across ALL drills (primed from
 // /api/progress on load, then incremented locally per answer:
 // the server already told us `correct`, so no refetch needed).
@@ -149,14 +150,14 @@ function updateTodayChip() {
 }
 
 function renderQuestion() {
-  const q = queue[0];
+  const q = queue.current;
   const nounCell = `<span class="blank" id="blank">___</span>`;
   const prompt = `${q.before} ${nounCell}${q.after ? " " + q.after : ""}`;
   const hint = `(${q.english}: <b>${q.noun}</b>) · ${q.label}`;
 
-  bar.style.width = ((quizLength - queue.length) / quizLength * 100) + "%";
+  bar.style.width = ((queue.total - queue.remaining) / queue.total * 100) + "%";
   document.getElementById("counter").textContent =
-    `Question ${quizLength - queue.length + 1} of ${quizLength}` + (q.attempted ? " · repeat" : "");
+    `Question ${queue.total - queue.remaining + 1} of ${queue.total}` + (q.attempted ? " · repeat" : "");
 
   if (q.type === "choice") {
     stage.innerHTML = `
@@ -211,7 +212,7 @@ function renderQuestion() {
 
 // One function for both formats: apply the server's verdict.
 function revealAnswer(result, picked) {
-  const q = queue[0];
+  const q = queue.current;
   q.answer = result.answer;       // cache for the repeat's live check
   q.sentence = result.sentence;
   const ok = result.correct;
@@ -266,12 +267,8 @@ function revealAnswer(result, picked) {
     if (advanced) return;
     advanced = true;
     document.removeEventListener("keydown", enterToAdvance);
-    const answered = queue.shift();
-    if (!ok) {                      // wrong: mark and requeue at the back
-      answered.attempted = true;
-      queue.push(answered);
-    }
-    queue.length ? renderQuestion() : renderResults();
+    queue.advance(ok);   // wrong answers are requeued at the back by the queue
+    queue.done ? renderResults() : renderQuestion();
   };
   next.addEventListener("click", advance);
 
@@ -301,7 +298,7 @@ function renderResults() {
 
 // Keyboard shortcuts: pressing 1–4 answers a multiple-choice question.
 document.addEventListener("keydown", (e) => {
-  const q = queue[0];
+  const q = queue.current;
   if (!q || q.type !== "choice") return;
   const btns = stage.querySelectorAll("button.option");
   const idx = parseInt(e.key, 10) - 1;
@@ -339,7 +336,7 @@ fetchQuiz().then(data => {
   document.querySelector(".subtitle").textContent = CULTURE_MODE
     ? `Fill in the missing words · questions taken from the text you just read.`
     : `Fill in the ${CASE_EN.toLowerCase()} · drill: ${QUIZ_TAGS.split(",").join(", ")}.`;
-  queue = data.questions.map(q => ({ ...q, attempted: false }));
+  queue = new RepeatQueue(data.questions.map(q => ({ ...q, attempted: false })));
   renderQuestion();
 }).catch(err => {
   stage.innerHTML = `<p class="feedback bad">Could not load the quiz: ${err.message}</p>`;

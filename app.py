@@ -93,7 +93,7 @@ with open("data/dictation_mvp_sample.json", encoding="utf-8") as f:
 # conjugated form; the tense field says which of the record's two
 # tenses the sentence lives in) and an adjective file (case and
 # number name the agreement cell; noun_id names the agreed noun).
-with open("data/vocab_sentences_mvp_sample.json", encoding="utf-8") as f:
+with open("data/vocab_sentences_nouns_mvp_sample.json", encoding="utf-8") as f:
     VOCAB_SENTENCES = json.load(f)
 VOCAB_BY_NOUN = {}
 for _s in VOCAB_SENTENCES:
@@ -1856,7 +1856,6 @@ def api_vocab_session():
         new_queue("adjective", adj_by_id,
                   lambda a: (CEFR_ORDER.get(a.get("cefr"), 99), a["id"])),
     ]
-    new_total = sum(len(q) for q in queues)
     # Round-robin across the three kinds: noun, verb, adjective,
     # noun, verb... so the day's new words meet all three parts of
     # speech instead of draining one queue at a time.
@@ -1886,13 +1885,7 @@ def api_vocab_session():
     return jsonify({
         "session_id": session_id,
         "cards": cards_payload,
-        "stats": {
-            "deck": len(nouns) + len(verbs) + len(adjectives),
-            "due": len(due_keys),
-            "new": new_total,
-            "learning": (len(nouns) + len(verbs) + len(adjectives)
-                         - len(due_keys) - new_total),
-        },
+        "stats": vocab_counts(conn, user_id),
     })
 
 
@@ -2052,11 +2045,43 @@ def settings_save():
     return redirect("/settings?saved=1")
 
 
+def vocab_counts(conn, user_id):
+    """Deck size and card counts for the vocab deck at the user's level —
+    the same numbers /api/vocab/session reports, so the home page and
+    the drill always agree."""
+    level = settings.get_settings(conn, user_id)["level"]
+    nouns = [n for n in NOUNS if not level or cefr_fits(n.get("cefr"), level)]
+    verbs = [v for v in VERBS
+             if (not level or cefr_fits(v.get("cefr"), level))
+             and verb_drillable(v)]
+    adjectives = [a for a in ADJECTIVES
+                  if not level or cefr_fits(a.get("cefr"), level)]
+    deck = len(nouns) + len(verbs) + len(adjectives)
+    in_deck = ({("noun", n["id"]) for n in nouns}
+               | {("verb", v["id"]) for v in verbs}
+               | {("adjective", a["id"]) for a in adjectives})
+    rows = conn.execute(
+        "SELECT kind, word_id, due FROM vocab_cards WHERE user_id = ?",
+        (user_id,)).fetchall()
+    card_keys = {(r["kind"], r["word_id"]) for r in rows
+                 if (r["kind"], r["word_id"]) in in_deck}
+    today = date.today().isoformat()
+    due = sum(1 for r in rows
+              if (r["kind"], r["word_id"]) in card_keys and r["due"] <= today)
+    new = deck - len(card_keys)
+    return {"deck": deck, "due": due, "new": new,
+            "learning": len(card_keys) - due}
+
+
 @app.get("/")
 def home():
-    p = progress.get_progress(db.get_db(), session["user_id"], len(NOUNS))
-    s = settings.get_settings(db.get_db(), session["user_id"])
-    return render_template("home.html", p=p, s=s, culture=CULTURE,
+    conn = db.get_db()
+    p = progress.get_progress(conn, session["user_id"], len(NOUNS))
+    s = settings.get_settings(conn, session["user_id"])
+    v = vocab_counts(conn, session["user_id"])
+    return render_template("home.html", p=p, s=s, v=v,
+                           words=len(NOUNS), adjectives=len(ADJECTIVES),
+                           verbs=len(VERBS), culture=CULTURE,
                            dictation=DICTATION)
 
 
