@@ -4,46 +4,36 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Polish Grammar Drills</title>
+<link rel="stylesheet" href="/static/css/theme.css" />
 <style>
-  :root { font-family: Inter, system-ui, sans-serif; color: #111827; background: #f8fafc; }
-  * { box-sizing: border-box; }
-  body { margin: 0; padding: 24px; }
-  .wrap { max-width: 1160px; margin: 0 auto; }
-  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
-           gap: 20px; align-items: start; }
-  h1 { font-size: 1.4rem; margin: 0 0 4px; text-align: center; }
-  h2 { font-size: 1.1rem; margin: 18px 0 8px; }
-  h2:first-child { margin-top: 0; }
-  .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px;
-          padding: 28px; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
-  .page-subtitle { color: #6b7280; margin: 0 0 20px; font-size: .95rem; text-align: center; }
-  table { border-collapse: collapse; width: 100%; margin: 10px 0 18px; }
-  th, td { border: 1px solid #e2e8f0; padding: 8px 10px; text-align: left; }
-  th { background: #f8fafc; font-weight: 600; }
-  td { font-size: 1.05rem; }
-  .drills { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 12px; }
-  .drills a { display: block; padding: 12px; border: 1px solid #d1d5db; border-radius: 8px;
-              text-decoration: none; color: #111827; font-weight: 500; text-align: center; }
-  .drills a:hover { background: #f3f4f6; }
-  .drills a small { display: block; color: #6b7280; font-weight: 400; margin-top: 2px; }
-  .tag { display: inline-block; background: #fef2f2; color: #b91c1c; border-radius: 999px;
-         padding: 2px 10px; font-size: .8rem; margin-left: 8px; vertical-align: middle; }
+.wrap { max-width: 1160px; margin: 0 auto; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 20px; align-items: start; }
+h1 { font-size: 1.4rem; margin: 0 0 4px; text-align: center; }
+h2 { font-size: 1.1rem; margin: 18px 0 8px; }
+h2:first-child { margin-top: 0; }
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 28px; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+.page-subtitle { color: var(--muted); margin: 0 0 20px; font-size: .95rem; text-align: center; }
+table { border-collapse: collapse; width: 100%; margin: 10px 0 18px; }
+th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; }
+th { background: var(--bg); font-weight: 600; }
+td { font-size: 1.05rem; }
+.drills { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 12px; }
+.drills a { display: block; padding: 12px; border: 1px solid var(--border-strong); border-radius: 8px; text-decoration: none; color: var(--ink); font-weight: 500; text-align: center; }
+.drills a:hover { background: var(--hover); }
+.drills a small { display: block; color: var(--muted); font-weight: 400; margin-top: 2px; }
   /* CEFR level badge (dictation cards): blue, to stand apart
      from the red dyktando tag, same pill shape. */
-  .level { display: inline-block; background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe;
-           border-radius: 999px; padding: 1px 10px; font-size: .8rem; font-weight: 600;
-           margin-left: 8px; vertical-align: middle; }
+.level { display: inline-block; background: var(--blue-soft); color: var(--blue-text); border: 1px solid var(--blue-border); border-radius: 999px; padding: 1px 10px; font-size: .8rem; font-weight: 600; margin-left: 8px; vertical-align: middle; }
   /* Scoreboard stats reuse the drill-card look; the big number is
      the fact, the small label says what it measures. */
-  .stat b { display: block; font-size: 1.3rem; margin-bottom: 2px; }
+.stat b { display: block; font-size: 1.3rem; margin-bottom: 2px; }
   /* Tabs: the site's six sections — cases, verbs, time,
      culture, dictation, vocab. The pills only switch which pane is visible. */
-  .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 20px; }
-  .tabs button { padding: 10px 20px; border: 1px solid #d1d5db; background: #fff;
-                 border-radius: 999px; cursor: pointer; font-size: .95rem; font-weight: 500; }
-  .tabs button.active { background: #dc2626; border-color: #dc2626; color: #fff; }
-  .pane { display: none; }
-  .pane.active { display: block; }
+.tabs { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 20px; }
+.tabs button { padding: 10px 20px; border: 1px solid var(--border-strong); background: var(--card); border-radius: 999px; cursor: pointer; font-size: .95rem; font-weight: 500; }
+.tabs button.active { background: var(--accent); border-color: var(--accent); color: var(--card); }
+.pane { display: none; }
+.pane.active { display: block; }
 </style>
 </head>
 <body>
@@ -229,7 +219,7 @@
   <div class="cards">
   <section class="card">
     <h2>Present tense (czas teraźniejszy) — verbs</h2>
-    <p style="margin:0 0 8px; font-size:.95rem; color:#374151;">
+    <p style="margin:0 0 8px; font-size:.95rem; color:var(--chip-text);">
       Polish usually pairs one English verb with two: an <b>imperfective</b>
       (robić — ongoing or habitual) and a <b>perfective</b> (zrobić —
       completed). Each half is its own entry in the site's verb list.
@@ -272,7 +262,7 @@
     <div class="cards">
       <section class="card">
         <h2>Time — która godzina? <span class="tag">telling time</span></h2>
-        <p style="margin:0 0 8px; font-size:.95rem; color:#374151; line-height:1.55;">
+        <p style="margin:0 0 8px; font-size:.95rem; color:var(--chip-text); line-height:1.55;">
           Telling the time runs on the feminine ordinals (<b>pierwsza,
           druga, trzynasta</b>…), each pattern in the case it asks for.
           The 24-hour style is the taught answer after noon
@@ -296,7 +286,7 @@
           <a href="/drill?tags=time">Telling the time <small>The current time</small></a>
           <a href="/drill?tags=time,o">At what time? o + locative <small>o pierwszej, o piątej dziesięć…</small></a>
         </div>
-        <p style="margin:12px 0 0; font-size:.9rem; color:#6b7280;">
+        <p style="margin:12px 0 0; font-size:.9rem; color:var(--muted);">
           Coming next: the days of the week, the months and date phrases.
         </p>
       </section>
@@ -309,7 +299,7 @@
       <section class="card">
         <h2>{{ item.title }} <span class="tag">{{ item.type }}</span></h2>
         <p class="page-subtitle" style="text-align:left; margin:0 0 12px;">{{ item.subtitle }}</p>
-        <p style="font-size:.95rem; color:#374151; line-height:1.55; margin:0 0 12px;">{{ item.blurb[:80].rsplit(' ', 1)[0] }}{% if item.blurb|length > 80 %}…{% endif %}</p>
+        <p style="font-size:.95rem; color:var(--chip-text); line-height:1.55; margin:0 0 12px;">{{ item.blurb[:80].rsplit(' ', 1)[0] }}{% if item.blurb|length > 80 %}…{% endif %}</p>
         <div class="drills">
           <a href="/culture/{{ item.slug }}">Read the text <small>with glossary and a quiz taken from it</small></a>
         </div>
@@ -324,7 +314,7 @@
       <section class="card">
         <h2>{{ item.title }} <span class="tag">dyktando</span><span class="level">{{ item.level }}</span></h2>
         <p class="page-subtitle" style="text-align:left; margin:0 0 12px;">{{ item.subtitle }}</p>
-        <p style="font-size:.95rem; color:#374151; line-height:1.55; margin:0 0 12px;">{{ item.blurb }}</p>
+        <p style="font-size:.95rem; color:var(--chip-text); line-height:1.55; margin:0 0 12px;">{{ item.blurb }}</p>
         <div class="drills">
           <a href="/dictation/{{ item.slug }}">Take dictation <small>listen, write what you hear, then check word by word</small></a>
         </div>
@@ -337,7 +327,7 @@
     <div class="cards">
       <section class="card">
         <h2>Vocab <span class="tag">słownik</span></h2>
-        <p style="margin:0 0 8px; font-size:.95rem; color:#374151; line-height:1.55;">
+        <p style="margin:0 0 8px; font-size:.95rem; color:var(--chip-text); line-height:1.55;">
           Spaced repetition over the whole deck: nouns, verbs and
           adjectives together, due words back on their schedule,
           new ones a few at a time with all three kinds

@@ -4,44 +4,37 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>{{ item.title }} — Culture</title>
+<link rel="stylesheet" href="/static/css/theme.css" />
 <style>
-  :root { font-family: Inter, system-ui, sans-serif; color: #111827; background: #f8fafc; }
-  * { box-sizing: border-box; }
-  body { margin: 0; padding: 24px; }
-  .card { max-width: 680px; margin: 0 auto; background: #fff; border: 1px solid #e2e8f0;
-          border-radius: 12px; padding: 28px; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
-  h1 { font-size: 1.4rem; margin: 0 0 4px; }
-  h2 { font-size: 1.1rem; margin: 22px 0 8px; }
-  .subtitle { color: #6b7280; margin: 0 0 16px; font-size: .95rem; }
-  .blurb { font-size: .95rem; color: #374151; line-height: 1.55; margin: 0 0 8px; }
-  .stanza { margin: 0 0 12px; font-size: 1.05rem; line-height: 1.6; }
-  .note { font-size: .85rem; color: #6b7280; font-style: italic; margin: 10px 0 0; }
-  .video { position: relative; width: 100%; aspect-ratio: 16 / 9; margin: 8px 0 4px;
-           border-radius: 8px; overflow: hidden; background: #000; }
-  .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-  .credit { font-size: .85rem; color: #6b7280; margin: 4px 0 0; }
-  table { border-collapse: collapse; width: 100%; margin: 10px 0 4px; }
-  th, td { border: 1px solid #e2e8f0; padding: 8px 10px; text-align: left; }
-  th { background: #f8fafc; font-weight: 600; }
-  td { font-size: .98rem; }
-  td small { color: #6b7280; }
-  .drills { margin-top: 16px; }
-  .btn { display: block; padding: 12px 24px; font-size: 1rem; border: none; border-radius: 8px;
-         cursor: pointer; background: #dc2626; color: #fff; text-align: center; }
-  .tag { display: inline-block; background: #fef2f2; color: #b91c1c; border-radius: 999px;
-         padding: 2px 10px; font-size: .8rem; margin-left: 8px; vertical-align: middle; }
+h1 { font-size: 1.4rem; margin: 0 0 4px; }
+h2 { font-size: 1.1rem; margin: 22px 0 8px; }
+.card { max-width: 680px; margin: 0 auto; background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 28px; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+table { border-collapse: collapse; width: 100%; margin: 10px 0 4px; }
+th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; }
+th { background: var(--bg); font-weight: 600; }
+td { font-size: .98rem; }
+.drills { margin-top: 16px; }
+.subtitle { color: var(--muted); margin: 0 0 16px; font-size: .95rem; }
+.btn { display: block; padding: 12px 24px; font-size: 1rem; border: none; border-radius: 8px; cursor: pointer; background: var(--accent); color: var(--card); text-align: center; }
+.blurb { font-size: .95rem; color: var(--chip-text); line-height: 1.55; margin: 0 0 8px; }
+.stanza { margin: 0 0 12px; font-size: 1.05rem; line-height: 1.6; }
+.note { font-size: .85rem; color: var(--muted); font-style: italic; margin: 10px 0 0; }
+.video { position: relative; width: 100%; aspect-ratio: 16 / 9; margin: 8px 0 4px; border-radius: 8px; overflow: hidden; background: var(--black); }
+.video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.credit { font-size: .85rem; color: var(--muted); margin: 4px 0 0; }
+td small { color: var(--muted); }
 </style>
 </head>
 <body>
 <main class="card">
-  <p style="margin:0 0 10px;"><a href="/" style="color:#b91c1c;text-decoration:none;">&larr; Home</a></p>
+  <p style="margin:0 0 10px;"><a href="/" style="color:var(--accent-text);text-decoration:none;">&larr; Home</a></p>
   <h1>{{ item.title }} <span class="tag">{{ item.type }}</span></h1>
   <p class="subtitle">{{ item.subtitle }}</p>
   <p class="blurb">{{ item.blurb }}</p>
 
   <h2>Tekst</h2>
   {% for part in item.parts %}
-    <h2 style="font-size:.98rem; color:#b91c1c;">{{ part.label }}</h2>
+    <h2 style="font-size:.98rem; color:var(--accent-text);">{{ part.label }}</h2>
     {% for stanza in part.stanzas %}
       <p class="stanza">{% for line in stanza %}{{ line }}{% if not loop.last %}<br/>{% endif %}{% endfor %}</p>
     {% endfor %}

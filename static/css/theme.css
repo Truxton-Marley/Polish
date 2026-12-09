@@ -1,0 +1,9 @@
+/* Shared theme for all pages. Palette lives in :root as CSS
+   variables — an alternate theme can override them with a class
+   on <html> (static/css/retro.css is kept in reserve for that).
+   Rules here are the ones identical on every page; page-specific
+   rules stay in the templates' inline <style> blocks. */
+:root { font-family: Inter, system-ui, sans-serif;   --accent: #dc2626;   --accent-border: #fecaca;   --accent-soft: #fef2f2;   --accent-text: #b91c1c;   --bad-soft: #fee2e2;   --bg: #f8fafc;   --blue-border: #bfdbfe;   --blue-soft: #eff6ff;   --blue-text: #1d4ed8;   --border: #e2e8f0;   --border-strong: #d1d5db;   --chip-text: #374151;   --grey: #9ca3af;   --hover: #f3f4f6;   --hover2: #f9fafb;   --ink: #111827;   --muted: #6b7280;   --ok: #16a34a;   --ok-soft: #dcfce7;   --panel: #fbfbfd;   --saved-soft: #bbf7d0;   --saved-text: #15803d;   --th-bg: #f1f5f9;   --track: #e5e7eb;   --warn-bg: #fffbeb;   --warn-border: #fde68a;   --warn-text: #92400e;   --card: #fff;   --black: #000;   color: var(--ink); background: var(--bg); }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 24px; }
+.tag { display: inline-block; background: var(--accent-soft); color: var(--accent-text); border-radius: 999px; padding: 2px 10px; font-size: .8rem; margin-left: 8px; vertical-align: middle; }
