@@ -22,6 +22,18 @@ def init_db():
     with current_app.open_resource("schema.sql") as f:
         db.executescript(f.read().decode("utf-8"))
     _migrate_vocab_cards(db)
+    _migrate_user_settings(db)
+
+
+def _migrate_user_settings(db):
+    """user_settings grew sentence_level (the sentence difficulty
+    ceiling) after the table already existed: a plain ADD COLUMN is
+    enough here. Existing rows read as NULL, which settings.py treats
+    as "A"."""
+    cols = [r["name"] for r in db.execute("PRAGMA table_info(user_settings)")]
+    if "sentence_level" not in cols:
+        db.execute("ALTER TABLE user_settings ADD COLUMN sentence_level TEXT")
+        db.commit()
 
 
 def _migrate_vocab_cards(db):

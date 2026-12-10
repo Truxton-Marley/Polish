@@ -8,7 +8,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 1,
@@ -19,7 +22,10 @@
     ],
     "person": "my",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 2,
@@ -30,7 +36,10 @@
     ],
     "person": "ty",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 2,
@@ -41,7 +50,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 3,
@@ -52,7 +64,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 3,
@@ -63,7 +78,10 @@
     ],
     "person": "ty",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 4,
@@ -74,7 +92,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 4,
@@ -85,7 +106,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 5,
@@ -96,7 +120,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 5,
@@ -107,7 +134,10 @@
     ],
     "person": "ty",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 6,
@@ -118,7 +148,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 6,
@@ -129,7 +162,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 7,
@@ -140,7 +176,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 7,
@@ -151,7 +190,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 8,
@@ -162,7 +204,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 8,
@@ -173,7 +218,10 @@
     ],
     "person": "ty",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 9,
@@ -184,7 +232,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 9,
@@ -195,7 +246,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 10,
@@ -206,7 +260,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 10,
@@ -217,7 +274,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 11,
@@ -228,7 +288,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 11,
@@ -239,7 +302,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 12,
@@ -250,7 +316,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 12,
@@ -261,7 +330,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 13,
@@ -272,7 +344,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 13,
@@ -283,7 +358,10 @@
     ],
     "person": "my",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 14,
@@ -294,7 +372,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 14,
@@ -305,7 +386,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 15,
@@ -316,7 +400,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 15,
@@ -327,7 +414,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 16,
@@ -338,7 +428,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 16,
@@ -349,7 +442,10 @@
     ],
     "person": "ty",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 17,
@@ -360,7 +456,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 17,
@@ -371,7 +470,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 18,
@@ -382,7 +484,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 18,
@@ -393,7 +498,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 19,
@@ -404,7 +512,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 19,
@@ -415,7 +526,10 @@
     ],
     "person": "ty",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 20,
@@ -426,7 +540,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 20,
@@ -437,7 +554,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 21,
@@ -448,7 +568,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 21,
@@ -459,7 +582,10 @@
     ],
     "person": "ty",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 22,
@@ -470,7 +596,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 22,
@@ -481,7 +610,10 @@
     ],
     "person": "ty",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 23,
@@ -492,7 +624,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 23,
@@ -503,7 +638,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 24,
@@ -514,7 +652,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 24,
@@ -525,7 +666,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 25,
@@ -536,7 +680,10 @@
     ],
     "person": "my",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 25,
@@ -547,7 +694,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 26,
@@ -558,7 +708,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 26,
@@ -569,7 +722,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 27,
@@ -580,7 +736,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 27,
@@ -591,7 +750,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 28,
@@ -602,7 +764,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 28,
@@ -613,7 +778,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 29,
@@ -624,7 +792,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 29,
@@ -635,7 +806,10 @@
     ],
     "person": "ty",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 30,
@@ -646,7 +820,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 30,
@@ -657,7 +834,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 31,
@@ -668,7 +848,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 31,
@@ -679,7 +862,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 32,
@@ -690,7 +876,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 32,
@@ -701,7 +890,10 @@
     ],
     "person": "oni",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 33,
@@ -712,7 +904,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 33,
@@ -723,7 +918,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 34,
@@ -734,7 +932,10 @@
     ],
     "person": "oni",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 34,
@@ -745,7 +946,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 35,
@@ -756,7 +960,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 35,
@@ -767,7 +974,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 36,
@@ -779,7 +989,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 36,
@@ -791,7 +1004,10 @@
     ],
     "person": "ty",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 37,
@@ -802,7 +1018,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 37,
@@ -813,7 +1032,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 38,
@@ -824,7 +1046,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 38,
@@ -835,7 +1060,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 39,
@@ -846,7 +1074,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 39,
@@ -857,7 +1088,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 40,
@@ -868,7 +1102,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 40,
@@ -879,7 +1116,10 @@
     ],
     "person": "ty",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 41,
@@ -890,7 +1130,10 @@
     ],
     "person": "ja",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 41,
@@ -901,7 +1144,10 @@
     ],
     "person": "on",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 42,
@@ -912,7 +1158,10 @@
     ],
     "person": "ja",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 42,
@@ -923,7 +1172,10 @@
     ],
     "person": "on",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 43,
@@ -934,7 +1186,10 @@
     ],
     "person": "ja",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 43,
@@ -945,7 +1200,10 @@
     ],
     "person": "on",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 44,
@@ -956,40 +1214,52 @@
     ],
     "person": "ja",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 44,
     "idx": 2,
-    "sentence": "Chcesz ___ radia?",
+    "sentence": "___ (ty) mnie wreszczie?",
     "answers": [
       "posłuchasz"
     ],
     "person": "ty",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 45,
     "idx": 1,
-    "sentence": "___ prawdę jutro.",
+    "sentence": "(Ja) ___ prawdę jutro.",
     "answers": [
       "poznam"
     ],
     "person": "ja",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": "I will learn the truth tomorrow.",
+    "source": null
   },
   {
     "verb_id": 45,
     "idx": 2,
-    "sentence": "Chcesz ___ moich rodziców?",
+    "sentence": "___ tam wielu ciekawych ludzi!",
     "answers": [
       "poznasz"
     ],
     "person": "ty",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": "You will meet lots of interesting people there!",
+    "source": null
   },
   {
     "verb_id": 46,
@@ -1001,7 +1271,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 46,
@@ -1013,7 +1286,10 @@
     ],
     "person": "ty",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 47,
@@ -1024,7 +1300,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 47,
@@ -1035,7 +1314,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 48,
@@ -1046,7 +1328,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 48,
@@ -1057,7 +1342,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 49,
@@ -1068,7 +1356,10 @@
     ],
     "person": "oni",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 49,
@@ -1079,7 +1370,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 50,
@@ -1090,7 +1384,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 50,
@@ -1101,7 +1398,10 @@
     ],
     "person": "my",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 51,
@@ -1112,7 +1412,10 @@
     ],
     "person": "ja",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 51,
@@ -1123,29 +1426,38 @@
     ],
     "person": "oni",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 52,
     "idx": 1,
-    "sentence": "___ pokój w każdą sobotę.",
+    "sentence": "Ja ___ pokój w każdą sobotę.",
     "answers": [
       "sprzątam"
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 52,
     "idx": 2,
     "sentence": "Kto ___ kuchnię?",
     "answers": [
-      "sprzątasz"
+      "sprząta"
     ],
-    "person": "ty",
+    "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 53,
@@ -1156,18 +1468,24 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 53,
     "idx": 2,
-    "sentence": "___ tego podcastu codziennie.",
+    "sentence": "Oni ___ tego podcastu codziennie.",
     "answers": [
       "słuchają"
     ],
     "person": "oni",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 54,
@@ -1179,7 +1497,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 54,
@@ -1191,7 +1512,10 @@
     ],
     "person": "ty",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 55,
@@ -1203,7 +1527,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 55,
@@ -1215,7 +1542,10 @@
     ],
     "person": "wy",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 56,
@@ -1226,7 +1556,10 @@
     ],
     "person": "ja",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 56,
@@ -1237,7 +1570,10 @@
     ],
     "person": "oni",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 57,
@@ -1248,7 +1584,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 57,
@@ -1259,7 +1598,10 @@
     ],
     "person": "ty",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 58,
@@ -1270,7 +1612,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 58,
@@ -1281,7 +1626,10 @@
     ],
     "person": "wy",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 59,
@@ -1292,7 +1640,10 @@
     ],
     "person": "ja",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 59,
@@ -1303,7 +1654,10 @@
     ],
     "person": "oni",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 60,
@@ -1314,7 +1668,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 60,
@@ -1325,7 +1682,10 @@
     ],
     "person": "wy",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 61,
@@ -1336,7 +1696,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 61,
@@ -1347,7 +1710,10 @@
     ],
     "person": "ty",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 62,
@@ -1358,7 +1724,10 @@
     ],
     "person": "ja",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 62,
@@ -1369,7 +1738,10 @@
     ],
     "person": "oni",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 63,
@@ -1380,7 +1752,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 63,
@@ -1391,7 +1766,10 @@
     ],
     "person": "my",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 64,
@@ -1402,7 +1780,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 64,
@@ -1413,7 +1794,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 65,
@@ -1424,7 +1808,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 65,
@@ -1435,7 +1822,10 @@
     ],
     "person": "wy",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 66,
@@ -1446,7 +1836,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 66,
@@ -1457,7 +1850,10 @@
     ],
     "person": "wy",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 67,
@@ -1468,7 +1864,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 67,
@@ -1479,7 +1878,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 68,
@@ -1490,7 +1892,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 68,
@@ -1501,7 +1906,10 @@
     ],
     "person": "my",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 69,
@@ -1512,7 +1920,10 @@
     ],
     "person": "ja",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 69,
@@ -1523,7 +1934,10 @@
     ],
     "person": "oni",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 70,
@@ -1534,7 +1948,10 @@
     ],
     "person": "ja",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 70,
@@ -1545,7 +1962,10 @@
     ],
     "person": "wy",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 71,
@@ -1556,7 +1976,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 71,
@@ -1567,7 +1990,10 @@
     ],
     "person": "my",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 72,
@@ -1578,7 +2004,10 @@
     ],
     "person": "ja",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 72,
@@ -1589,7 +2018,10 @@
     ],
     "person": "oni",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 73,
@@ -1600,7 +2032,10 @@
     ],
     "person": "ty",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 73,
@@ -1611,7 +2046,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 74,
@@ -1622,7 +2060,10 @@
     ],
     "person": "ja",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 74,
@@ -1633,7 +2074,10 @@
     ],
     "person": "oni",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 75,
@@ -1644,7 +2088,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 75,
@@ -1655,7 +2102,10 @@
     ],
     "person": "ty",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 76,
@@ -1666,7 +2116,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 76,
@@ -1677,7 +2130,10 @@
     ],
     "person": "oni",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 77,
@@ -1688,7 +2144,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 77,
@@ -1699,7 +2158,10 @@
     ],
     "person": "ty",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 78,
@@ -1710,7 +2172,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 78,
@@ -1721,7 +2186,10 @@
     ],
     "person": "oni",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 79,
@@ -1732,7 +2200,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 79,
@@ -1743,7 +2214,10 @@
     ],
     "person": "ty",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 80,
@@ -1754,7 +2228,10 @@
     ],
     "person": "ja",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 80,
@@ -1765,7 +2242,10 @@
     ],
     "person": "wy",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 81,
@@ -1776,7 +2256,10 @@
     ],
     "person": "ja",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 81,
@@ -1787,7 +2270,10 @@
     ],
     "person": "oni",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 82,
@@ -1798,7 +2284,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 82,
@@ -1809,7 +2298,10 @@
     ],
     "person": "ty",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 83,
@@ -1820,7 +2312,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 83,
@@ -1831,7 +2326,10 @@
     ],
     "person": "oni",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 84,
@@ -1842,7 +2340,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 84,
@@ -1853,7 +2354,10 @@
     ],
     "person": "wy",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 85,
@@ -1864,7 +2368,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 85,
@@ -1875,7 +2382,10 @@
     ],
     "person": "wy",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 86,
@@ -1886,7 +2396,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 86,
@@ -1897,7 +2410,10 @@
     ],
     "person": "oni",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 87,
@@ -1908,7 +2424,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 87,
@@ -1919,7 +2438,10 @@
     ],
     "person": "my",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 88,
@@ -1930,7 +2452,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 88,
@@ -1941,7 +2466,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 89,
@@ -1952,7 +2480,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 89,
@@ -1963,7 +2494,10 @@
     ],
     "person": "ty",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 90,
@@ -1974,7 +2508,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 90,
@@ -1985,7 +2522,10 @@
     ],
     "person": "wy",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 91,
@@ -1996,7 +2536,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 91,
@@ -2007,7 +2550,10 @@
     ],
     "person": "ty",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 92,
@@ -2018,7 +2564,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 92,
@@ -2029,7 +2578,10 @@
     ],
     "person": "oni",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 93,
@@ -2040,7 +2592,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 93,
@@ -2051,7 +2606,10 @@
     ],
     "person": "oni",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 94,
@@ -2062,7 +2620,10 @@
     ],
     "person": "ja",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 94,
@@ -2073,7 +2634,10 @@
     ],
     "person": "oni",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 95,
@@ -2084,7 +2648,10 @@
     ],
     "person": "ja",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 95,
@@ -2095,7 +2662,10 @@
     ],
     "person": "wy",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 96,
@@ -2106,7 +2676,10 @@
     ],
     "person": "ja",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 96,
@@ -2117,7 +2690,10 @@
     ],
     "person": "oni",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 97,
@@ -2128,7 +2704,10 @@
     ],
     "person": "ja",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 97,
@@ -2139,7 +2718,10 @@
     ],
     "person": "oni",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 98,
@@ -2150,7 +2732,10 @@
     ],
     "person": "ja",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 98,
@@ -2161,7 +2746,10 @@
     ],
     "person": "my",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 99,
@@ -2172,7 +2760,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 99,
@@ -2183,7 +2774,10 @@
     ],
     "person": "oni",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 100,
@@ -2195,7 +2789,10 @@
     ],
     "person": "ja",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 100,
@@ -2207,7 +2804,10 @@
     ],
     "person": "wy",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 292,
@@ -2218,7 +2818,10 @@
     ],
     "person": "ty",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 292,
@@ -2229,7 +2832,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 293,
@@ -2240,7 +2846,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 293,
@@ -2251,7 +2860,10 @@
     ],
     "person": "ty",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 294,
@@ -2262,7 +2874,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 294,
@@ -2273,7 +2888,10 @@
     ],
     "person": "oni",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 295,
@@ -2284,7 +2902,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 295,
@@ -2295,7 +2916,10 @@
     ],
     "person": "oni",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 296,
@@ -2306,7 +2930,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 296,
@@ -2317,7 +2944,10 @@
     ],
     "person": "my",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 297,
@@ -2328,7 +2958,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 297,
@@ -2339,7 +2972,10 @@
     ],
     "person": "oni",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 298,
@@ -2350,7 +2986,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 298,
@@ -2361,7 +3000,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 299,
@@ -2372,7 +3014,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 299,
@@ -2383,7 +3028,10 @@
     ],
     "person": "ty",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 300,
@@ -2394,7 +3042,10 @@
     ],
     "person": "ty",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 300,
@@ -2405,7 +3056,10 @@
     ],
     "person": "my",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 301,
@@ -2416,7 +3070,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 301,
@@ -2427,7 +3084,10 @@
     ],
     "person": "ty",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 302,
@@ -2438,7 +3098,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 302,
@@ -2449,7 +3112,10 @@
     ],
     "person": "my",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 303,
@@ -2460,7 +3126,10 @@
     ],
     "person": "ty",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 303,
@@ -2471,7 +3140,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 304,
@@ -2482,7 +3154,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 304,
@@ -2493,7 +3168,10 @@
     ],
     "person": "ty",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 305,
@@ -2505,7 +3183,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 305,
@@ -2517,7 +3198,10 @@
     ],
     "person": "ty",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 306,
@@ -2528,7 +3212,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 306,
@@ -2539,7 +3226,10 @@
     ],
     "person": "oni",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 307,
@@ -2550,7 +3240,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 307,
@@ -2561,7 +3254,10 @@
     ],
     "person": "my",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 308,
@@ -2573,7 +3269,10 @@
     ],
     "person": "my",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 308,
@@ -2585,7 +3284,10 @@
     ],
     "person": "oni",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 309,
@@ -2596,7 +3298,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 309,
@@ -2607,7 +3312,10 @@
     ],
     "person": "ty",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 310,
@@ -2618,7 +3326,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 310,
@@ -2629,7 +3340,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 311,
@@ -2640,7 +3354,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 311,
@@ -2651,7 +3368,10 @@
     ],
     "person": "my",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 312,
@@ -2662,7 +3382,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 312,
@@ -2673,7 +3396,10 @@
     ],
     "person": "oni",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 313,
@@ -2684,7 +3410,10 @@
     ],
     "person": "my",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 313,
@@ -2695,7 +3424,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 314,
@@ -2706,7 +3438,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 314,
@@ -2717,7 +3452,10 @@
     ],
     "person": "oni",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 315,
@@ -2728,7 +3466,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 315,
@@ -2739,7 +3480,10 @@
     ],
     "person": "my",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 101,
@@ -2750,7 +3494,10 @@
     ],
     "person": "ty",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 101,
@@ -2761,7 +3508,10 @@
     ],
     "person": "ja",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 102,
@@ -2772,7 +3522,10 @@
     ],
     "person": "on",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 102,
@@ -2783,7 +3536,10 @@
     ],
     "person": "my",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 103,
@@ -2794,7 +3550,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 103,
@@ -2805,7 +3564,10 @@
     ],
     "person": "ty",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 104,
@@ -2816,7 +3578,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 104,
@@ -2827,7 +3592,10 @@
     ],
     "person": "oni",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 105,
@@ -2838,7 +3606,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 105,
@@ -2849,7 +3620,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 106,
@@ -2860,7 +3634,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 106,
@@ -2871,7 +3648,10 @@
     ],
     "person": "oni",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 107,
@@ -2882,7 +3662,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 107,
@@ -2893,7 +3676,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 108,
@@ -2904,7 +3690,10 @@
     ],
     "person": "ty",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 108,
@@ -2915,7 +3704,10 @@
     ],
     "person": "my",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 109,
@@ -2926,7 +3718,10 @@
     ],
     "person": "ja",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 109,
@@ -2937,7 +3732,10 @@
     ],
     "person": "oni",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 110,
@@ -2948,7 +3746,10 @@
     ],
     "person": "ja",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 110,
@@ -2959,7 +3760,10 @@
     ],
     "person": "ty",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 111,
@@ -2970,7 +3774,10 @@
     ],
     "person": "ja",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 111,
@@ -2981,7 +3788,10 @@
     ],
     "person": "on",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 112,
@@ -2992,7 +3802,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 112,
@@ -3003,7 +3816,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 113,
@@ -3015,7 +3831,10 @@
     ],
     "person": "ja",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 113,
@@ -3027,7 +3846,10 @@
     ],
     "person": "oni",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 114,
@@ -3038,7 +3860,10 @@
     ],
     "person": "ja",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 114,
@@ -3049,7 +3874,10 @@
     ],
     "person": "ty",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 115,
@@ -3060,7 +3888,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 115,
@@ -3071,7 +3902,10 @@
     ],
     "person": "oni",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 117,
@@ -3082,7 +3916,10 @@
     ],
     "person": "ja",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 117,
@@ -3093,7 +3930,10 @@
     ],
     "person": "ty",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 118,
@@ -3104,7 +3944,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 118,
@@ -3115,7 +3958,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 119,
@@ -3127,7 +3973,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 119,
@@ -3139,7 +3988,10 @@
     ],
     "person": "oni",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 121,
@@ -3150,7 +4002,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 121,
@@ -3161,7 +4016,10 @@
     ],
     "person": "ty",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 122,
@@ -3172,7 +4030,10 @@
     ],
     "person": "ja",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 122,
@@ -3183,7 +4044,10 @@
     ],
     "person": "oni",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 123,
@@ -3194,7 +4058,10 @@
     ],
     "person": "ja",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 123,
@@ -3205,7 +4072,10 @@
     ],
     "person": "ty",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 124,
@@ -3216,7 +4086,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 124,
@@ -3227,7 +4100,10 @@
     ],
     "person": "oni",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 125,
@@ -3238,7 +4114,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 125,
@@ -3249,7 +4128,10 @@
     ],
     "person": "on",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 126,
@@ -3260,7 +4142,10 @@
     ],
     "person": "ja",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 126,
@@ -3271,7 +4156,10 @@
     ],
     "person": "oni",
     "tense": "present",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 127,
@@ -3282,7 +4170,10 @@
     ],
     "person": "ja",
     "tense": "future",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "verb_id": 127,
@@ -3293,6 +4184,1480 @@
     ],
     "person": "ty",
     "tense": "future",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 316,
+    "idx": 1,
+    "sentence": "On często ___ przeciwnika.",
+    "answers": [
+      "atakuje"
+    ],
+    "person": "on",
+    "tense": "present",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 316,
+    "idx": 2,
+    "sentence": "My ___ tylko w obronie.",
+    "answers": [
+      "atakujemy"
+    ],
+    "person": "my",
+    "tense": "present",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 317,
+    "idx": 1,
+    "sentence": "Ja ___ córkę za rękę.",
+    "answers": [
+      "ciągnę"
+    ],
+    "person": "ja",
+    "tense": "present",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 317,
+    "idx": 2,
+    "sentence": "Oni ___ sanki pod górę.",
+    "answers": [
+      "ciągną"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 318,
+    "idx": 1,
+    "sentence": "My ___ do celu o zmroku.",
+    "answers": [
+      "docieramy"
+    ],
+    "person": "my",
+    "tense": "present",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 318,
+    "idx": 2,
+    "sentence": "On ___ zawsze późno.",
+    "answers": [
+      "dociera"
+    ],
+    "person": "on",
+    "tense": "present",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 319,
+    "idx": 1,
+    "sentence": "Oni ___ paczki każdego dnia.",
+    "answers": [
+      "dostarczają"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 319,
+    "idx": 2,
+    "sentence": "Ja ___ to jutro rano.",
+    "answers": [
+      "dostarczam"
+    ],
+    "person": "ja",
+    "tense": "present",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 320,
+    "idx": 1,
+    "sentence": "My ___ naszą rozmowę.",
+    "answers": [
+      "nagrywamy"
+    ],
+    "person": "my",
+    "tense": "present",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 320,
+    "idx": 2,
+    "sentence": "Ty ___ ten film wczoraj.",
+    "answers": [
+      "nagrywasz"
+    ],
+    "person": "ty",
+    "tense": "present",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 321,
+    "idx": 1,
+    "sentence": "Oni ___ nowe wyspy.",
+    "answers": [
+      "odkrywają"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 321,
+    "idx": 2,
+    "sentence": "Wy ___ tę tajemnicę.",
+    "answers": [
+      "odkrywacie"
+    ],
+    "person": "wy",
+    "tense": "present",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 322,
+    "idx": 1,
+    "sentence": "Ja ___ duży sukces w pracy.",
+    "answers": [
+      "odnoszę"
+    ],
+    "person": "ja",
+    "tense": "present",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 322,
+    "idx": 2,
+    "sentence": "Oni ___ same korzyści.",
+    "answers": [
+      "odnoszą"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 323,
+    "idx": 1,
+    "sentence": "Ja ___ swój cel w tym roku.",
+    "answers": [
+      "osiągnę"
+    ],
+    "person": "ja",
+    "tense": "future",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 323,
+    "idx": 2,
+    "sentence": "My ___ sukces razem.",
+    "answers": [
+      "osiągniemy"
+    ],
+    "person": "my",
+    "tense": "future",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 324,
+    "idx": 1,
+    "sentence": "Ty ___ cenę każdego dnia.",
+    "answers": [
+      "podnosisz"
+    ],
+    "person": "ty",
+    "tense": "present",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 324,
+    "idx": 2,
+    "sentence": "Oni ___ głos, gdy protestują.",
+    "answers": [
+      "podnoszą"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 325,
+    "idx": 1,
+    "sentence": "Ja ___ tę książkę wszystkim.",
+    "answers": [
+      "polecam"
+    ],
+    "person": "ja",
+    "tense": "present",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 325,
+    "idx": 2,
+    "sentence": "Ona ___ dobry film na wieczór.",
+    "answers": [
+      "poleca"
+    ],
+    "person": "on",
+    "tense": "present",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 326,
+    "idx": 1,
+    "sentence": "Ja ___ zawsze ostrożnie.",
+    "answers": [
+      "postępuję"
+    ],
+    "person": "ja",
+    "tense": "present",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 326,
+    "idx": 2,
+    "sentence": "Wy ___ bardzo słusznie.",
+    "answers": [
+      "postępujecie"
+    ],
+    "person": "wy",
+    "tense": "present",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 327,
+    "idx": 1,
+    "sentence": "Ta fabryka ___ samochody.",
+    "answers": [
+      "produkuje"
+    ],
+    "person": "on",
+    "tense": "present",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 327,
+    "idx": 2,
+    "sentence": "My ___ więcej niż rok temu.",
+    "answers": [
+      "produkujemy"
+    ],
+    "person": "my",
+    "tense": "present",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 328,
+    "idx": 1,
+    "sentence": "Oni ___ artykuł w gazecie.",
+    "answers": [
+      "publikują"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 328,
+    "idx": 2,
+    "sentence": "Ja ___ tekst na blogu.",
+    "answers": [
+      "publikuję"
+    ],
+    "person": "ja",
+    "tense": "present",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 329,
+    "idx": 1,
+    "sentence": "___ szybko na alarm!",
+    "answers": [
+      "reagujesz"
+    ],
+    "person": "ty",
+    "tense": "present",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 329,
+    "idx": 2,
+    "sentence": "My ___ spokojnie na krytykę.",
+    "answers": [
+      "reagujemy"
+    ],
+    "person": "my",
+    "tense": "present",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 330,
+    "idx": 1,
+    "sentence": "Oni ___ głosy zwierząt.",
+    "answers": [
+      "rozpoznają"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 330,
+    "idx": 2,
+    "sentence": "Ja ___ tę melodię.",
+    "answers": [
+      "rozpoznaję"
+    ],
+    "person": "ja",
+    "tense": "present",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 331,
+    "idx": 1,
+    "sentence": "Firma ___ się bardzo szybko.",
+    "answers": [
+      "rozwija"
+    ],
+    "person": "on",
+    "tense": "present",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 331,
+    "idx": 2,
+    "sentence": "My ___ nasz projekt dalej.",
+    "answers": [
+      "rozwijamy"
+    ],
+    "person": "my",
+    "tense": "present",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 332,
+    "idx": 1,
+    "sentence": "On ___ dzieci w szkole.",
+    "answers": [
+      "trenuje"
+    ],
+    "person": "on",
+    "tense": "present",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 332,
+    "idx": 2,
+    "sentence": "Wy ___ regularnie rano.",
+    "answers": [
+      "trenujecie"
+    ],
+    "person": "wy",
+    "tense": "present",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 333,
+    "idx": 1,
+    "sentence": "Piłka ___ w okno.",
+    "answers": [
+      "uderza"
+    ],
+    "person": "on",
+    "tense": "present",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 333,
+    "idx": 2,
+    "sentence": "Oni ___ w bęben.",
+    "answers": [
+      "uderzają"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 334,
+    "idx": 1,
+    "sentence": "Ja ___ ten stary plik.",
+    "answers": [
+      "usuwam"
+    ],
+    "person": "ja",
+    "tense": "present",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 334,
+    "idx": 2,
+    "sentence": "Oni ___ dane z systemu.",
+    "answers": [
+      "usuwają"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 335,
+    "idx": 1,
+    "sentence": "Oni ___ o wolność.",
+    "answers": [
+      "walczą"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 335,
+    "idx": 2,
+    "sentence": "Ja ___ z czasem każdego dnia.",
+    "answers": [
+      "walczę"
+    ],
+    "person": "ja",
+    "tense": "present",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 336,
+    "idx": 1,
+    "sentence": "Ty ___ to słowo źle.",
+    "answers": [
+      "wymawiasz"
+    ],
+    "person": "ty",
+    "tense": "present",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 336,
+    "idx": 2,
+    "sentence": "My ___ wszystko poprawnie.",
+    "answers": [
+      "wymawiamy"
+    ],
+    "person": "my",
+    "tense": "present",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 337,
+    "idx": 1,
+    "sentence": "Ja ___ dawkę leku.",
+    "answers": [
+      "zmniejszam"
+    ],
+    "person": "ja",
+    "tense": "present",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 337,
+    "idx": 2,
+    "sentence": "Oni ___ ceny w sklepie.",
+    "answers": [
+      "zmniejszają"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "verb_id": 202,
+    "idx": 1,
+    "sentence": "___ pana i zabieram do siebie.",
+    "answers": [
+      "aresztuję"
+    ],
+    "person": "ja",
+    "tense": "present",
+    "difficulty": "C",
+    "translation": "Take him, and I'll take him to my place.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 202,
+    "idx": 2,
+    "sentence": "Jakże to mnie będziesz teraz ___?",
+    "answers": [
+      "aresztował"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "How will you treat me now?",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 232,
+    "idx": 1,
+    "sentence": "A o tytuł nie ___: tyle ich już miałem!...",
+    "answers": [
+      "dbam"
+    ],
+    "person": "ja",
+    "tense": "present",
+    "difficulty": "C",
+    "translation": "And I don't care about the title: I've had so many of them!...",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 232,
+    "idx": 2,
+    "sentence": "O pieniądze on nie ___ ani o swoje, ani o cudze.",
+    "answers": [
+      "dba"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "C",
+    "translation": "He does not care about money, neither his own nor other people's.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 137,
+    "idx": 1,
+    "sentence": "A jak raz będziemy wiedzieć, to już głowa moja w tym, że jej ___.",
+    "answers": [
+      "dostaniemy"
+    ],
+    "person": "my",
+    "tense": "future",
+    "difficulty": "C",
+    "translation": "And once we know, it's on my head that I'll see to it.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 137,
+    "idx": 2,
+    "sentence": "Szepnęła słówko, takie... nieduże słóweczko i... ___ trzysta rubli więcej na rok...",
+    "answers": [
+      "dostałem"
+    ],
+    "person": "ja",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "She whispered a word, such a little word, and... it brings three hundred rubles more a year...",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 132,
+    "idx": 1,
+    "sentence": "Więc jeśli ja mam nim być na ziemi, to ___ wola boża!",
+    "answers": [
+      "dziej się"
+    ],
+    "person": "ty",
+    "tense": "imperative",
+    "difficulty": "C",
+    "translation": "So if I am to be him on earth, so be it, God's will!",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 132,
+    "idx": 2,
+    "sentence": "I ___ to wszystko pod bokiem Białocerkwi i krociowej armii Chmielnickiego.",
+    "answers": [
+      "działo się"
+    ],
+    "person": "ono",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "And I saw all of this in the shadow of Białocerkiew and Khmelnytsky's countless army.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 214,
+    "idx": 1,
+    "sentence": "Już nie pracuje w sklepie, ale ___ się w Łazienkach.",
+    "answers": [
+      "nudzi"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "C",
+    "translation": "He no longer works in the shop, but he lives in Łazienki.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 214,
+    "idx": 2,
+    "sentence": "Względy, urzędy ___, uszko delikatne!",
+    "answers": [
+      "nudzą"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "difficulty": "C",
+    "translation": "Considerations and offices bore you, delicate ear!",
+    "source": "Adam Mickiewicz, Pan Tadeusz",
+    "audio": null
+  },
+  {
+    "verb_id": 245,
+    "idx": 1,
+    "sentence": "Wspomnienie to ucieczki ___ go jak ogień.",
+    "answers": [
+      "paliło"
+    ],
+    "person": "ono",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "The memory of that escape burned him like fire.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 245,
+    "idx": 2,
+    "sentence": "Ognia nie będziem ___, gdyż światło by nam tu jakich czabanów ściągnęło.",
+    "answers": [
+      "palili"
+    ],
+    "person": "oni",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "We won't light a fire, because the light would attract some cudgels here.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 162,
+    "idx": 1,
+    "sentence": "Ale do pierwszej trawy ___, a potem niech będzie komisja, na którą więźniów wypuszczę.",
+    "answers": [
+      "poczekam"
+    ],
+    "person": "ja",
+    "tense": "future",
+    "difficulty": "C",
+    "translation": "But let's wait until the first grass, and then let there be a commission at which I will release the prisoners.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 162,
+    "idx": 2,
+    "sentence": "Tedy ___ trochę, zaraz się ów pożytek widocznie waćpannie ukaże.",
+    "answers": [
+      "poczekaj"
+    ],
+    "person": "ty",
+    "tense": "imperative",
+    "difficulty": "C",
+    "translation": "So wait a little, sir, and that benefit will soon visibly show itself.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 144,
+    "idx": 1,
+    "sentence": "Ale co na to ___ baron, marszałek, Ochocki, a nade wszystko...",
+    "answers": [
+      "powie"
+    ],
+    "person": "on",
+    "tense": "future",
+    "difficulty": "C",
+    "translation": "But what will the baron, the marshal, Ochocki, and above all... say to that.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 144,
+    "idx": 2,
+    "sentence": "___ otwarcie: co mówią o mnie?",
+    "answers": [
+      "powiedz"
+    ],
+    "person": "ty",
+    "tense": "imperative",
+    "difficulty": "C",
+    "translation": "Say openly: what do they say about me?",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 160,
+    "idx": 1,
+    "sentence": "___ się, że charty poszły na powrozy, A czynownik na cztery tygodnie do kozy.",
+    "answers": [
+      "skończyło"
+    ],
+    "person": "ono",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "Admit that the hounds went to the bowstrings, and the clerk goes to the lock-up for four weeks.",
+    "source": "Adam Mickiewicz, Pan Tadeusz",
+    "audio": null
+  },
+  {
+    "verb_id": 160,
+    "idx": 2,
+    "sentence": "Chłopiec ___ szkoły i chce uczyć się na doktora, a i starość za pasem...",
+    "answers": [
+      "skończył"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "The boy finished school and wants to study for a doctorate, and old age is looming...",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 151,
+    "idx": 1,
+    "sentence": "Majorze, dzisiaj żyjem, jutro gnijem, To tylko nasze, co dziś ___ i wypijem!",
+    "answers": [
+      "zjemy"
+    ],
+    "person": "my",
+    "tense": "future",
+    "difficulty": "C",
+    "translation": "Major, today we live, tomorrow we rot; only what we eat and drink today is ours!",
+    "source": "Adam Mickiewicz, Pan Tadeusz",
+    "audio": null
+  },
+  {
+    "verb_id": 151,
+    "idx": 2,
+    "sentence": "___ chętnie co dobrego, byle dużo.",
+    "answers": [
+      "zjem"
+    ],
+    "person": "ja",
+    "tense": "future",
+    "difficulty": "C",
+    "translation": "I gladly eat whatever is good, as long as there's plenty of it.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 199,
+    "idx": 1,
+    "sentence": "A może szanowny pan nie ___ sobie dźwigać zbytecznego ciężaru?",
+    "answers": [
+      "życzy"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "C",
+    "translation": "Or maybe sir doesn't want to carry an unnecessary burden?",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 199,
+    "idx": 2,
+    "sentence": "___ mu tego, czego sobie sam życzy, bom mu przyjaciel...",
+    "answers": [
+      "życzę"
+    ],
+    "person": "ja",
+    "tense": "present",
+    "difficulty": "C",
+    "translation": "I wish him what he wishes for himself, for I am his friend...",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 31,
+    "idx": 3,
+    "sentence": "Wszakże ona ___ po tych wszystkich pokojach...",
+    "answers": [
+      "biegała"
+    ],
+    "person": "ona",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "For she ___ through all those rooms...",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 26,
+    "idx": 3,
+    "sentence": "Reszta ___ na innych, którzy nadchodzili biegiem gęstą ławą.",
+    "answers": [
+      "czekała"
+    ],
+    "person": "ona",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "The rest ___ for others, who were arriving in a dense crowd at a run.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 12,
+    "idx": 3,
+    "sentence": "Inny nie pyta: za co weźmie pieniądze, tylko ___...",
+    "answers": [
+      "dawaj"
+    ],
+    "person": "ty",
+    "tense": "imperative",
+    "difficulty": "C",
+    "translation": "Another doesn't ask what he'll get the money for, he just ___...",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 32,
+    "idx": 3,
+    "sentence": "Krążyli wojskowi różnej broni i gdzieś ___ orkiestra.",
+    "answers": [
+      "grała"
+    ],
+    "person": "ona",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "Soldiers of various arms were milling about and somewhere an orchestra ___.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 18,
+    "idx": 3,
+    "sentence": "Obóz objadę, a wy ___ ze mną.",
+    "answers": [
+      "jedźcie"
+    ],
+    "person": "wy",
+    "tense": "imperative",
+    "difficulty": "C",
+    "translation": "I'll ride around the camp, and you ___ with me.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 33,
+    "idx": 3,
+    "sentence": "Czemu ty mnie wtedy nie ___?",
+    "answers": [
+      "kochała"
+    ],
+    "person": "ona",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "Why didn't you ___ me then?",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 24,
+    "idx": 3,
+    "sentence": "Żywności już prawie nie ma, a co gorzej, to i prochy się ___.",
+    "answers": [
+      "kończą"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "difficulty": "C",
+    "translation": "There's almost no food left, and what's worse, the gunpowder is also running ___.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 34,
+    "idx": 3,
+    "sentence": "No i ___ to pod sufitem, dopóki nie zepsuło się przez uderzenie o ścianę.",
+    "answers": [
+      "latało"
+    ],
+    "person": "ono",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "And it ___ under the ceiling until it broke from hitting the wall.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 35,
+    "idx": 3,
+    "sentence": "W sieni domu, w którym ___, był kramik antykwariusza.",
+    "answers": [
+      "mieszkała"
+    ],
+    "person": "ona",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "In the hall of the house where she ___, there was an antique shop.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 36,
+    "idx": 3,
+    "sentence": "Dom handlowy nie na próżno ___ domem...",
+    "answers": [
+      "nazywa się",
+      "nazywa"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "C",
+    "translation": "The commercial house not in vain ___ itself a house...",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 28,
+    "idx": 3,
+    "sentence": "Wnętrze domu zgoła nie ___ jego lichym zewnętrznym pozorom.",
+    "answers": [
+      "odpowiadało"
+    ],
+    "person": "ono",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "The interior of the house by no means ___ its shabby outward appearance.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 38,
+    "idx": 3,
+    "sentence": "Trzecia fala gości ___ Wokulskiego nie wiadomo po co.",
+    "answers": [
+      "odwiedzała"
+    ],
+    "person": "ona",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "A third wave of guests ___ Wokulski, who knows why.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 39,
+    "idx": 3,
+    "sentence": "Usiadła i ___ się po pokoju.",
+    "answers": [
+      "oglądała"
+    ],
+    "person": "ona",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "She sat down and ___ around the room.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 29,
+    "idx": 3,
+    "sentence": "O szóstej ___ główne drzwi tudzież okiennicę.",
+    "answers": [
+      "otwierałem"
+    ],
+    "person": "ja",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "At six I ___ the main door and the shutter.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 40,
+    "idx": 3,
+    "sentence": "___ jeno świadczyć w potrzebie.",
+    "answers": [
+      "pamiętajcie"
+    ],
+    "person": "wy",
+    "tense": "imperative",
+    "difficulty": "C",
+    "translation": "Just ___ to testify when needed.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 46,
+    "idx": 3,
+    "sentence": "W tej chwili Wokulski ___ pannie Izabeli inaczej niż dotychczas.",
+    "answers": [
+      "przedstawiał się"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "At that moment Wokulski ___ himself to Miss Izabela differently than before.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 22,
+    "idx": 3,
+    "sentence": "On, który nie ___ po włosku ani wyrazu!",
+    "answers": [
+      "rozumiał"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "He, who didn't ___ a word of Italian!",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 25,
+    "idx": 3,
+    "sentence": "Wszystko to przecie ___ bez wrażenia.",
+    "answers": [
+      "spotykał"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "And yet he ___ all this without any impression.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 21,
+    "idx": 3,
+    "sentence": "Propozycja, którą ___, jakoś nie pasowała do wyniszczonej figury i niepewnych spojrzeń młodzieńca.",
+    "answers": [
+      "słyszał"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "The proposal that he ___, somehow didn't fit the young man's worn-out appearance and uncertain glances.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 30,
+    "idx": 3,
+    "sentence": "Jak to zaraz znać, że ___ z prowincji.",
+    "answers": [
+      "wracasz"
+    ],
+    "person": "ty",
+    "tense": "present",
+    "difficulty": "C",
+    "translation": "How can you tell right away that you ___ from the provinces?",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 23,
+    "idx": 3,
+    "sentence": "Po świętach u mnie pierwsza sesja i w imię boże ___.",
+    "answers": [
+      "zaczynajmy"
+    ],
+    "person": "my",
+    "tense": "imperative",
+    "difficulty": "C",
+    "translation": "After the holidays I have my first session, and in God's name ___!",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 89,
+    "idx": 3,
+    "sentence": "Piękna byłaby sława, ażeby pan taki Wedle dzisiejszej mody ___ na szaraki!",
+    "answers": [
+      "jeździł"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "What fine fame it would be if a gentleman like you ___ in rags, according to today's fashion!",
+    "source": "Adam Mickiewicz, Pan Tadeusz",
+    "audio": null
+  },
+  {
+    "verb_id": 126,
+    "idx": 3,
+    "sentence": "Kahamlik tak samo świecił purpurą, dzień ___ się do snu jeszcze cichszy, pogodniejszy, cieplejszy.",
+    "answers": [
+      "kładł"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "Kahamlik gleamed purple as well; the day was ___ down to sleep, quieter, milder, warmer.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 242,
+    "idx": 1,
+    "sentence": "Pan Janusz bowiem naprawdę duszą i sercem ___ do partii pokojowej.",
+    "answers": [
+      "należał"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "For Pan Janusz truly belonged, in soul and heart, to the peace party.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 180,
+    "idx": 1,
+    "sentence": "On kilka razy ___, że mnie weźmie...",
+    "answers": [
+      "obiecywał"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "He ___ several times that he would take me...",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 72,
+    "idx": 3,
+    "sentence": "Zarumienił się, grzecznie ___ wojskowemu w pelerynie, lecz nie przyznał się do straty.",
+    "answers": [
+      "podziękował"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "He blushed, politely ___ the soldier in the cloak, but did not admit to the loss.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 247,
+    "idx": 1,
+    "sentence": "Czynami jego ___ fantazja.",
+    "answers": [
+      "powodowała"
+    ],
+    "person": "ona",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "His deeds stirred the imagination.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 117,
+    "idx": 3,
+    "sentence": "A ów groźny lew ___ się na progu zbuntowanego kraju i odpoczywał.",
+    "answers": [
+      "położył"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "And that fearsome lion ___ down at the threshold of the rebellious land and rested.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 146,
+    "idx": 1,
+    "sentence": "Raz, drugi i trzeci ___ list.",
+    "answers": [
+      "przeczytał"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "Once, twice and a third time he ___ the letter.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 153,
+    "idx": 1,
+    "sentence": "Około pierwszej ___ Wokulski.",
+    "answers": [
+      "przyszedł"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "Around one o'clock ___ Wokulski.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 77,
+    "idx": 3,
+    "sentence": "Panna Izabela spuściła głowę i końcem parasolki ___ jakieś znaki na gruzach.",
+    "answers": [
+      "rysowała"
+    ],
+    "person": "ona",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "Miss Izabela lowered her head and ___ some signs on the rubble with the tip of her parasol.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 251,
+    "idx": 1,
+    "sentence": "Ależ ja, u diabła, nigdy nie ___ się do mody...",
+    "answers": [
+      "stosowałem"
+    ],
+    "person": "ja",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "But I, damn it, never ___ myself to fashion...",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 306,
+    "idx": 3,
+    "sentence": "Cóż by mi to ___?",
+    "answers": [
+      "szkodziło"
+    ],
+    "person": "ono",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "What would it ___ me?",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 135,
+    "idx": 1,
+    "sentence": "Nie miał nawet czasu spostrzec, że Helunia ___ w nową szarfę.",
+    "answers": [
+      "ubrała się"
+    ],
+    "person": "ona",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "He didn't even have time to notice that Helunia ___ in a new scarf.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 225,
+    "idx": 1,
+    "sentence": "Po odejściu Suzina Wokulski przymknął oczy i ___ zasnąć.",
+    "answers": [
+      "usiłował"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "After Suzin left, Wokulski closed his eyes and ___ to fall asleep.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 193,
+    "idx": 1,
+    "sentence": "Chrystus ___ mścić się nawet i nad wrogiem!",
+    "answers": [
+      "zabrania"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "C",
+    "translation": "Christ ___ even to take revenge on an enemy!",
+    "source": "Adam Mickiewicz, Pan Tadeusz",
+    "audio": null
+  },
+  {
+    "verb_id": 228,
+    "idx": 1,
+    "sentence": "Na koźle lokaj hrabiny półgłosem ___ się z furmanem, że Wokulski wygra.",
+    "answers": [
+      "zakładał"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "At the coach box the countess's footman ___ in half-whispers with the driver that Wokulski would win.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 58,
+    "idx": 3,
+    "sentence": "Uważaj no i po kolei ___ oczy.",
+    "answers": [
+      "zamykaj"
+    ],
+    "person": "ty",
+    "tense": "imperative",
+    "difficulty": "C",
+    "translation": "Careful now, and in turn ___ your eyes.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 111,
+    "idx": 3,
+    "sentence": "Bóg ci ___ za wszystko dobre.",
+    "answers": [
+      "zapłać"
+    ],
+    "person": "ty",
+    "tense": "imperative",
+    "difficulty": "C",
+    "translation": "May God ___ you for all good.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
     "audio": null
   }
 ]

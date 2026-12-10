@@ -18,12 +18,13 @@ CREATE TABLE IF NOT EXISTS daily_activity (
 );
 
 CREATE TABLE IF NOT EXISTS user_settings (
-    user_id      TEXT PRIMARY KEY,
-    level        TEXT,                           -- CEFR ceiling (A1..C2), NULL = no limit
-    daily_goal   INTEGER,                       -- goals measured in answers
-    weekly_goal  INTEGER,
-    monthly_goal INTEGER,
-    updated_at   TEXT NOT NULL DEFAULT (datetime('now'))
+    user_id        TEXT PRIMARY KEY,
+    level          TEXT,                         -- included CEFR levels as JSON array, NULL = no limit
+    sentence_level TEXT,                         -- sentence difficulty ceiling (A/B/C), NULL = A
+    daily_goal     INTEGER,                      -- goals measured in answers
+    weekly_goal    INTEGER,
+    monthly_goal   INTEGER,
+    updated_at     TEXT NOT NULL DEFAULT (datetime('now'))
 );
 
 -- Spaced-repetition state for the vocab deck: one row per word a

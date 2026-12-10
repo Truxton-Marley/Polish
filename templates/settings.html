@@ -15,6 +15,9 @@ label { display: block; font-weight: 600; margin: 18px 0 6px; }
 label small { display: block; font-weight: 400; color: var(--muted); margin-top: 2px; }
 select, input[type=number] { width: 100%; padding: 12px; font-size: 1rem; border: 1px solid var(--border-strong); border-radius: 8px; background: var(--card); }
 .goals { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; }
+.levels { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+.levels label { display: inline-flex; align-items: center; gap: 6px; margin: 0; font-weight: 400; cursor: pointer; }
+.levels input { width: auto; }
 .saved { display: inline-block; margin-left: 10px; padding: 3px 10px; font-size: .85rem; border: 1px solid var(--saved-soft); border-radius: 999px; background: var(--ok-soft); color: var(--saved-text); vertical-align: middle; }
 </style>
 </head>
@@ -22,22 +25,28 @@ select, input[type=number] { width: 100%; padding: 12px; font-size: 1rem; border
 <main class="card">
   <p style="margin:0 0 10px;"><a href="/" style="color:var(--accent-text);text-decoration:none;">&larr; Home</a></p>
   <h1>Settings <span class="tag">ustawienia</span>{% if saved %}<span class="saved">Saved ✓</span>{% endif %}</h1>
-  <p class="subtitle">Stored facts about you: a level ceiling for quizzes, and goals measured in answers.</p>
+  <p class="subtitle">Stored facts about you: which word levels quizzes may use, and goals measured in answers.</p>
 
   <!-- A classic form POST to /settings: no fetch, no JS. The route
        validates lightly, stores the row, and redirects back here. -->
   <form method="post" action="/settings">
-    <label for="level">Level: up to which CEFR level may your words be?
-      <small>A CEFR ceiling. “B1” drills only words labeled A1, A2 or B1; harder words wait until you raise the level. Words still awaiting a CEFR label stay out while a level is set.</small>
+    <label>Levels: which CEFR levels may your words come from?
+      <small>Check any levels to include — “B1” alone serves only B1 words, while A1+A2+B1 serves all three. Leave every box unchecked for no limit (all {{ total_words }} words). Words still awaiting a CEFR label stay out while any box is checked.</small>
     </label>
-    <select id="level" name="level">
-      <option value="" {% if not s.level %}selected{% endif %}>No limit: all {{ total_words }} words</option>
-      <option value="A1" {% if s.level == "A1" %}selected{% endif %}>A1</option>
-      <option value="A2" {% if s.level == "A2" %}selected{% endif %}>A2</option>
-      <option value="B1" {% if s.level == "B1" %}selected{% endif %}>B1</option>
-      <option value="B2" {% if s.level == "B2" %}selected{% endif %}>B2</option>
-      <option value="C1" {% if s.level == "C1" %}selected{% endif %}>C1</option>
-    </select>
+    <div class="levels">
+      {% for lv in cefr_levels %}
+      <label><input type="checkbox" name="levels" value="{{ lv }}" {% if lv in s.level_list %}checked{% endif %} /> {{ lv }}</label>
+      {% endfor %}
+    </div>
+
+    <label>Sentence difficulty: up to which difficulty may the vocab sentences be?
+      <small>A serves only A sentences, B serves A and B, C serves A, B and C. (All sentences currently in the deck are marked A.)</small>
+    </label>
+    <div class="levels">
+      {% for d in difficulty_levels %}
+      <label><input type="radio" name="sentence_level" value="{{ d }}" {% if d == s.sentence_level %}checked{% endif %} /> {{ d }}</label>
+      {% endfor %}
+    </div>
 
     <div class="goals">
       <div><label for="daily_goal">Daily goal</label>

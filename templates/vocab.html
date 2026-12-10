@@ -33,6 +33,7 @@ table.decl { border-collapse: collapse; width: 100%; margin: 8px 0 18px; }
      of the word, so both render in the same plain style. */
 .peek { margin: 0 0 12px; font-size: .85rem; }
 .peek a { color: var(--muted); text-decoration: underline; cursor: pointer; }
+.src { color: var(--muted); font-size: .78rem; margin: -4px 0 10px; }
 .feedback { min-height: 28px; margin: 4px 0 8px; font-weight: 600; }
 .feedback.ok { color: var(--ok); }
 .feedback.bad { color: var(--accent); }
@@ -163,12 +164,40 @@ const CASES = ["nominative", "genitive", "dative", "accusative",
 // the new-word introduction and the exercise-screen peek toggle.
 function tableFor(card) {
   if (card.kind === "verb") {
-    const rows = ["ja", "ty", "on", "my", "wy", "oni"].map(p => `
-      <tr><th>${p}</th><td>${card.forms[p]}</td></tr>`).join("");
-    const tense = card.tense === "future" ? "future simple" : "present tense";
-    return `<table class="decl">
-      <tr><th></th><th>${tense}</th></tr>${rows}
-    </table>`;
+    // The peek shows every tense the record carries, so a past-tense
+    // or imperative exercise still has its table one click away.
+    const af = card.all_forms || {};
+    if (!Object.keys(af).length) {
+      const rows = ["ja", "ty", "on", "my", "wy", "oni"].map(p => `
+        <tr><th>${p}</th><td>${card.forms[p]}</td></tr>`).join("");
+      const tense = card.tense === "future" ? "future simple" : "present tense";
+      return `<table class="decl">
+        <tr><th></th><th>${tense}</th></tr>${rows}
+      </table>`;
+    }
+    const asArr = c => (Array.isArray(c) ? c : [c]);
+    const personRows = forms => ["ja", "ty", "on", "my", "wy", "oni"].map(p => `
+      <tr><th>${p}</th><td>${forms[p] ?? "—"}</td></tr>`).join("");
+    const impRows = forms => ["ty", "my", "wy"].map(p => `
+      <tr><th>${p}</th><td>${asArr(forms[p] ?? []).join(" / ") || "—"}</td></tr>`).join("");
+    // gendered tenses (past, conditional) render as two narrow tables —
+    // singular s1-s3 x m/f/n, plural p1-p3 x vr/nv — not one wide grid
+    const genderedRows = (block, rows, cols) => rows.map(s => `
+      <tr><th>${s}</th>${cols.map(g => `
+        <td>${asArr((block[s] || {})[g] ?? []).join(" / ") || "—"}</td>`).join("")}</tr>`).join("");
+    const genderedTables = block => `
+      <table class="decl"><tr><th></th><th>m</th><th>f</th><th>n</th></tr>${genderedRows(block, ["s1", "s2", "s3"], ["m", "f", "n"])}</table>
+      <table class="decl"><tr><th></th><th>vr</th><th>nv</th></tr>${genderedRows(block, ["p1", "p2", "p3"], ["vr", "nv"])}</table>`;
+    let html = "";
+    if (af.present) html += `<p class="hint" style="margin:0;">present tense</p>
+      <table class="decl"><tr><th></th><th>present</th></tr>${personRows(af.present)}</table>`;
+    if (af.future) html += `<p class="hint" style="margin:0;">future simple</p>
+      <table class="decl"><tr><th></th><th>future</th></tr>${personRows(af.future)}</table>`;
+    if (af.past) html += `<p class="hint" style="margin:0;">past tense</p>${genderedTables(af.past)}`;
+    if (af.conditional) html += `<p class="hint" style="margin:0;">conditional</p>${genderedTables(af.conditional)}`;
+    if (af.imperative) html += `<p class="hint" style="margin:0;">imperative</p>
+      <table class="decl"><tr><th></th><th>imperative</th></tr>${impRows(af.imperative)}</table>`;
+    return html;
   }
   if (card.kind === "adjective") {
     const sgCols = ["masculine", "masculine_inanimate", "feminine", "neuter"];
@@ -337,15 +366,26 @@ function renderExercise(card) {
 
   stage.innerHTML = `
     <p class="prompt">${prompt}</p>
+    ${ex.source ? `<p class="src">${ex.source}</p>` : ""}
     <p class="hint">${hint}</p>
     <p class="peek"><a id="peek">${peekLabel(card)}</a></p>
     <div id="peek-table" hidden></div>
+    ${ex.translation
+      ? `<p class="peek"><a id="tr-peek">translation</a></p>
+         <div id="tr-panel" hidden><p class="hint" style="margin:0;">${ex.translation}</p></div>`
+      : ""}
     <input type="text" id="response" placeholder="${ex.placeholder}" autocomplete="off" />
     <p class="feedback" id="feedback"></p>
     <button class="btn" id="next" disabled>Next</button>`;
   const input = document.getElementById("response");
   input.focus();
   wirePeek(card);
+  const trPeek = document.getElementById("tr-peek");
+  if (trPeek) trPeek.addEventListener("click", () => {
+    const panel = document.getElementById("tr-panel");
+    panel.hidden = !panel.hidden;
+    trPeek.textContent = panel.hidden ? "translation" : "hide translation";
+  });
   let inFlight = false;
   const submit = async () => {
     if (input.disabled || inFlight) return;

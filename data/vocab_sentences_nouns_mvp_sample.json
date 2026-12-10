@@ -8,7 +8,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1,
@@ -19,7 +22,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 2,
@@ -30,7 +36,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 2,
@@ -41,7 +50,10 @@
     ],
     "case": "instrumental",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 3,
@@ -52,7 +64,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 3,
@@ -63,7 +78,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 4,
@@ -74,7 +92,10 @@
     ],
     "case": "dative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 4,
@@ -85,7 +106,10 @@
     ],
     "case": "instrumental",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 5,
@@ -96,7 +120,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 5,
@@ -107,7 +134,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 6,
@@ -118,7 +148,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 6,
@@ -129,7 +162,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 7,
@@ -140,7 +176,10 @@
     ],
     "case": "instrumental",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 7,
@@ -151,7 +190,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 8,
@@ -162,7 +204,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 8,
@@ -173,7 +218,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 9,
@@ -184,7 +232,10 @@
     ],
     "case": "instrumental",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 9,
@@ -195,7 +246,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 10,
@@ -206,7 +260,10 @@
     ],
     "case": "instrumental",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 10,
@@ -217,7 +274,10 @@
     ],
     "case": "dative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 11,
@@ -228,7 +288,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 11,
@@ -239,7 +302,10 @@
     ],
     "case": "instrumental",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 12,
@@ -250,7 +316,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 12,
@@ -261,7 +330,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 13,
@@ -272,7 +344,10 @@
     ],
     "case": "instrumental",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 13,
@@ -283,7 +358,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 14,
@@ -294,7 +372,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 14,
@@ -305,7 +386,10 @@
     ],
     "case": "instrumental",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 15,
@@ -316,7 +400,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 15,
@@ -327,7 +414,10 @@
     ],
     "case": "dative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 16,
@@ -338,7 +428,10 @@
     ],
     "case": "instrumental",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 16,
@@ -349,7 +442,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 17,
@@ -360,7 +456,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 17,
@@ -371,7 +470,10 @@
     ],
     "case": "instrumental",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 18,
@@ -382,7 +484,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 18,
@@ -393,7 +498,10 @@
     ],
     "case": "instrumental",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 19,
@@ -404,7 +512,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 19,
@@ -415,7 +526,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 20,
@@ -426,7 +540,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 20,
@@ -437,7 +554,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 21,
@@ -448,7 +568,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 21,
@@ -459,7 +582,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 22,
@@ -470,7 +596,10 @@
     ],
     "case": "instrumental",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 22,
@@ -481,7 +610,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 23,
@@ -492,7 +624,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 23,
@@ -503,7 +638,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 24,
@@ -514,7 +652,10 @@
     ],
     "case": "instrumental",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 24,
@@ -525,7 +666,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 25,
@@ -536,7 +680,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 25,
@@ -547,7 +694,10 @@
     ],
     "case": "genitive",
     "number": "plural",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 26,
@@ -558,7 +708,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 26,
@@ -569,7 +722,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 27,
@@ -580,7 +736,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 27,
@@ -591,7 +750,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 28,
@@ -602,7 +764,10 @@
     ],
     "case": "instrumental",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 28,
@@ -613,7 +778,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 29,
@@ -624,7 +792,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 29,
@@ -635,7 +806,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 30,
@@ -646,7 +820,10 @@
     ],
     "case": "genitive",
     "number": "plural",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 30,
@@ -657,7 +834,10 @@
     ],
     "case": "instrumental",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 31,
@@ -668,7 +848,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 31,
@@ -679,7 +862,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 32,
@@ -691,7 +877,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 32,
@@ -702,7 +891,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 33,
@@ -713,7 +905,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 33,
@@ -724,7 +919,10 @@
     ],
     "case": "instrumental",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 34,
@@ -735,7 +933,10 @@
     ],
     "case": "instrumental",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 34,
@@ -746,7 +947,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 35,
@@ -757,7 +961,10 @@
     ],
     "case": "instrumental",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 35,
@@ -768,7 +975,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 36,
@@ -779,7 +989,10 @@
     ],
     "case": "instrumental",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 36,
@@ -790,7 +1003,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 37,
@@ -801,7 +1017,10 @@
     ],
     "case": "instrumental",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 37,
@@ -812,7 +1031,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 38,
@@ -823,7 +1045,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 38,
@@ -834,7 +1059,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 39,
@@ -845,7 +1073,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 39,
@@ -856,7 +1087,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 40,
@@ -867,7 +1101,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 40,
@@ -878,7 +1115,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 41,
@@ -889,7 +1129,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 41,
@@ -900,7 +1143,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 42,
@@ -911,7 +1157,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 42,
@@ -922,7 +1171,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 43,
@@ -933,7 +1185,10 @@
     ],
     "case": "instrumental",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 43,
@@ -944,7 +1199,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 44,
@@ -955,7 +1213,10 @@
     ],
     "case": "instrumental",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 44,
@@ -966,7 +1227,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 45,
@@ -977,7 +1241,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 45,
@@ -988,7 +1255,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 46,
@@ -999,7 +1269,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 46,
@@ -1010,7 +1283,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 47,
@@ -1021,7 +1297,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 47,
@@ -1032,7 +1311,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 48,
@@ -1043,7 +1325,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 48,
@@ -1054,7 +1339,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 49,
@@ -1065,7 +1353,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 49,
@@ -1076,7 +1367,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 50,
@@ -1087,7 +1381,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 50,
@@ -1098,7 +1395,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 401,
@@ -1109,7 +1409,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 401,
@@ -1120,7 +1423,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 114,
@@ -1131,7 +1437,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 114,
@@ -1142,7 +1451,10 @@
     ],
     "case": "instrumental",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 154,
@@ -1153,7 +1465,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 154,
@@ -1164,7 +1479,10 @@
     ],
     "case": "instrumental",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 445,
@@ -1175,7 +1493,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 445,
@@ -1186,7 +1507,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 268,
@@ -1197,7 +1521,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 268,
@@ -1208,7 +1535,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 60,
@@ -1219,7 +1549,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 60,
@@ -1230,7 +1563,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 56,
@@ -1241,7 +1577,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 56,
@@ -1252,7 +1591,10 @@
     ],
     "case": "genitive",
     "number": "plural",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 198,
@@ -1263,7 +1605,10 @@
     ],
     "case": "instrumental",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 198,
@@ -1274,7 +1619,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 437,
@@ -1285,7 +1633,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 437,
@@ -1296,7 +1647,10 @@
     ],
     "case": "instrumental",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 409,
@@ -1307,7 +1661,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 409,
@@ -1318,7 +1675,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 57,
@@ -1329,7 +1689,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 57,
@@ -1340,7 +1703,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 194,
@@ -1351,7 +1717,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 194,
@@ -1362,7 +1731,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 446,
@@ -1373,7 +1745,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 446,
@@ -1384,7 +1759,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 97,
@@ -1395,7 +1773,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 97,
@@ -1406,7 +1787,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 379,
@@ -1417,7 +1801,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 379,
@@ -1428,7 +1815,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 86,
@@ -1439,7 +1829,10 @@
     ],
     "case": "nominative",
     "number": "plural",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 86,
@@ -1450,7 +1843,10 @@
     ],
     "case": "instrumental",
     "number": "plural",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 370,
@@ -1461,7 +1857,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 370,
@@ -1472,7 +1871,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 68,
@@ -1483,7 +1885,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 68,
@@ -1494,7 +1899,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 448,
@@ -1505,7 +1913,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 448,
@@ -1516,7 +1927,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 449,
@@ -1527,7 +1941,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 449,
@@ -1538,7 +1955,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 266,
@@ -1549,7 +1969,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 266,
@@ -1560,7 +1983,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 381,
@@ -1571,7 +1997,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 381,
@@ -1582,7 +2011,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 402,
@@ -1593,7 +2025,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 402,
@@ -1604,7 +2039,10 @@
     ],
     "case": "instrumental",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 162,
@@ -1615,7 +2053,10 @@
     ],
     "case": "instrumental",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 162,
@@ -1626,7 +2067,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 417,
@@ -1637,7 +2081,10 @@
     ],
     "case": "genitive",
     "number": "plural",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 417,
@@ -1648,7 +2095,10 @@
     ],
     "case": "nominative",
     "number": "plural",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 377,
@@ -1659,7 +2109,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 377,
@@ -1670,7 +2123,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 447,
@@ -1681,7 +2137,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 447,
@@ -1692,7 +2151,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 270,
@@ -1703,7 +2165,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 270,
@@ -1714,7 +2179,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 89,
@@ -1725,7 +2193,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 89,
@@ -1736,7 +2207,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 161,
@@ -1747,7 +2221,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 161,
@@ -1758,7 +2235,10 @@
     ],
     "case": "genitive",
     "number": "plural",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 375,
@@ -1769,7 +2249,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 375,
@@ -1780,7 +2263,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 450,
@@ -1791,7 +2277,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 450,
@@ -1802,7 +2291,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 736,
@@ -1813,7 +2305,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 736,
@@ -1824,7 +2319,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 81,
@@ -1835,7 +2333,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 81,
@@ -1846,7 +2347,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 382,
@@ -1857,7 +2361,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 382,
@@ -1868,7 +2375,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 392,
@@ -1879,7 +2389,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 392,
@@ -1890,7 +2403,10 @@
     ],
     "case": "instrumental",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 403,
@@ -1901,7 +2417,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 403,
@@ -1912,7 +2431,10 @@
     ],
     "case": "instrumental",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 326,
@@ -1923,7 +2445,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 326,
@@ -1934,7 +2459,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 296,
@@ -1945,7 +2473,10 @@
     ],
     "case": "nominative",
     "number": "plural",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 296,
@@ -1956,7 +2487,10 @@
     ],
     "case": "instrumental",
     "number": "plural",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 412,
@@ -1967,7 +2501,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 412,
@@ -1978,7 +2515,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 65,
@@ -1989,7 +2529,10 @@
     ],
     "case": "dative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 65,
@@ -2000,7 +2543,10 @@
     ],
     "case": "instrumental",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 54,
@@ -2011,7 +2557,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 54,
@@ -2022,7 +2571,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 276,
@@ -2033,7 +2585,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 276,
@@ -2044,7 +2599,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 451,
@@ -2055,7 +2613,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 451,
@@ -2066,7 +2627,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 372,
@@ -2077,7 +2641,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 372,
@@ -2088,7 +2655,10 @@
     ],
     "case": "instrumental",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 452,
@@ -2099,7 +2669,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 452,
@@ -2110,7 +2683,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 62,
@@ -2121,7 +2697,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 62,
@@ -2132,7 +2711,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 96,
@@ -2143,7 +2725,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 96,
@@ -2154,7 +2739,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 61,
@@ -2165,7 +2753,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 61,
@@ -2176,7 +2767,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 178,
@@ -2187,7 +2781,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 178,
@@ -2198,7 +2795,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 267,
@@ -2209,7 +2809,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 267,
@@ -2220,7 +2823,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 273,
@@ -2231,7 +2837,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 273,
@@ -2242,7 +2851,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 64,
@@ -2253,7 +2865,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 64,
@@ -2264,7 +2879,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 160,
@@ -2275,7 +2893,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 160,
@@ -2286,7 +2907,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 188,
@@ -2297,7 +2921,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 188,
@@ -2308,7 +2935,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 453,
@@ -2319,7 +2949,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 453,
@@ -2330,7 +2963,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 610,
@@ -2341,7 +2977,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 610,
@@ -2352,7 +2991,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 180,
@@ -2363,7 +3005,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 180,
@@ -2374,7 +3019,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 85,
@@ -2385,7 +3033,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 85,
@@ -2396,7 +3047,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 380,
@@ -2407,7 +3061,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 380,
@@ -2418,7 +3075,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 187,
@@ -2429,7 +3089,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 187,
@@ -2440,7 +3103,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 94,
@@ -2451,7 +3117,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 94,
@@ -2462,7 +3131,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 63,
@@ -2473,7 +3145,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 63,
@@ -2484,7 +3159,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 341,
@@ -2495,7 +3173,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 341,
@@ -2506,7 +3187,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 294,
@@ -2517,7 +3201,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 294,
@@ -2528,7 +3215,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 454,
@@ -2539,7 +3229,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 454,
@@ -2550,7 +3243,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 410,
@@ -2561,7 +3257,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 410,
@@ -2572,7 +3271,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 434,
@@ -2583,7 +3285,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 434,
@@ -2594,7 +3299,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 310,
@@ -2605,7 +3313,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 310,
@@ -2616,7 +3327,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 69,
@@ -2627,7 +3341,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 69,
@@ -2638,7 +3355,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 455,
@@ -2649,7 +3369,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 455,
@@ -2660,7 +3383,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 393,
@@ -2671,7 +3397,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 393,
@@ -2682,7 +3411,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 363,
@@ -2693,7 +3425,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 363,
@@ -2704,7 +3439,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 371,
@@ -2715,7 +3453,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 371,
@@ -2726,7 +3467,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 177,
@@ -2737,7 +3481,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 177,
@@ -2748,7 +3495,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 419,
@@ -2759,7 +3509,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 419,
@@ -2770,7 +3523,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 150,
@@ -2781,7 +3537,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 150,
@@ -2792,7 +3551,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 176,
@@ -2803,7 +3565,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 176,
@@ -2814,7 +3579,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 378,
@@ -2825,7 +3593,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 378,
@@ -2836,7 +3607,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 193,
@@ -2847,7 +3621,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 193,
@@ -2858,7 +3635,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 405,
@@ -2869,7 +3649,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 405,
@@ -2880,7 +3663,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 456,
@@ -2891,7 +3677,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 456,
@@ -2902,7 +3691,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 87,
@@ -2913,7 +3705,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 87,
@@ -2924,7 +3719,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 457,
@@ -2935,7 +3733,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 457,
@@ -2946,7 +3747,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 59,
@@ -2957,7 +3761,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 59,
@@ -2968,7 +3775,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 563,
@@ -2979,7 +3789,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 563,
@@ -2990,7 +3803,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 458,
@@ -3001,7 +3817,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 458,
@@ -3012,7 +3831,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 58,
@@ -3023,7 +3845,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 58,
@@ -3034,7 +3859,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 386,
@@ -3045,7 +3873,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 386,
@@ -3056,7 +3887,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 74,
@@ -3067,7 +3901,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 74,
@@ -3078,7 +3915,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 506,
@@ -3089,7 +3929,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 506,
@@ -3100,7 +3943,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 542,
@@ -3111,7 +3957,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 542,
@@ -3122,7 +3971,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 459,
@@ -3133,7 +3985,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 459,
@@ -3144,7 +3999,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 353,
@@ -3155,7 +4013,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 353,
@@ -3166,7 +4027,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 337,
@@ -3177,7 +4041,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 337,
@@ -3188,7 +4055,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1048,
@@ -3199,7 +4069,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1048,
@@ -3210,7 +4083,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1049,
@@ -3221,7 +4097,10 @@
     ],
     "case": "instrumental",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1049,
@@ -3232,7 +4111,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1050,
@@ -3243,7 +4125,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1050,
@@ -3254,7 +4139,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1051,
@@ -3265,7 +4153,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1051,
@@ -3276,7 +4167,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1052,
@@ -3287,7 +4181,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1052,
@@ -3298,7 +4195,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1053,
@@ -3309,7 +4209,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1053,
@@ -3320,7 +4223,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1054,
@@ -3331,7 +4237,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1054,
@@ -3342,7 +4251,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1055,
@@ -3353,7 +4265,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1055,
@@ -3364,7 +4279,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1056,
@@ -3375,7 +4293,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1056,
@@ -3386,7 +4307,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1057,
@@ -3397,7 +4321,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1057,
@@ -3408,7 +4335,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1058,
@@ -3419,7 +4349,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1058,
@@ -3430,7 +4363,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1059,
@@ -3441,7 +4377,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1059,
@@ -3452,7 +4391,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1060,
@@ -3463,7 +4405,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1060,
@@ -3474,7 +4419,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1061,
@@ -3485,7 +4433,10 @@
     ],
     "case": "vocative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1061,
@@ -3496,7 +4447,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1062,
@@ -3507,7 +4461,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1062,
@@ -3518,7 +4475,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1063,
@@ -3529,7 +4489,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1063,
@@ -3540,7 +4503,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1064,
@@ -3551,7 +4517,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1064,
@@ -3562,7 +4531,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1065,
@@ -3573,7 +4545,10 @@
     ],
     "case": "instrumental",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1065,
@@ -3584,7 +4559,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1066,
@@ -3595,7 +4573,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1066,
@@ -3606,7 +4587,10 @@
     ],
     "case": "nominative",
     "number": "plural",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1067,
@@ -3617,7 +4601,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1067,
@@ -3628,7 +4615,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1068,
@@ -3639,7 +4629,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1068,
@@ -3650,7 +4643,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1069,
@@ -3661,7 +4657,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1069,
@@ -3672,7 +4671,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1070,
@@ -3683,7 +4685,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1070,
@@ -3694,7 +4699,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1071,
@@ -3705,7 +4713,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1071,
@@ -3716,7 +4727,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1072,
@@ -3727,7 +4741,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1072,
@@ -3738,7 +4755,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1073,
@@ -3749,7 +4769,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1073,
@@ -3760,7 +4783,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1074,
@@ -3771,7 +4797,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1074,
@@ -3782,7 +4811,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1075,
@@ -3793,7 +4825,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1075,
@@ -3804,7 +4839,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1076,
@@ -3815,7 +4853,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1076,
@@ -3826,7 +4867,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1077,
@@ -3837,7 +4881,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1077,
@@ -3848,7 +4895,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1078,
@@ -3859,7 +4909,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1078,
@@ -3870,7 +4923,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1079,
@@ -3881,7 +4937,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1079,
@@ -3892,7 +4951,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1080,
@@ -3903,7 +4965,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1080,
@@ -3914,7 +4979,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1081,
@@ -3925,7 +4993,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1081,
@@ -3936,7 +5007,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1082,
@@ -3947,7 +5021,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1082,
@@ -3958,7 +5035,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1083,
@@ -3969,7 +5049,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1083,
@@ -3980,7 +5063,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1084,
@@ -3991,7 +5077,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1084,
@@ -4002,7 +5091,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1085,
@@ -4013,7 +5105,10 @@
     ],
     "case": "instrumental",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1085,
@@ -4024,7 +5119,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1086,
@@ -4035,7 +5133,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1086,
@@ -4046,7 +5147,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1087,
@@ -4057,7 +5161,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1087,
@@ -4068,7 +5175,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1088,
@@ -4079,7 +5189,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1088,
@@ -4090,7 +5203,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1089,
@@ -4101,7 +5217,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1089,
@@ -4112,7 +5231,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1090,
@@ -4123,7 +5245,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1090,
@@ -4134,7 +5259,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1091,
@@ -4145,7 +5273,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1091,
@@ -4156,7 +5287,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1092,
@@ -4167,7 +5301,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1092,
@@ -4178,7 +5315,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1093,
@@ -4189,7 +5329,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1093,
@@ -4200,7 +5343,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1094,
@@ -4211,7 +5357,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1094,
@@ -4222,7 +5371,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1095,
@@ -4233,7 +5385,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1095,
@@ -4244,7 +5399,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1096,
@@ -4255,7 +5413,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1096,
@@ -4266,7 +5427,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1097,
@@ -4277,7 +5441,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1097,
@@ -4288,7 +5455,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1098,
@@ -4299,7 +5469,10 @@
     ],
     "case": "instrumental",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1098,
@@ -4310,7 +5483,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1099,
@@ -4321,7 +5497,10 @@
     ],
     "case": "instrumental",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1099,
@@ -4332,7 +5511,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1100,
@@ -4343,7 +5525,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1100,
@@ -4354,7 +5539,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1101,
@@ -4365,7 +5553,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1101,
@@ -4376,7 +5567,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1102,
@@ -4387,7 +5581,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 1102,
@@ -4398,7 +5595,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 51,
@@ -4409,7 +5609,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 51,
@@ -4420,7 +5623,10 @@
     ],
     "case": "nominative",
     "number": "plural",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 52,
@@ -4431,7 +5637,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 52,
@@ -4442,7 +5651,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 53,
@@ -4453,7 +5665,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 53,
@@ -4464,7 +5679,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 55,
@@ -4475,7 +5693,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 55,
@@ -4486,7 +5707,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 66,
@@ -4497,7 +5721,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 66,
@@ -4508,7 +5735,10 @@
     ],
     "case": "instrumental",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 67,
@@ -4519,7 +5749,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 67,
@@ -4530,7 +5763,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 70,
@@ -4541,7 +5777,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 70,
@@ -4552,7 +5791,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 71,
@@ -4563,7 +5805,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 71,
@@ -4574,7 +5819,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 72,
@@ -4585,7 +5833,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 72,
@@ -4596,7 +5847,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 73,
@@ -4607,7 +5861,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 73,
@@ -4618,7 +5875,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 75,
@@ -4629,7 +5889,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 75,
@@ -4640,7 +5903,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 76,
@@ -4651,7 +5917,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 76,
@@ -4662,7 +5931,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 77,
@@ -4673,7 +5945,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 77,
@@ -4684,7 +5959,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 78,
@@ -4695,7 +5973,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 78,
@@ -4706,7 +5987,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 79,
@@ -4717,7 +6001,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 79,
@@ -4728,7 +6015,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 80,
@@ -4739,7 +6029,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 80,
@@ -4750,7 +6043,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 82,
@@ -4761,7 +6057,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 82,
@@ -4772,7 +6071,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 83,
@@ -4783,7 +6085,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 83,
@@ -4794,7 +6099,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 88,
@@ -4805,7 +6113,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 88,
@@ -4816,7 +6127,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 90,
@@ -4827,7 +6141,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 90,
@@ -4838,7 +6155,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 91,
@@ -4849,7 +6169,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 91,
@@ -4860,7 +6183,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 92,
@@ -4871,7 +6197,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 92,
@@ -4882,7 +6211,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 93,
@@ -4893,7 +6225,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 93,
@@ -4904,7 +6239,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 95,
@@ -4915,7 +6253,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 95,
@@ -4926,7 +6267,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 98,
@@ -4937,7 +6281,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 98,
@@ -4948,7 +6295,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 99,
@@ -4959,7 +6309,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 99,
@@ -4970,7 +6323,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 100,
@@ -4981,7 +6337,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 100,
@@ -4992,7 +6351,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 101,
@@ -5003,7 +6365,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 101,
@@ -5014,7 +6379,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 102,
@@ -5025,7 +6393,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 102,
@@ -5036,7 +6407,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 103,
@@ -5047,7 +6421,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 103,
@@ -5058,7 +6435,10 @@
     ],
     "case": "instrumental",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 104,
@@ -5069,7 +6449,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 104,
@@ -5080,7 +6463,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 107,
@@ -5091,7 +6477,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 107,
@@ -5102,7 +6491,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 109,
@@ -5113,7 +6505,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 109,
@@ -5124,7 +6519,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 112,
@@ -5135,7 +6533,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 112,
@@ -5146,7 +6547,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 118,
@@ -5157,7 +6561,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 118,
@@ -5168,7 +6575,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 121,
@@ -5179,7 +6589,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 121,
@@ -5190,7 +6603,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 122,
@@ -5201,7 +6617,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 122,
@@ -5212,7 +6631,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 123,
@@ -5223,7 +6645,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 123,
@@ -5234,7 +6659,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 125,
@@ -5245,7 +6673,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 125,
@@ -5256,7 +6687,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 133,
@@ -5267,7 +6701,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 133,
@@ -5278,7 +6715,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 136,
@@ -5289,7 +6729,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 136,
@@ -5300,7 +6743,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 138,
@@ -5311,7 +6757,10 @@
     ],
     "case": "instrumental",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 138,
@@ -5322,7 +6771,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 147,
@@ -5333,7 +6785,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 147,
@@ -5344,7 +6799,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 148,
@@ -5355,7 +6813,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 148,
@@ -5366,7 +6827,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 149,
@@ -5377,7 +6841,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 149,
@@ -5388,7 +6855,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 151,
@@ -5399,7 +6869,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 151,
@@ -5410,7 +6883,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 153,
@@ -5421,7 +6897,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 153,
@@ -5432,7 +6911,10 @@
     ],
     "case": "genitive",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 155,
@@ -5443,7 +6925,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 155,
@@ -5454,7 +6939,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 156,
@@ -5465,7 +6953,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 156,
@@ -5476,7 +6967,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 157,
@@ -5487,7 +6981,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 157,
@@ -5498,7 +6995,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 158,
@@ -5509,7 +7009,10 @@
     ],
     "case": "locative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 158,
@@ -5520,7 +7023,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 159,
@@ -5531,7 +7037,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 159,
@@ -5542,7 +7051,10 @@
     ],
     "case": "nominative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 163,
@@ -5553,7 +7065,10 @@
     ],
     "case": "accusative",
     "number": "singular",
-    "audio": null
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
   },
   {
     "noun_id": 163,
@@ -5564,6 +7079,2613 @@
     ],
     "case": "nominative",
     "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1103,
+    "idx": 1,
+    "sentence": "Ten ___ pracuje na uniwersytecie.",
+    "answers": [
+      "badacz"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1103,
+    "idx": 2,
+    "sentence": "Nie znam tego młodego ___.",
+    "answers": [
+      "badacza"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1104,
+    "idx": 1,
+    "sentence": "Ten ___ biega każdego ranka.",
+    "answers": [
+      "biegacz"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1104,
+    "idx": 2,
+    "sentence": "Znam tego szybkiego ___.",
+    "answers": [
+      "biegacza"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1105,
+    "idx": 1,
+    "sentence": "___ to bardzo zdrowy sport.",
+    "answers": [
+      "bieganie"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1105,
+    "idx": 2,
+    "sentence": "Bardzo lubię ___.",
+    "answers": [
+      "bieganie"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1106,
+    "idx": 1,
+    "sentence": "To jedna ważna ___.",
+    "answers": [
+      "cecha"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1106,
+    "idx": 2,
+    "sentence": "Brak takiej ___.",
+    "answers": [
+      "cechy"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1107,
+    "idx": 1,
+    "sentence": "To słynny ___.",
+    "answers": [
+      "celebryta"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1107,
+    "idx": 2,
+    "sentence": "Nie znam dobrze tego ___.",
+    "answers": [
+      "celebryty"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1108,
+    "idx": 1,
+    "sentence": "___ to trudny przedmiot.",
+    "answers": [
+      "chemia"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1108,
+    "idx": 2,
+    "sentence": "Mam dobrą ocenę z ___.",
+    "answers": [
+      "chemii"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1109,
+    "idx": 1,
+    "sentence": "Uwielbiam ___.",
+    "answers": [
+      "ciepło"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1109,
+    "idx": 2,
+    "sentence": "Brakuje nam ___.",
+    "answers": [
+      "ciepła"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1110,
+    "idx": 1,
+    "sentence": "To kluczowy ___.",
+    "answers": [
+      "czynnik"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1110,
+    "idx": 2,
+    "sentence": "Nie znam takiego ___.",
+    "answers": [
+      "czynnika"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1111,
+    "idx": 1,
+    "sentence": "To była wielka ___.",
+    "answers": [
+      "dobroczynność"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1111,
+    "idx": 2,
+    "sentence": "Rozmawialiśmy o tej ___.",
+    "answers": [
+      "dobroczynności"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1112,
+    "idx": 1,
+    "sentence": "To jest nasz ___.",
+    "answers": [
+      "ekspert"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1112,
+    "idx": 2,
+    "sentence": "Znam osobiście tego ___.",
+    "answers": [
+      "eksperta"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1113,
+    "idx": 1,
+    "sentence": "Ten ___ był udany.",
+    "answers": [
+      "eksperyment"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1113,
+    "idx": 2,
+    "sentence": "Wynik tego ___ był zaskakujący.",
+    "answers": [
+      "eksperymentu"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1114,
+    "idx": 1,
+    "sentence": "Napisałem krótki ___.",
+    "answers": [
+      "esej"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1114,
+    "idx": 2,
+    "sentence": "Temat ___ był trudny.",
+    "answers": [
+      "eseju"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1115,
+    "idx": 1,
+    "sentence": "To tylko zwykła ___.",
+    "answers": [
+      "fikcja"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1115,
+    "idx": 2,
+    "sentence": "Naprawdę nie wierzę w ___.",
+    "answers": [
+      "fikcję"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1116,
+    "idx": 1,
+    "sentence": "To był emocjonujący ___.",
+    "answers": [
+      "finał"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1116,
+    "idx": 2,
+    "sentence": "Do ___ zostało mało czasu.",
+    "answers": [
+      "finału"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1117,
+    "idx": 1,
+    "sentence": "Ta ___ jest smaczna.",
+    "answers": [
+      "frytka"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1117,
+    "idx": 2,
+    "sentence": "Te ___ są słone.",
+    "answers": [
+      "frytki"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1118,
+    "idx": 1,
+    "sentence": "___ jest niebezpieczny.",
+    "answers": [
+      "gaz"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1118,
+    "idx": 2,
+    "sentence": "Butla pełna ___.",
+    "answers": [
+      "gazu"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1119,
+    "idx": 1,
+    "sentence": "___ to pieniądze.",
+    "answers": [
+      "gotówkę"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1119,
+    "idx": 2,
+    "sentence": "Ile masz ___?",
+    "answers": [
+      "gotówki"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1120,
+    "idx": 1,
+    "sentence": "Mam lekką ___.",
+    "answers": [
+      "grypę"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1120,
+    "idx": 2,
+    "sentence": "Mówimy o tej ___.",
+    "answers": [
+      "grypie"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1121,
+    "idx": 1,
+    "sentence": "Ta ___ jest niska.",
+    "answers": [
+      "jakość"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1121,
+    "idx": 2,
+    "sentence": "Brak ___.",
+    "answers": [
+      "jakości"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1122,
+    "idx": 1,
+    "sentence": "To mała ___.",
+    "answers": [
+      "jednostka"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1122,
+    "idx": 2,
+    "sentence": "Nie widzę tej ___.",
+    "answers": [
+      "jednostki"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1123,
+    "idx": 1,
+    "sentence": "To wysoka ___.",
+    "answers": [
+      "kolumna"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1123,
+    "idx": 2,
+    "sentence": "W parku stoją stare ___.",
+    "answers": [
+      "kolumny"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1124,
+    "idx": 1,
+    "sentence": "Obejrzałem dobrą ___.",
+    "answers": [
+      "komedię"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1124,
+    "idx": 2,
+    "sentence": "Śmiałem się z tej ___.",
+    "answers": [
+      "komedii"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1125,
+    "idx": 1,
+    "sentence": "To mój ulubiony ___.",
+    "answers": [
+      "komentarz"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1125,
+    "idx": 2,
+    "sentence": "W ogóle nie rozumiem tego ___.",
+    "answers": [
+      "komentarza"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1126,
+    "idx": 1,
+    "sentence": "___ była udana.",
+    "answers": [
+      "konferencja"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1126,
+    "idx": 2,
+    "sentence": "W tym roku są dwie ___.",
+    "answers": [
+      "konferencje"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1127,
+    "idx": 1,
+    "sentence": "To stary ___.",
+    "answers": [
+      "krzyż"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1127,
+    "idx": 2,
+    "sentence": "To symbol ___.",
+    "answers": [
+      "krzyża"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1128,
+    "idx": 1,
+    "sentence": "___ jest duża.",
+    "answers": [
+      "liczba"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1128,
+    "idx": 2,
+    "sentence": "Dokładnie nie znam tej ___.",
+    "answers": [
+      "liczby"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1129,
+    "idx": 1,
+    "sentence": "To jest aktualna ___.",
+    "answers": [
+      "moda"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1129,
+    "idx": 2,
+    "sentence": "Czytam o tej ___.",
+    "answers": [
+      "modzie"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1130,
+    "idx": 1,
+    "sentence": "___ jest nielegalny.",
+    "answers": [
+      "narkotyk"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1130,
+    "idx": 2,
+    "sentence": "Wcale nie mam ___.",
+    "answers": [
+      "narkotyku"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1131,
+    "idx": 1,
+    "sentence": "To ogromne ___.",
+    "answers": [
+      "niebezpieczeństwo"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1131,
+    "idx": 2,
+    "sentence": "Unikam ___.",
+    "answers": [
+      "niebezpieczeństwa"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1132,
+    "idx": 1,
+    "sentence": "To moja szczera ___.",
+    "answers": [
+      "obietnica"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1132,
+    "idx": 2,
+    "sentence": "Wcale nie wierzę w ___.",
+    "answers": [
+      "obietnicę"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1133,
+    "idx": 1,
+    "sentence": "To doniosłe ___.",
+    "answers": [
+      "odkrycie"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1133,
+    "idx": 2,
+    "sentence": "Dokonałem wielkiego ___.",
+    "answers": [
+      "odkrycia"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1134,
+    "idx": 1,
+    "sentence": "Kupiłem nową ___.",
+    "answers": [
+      "odzież"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1134,
+    "idx": 2,
+    "sentence": "Mówimy o ___.",
+    "answers": [
+      "odzieży"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1135,
+    "idx": 1,
+    "sentence": "To mały ___.",
+    "answers": [
+      "owad"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1135,
+    "idx": 2,
+    "sentence": "Naprawdę boję się ___.",
+    "answers": [
+      "owada"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1136,
+    "idx": 1,
+    "sentence": "___ jest szkodliwy.",
+    "answers": [
+      "papieros"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1136,
+    "idx": 2,
+    "sentence": "Zapach ___.",
+    "answers": [
+      "papierosa"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1137,
+    "idx": 1,
+    "sentence": "To duży ___.",
+    "answers": [
+      "postęp"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1137,
+    "idx": 2,
+    "sentence": "Nie widzę ___.",
+    "answers": [
+      "postępu"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1138,
+    "idx": 1,
+    "sentence": "To mój ___.",
+    "answers": [
+      "pracodawca"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1138,
+    "idx": 2,
+    "sentence": "Wcale nie znam tego ___.",
+    "answers": [
+      "pracodawcy"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1139,
+    "idx": 1,
+    "sentence": "To groźny ___.",
+    "answers": [
+      "przestępca"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1139,
+    "idx": 2,
+    "sentence": "Policja szuka ___.",
+    "answers": [
+      "przestępcy"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1140,
+    "idx": 1,
+    "sentence": "To pusta ___.",
+    "answers": [
+      "puszka"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1140,
+    "idx": 2,
+    "sentence": "Mam dwie ___.",
+    "answers": [
+      "puszki"
+    ],
+    "case": "accusative",
+    "number": "plural",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1141,
+    "idx": 1,
+    "sentence": "To ładny ___.",
+    "answers": [
+      "rysunek"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1141,
+    "idx": 2,
+    "sentence": "Kopia ___.",
+    "answers": [
+      "rysunku"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1142,
+    "idx": 1,
+    "sentence": "Ta ___ jest bardzo stara.",
+    "answers": [
+      "skała"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1142,
+    "idx": 2,
+    "sentence": "Widok ze ___ był piękny.",
+    "answers": [
+      "skały"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1143,
+    "idx": 1,
+    "sentence": "Jaki świetny ___!",
+    "answers": [
+      "skok"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1143,
+    "idx": 2,
+    "sentence": "Nie mam ochoty na ___.",
+    "answers": [
+      "skoku"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1144,
+    "idx": 1,
+    "sentence": "___ jest szybkie.",
+    "answers": [
+      "tempo"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1144,
+    "idx": 2,
+    "sentence": "Nie znoszę takiego ___.",
+    "answers": [
+      "tempa"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1145,
+    "idx": 1,
+    "sentence": "To krótka ___.",
+    "answers": [
+      "trasa"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1145,
+    "idx": 2,
+    "sentence": "To są znane ___.",
+    "answers": [
+      "trasy"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1146,
+    "idx": 1,
+    "sentence": "___ był ogromny.",
+    "answers": [
+      "tłum"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1146,
+    "idx": 2,
+    "sentence": "Nie lubię ___.",
+    "answers": [
+      "tłumu"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1147,
+    "idx": 1,
+    "sentence": "___ jest niezdrowy.",
+    "answers": [
+      "tłuszcz"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1147,
+    "idx": 2,
+    "sentence": "Nie jem ___.",
+    "answers": [
+      "tłuszczu"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1148,
+    "idx": 1,
+    "sentence": "To było silne ___.",
+    "answers": [
+      "uderzenie"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1148,
+    "idx": 2,
+    "sentence": "Ból ___ minął.",
+    "answers": [
+      "uderzenia"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1149,
+    "idx": 1,
+    "sentence": "___ był bolesny.",
+    "answers": [
+      "upadek"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1149,
+    "idx": 2,
+    "sentence": "Przyczyna ___.",
+    "answers": [
+      "upadku"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1150,
+    "idx": 1,
+    "sentence": "To lekki ___.",
+    "answers": [
+      "uraz"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1150,
+    "idx": 2,
+    "sentence": "Ból ___.",
+    "answers": [
+      "urazu"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1151,
+    "idx": 1,
+    "sentence": "To ważny ___.",
+    "answers": [
+      "warunek"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1151,
+    "idx": 2,
+    "sentence": "Bez ___ nie ma zgody.",
+    "answers": [
+      "warunku"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1152,
+    "idx": 1,
+    "sentence": "Ten ___ jest znany.",
+    "answers": [
+      "wizerunek"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1152,
+    "idx": 2,
+    "sentence": "Zmiana ___.",
+    "answers": [
+      "wizerunku"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1153,
+    "idx": 1,
+    "sentence": "To naprawdę piękne ___.",
+    "answers": [
+      "wnętrze"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1153,
+    "idx": 2,
+    "sentence": "Podoba mi się ___.",
+    "answers": [
+      "wnętrze"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1154,
+    "idx": 1,
+    "sentence": "To dobre ___.",
+    "answers": [
+      "wyjaśnienie"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1154,
+    "idx": 2,
+    "sentence": "Bardzo potrzebuję ___.",
+    "answers": [
+      "wyjaśnienia"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1155,
+    "idx": 1,
+    "sentence": "Mam wyższe ___.",
+    "answers": [
+      "wykształcenie"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1155,
+    "idx": 2,
+    "sentence": "Bez ___ nie dostanę pracy.",
+    "answers": [
+      "wykształcenia"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1156,
+    "idx": 1,
+    "sentence": "To ciekawe ___.",
+    "answers": [
+      "wyrażenie"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1156,
+    "idx": 2,
+    "sentence": "Znaczenie ___.",
+    "answers": [
+      "wyrażenia"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1157,
+    "idx": 1,
+    "sentence": "___ jest imponująca.",
+    "answers": [
+      "wysokość"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1157,
+    "idx": 2,
+    "sentence": "Pomiar ___.",
+    "answers": [
+      "wysokości"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1158,
+    "idx": 1,
+    "sentence": "___ był duży.",
+    "answers": [
+      "wzrost"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1158,
+    "idx": 2,
+    "sentence": "Nie znam przyczyny ___.",
+    "answers": [
+      "wzrostu"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1159,
+    "idx": 1,
+    "sentence": "To była długa ___.",
+    "answers": [
+      "wędrówka"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1159,
+    "idx": 2,
+    "sentence": "Cel ___.",
+    "answers": [
+      "wędrówki"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1160,
+    "idx": 1,
+    "sentence": "To było miłe ___.",
+    "answers": [
+      "zakończenie"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1160,
+    "idx": 2,
+    "sentence": "Koniec ___.",
+    "answers": [
+      "zakończenia"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1161,
+    "idx": 1,
+    "sentence": "___ był głośny.",
+    "answers": [
+      "śmiech"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 1161,
+    "idx": 2,
+    "sentence": "Długo nie słyszałem ___.",
+    "answers": [
+      "śmiechu"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "audio": null,
+    "difficulty": "A",
+    "translation": null,
+    "source": null
+  },
+  {
+    "noun_id": 522,
+    "idx": 1,
+    "sentence": "To nie kobieta, to ___, któremu każdej chwili powierzyłbym cały majątek, życie...",
+    "answers": [
+      "anioł"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "It's not a woman, it's an angel to whom I would entrust my whole fortune, my life, at any moment...",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "noun_id": 522,
+    "idx": 2,
+    "sentence": "Obaj stanowili dziś ostatnie jej otoczenie, nawet skrzydła, jeżeli, jak mówiono, była naprawdę ___!...",
+    "answers": [
+      "aniołem"
+    ],
+    "case": "instrumental",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "The two of them were today her last entourage, even her wings, if, as they said, she really was one!...",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "noun_id": 226,
+    "idx": 1,
+    "sentence": "Spojrzałem na bilet, czytam: „Wiliam Colins, nauczyciel ___ angielskiego...” Cóż to za farsa?...",
+    "answers": [
+      "języka"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "I looked at the ticket and read: 'William Collins, teacher of the English language...' What a farce?...",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "noun_id": 226,
+    "idx": 2,
+    "sentence": "Złapano znowu dwóch ___.",
+    "answers": [
+      "języków"
+    ],
+    "case": "genitive",
+    "number": "plural",
+    "difficulty": "C",
+    "translation": "Two more spies ('tongues') were caught.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "noun_id": 425,
+    "idx": 1,
+    "sentence": "Nazwisko piękne... fortuna jakoś zlepi się z różnych ___...",
+    "answers": [
+      "kawałków"
+    ],
+    "case": "genitive",
+    "number": "plural",
+    "difficulty": "C",
+    "translation": "A fine name... the fortune will somehow piece itself together from various bits...",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "noun_id": 425,
+    "idx": 2,
+    "sentence": "Pomimo to nigdy ani rąbka spódniczki, ani pantofelka, ani ___ wstążki!",
+    "answers": [
+      "kawałka"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "Despite that: not a hem of a skirt, not a slipper, not a scrap of ribbon!",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "noun_id": 491,
+    "idx": 1,
+    "sentence": "Teraz jednolita ściana domów ciągnie się przez kilkaset ___.",
+    "answers": [
+      "kroków"
+    ],
+    "case": "genitive",
+    "number": "plural",
+    "difficulty": "C",
+    "translation": "Now a solid wall of houses stretches for several hundred metres.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "noun_id": 491,
+    "idx": 2,
+    "sentence": "Ja stary, daleką drogę odbył, a chłopiec to już dalej ___ nie może.",
+    "answers": [
+      "krokiem"
+    ],
+    "case": "instrumental",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "I am old, I have traveled a long road, and the boy cannot go any further.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "noun_id": 216,
+    "idx": 1,
+    "sentence": "Starosta wszedł pierwszy, nie oznajmując się; czterej zaś rycerze zatrzymali się przed ___.",
+    "answers": [
+      "namiotem"
+    ],
+    "case": "instrumental",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "The starosta entered first without announcing himself; the four knights stopped before the tent.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "noun_id": 216,
+    "idx": 2,
+    "sentence": "Rycerstwo kupiło się przed ___, chcąc się na kniaziównę i Skrzetuskiego napatrzyć.",
+    "answers": [
+      "namiotami"
+    ],
+    "case": "instrumental",
+    "number": "plural",
+    "difficulty": "C",
+    "translation": "The knights gathered before the tents to gaze at the princess and Skrzetuski.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "noun_id": 953,
+    "idx": 1,
+    "sentence": "Co za ___ neseserka!...",
+    "answers": [
+      "piękna"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "What a fine little handbag!...",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "noun_id": 953,
+    "idx": 2,
+    "sentence": "To nawet nie jest ___...",
+    "answers": [
+      "pięknie"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "It's not even a real one...",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "noun_id": 472,
+    "idx": 1,
+    "sentence": "Strzelców ukrytych w beluardach wycięto w pień, ___ goniono aż za otwór w wale.",
+    "answers": [
+      "resztę"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "The riflemen hidden in the bastions were cut down to the last man; the wounded were chased right through the breach in the wall.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "noun_id": 472,
+    "idx": 2,
+    "sentence": "Ale ___ zaleje szczupłe siły książęce i w pień je wytnie.",
+    "answers": [
+      "resztą"
+    ],
+    "case": "instrumental",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "But the flood will overwhelm the prince's slender forces and cut them down to the last man.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "noun_id": 793,
+    "idx": 1,
+    "sentence": "Jednemu z uśpionych podał Palmieri korek od karafki mówiąc, że podał mu ___.",
+    "answers": [
+      "różę"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "To one of the sleeping men Palmieri gave a cork from the carafe, saying he had given him a rose.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "noun_id": 793,
+    "idx": 2,
+    "sentence": "Bo ona ciągle w takowej ozdobie jak ___ chodzi.",
+    "answers": [
+      "róża"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "Because she still walks around in such an ornament as a ring.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "noun_id": 432,
+    "idx": 1,
+    "sentence": "Oto los!...” Przez pozostałą część drogi do ___ trapi pana Ignacego sumienie.",
+    "answers": [
+      "sądu"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "So fate!... For the rest of the way home, Mr. Ignacy's conscience torments him.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "noun_id": 432,
+    "idx": 2,
+    "sentence": "Kiedy kto chce dobrowolnie stanąć ze swoją krzywdą przed boskim ___, nie zatrzymuj go...",
+    "answers": [
+      "sądem"
+    ],
+    "case": "instrumental",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "When someone wants to stand with his grievance before God's judgment seat, do not stop him...",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "noun_id": 620,
+    "idx": 1,
+    "sentence": "Wielka Brytania, niezadowolona ze wzrostu ___ rosyjskich w Afganistanie, wypowiedziała mu wojnę.",
+    "answers": [
+      "wpływów"
+    ],
+    "case": "genitive",
+    "number": "plural",
+    "difficulty": "C",
+    "translation": "Great Britain, dissatisfied with the growth of Russian influence in Afghanistan, declared war on him.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "noun_id": 620,
+    "idx": 2,
+    "sentence": "Pod ___ tego aforyzmu chciał porwać księcia za kołnierz i wyrzucić go na ulicę.",
+    "answers": [
+      "wpływem"
+    ],
+    "case": "instrumental",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "At the weight of this aphorism he wanted to grab the prince by the collar and throw him into the street.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "noun_id": 395,
+    "idx": 1,
+    "sentence": "Pan pierwszy złamałeś nierozsądną ___ abstynencji i za to, panie, cześć...",
+    "answers": [
+      "zasadę"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "You were the first to break the unreasonable principle of abstinence, and for that, sir, hats off...",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "noun_id": 395,
+    "idx": 2,
+    "sentence": "___ taka dobra jak każda inna, powiedziałby Ochocki.",
+    "answers": [
+      "zasada"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "A principle as good as any other, Ochocki would say.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "noun_id": 496,
+    "idx": 1,
+    "sentence": "Ale co ja rozprawiam o polityce, skoro w moim własnym życiu zaszła ogromna ___.",
+    "answers": [
+      "zmiana"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "But why am I discoursing on politics when a huge change has happened in my own life.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "noun_id": 496,
+    "idx": 2,
+    "sentence": "Nieprędko zapomnę ___, jakim uległa fizjognomia Stacha wobec tak niespodzianych pieszczot.",
+    "answers": [
+      "zmian"
+    ],
+    "case": "genitive",
+    "number": "plural",
+    "difficulty": "C",
+    "translation": "I won't soon forget the changes Stach's face underwent at such unexpected caresses.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "noun_id": 495,
+    "idx": 1,
+    "sentence": "Z Chmielnickim nie ma ___.",
+    "answers": [
+      "żartów"
+    ],
+    "case": "genitive",
+    "number": "plural",
+    "difficulty": "C",
+    "translation": "There is no negotiating with Khmelnytsky.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "noun_id": 495,
+    "idx": 2,
+    "sentence": "Jeżeli więc dziś drasnęłam pana moimi ___, to tylko przez życzliwość dla pana.",
+    "answers": [
+      "żartami"
+    ],
+    "case": "instrumental",
+    "number": "plural",
+    "difficulty": "C",
+    "translation": "So if today I teased you with my jokes, it was only out of kindness to you.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "noun_id": 4,
+    "idx": 3,
+    "sentence": "Lecz gdzie są ___ twoi?",
+    "answers": [
+      "bracia"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "difficulty": "C",
+    "translation": "But where are your ___?",
+    "source": "Adam Mickiewicz, Pan Tadeusz",
+    "audio": null
+  },
+  {
+    "noun_id": 8,
+    "idx": 3,
+    "sentence": "Otóż tedy, jak panu wiadomo, baronowa uzyskała wyrok na ___, ażeby się wyprowadzili ósmego.",
+    "answers": [
+      "chłopaków"
+    ],
+    "case": "genitive",
+    "number": "plural",
+    "difficulty": "C",
+    "translation": "The baroness had obtained a ruling against the ___ that they move out on the eighth.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "noun_id": 371,
+    "idx": 3,
+    "sentence": "Dwie ___ w dyskusyji całej uważałem; Podział już jest zrobiony, idę tym podziałem.",
+    "answers": [
+      "części"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "I weighed two ___ in the whole discussion; the division is already made, I'll go along with it.",
+    "source": "Adam Mickiewicz, Pan Tadeusz",
+    "audio": null
+  },
+  {
+    "noun_id": 25,
+    "idx": 3,
+    "sentence": "___ tam naschodziło się mnogo.",
+    "answers": [
+      "ludzi"
+    ],
+    "case": "accusative",
+    "number": "plural",
+    "difficulty": "C",
+    "translation": "More and more ___ kept gathering there.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "noun_id": 67,
+    "idx": 3,
+    "sentence": "Nie byłeś nawet na grobie naszej ___...",
+    "answers": [
+      "córki"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "You weren't even at our ___'s grave...",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "noun_id": 405,
+    "idx": 3,
+    "sentence": "Od ___ pojechałem do pani Misiewiczowej.",
+    "answers": [
+      "doktora"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "From ___ I went to Mrs. Misiewicz's.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "noun_id": 177,
+    "idx": 3,
+    "sentence": "Wokulski siedział tyłem do okna ze spuszczoną ___.",
+    "answers": [
+      "głową"
+    ],
+    "case": "instrumental",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "Wokulski sat with his back to the window, his ___ lowered.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "noun_id": 87,
+    "idx": 3,
+    "sentence": "Z całego ___ nie ocalała jedna żywa dusza.",
+    "answers": [
+      "miasta"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "Not one living soul survived from the whole ___.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "noun_id": 59,
+    "idx": 3,
+    "sentence": "Odpokutowałem też przez dwa ___!...",
+    "answers": [
+      "miesiące"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "difficulty": "C",
+    "translation": "I also did penance for two ___!",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "noun_id": 10,
+    "idx": 3,
+    "sentence": "Tam ___ nie mieliby mu za złe, gdyby wrócił.",
+    "answers": [
+      "przyjaciele"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "difficulty": "C",
+    "translation": "There, ___ wouldn't hold it against him if he came back.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "noun_id": 96,
+    "idx": 3,
+    "sentence": "Było to ___ tak ważne, jak śmierć lub życie.",
+    "answers": [
+      "pytanie"
+    ],
+    "case": "vocative",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "It was a ___ as important as death or life.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "noun_id": 457,
+    "idx": 3,
+    "sentence": "W kwadrans później wpadłem tam niby niechcący, ale zastałem go jak zwykle przy ___.",
+    "answers": [
+      "robocie"
+    ],
+    "case": "dative",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "A quarter of an hour later I dropped in there seemingly by chance, but found him as usual at ___.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "noun_id": 419,
+    "idx": 3,
+    "sentence": "Stanął nad potokiem i myśli: „Nie mogłyby się to mnie pokazać ___?...",
+    "answers": [
+      "skarby"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "difficulty": "C",
+    "translation": "He stood by the stream and thought: 'Couldn't such ___ show themselves to me?...'",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "noun_id": 193,
+    "idx": 3,
+    "sentence": "Strach ją zdejmował na myśl ___, lecz niewytłomaczony instynkt popychał.",
+    "answers": [
+      "spotkania"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "Fear overcame her at the thought of the ___, yet an inexplicable instinct urged her on.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "noun_id": 294,
+    "idx": 3,
+    "sentence": "Spotkało ją dziś ___ i zawód.",
+    "answers": [
+      "szczęście"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "___ and disappointment met her today.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "noun_id": 94,
+    "idx": 3,
+    "sentence": "Zamilczał tylko o machinacjach starej kniahini, gdyż w tym był ___ związany.",
+    "answers": [
+      "słowem"
+    ],
+    "case": "instrumental",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "He only kept silent about the old princess's schemes, for he was bound by his ___.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "noun_id": 176,
+    "idx": 3,
+    "sentence": "Fala krwi buchnęła na bladą i pożółkłą ___ Barabasza.",
+    "answers": [
+      "twarz"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "A wave of blood rushed to Barabash's pale, yellowed ___.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "noun_id": 58,
+    "idx": 3,
+    "sentence": "Daliśmy nową podłogę w bramie, wyreperowaliśmy dachy, odmalowaliśmy ściany, myliśmy schody co ___.",
+    "answers": [
+      "tydzień"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "We put a new floor in the gatehouse, repaired the roofs, repainted the walls, washed the stairs every ___.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "noun_id": 563,
+    "idx": 3,
+    "sentence": "___ sługi przerwało dalszą rozmowę.",
+    "answers": [
+      "wejście"
+    ],
+    "case": "vocative",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "The servant's ___ interrupted the rest of the conversation.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "noun_id": 150,
+    "idx": 3,
+    "sentence": "Aż ___ Tatarzy Wierszułła dali znać, iż od strony Konstantynowa zbliża się jakaś piechota.",
+    "answers": [
+      "wieczorem"
+    ],
+    "case": "instrumental",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "Only in the ___ did Tatar Wierszułła give sign that some infantry was approaching from Konstantynów.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "noun_id": 74,
+    "idx": 3,
+    "sentence": "Nim się ściągną, dużo ___ w Dnieprze upłynie.",
+    "answers": [
+      "wody"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "difficulty": "C",
+    "translation": "Before they gather, much ___ will flow in the Dnieper.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "noun_id": 458,
+    "idx": 3,
+    "sentence": "Albo jestem w grubym błędzie, albo znajdujemy się w przededniu nadzwyczajnych ___.",
+    "answers": [
+      "wypadków"
+    ],
+    "case": "genitive",
+    "number": "plural",
+    "difficulty": "C",
+    "translation": "Either I am in grave error, or we are on the eve of extraordinary ___.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "noun_id": 378,
+    "idx": 3,
+    "sentence": "Przyjeżdżają na ___ rynku i rzucają je na ziemię.",
+    "answers": [
+      "środek"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "They ride onto the ___ of the market square and throw them on the ground.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "noun_id": 1111,
+    "idx": 3,
+    "sentence": "Wyznaję, że choć jestem tylko subiektem, zadziwiła mnie ta ___ z cudzej kieszeni.",
+    "answers": [
+      "dobroczynność"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "I confess that, though I'm only a clerk, I was amazed by this ___ from someone else's pocket.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "noun_id": 501,
+    "idx": 1,
+    "sentence": "Dziwiłem się w ___ tym pochwałom.",
+    "answers": [
+      "duchu"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "I marvelled in my ___ at these praises.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "noun_id": 628,
+    "idx": 1,
+    "sentence": "W tym wieku Bismarck dopiero zaczynał ___...",
+    "answers": [
+      "karierę"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "In this century Bismarck was only beginning his ___...",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "noun_id": 1123,
+    "idx": 3,
+    "sentence": "Od naszej ___ oderwał się sznur tyralierów i pobiegł ku badylom.",
+    "answers": [
+      "kolumny"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "From our ___ a rope of tirailleurs broke off and ran toward the barricades.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "noun_id": 423,
+    "idx": 1,
+    "sentence": "Wszyscy otoczyli ___ namiestnika i poglądali na niego ze współczuciem.",
+    "answers": [
+      "kołem"
+    ],
+    "case": "instrumental",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "Everyone surrounded the ___ of the governor and looked at him with sympathy.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "noun_id": 219,
+    "idx": 1,
+    "sentence": "Pod płotem wąskie, długie, wypukłe pagórki, Bez drzew, krzewów i ___: ogród na ogórki.",
+    "answers": [
+      "kwiatów"
+    ],
+    "case": "genitive",
+    "number": "plural",
+    "difficulty": "C",
+    "translation": "Under the fence narrow, long, convex mounds, without trees, bushes and ___: a vegetable garden.",
+    "source": "Adam Mickiewicz, Pan Tadeusz",
+    "audio": null
+  },
+  {
+    "noun_id": 181,
+    "idx": 1,
+    "sentence": "Nade wszystko zaś, ażeby jak najrzadziej siadała w ___.",
+    "answers": [
+      "oknie"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "Above all, that she sit by the ___ as rarely as possible.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "noun_id": 677,
+    "idx": 1,
+    "sentence": "Zdaje mi się, że po kilkutygodniowym ___ przybyło mi sił i odwagi.",
+    "answers": [
+      "pobycie"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "It seems to me that after a several-week ___ I gained strength and courage.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "noun_id": 675,
+    "idx": 1,
+    "sentence": "Adwokat utopił w nim spojrzenie pragnąc odgadnąć: co to za ___?",
+    "answers": [
+      "prośba"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "The lawyer fixed his gaze on him, wanting to guess: what kind of ___ is this?",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "noun_id": 956,
+    "idx": 1,
+    "sentence": "Po drodze widniały ślady ___ drapieżników.",
+    "answers": [
+      "przejścia"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "Along the road, traces of the ___ of predators were visible.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "noun_id": 964,
+    "idx": 1,
+    "sentence": "Jedyną ___ stanowiły wieści publiczne, które często gęsto obijały się o szare mury zbaraskie.",
+    "answers": [
+      "rozrywkę"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "The only ___ was the public news, which often echoed off the grey walls of the barracks.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "noun_id": 488,
+    "idx": 1,
+    "sentence": "Już był w połowie rzeczy: gdy ___ niespodziany Wszczął się na końcu stoła.",
+    "answers": [
+      "ruch"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "He was already halfway through when an unexpected ___ broke out at the end of the table.",
+    "source": "Adam Mickiewicz, Pan Tadeusz",
+    "audio": null
+  },
+  {
+    "noun_id": 646,
+    "idx": 1,
+    "sentence": "Mnóstwo ciał leżało na skłonach i ___ tych nasypów.",
+    "answers": [
+      "szczytach"
+    ],
+    "case": "locative",
+    "number": "plural",
+    "difficulty": "C",
+    "translation": "Many bodies lay on the slopes and on the ___ of those mounds.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "noun_id": 486,
+    "idx": 1,
+    "sentence": "Między nami nie ma mowy o ___, tylko o poglądach.",
+    "answers": [
+      "uczuciach"
+    ],
+    "case": "locative",
+    "number": "plural",
+    "difficulty": "C",
+    "translation": "Between us there is no talk of ___, only of opinions.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "noun_id": 336,
+    "idx": 1,
+    "sentence": "Ich tam, widać, w ___ uczą tego.",
+    "answers": [
+      "uniwersytecie"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "They teach that there, at the ___, it seems.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "noun_id": 467,
+    "idx": 1,
+    "sentence": "Bohun to był, Bohun ze srogą potęgą i z ___ ludzi.",
+    "answers": [
+      "wyborem"
+    ],
+    "case": "instrumental",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "Bohun it was, Bohun with stern power and with a ___ of men.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "noun_id": 974,
+    "idx": 1,
+    "sentence": "Mieszkanie posiadało wielkie ___.",
+    "answers": [
+      "zalety"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "The apartment had great ___.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "noun_id": 308,
+    "idx": 1,
+    "sentence": "A co do ___, od dawna już powinienem wprawić sobie nowe.",
+    "answers": [
+      "zęba"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "And as for my ___, I should have had new ones fitted long ago.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "noun_id": 1101,
+    "idx": 3,
+    "sentence": "Rozlane wody Kahamliku świeciły ___ od zachodzącego słońca i purpury zorzy.",
+    "answers": [
+      "złotem"
+    ],
+    "case": "instrumental",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "The spilled waters of Kahamlik gleamed with ___ in the setting sun and the purple of dawn.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
     "audio": null
   }
 ]

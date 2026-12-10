@@ -184,9 +184,22 @@ CEFR_ORDER = {level: i for i, level in enumerate(settings.CEFR_LEVELS)}
 
 
 def cefr_fits(cefr, level):
-    """True if a word with this CEFR label passes this ceiling."""
-    return (cefr in CEFR_ORDER
-            and CEFR_ORDER[cefr] <= CEFR_ORDER[level])
+    """True if a word with this CEFR label is inside the included set.
+    level is a comma-separated list ("A1,A2,B1") as normalized by
+    settings.expand_level; None/'' means no limit."""
+    if not level:
+        return True
+    return cefr in level.split(",")
+
+
+DIFF_ORDER = {d: i for i, d in enumerate(settings.DIFFICULTY_LEVELS)}
+
+
+def diff_fits(difficulty, ceiling):
+    """True if a sentence of this difficulty is served under this
+    ceiling: A serves only A sentences, B serves A+B, C serves A+B+C.
+    Records written before the field existed read as "A"."""
+    return DIFF_ORDER.get(difficulty, 0) <= DIFF_ORDER[ceiling]
 
 
 def normalize(s):
@@ -1523,16 +1536,18 @@ def _paradigm_plans(cells, start_idx):
     return plans
 
 
-def _vocab_noun_plan(noun, is_new):
+def _vocab_noun_plan(noun, is_new, max_diff="A"):
     """One noun card's exercises: payloads for the browser, answer
     keys for the session registry. A word with authored sentences
     serves them — all of them on the introduction round, one
-    random pick on a review; a word without falls back to the
+    random pick on a review, filtered to the user's difficulty
+    ceiling; a word without (eligible) sentences falls back to the
     drill engine, a random frame that fits it, so the case and
     number come from a real sentence (and never from cells the
     word doesn't have). A new card also gets a paradigm test:
     a few blanked cells of its own declension table."""
-    authored = VOCAB_BY_NOUN.get(noun["id"], [])
+    authored = [s for s in VOCAB_BY_NOUN.get(noun["id"], [])
+                if diff_fits(s.get("difficulty", "A"), max_diff)]
     plans = []
     if authored:
         chosen = authored if is_new else [random.choice(authored)]
@@ -1544,6 +1559,8 @@ def _vocab_noun_plan(noun, is_new):
                 "label": s["case"] + " " + s["number"],
                 "placeholder": "type the " + s["case"] + "…",
                 "audio": s.get("audio"),
+                "translation": s.get("translation"),
+                "source": s.get("source"),
             }
             key = {
                 "accepted": s["answers"],
@@ -1582,19 +1599,21 @@ def _vocab_noun_plan(noun, is_new):
     return plans
 
 
-def _vocab_verb_plan(verb, is_new):
-    """One verb card's exercises, from the record's OWN tense only:
-    the present for imperfectives, the simple future for
-    perfectives — the deck grows the paradigm the record carries,
-    and the past and imperative stay drill-page material for now.
+def _vocab_verb_plan(verb, is_new, max_diff="A"):
+    """One verb card's exercises, from the record's MAIN tense by
+    default: the present for imperfectives, the simple future for
+    perfectives. Past / imperative / conditional sentences join at
+    higher difficulty ceilings (see the ladder in add_vocab_sentences).
     Authored sentences come first, under the same protocol the
     nouns follow (all on the introduction round, one random pick
-    on a review); a verb without any falls back to the conjugation
-    drill, TWO different persons for a new card, one for a review.
+    on a review, filtered to the user's difficulty ceiling); a verb
+    without any eligible falls back to the conjugation drill, TWO
+    different persons for a new card, one for a review.
     The hint always shows the tested verb alone (the single-verb
     hint policy the drills settled on). A new card also gets a
     paradigm test: a few blanked cells of its own conjugation."""
-    authored = VOCAB_BY_VERB.get(verb["id"], [])
+    authored = [s for s in VOCAB_BY_VERB.get(verb["id"], [])
+                if diff_fits(s.get("difficulty", "A"), max_diff)]
     plans = []
     if authored:
         chosen = authored if is_new else [random.choice(authored)]
@@ -1603,10 +1622,13 @@ def _vocab_verb_plan(verb, is_new):
                 "idx": s["idx"],
                 "before": s["sentence"].split("___")[0],
                 "after": s["sentence"].split("___")[1],
-                "label": ("future simple" if s["tense"] == "future"
-                          else "present tense"),
+                "label": {"present": "present tense", "future": "future simple",
+                          "past": "past tense", "imperative": "imperative",
+                          "conditional": "conditional"}[s["tense"]],
                 "placeholder": "type the conjugated form…",
                 "audio": s.get("audio"),
+                "translation": s.get("translation"),
+                "source": s.get("source"),
             }
             key = {
                 "accepted": s["answers"],
@@ -1637,7 +1659,7 @@ def _vocab_verb_plan(verb, is_new):
     return plans
 
 
-def _vocab_adj_plan(adj, is_new, noun_by_id):
+def _vocab_adj_plan(adj, is_new, noun_by_id, max_diff="A"):
     """One adjective card's exercises: agreement with its curated
     nouns — the singular genitive ("Nie mam ___ samochodu.") and
     the nominative plural ("Samochody są ___."), the two shapes
@@ -1651,7 +1673,8 @@ def _vocab_adj_plan(adj, is_new, noun_by_id):
     above the CEFR ceiling sit out, exactly like in the drills.
     A new card also gets a paradigm test: a few blanked cells of
     its own agreement table."""
-    authored = VOCAB_BY_ADJ.get(adj["id"], [])
+    authored = [s for s in VOCAB_BY_ADJ.get(adj["id"], [])
+                if diff_fits(s.get("difficulty", "A"), max_diff)]
     plans = []
     if authored:
         chosen = authored if is_new else [random.choice(authored)]
@@ -1665,6 +1688,8 @@ def _vocab_adj_plan(adj, is_new, noun_by_id):
                                 if s["number"] == "plural"
                                 else "type the genitive adjective…"),
                 "audio": s.get("audio"),
+                "translation": s.get("translation"),
+                "source": s.get("source"),
             }
             key = {
                 "accepted": s["answers"],
@@ -1731,15 +1756,16 @@ def _vocab_adj_plan(adj, is_new, noun_by_id):
 
 
 def _vocab_build_card(kind, wid, is_new, noun_by_id, verb_by_id,
-                      adj_by_id, mode):
+                      adj_by_id, mode, max_diff="A"):
     """One picked word's card payload for the browser plus its
     answer-key entry for the session registry. Returns None when the
     word has no sensible exercise this round (it sits out). Shared by
     the day's session and the review drill; mode rides on the
-    registry entry so /api/vocab/answer knows which rules apply."""
+    registry entry so /api/vocab/answer knows which rules apply.
+    max_diff is the user's sentence difficulty ceiling."""
     if kind == "noun":
         word = noun_by_id[wid]
-        plans = _vocab_noun_plan(word, is_new)
+        plans = _vocab_noun_plan(word, is_new, max_diff)
         if not plans:
             return None
         # Every card ships the full paradigm: the introduction
@@ -1760,7 +1786,7 @@ def _vocab_build_card(kind, wid, is_new, noun_by_id, verb_by_id,
             card["band"] = word.get("frequency_band")
     elif kind == "verb":
         word = verb_by_id[wid]
-        plans = _vocab_verb_plan(word, is_new)
+        plans = _vocab_verb_plan(word, is_new, max_diff)
         tense = "future" if word["aspect"] == "perfective" else "present"
         card = {
             "kind": "verb", "word_id": wid,
@@ -1770,11 +1796,15 @@ def _vocab_build_card(kind, wid, is_new, noun_by_id, verb_by_id,
             "cefr": word.get("cefr"), "new": is_new,
             "tense": tense,
             "forms": word[tense],
+            # every tense the record carries, so the peek can show the
+            # table behind a past/imperative exercise too
+            "all_forms": {t: word[t] for t in VERB_TENSES + ("conditional",)
+                          if isinstance(word.get(t), dict)},
             "exercises": [p for p, _ in plans],
         }
     else:
         word = adj_by_id[wid]
-        plans = _vocab_adj_plan(word, is_new, noun_by_id)
+        plans = _vocab_adj_plan(word, is_new, noun_by_id, max_diff)
         if not plans:
             return None
         card = {
@@ -1817,7 +1847,9 @@ def api_vocab_session():
     quiz's answers."""
     user_id = session["user_id"]
     conn = db.get_db()
-    level = settings.get_settings(conn, user_id)["level"]
+    s = settings.get_settings(conn, user_id)
+    level = s["level"]
+    max_diff = s["sentence_level"]
 
     nouns = [n for n in NOUNS if not level or cefr_fits(n.get("cefr"), level)]
     verbs = [v for v in VERBS
@@ -1873,7 +1905,7 @@ def api_vocab_session():
     for kind, wid in picked:
         is_new = (kind, wid) not in cards
         built = _vocab_build_card(kind, wid, is_new, noun_by_id,
-                                  verb_by_id, adj_by_id, "deck")
+                                  verb_by_id, adj_by_id, "deck", max_diff)
         if not built:
             continue
         card, entry = built
@@ -1901,7 +1933,9 @@ def api_vocab_review():
     zero cards, not an error."""
     user_id = session["user_id"]
     conn = db.get_db()
-    level = settings.get_settings(conn, user_id)["level"]
+    s = settings.get_settings(conn, user_id)
+    level = s["level"]
+    max_diff = s["sentence_level"]
 
     nouns = [n for n in NOUNS if not level or cefr_fits(n.get("cefr"), level)]
     verbs = [v for v in VERBS
@@ -1927,7 +1961,7 @@ def api_vocab_review():
     cards_payload, registry = [], {}
     for kind, wid in picked:
         built = _vocab_build_card(kind, wid, False, noun_by_id,
-                                  verb_by_id, adj_by_id, "review")
+                                  verb_by_id, adj_by_id, "review", max_diff)
         if not built:
             continue
         card, entry = built
@@ -2014,6 +2048,8 @@ def settings_page():
     s = settings.get_settings(db.get_db(), session["user_id"])
     return render_template("settings.html", s=s,
                            total_words=len(NOUNS),
+                           cefr_levels=settings.CEFR_LEVELS,
+                           difficulty_levels=settings.DIFFICULTY_LEVELS,
                            saved=request.args.get("saved") == "1")
 
 
@@ -2024,8 +2060,17 @@ def settings_save():
     re-GET instead of silently re-submitting the form."""
     form = request.form
 
-    level_raw = (form.get("level") or "").strip()
-    level = level_raw if level_raw in settings.CEFR_LEVELS else None
+    # Levels arrive as checkboxes: any subset of CEFR_LEVELS, stored
+    # as a JSON array so a single checked box stays distinct from the
+    # legacy ceiling rows; nothing checked means no limit.
+    levels = [l for l in form.getlist("levels") if l in settings.CEFR_LEVELS]
+    level = json.dumps(levels) if levels else None
+
+    # Sentence difficulty ceiling: A serves A, B serves A+B, C serves
+    # A+B+C. Anything but a known letter falls back to the default.
+    sentence_level = form.get("sentence_level") or ""
+    if sentence_level not in settings.DIFFICULTY_LEVELS:
+        sentence_level = settings.DEFAULTS["sentence_level"]
 
     def positive_int(name, fallback):
         # Bad or empty goal fields fall back to their default
@@ -2037,7 +2082,7 @@ def settings_save():
         return v if v > 0 else fallback
 
     settings.save_settings(
-        db.get_db(), session["user_id"], level,
+        db.get_db(), session["user_id"], level, sentence_level,
         positive_int("daily_goal", settings.DEFAULTS["daily_goal"]),
         positive_int("weekly_goal", settings.DEFAULTS["weekly_goal"]),
         positive_int("monthly_goal", settings.DEFAULTS["monthly_goal"]),

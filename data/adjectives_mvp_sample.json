@@ -47738,5 +47738,4155 @@
       "potrzebuje"
     ],
     "cefr": "A2"
+  },
+  {
+    "id": 289,
+    "adjective": "ekstremalny",
+    "english": "extreme",
+    "declensions": {
+      "singular": {
+        "masculine": {
+          "nominative": [
+            "ekstremalny"
+          ],
+          "genitive": [
+            "ekstremalnego"
+          ],
+          "dative": [
+            "ekstremalnemu"
+          ],
+          "accusative": [
+            "ekstremalnego"
+          ],
+          "instrumental": [
+            "ekstremalnym"
+          ],
+          "locative": [
+            "ekstremalnym"
+          ],
+          "vocative": [
+            "ekstremalny"
+          ]
+        },
+        "masculine_inanimate": {
+          "nominative": [
+            "ekstremalny"
+          ],
+          "genitive": [
+            "ekstremalnego"
+          ],
+          "dative": [
+            "ekstremalnemu"
+          ],
+          "accusative": [
+            "ekstremalny"
+          ],
+          "instrumental": [
+            "ekstremalnym"
+          ],
+          "locative": [
+            "ekstremalnym"
+          ],
+          "vocative": [
+            "ekstremalny"
+          ]
+        },
+        "feminine": {
+          "nominative": [
+            "ekstremalna"
+          ],
+          "genitive": [
+            "ekstremalnej"
+          ],
+          "dative": [
+            "ekstremalnej"
+          ],
+          "accusative": [
+            "ekstremalną"
+          ],
+          "instrumental": [
+            "ekstremalną"
+          ],
+          "locative": [
+            "ekstremalnej"
+          ],
+          "vocative": [
+            "ekstremalna"
+          ]
+        },
+        "neuter": {
+          "nominative": [
+            "ekstremalne"
+          ],
+          "genitive": [
+            "ekstremalnego"
+          ],
+          "dative": [
+            "ekstremalnemu"
+          ],
+          "accusative": [
+            "ekstremalne"
+          ],
+          "instrumental": [
+            "ekstremalnym"
+          ],
+          "locative": [
+            "ekstremalnym"
+          ],
+          "vocative": [
+            "ekstremalne"
+          ]
+        }
+      },
+      "plural": {
+        "masculine_personal": {
+          "nominative": [
+            "ekstremalni"
+          ],
+          "genitive": [
+            "ekstremalnych"
+          ],
+          "dative": [
+            "ekstremalnym"
+          ],
+          "accusative": [
+            "ekstremalnych"
+          ],
+          "instrumental": [
+            "ekstremalnymi"
+          ],
+          "locative": [
+            "ekstremalnych"
+          ],
+          "vocative": [
+            "ekstremalni"
+          ]
+        },
+        "nonmasculine_personal": {
+          "nominative": [
+            "ekstremalne"
+          ],
+          "genitive": [
+            "ekstremalnych"
+          ],
+          "dative": [
+            "ekstremalnym"
+          ],
+          "accusative": [
+            "ekstremalne"
+          ],
+          "instrumental": [
+            "ekstremalnymi"
+          ],
+          "locative": [
+            "ekstremalnych"
+          ],
+          "vocative": [
+            "ekstremalne"
+          ]
+        }
+      }
+    },
+    "noun_ids": [
+      760,
+      478,
+      458,
+      166
+    ],
+    "noun_ids_plural": [
+      760,
+      478,
+      458,
+      166
+    ],
+    "sentences": [
+      "nie-mam",
+      "potrzebuje"
+    ],
+    "cefr": "A2"
+  },
+  {
+    "id": 290,
+    "adjective": "elektroniczny",
+    "english": "electronic",
+    "declensions": {
+      "singular": {
+        "masculine": {
+          "nominative": [
+            "elektroniczny"
+          ],
+          "genitive": [
+            "elektronicznego"
+          ],
+          "dative": [
+            "elektronicznemu"
+          ],
+          "accusative": [
+            "elektronicznego"
+          ],
+          "instrumental": [
+            "elektronicznym"
+          ],
+          "locative": [
+            "elektronicznym"
+          ],
+          "vocative": [
+            "elektroniczny"
+          ]
+        },
+        "masculine_inanimate": {
+          "nominative": [
+            "elektroniczny"
+          ],
+          "genitive": [
+            "elektronicznego"
+          ],
+          "dative": [
+            "elektronicznemu"
+          ],
+          "accusative": [
+            "elektroniczny"
+          ],
+          "instrumental": [
+            "elektronicznym"
+          ],
+          "locative": [
+            "elektronicznym"
+          ],
+          "vocative": [
+            "elektroniczny"
+          ]
+        },
+        "feminine": {
+          "nominative": [
+            "elektroniczna"
+          ],
+          "genitive": [
+            "elektronicznej"
+          ],
+          "dative": [
+            "elektronicznej"
+          ],
+          "accusative": [
+            "elektroniczną"
+          ],
+          "instrumental": [
+            "elektroniczną"
+          ],
+          "locative": [
+            "elektronicznej"
+          ],
+          "vocative": [
+            "elektroniczna"
+          ]
+        },
+        "neuter": {
+          "nominative": [
+            "elektroniczne"
+          ],
+          "genitive": [
+            "elektronicznego"
+          ],
+          "dative": [
+            "elektronicznemu"
+          ],
+          "accusative": [
+            "elektroniczne"
+          ],
+          "instrumental": [
+            "elektronicznym"
+          ],
+          "locative": [
+            "elektronicznym"
+          ],
+          "vocative": [
+            "elektroniczne"
+          ]
+        }
+      },
+      "plural": {
+        "masculine_personal": {
+          "nominative": [
+            "elektroniczni"
+          ],
+          "genitive": [
+            "elektronicznych"
+          ],
+          "dative": [
+            "elektronicznym"
+          ],
+          "accusative": [
+            "elektronicznych"
+          ],
+          "instrumental": [
+            "elektronicznymi"
+          ],
+          "locative": [
+            "elektronicznych"
+          ],
+          "vocative": [
+            "elektroniczni"
+          ]
+        },
+        "nonmasculine_personal": {
+          "nominative": [
+            "elektroniczne"
+          ],
+          "genitive": [
+            "elektronicznych"
+          ],
+          "dative": [
+            "elektronicznym"
+          ],
+          "accusative": [
+            "elektroniczne"
+          ],
+          "instrumental": [
+            "elektronicznymi"
+          ],
+          "locative": [
+            "elektronicznych"
+          ],
+          "vocative": [
+            "elektroniczne"
+          ]
+        }
+      }
+    },
+    "noun_ids": [
+      544,
+      549,
+      374,
+      70
+    ],
+    "noun_ids_plural": [
+      544,
+      549,
+      374,
+      70
+    ],
+    "sentences": [
+      "nie-mam",
+      "potrzebuje"
+    ],
+    "cefr": "A2"
+  },
+  {
+    "id": 291,
+    "adjective": "elektryczny",
+    "english": "electric",
+    "declensions": {
+      "singular": {
+        "masculine": {
+          "nominative": [
+            "elektryczny"
+          ],
+          "genitive": [
+            "elektrycznego"
+          ],
+          "dative": [
+            "elektrycznemu"
+          ],
+          "accusative": [
+            "elektrycznego"
+          ],
+          "instrumental": [
+            "elektrycznym"
+          ],
+          "locative": [
+            "elektrycznym"
+          ],
+          "vocative": [
+            "elektryczny"
+          ]
+        },
+        "masculine_inanimate": {
+          "nominative": [
+            "elektryczny"
+          ],
+          "genitive": [
+            "elektrycznego"
+          ],
+          "dative": [
+            "elektrycznemu"
+          ],
+          "accusative": [
+            "elektryczny"
+          ],
+          "instrumental": [
+            "elektrycznym"
+          ],
+          "locative": [
+            "elektrycznym"
+          ],
+          "vocative": [
+            "elektryczny"
+          ]
+        },
+        "feminine": {
+          "nominative": [
+            "elektryczna"
+          ],
+          "genitive": [
+            "elektrycznej"
+          ],
+          "dative": [
+            "elektrycznej"
+          ],
+          "accusative": [
+            "elektryczną"
+          ],
+          "instrumental": [
+            "elektryczną"
+          ],
+          "locative": [
+            "elektrycznej"
+          ],
+          "vocative": [
+            "elektryczna"
+          ]
+        },
+        "neuter": {
+          "nominative": [
+            "elektryczne"
+          ],
+          "genitive": [
+            "elektrycznego"
+          ],
+          "dative": [
+            "elektrycznemu"
+          ],
+          "accusative": [
+            "elektryczne"
+          ],
+          "instrumental": [
+            "elektrycznym"
+          ],
+          "locative": [
+            "elektrycznym"
+          ],
+          "vocative": [
+            "elektryczne"
+          ]
+        }
+      },
+      "plural": {
+        "masculine_personal": {
+          "nominative": [
+            "elektryczni"
+          ],
+          "genitive": [
+            "elektrycznych"
+          ],
+          "dative": [
+            "elektrycznym"
+          ],
+          "accusative": [
+            "elektrycznych"
+          ],
+          "instrumental": [
+            "elektrycznymi"
+          ],
+          "locative": [
+            "elektrycznych"
+          ],
+          "vocative": [
+            "elektryczni"
+          ]
+        },
+        "nonmasculine_personal": {
+          "nominative": [
+            "elektryczne"
+          ],
+          "genitive": [
+            "elektrycznych"
+          ],
+          "dative": [
+            "elektrycznym"
+          ],
+          "accusative": [
+            "elektryczne"
+          ],
+          "instrumental": [
+            "elektrycznymi"
+          ],
+          "locative": [
+            "elektrycznych"
+          ],
+          "vocative": [
+            "elektryczne"
+          ]
+        }
+      }
+    },
+    "noun_ids": [
+      33,
+      729,
+      851,
+      544
+    ],
+    "noun_ids_plural": [
+      33,
+      729,
+      851,
+      544
+    ],
+    "sentences": [
+      "nie-mam",
+      "potrzebuje"
+    ],
+    "cefr": "A2"
+  },
+  {
+    "id": 292,
+    "adjective": "głęboki",
+    "english": "deep",
+    "declensions": {
+      "singular": {
+        "masculine": {
+          "nominative": [
+            "głęboki"
+          ],
+          "genitive": [
+            "głębokiego"
+          ],
+          "dative": [
+            "głębokiemu"
+          ],
+          "accusative": [
+            "głębokiego"
+          ],
+          "instrumental": [
+            "głębokim"
+          ],
+          "locative": [
+            "głębokim"
+          ],
+          "vocative": [
+            "głęboki"
+          ]
+        },
+        "masculine_inanimate": {
+          "nominative": [
+            "głęboki"
+          ],
+          "genitive": [
+            "głębokiego"
+          ],
+          "dative": [
+            "głębokiemu"
+          ],
+          "accusative": [
+            "głęboki"
+          ],
+          "instrumental": [
+            "głębokim"
+          ],
+          "locative": [
+            "głębokim"
+          ],
+          "vocative": [
+            "głęboki"
+          ]
+        },
+        "feminine": {
+          "nominative": [
+            "głęboka"
+          ],
+          "genitive": [
+            "głębokiej"
+          ],
+          "dative": [
+            "głębokiej"
+          ],
+          "accusative": [
+            "głęboką"
+          ],
+          "instrumental": [
+            "głęboką"
+          ],
+          "locative": [
+            "głębokiej"
+          ],
+          "vocative": [
+            "głęboka"
+          ]
+        },
+        "neuter": {
+          "nominative": [
+            "głębokie"
+          ],
+          "genitive": [
+            "głębokiego"
+          ],
+          "dative": [
+            "głębokiemu"
+          ],
+          "accusative": [
+            "głębokie"
+          ],
+          "instrumental": [
+            "głębokim"
+          ],
+          "locative": [
+            "głębokim"
+          ],
+          "vocative": [
+            "głębokie"
+          ]
+        }
+      },
+      "plural": {
+        "masculine_personal": {
+          "nominative": [
+            "głębocy"
+          ],
+          "genitive": [
+            "głębokich"
+          ],
+          "dative": [
+            "głębokim"
+          ],
+          "accusative": [
+            "głębokich"
+          ],
+          "instrumental": [
+            "głębokimi"
+          ],
+          "locative": [
+            "głębokich"
+          ],
+          "vocative": [
+            "głębocy"
+          ]
+        },
+        "nonmasculine_personal": {
+          "nominative": [
+            "głębokie"
+          ],
+          "genitive": [
+            "głębokich"
+          ],
+          "dative": [
+            "głębokim"
+          ],
+          "accusative": [
+            "głębokie"
+          ],
+          "instrumental": [
+            "głębokimi"
+          ],
+          "locative": [
+            "głębokich"
+          ],
+          "vocative": [
+            "głębokie"
+          ]
+        }
+      }
+    },
+    "noun_ids": [
+      74,
+      379,
+      91,
+      197
+    ],
+    "noun_ids_plural": [
+      74,
+      379,
+      91,
+      197
+    ],
+    "sentences": [
+      "nie-mam",
+      "potrzebuje"
+    ],
+    "cefr": "A2"
+  },
+  {
+    "id": 293,
+    "adjective": "kwadratowy",
+    "english": "square",
+    "declensions": {
+      "singular": {
+        "masculine": {
+          "nominative": [
+            "kwadratowy"
+          ],
+          "genitive": [
+            "kwadratowego"
+          ],
+          "dative": [
+            "kwadratowemu"
+          ],
+          "accusative": [
+            "kwadratowego"
+          ],
+          "instrumental": [
+            "kwadratowym"
+          ],
+          "locative": [
+            "kwadratowym"
+          ],
+          "vocative": [
+            "kwadratowy"
+          ]
+        },
+        "masculine_inanimate": {
+          "nominative": [
+            "kwadratowy"
+          ],
+          "genitive": [
+            "kwadratowego"
+          ],
+          "dative": [
+            "kwadratowemu"
+          ],
+          "accusative": [
+            "kwadratowy"
+          ],
+          "instrumental": [
+            "kwadratowym"
+          ],
+          "locative": [
+            "kwadratowym"
+          ],
+          "vocative": [
+            "kwadratowy"
+          ]
+        },
+        "feminine": {
+          "nominative": [
+            "kwadratowa"
+          ],
+          "genitive": [
+            "kwadratowej"
+          ],
+          "dative": [
+            "kwadratowej"
+          ],
+          "accusative": [
+            "kwadratową"
+          ],
+          "instrumental": [
+            "kwadratową"
+          ],
+          "locative": [
+            "kwadratowej"
+          ],
+          "vocative": [
+            "kwadratowa"
+          ]
+        },
+        "neuter": {
+          "nominative": [
+            "kwadratowe"
+          ],
+          "genitive": [
+            "kwadratowego"
+          ],
+          "dative": [
+            "kwadratowemu"
+          ],
+          "accusative": [
+            "kwadratowe"
+          ],
+          "instrumental": [
+            "kwadratowym"
+          ],
+          "locative": [
+            "kwadratowym"
+          ],
+          "vocative": [
+            "kwadratowe"
+          ]
+        }
+      },
+      "plural": {
+        "masculine_personal": {
+          "nominative": [
+            "kwadratowi"
+          ],
+          "genitive": [
+            "kwadratowych"
+          ],
+          "dative": [
+            "kwadratowym"
+          ],
+          "accusative": [
+            "kwadratowych"
+          ],
+          "instrumental": [
+            "kwadratowymi"
+          ],
+          "locative": [
+            "kwadratowych"
+          ],
+          "vocative": [
+            "kwadratowi"
+          ]
+        },
+        "nonmasculine_personal": {
+          "nominative": [
+            "kwadratowe"
+          ],
+          "genitive": [
+            "kwadratowych"
+          ],
+          "dative": [
+            "kwadratowym"
+          ],
+          "accusative": [
+            "kwadratowe"
+          ],
+          "instrumental": [
+            "kwadratowymi"
+          ],
+          "locative": [
+            "kwadratowych"
+          ],
+          "vocative": [
+            "kwadratowe"
+          ]
+        }
+      }
+    },
+    "noun_ids": [
+      31,
+      326,
+      539,
+      181
+    ],
+    "noun_ids_plural": [
+      31,
+      326,
+      539,
+      181
+    ],
+    "sentences": [
+      "nie-mam",
+      "potrzebuje"
+    ],
+    "cefr": "A2"
+  },
+  {
+    "id": 294,
+    "adjective": "międzynarodowy",
+    "english": "international",
+    "declensions": {
+      "singular": {
+        "masculine": {
+          "nominative": [
+            "międzynarodowy"
+          ],
+          "genitive": [
+            "międzynarodowego"
+          ],
+          "dative": [
+            "międzynarodowemu"
+          ],
+          "accusative": [
+            "międzynarodowego"
+          ],
+          "instrumental": [
+            "międzynarodowym"
+          ],
+          "locative": [
+            "międzynarodowym"
+          ],
+          "vocative": [
+            "międzynarodowy"
+          ]
+        },
+        "masculine_inanimate": {
+          "nominative": [
+            "międzynarodowy"
+          ],
+          "genitive": [
+            "międzynarodowego"
+          ],
+          "dative": [
+            "międzynarodowemu"
+          ],
+          "accusative": [
+            "międzynarodowy"
+          ],
+          "instrumental": [
+            "międzynarodowym"
+          ],
+          "locative": [
+            "międzynarodowym"
+          ],
+          "vocative": [
+            "międzynarodowy"
+          ]
+        },
+        "feminine": {
+          "nominative": [
+            "międzynarodowa"
+          ],
+          "genitive": [
+            "międzynarodowej"
+          ],
+          "dative": [
+            "międzynarodowej"
+          ],
+          "accusative": [
+            "międzynarodową"
+          ],
+          "instrumental": [
+            "międzynarodową"
+          ],
+          "locative": [
+            "międzynarodowej"
+          ],
+          "vocative": [
+            "międzynarodowa"
+          ]
+        },
+        "neuter": {
+          "nominative": [
+            "międzynarodowe"
+          ],
+          "genitive": [
+            "międzynarodowego"
+          ],
+          "dative": [
+            "międzynarodowemu"
+          ],
+          "accusative": [
+            "międzynarodowe"
+          ],
+          "instrumental": [
+            "międzynarodowym"
+          ],
+          "locative": [
+            "międzynarodowym"
+          ],
+          "vocative": [
+            "międzynarodowe"
+          ]
+        }
+      },
+      "plural": {
+        "masculine_personal": {
+          "nominative": [
+            "międzynarodowi"
+          ],
+          "genitive": [
+            "międzynarodowych"
+          ],
+          "dative": [
+            "międzynarodowym"
+          ],
+          "accusative": [
+            "międzynarodowych"
+          ],
+          "instrumental": [
+            "międzynarodowymi"
+          ],
+          "locative": [
+            "międzynarodowych"
+          ],
+          "vocative": [
+            "międzynarodowi"
+          ]
+        },
+        "nonmasculine_personal": {
+          "nominative": [
+            "międzynarodowe"
+          ],
+          "genitive": [
+            "międzynarodowych"
+          ],
+          "dative": [
+            "międzynarodowym"
+          ],
+          "accusative": [
+            "międzynarodowe"
+          ],
+          "instrumental": [
+            "międzynarodowymi"
+          ],
+          "locative": [
+            "międzynarodowych"
+          ],
+          "vocative": [
+            "międzynarodowe"
+          ]
+        }
+      }
+    },
+    "noun_ids": [
+      601,
+      375,
+      665,
+      478
+    ],
+    "noun_ids_plural": [
+      601,
+      375,
+      665,
+      478
+    ],
+    "sentences": [
+      "nie-mam",
+      "potrzebuje"
+    ],
+    "cefr": "A2"
+  },
+  {
+    "id": 295,
+    "adjective": "miękki",
+    "english": "soft",
+    "declensions": {
+      "singular": {
+        "masculine": {
+          "nominative": [
+            "miękki"
+          ],
+          "genitive": [
+            "miękkiego"
+          ],
+          "dative": [
+            "miękkiemu"
+          ],
+          "accusative": [
+            "miękkiego"
+          ],
+          "instrumental": [
+            "miękkim"
+          ],
+          "locative": [
+            "miękkim"
+          ],
+          "vocative": [
+            "miękki"
+          ]
+        },
+        "masculine_inanimate": {
+          "nominative": [
+            "miękki"
+          ],
+          "genitive": [
+            "miękkiego"
+          ],
+          "dative": [
+            "miękkiemu"
+          ],
+          "accusative": [
+            "miękki"
+          ],
+          "instrumental": [
+            "miękkim"
+          ],
+          "locative": [
+            "miękkim"
+          ],
+          "vocative": [
+            "miękki"
+          ]
+        },
+        "feminine": {
+          "nominative": [
+            "miękka"
+          ],
+          "genitive": [
+            "miękkiej"
+          ],
+          "dative": [
+            "miękkiej"
+          ],
+          "accusative": [
+            "miękką"
+          ],
+          "instrumental": [
+            "miękką"
+          ],
+          "locative": [
+            "miękkiej"
+          ],
+          "vocative": [
+            "miękka"
+          ]
+        },
+        "neuter": {
+          "nominative": [
+            "miękkie"
+          ],
+          "genitive": [
+            "miękkiego"
+          ],
+          "dative": [
+            "miękkiemu"
+          ],
+          "accusative": [
+            "miękkie"
+          ],
+          "instrumental": [
+            "miękkim"
+          ],
+          "locative": [
+            "miękkim"
+          ],
+          "vocative": [
+            "miękkie"
+          ]
+        }
+      },
+      "plural": {
+        "masculine_personal": {
+          "nominative": [
+            "miękcy"
+          ],
+          "genitive": [
+            "miękkich"
+          ],
+          "dative": [
+            "miękkim"
+          ],
+          "accusative": [
+            "miękkich"
+          ],
+          "instrumental": [
+            "miękkimi"
+          ],
+          "locative": [
+            "miękkich"
+          ],
+          "vocative": [
+            "miękcy"
+          ]
+        },
+        "nonmasculine_personal": {
+          "nominative": [
+            "miękkie"
+          ],
+          "genitive": [
+            "miękkich"
+          ],
+          "dative": [
+            "miękkim"
+          ],
+          "accusative": [
+            "miękkie"
+          ],
+          "instrumental": [
+            "miękkimi"
+          ],
+          "locative": [
+            "miękkich"
+          ],
+          "vocative": [
+            "miękkie"
+          ]
+        }
+      }
+    },
+    "noun_ids": [
+      1011,
+      169,
+      50,
+      368
+    ],
+    "noun_ids_plural": [
+      1011,
+      169,
+      50,
+      368
+    ],
+    "sentences": [
+      "nie-mam",
+      "potrzebuje"
+    ],
+    "cefr": "A2"
+  },
+  {
+    "id": 296,
+    "adjective": "narciarski",
+    "english": "ski",
+    "declensions": {
+      "singular": {
+        "masculine": {
+          "nominative": [
+            "narciarski"
+          ],
+          "genitive": [
+            "narciarskiego"
+          ],
+          "dative": [
+            "narciarskiemu"
+          ],
+          "accusative": [
+            "narciarskiego"
+          ],
+          "instrumental": [
+            "narciarskim"
+          ],
+          "locative": [
+            "narciarskim"
+          ],
+          "vocative": [
+            "narciarski"
+          ]
+        },
+        "masculine_inanimate": {
+          "nominative": [
+            "narciarski"
+          ],
+          "genitive": [
+            "narciarskiego"
+          ],
+          "dative": [
+            "narciarskiemu"
+          ],
+          "accusative": [
+            "narciarski"
+          ],
+          "instrumental": [
+            "narciarskim"
+          ],
+          "locative": [
+            "narciarskim"
+          ],
+          "vocative": [
+            "narciarski"
+          ]
+        },
+        "feminine": {
+          "nominative": [
+            "narciarska"
+          ],
+          "genitive": [
+            "narciarskiej"
+          ],
+          "dative": [
+            "narciarskiej"
+          ],
+          "accusative": [
+            "narciarską"
+          ],
+          "instrumental": [
+            "narciarską"
+          ],
+          "locative": [
+            "narciarskiej"
+          ],
+          "vocative": [
+            "narciarska"
+          ]
+        },
+        "neuter": {
+          "nominative": [
+            "narciarskie"
+          ],
+          "genitive": [
+            "narciarskiego"
+          ],
+          "dative": [
+            "narciarskiemu"
+          ],
+          "accusative": [
+            "narciarskie"
+          ],
+          "instrumental": [
+            "narciarskim"
+          ],
+          "locative": [
+            "narciarskim"
+          ],
+          "vocative": [
+            "narciarskie"
+          ]
+        }
+      },
+      "plural": {
+        "masculine_personal": {
+          "nominative": [
+            "narciarscy"
+          ],
+          "genitive": [
+            "narciarskich"
+          ],
+          "dative": [
+            "narciarskim"
+          ],
+          "accusative": [
+            "narciarskich"
+          ],
+          "instrumental": [
+            "narciarskimi"
+          ],
+          "locative": [
+            "narciarskich"
+          ],
+          "vocative": [
+            "narciarscy"
+          ]
+        },
+        "nonmasculine_personal": {
+          "nominative": [
+            "narciarskie"
+          ],
+          "genitive": [
+            "narciarskich"
+          ],
+          "dative": [
+            "narciarskim"
+          ],
+          "accusative": [
+            "narciarskie"
+          ],
+          "instrumental": [
+            "narciarskimi"
+          ],
+          "locative": [
+            "narciarskich"
+          ],
+          "vocative": [
+            "narciarskie"
+          ]
+        }
+      }
+    },
+    "noun_ids": [
+      337,
+      163,
+      760,
+      173
+    ],
+    "noun_ids_plural": [
+      337,
+      163,
+      760,
+      173
+    ],
+    "sentences": [
+      "nie-mam",
+      "potrzebuje"
+    ],
+    "cefr": "A2"
+  },
+  {
+    "id": 297,
+    "adjective": "niedawny",
+    "english": "recent",
+    "declensions": {
+      "singular": {
+        "masculine": {
+          "nominative": [
+            "niedawny"
+          ],
+          "genitive": [
+            "niedawnego"
+          ],
+          "dative": [
+            "niedawnemu"
+          ],
+          "accusative": [
+            "niedawnego"
+          ],
+          "instrumental": [
+            "niedawnym"
+          ],
+          "locative": [
+            "niedawnym"
+          ],
+          "vocative": [
+            "niedawny"
+          ]
+        },
+        "masculine_inanimate": {
+          "nominative": [
+            "niedawny"
+          ],
+          "genitive": [
+            "niedawnego"
+          ],
+          "dative": [
+            "niedawnemu"
+          ],
+          "accusative": [
+            "niedawny"
+          ],
+          "instrumental": [
+            "niedawnym"
+          ],
+          "locative": [
+            "niedawnym"
+          ],
+          "vocative": [
+            "niedawny"
+          ]
+        },
+        "feminine": {
+          "nominative": [
+            "niedawna"
+          ],
+          "genitive": [
+            "niedawnej"
+          ],
+          "dative": [
+            "niedawnej"
+          ],
+          "accusative": [
+            "niedawną"
+          ],
+          "instrumental": [
+            "niedawną"
+          ],
+          "locative": [
+            "niedawnej"
+          ],
+          "vocative": [
+            "niedawna"
+          ]
+        },
+        "neuter": {
+          "nominative": [
+            "niedawne"
+          ],
+          "genitive": [
+            "niedawnego"
+          ],
+          "dative": [
+            "niedawnemu"
+          ],
+          "accusative": [
+            "niedawne"
+          ],
+          "instrumental": [
+            "niedawnym"
+          ],
+          "locative": [
+            "niedawnym"
+          ],
+          "vocative": [
+            "niedawne"
+          ]
+        }
+      },
+      "plural": {
+        "masculine_personal": {
+          "nominative": [
+            "niedawni"
+          ],
+          "genitive": [
+            "niedawnych"
+          ],
+          "dative": [
+            "niedawnym"
+          ],
+          "accusative": [
+            "niedawnych"
+          ],
+          "instrumental": [
+            "niedawnymi"
+          ],
+          "locative": [
+            "niedawnych"
+          ],
+          "vocative": [
+            "niedawni"
+          ]
+        },
+        "nonmasculine_personal": {
+          "nominative": [
+            "niedawne"
+          ],
+          "genitive": [
+            "niedawnych"
+          ],
+          "dative": [
+            "niedawnym"
+          ],
+          "accusative": [
+            "niedawne"
+          ],
+          "instrumental": [
+            "niedawnymi"
+          ],
+          "locative": [
+            "niedawnych"
+          ],
+          "vocative": [
+            "niedawne"
+          ]
+        }
+      }
+    },
+    "noun_ids": [
+      293,
+      458,
+      83,
+      496
+    ],
+    "noun_ids_plural": [
+      293,
+      458,
+      83,
+      496
+    ],
+    "sentences": [
+      "nie-mam",
+      "potrzebuje"
+    ],
+    "cefr": "A2"
+  },
+  {
+    "id": 298,
+    "adjective": "okrągły",
+    "english": "round",
+    "declensions": {
+      "singular": {
+        "masculine": {
+          "nominative": [
+            "okrągły"
+          ],
+          "genitive": [
+            "okrągłego"
+          ],
+          "dative": [
+            "okrągłemu"
+          ],
+          "accusative": [
+            "okrągłego"
+          ],
+          "instrumental": [
+            "okrągłym"
+          ],
+          "locative": [
+            "okrągłym"
+          ],
+          "vocative": [
+            "okrągły"
+          ]
+        },
+        "masculine_inanimate": {
+          "nominative": [
+            "okrągły"
+          ],
+          "genitive": [
+            "okrągłego"
+          ],
+          "dative": [
+            "okrągłemu"
+          ],
+          "accusative": [
+            "okrągły"
+          ],
+          "instrumental": [
+            "okrągłym"
+          ],
+          "locative": [
+            "okrągłym"
+          ],
+          "vocative": [
+            "okrągły"
+          ]
+        },
+        "feminine": {
+          "nominative": [
+            "okrągła"
+          ],
+          "genitive": [
+            "okrągłej"
+          ],
+          "dative": [
+            "okrągłej"
+          ],
+          "accusative": [
+            "okrągłą"
+          ],
+          "instrumental": [
+            "okrągłą"
+          ],
+          "locative": [
+            "okrągłej"
+          ],
+          "vocative": [
+            "okrągła"
+          ]
+        },
+        "neuter": {
+          "nominative": [
+            "okrągłe"
+          ],
+          "genitive": [
+            "okrągłego"
+          ],
+          "dative": [
+            "okrągłemu"
+          ],
+          "accusative": [
+            "okrągłe"
+          ],
+          "instrumental": [
+            "okrągłym"
+          ],
+          "locative": [
+            "okrągłym"
+          ],
+          "vocative": [
+            "okrągłe"
+          ]
+        }
+      },
+      "plural": {
+        "masculine_personal": {
+          "nominative": [
+            "okrągli"
+          ],
+          "genitive": [
+            "okrągłych"
+          ],
+          "dative": [
+            "okrągłym"
+          ],
+          "accusative": [
+            "okrągłych"
+          ],
+          "instrumental": [
+            "okrągłymi"
+          ],
+          "locative": [
+            "okrągłych"
+          ],
+          "vocative": [
+            "okrągli"
+          ]
+        },
+        "nonmasculine_personal": {
+          "nominative": [
+            "okrągłe"
+          ],
+          "genitive": [
+            "okrągłych"
+          ],
+          "dative": [
+            "okrągłym"
+          ],
+          "accusative": [
+            "okrągłe"
+          ],
+          "instrumental": [
+            "okrągłymi"
+          ],
+          "locative": [
+            "okrągłych"
+          ],
+          "vocative": [
+            "okrągłe"
+          ]
+        }
+      }
+    },
+    "noun_ids": [
+      31,
+      176,
+      222,
+      288
+    ],
+    "noun_ids_plural": [
+      31,
+      176,
+      222,
+      288
+    ],
+    "sentences": [
+      "nie-mam",
+      "potrzebuje"
+    ],
+    "cefr": "A2"
+  },
+  {
+    "id": 299,
+    "adjective": "osobny",
+    "english": "separate",
+    "declensions": {
+      "singular": {
+        "masculine": {
+          "nominative": [
+            "osobny"
+          ],
+          "genitive": [
+            "osobnego"
+          ],
+          "dative": [
+            "osobnemu"
+          ],
+          "accusative": [
+            "osobnego"
+          ],
+          "instrumental": [
+            "osobnym"
+          ],
+          "locative": [
+            "osobnym"
+          ],
+          "vocative": [
+            "osobny"
+          ]
+        },
+        "masculine_inanimate": {
+          "nominative": [
+            "osobny"
+          ],
+          "genitive": [
+            "osobnego"
+          ],
+          "dative": [
+            "osobnemu"
+          ],
+          "accusative": [
+            "osobny"
+          ],
+          "instrumental": [
+            "osobnym"
+          ],
+          "locative": [
+            "osobnym"
+          ],
+          "vocative": [
+            "osobny"
+          ]
+        },
+        "feminine": {
+          "nominative": [
+            "osobna"
+          ],
+          "genitive": [
+            "osobnej"
+          ],
+          "dative": [
+            "osobnej"
+          ],
+          "accusative": [
+            "osobną"
+          ],
+          "instrumental": [
+            "osobną"
+          ],
+          "locative": [
+            "osobnej"
+          ],
+          "vocative": [
+            "osobna"
+          ]
+        },
+        "neuter": {
+          "nominative": [
+            "osobne"
+          ],
+          "genitive": [
+            "osobnego"
+          ],
+          "dative": [
+            "osobnemu"
+          ],
+          "accusative": [
+            "osobne"
+          ],
+          "instrumental": [
+            "osobnym"
+          ],
+          "locative": [
+            "osobnym"
+          ],
+          "vocative": [
+            "osobne"
+          ]
+        }
+      },
+      "plural": {
+        "masculine_personal": {
+          "nominative": [
+            "osobni"
+          ],
+          "genitive": [
+            "osobnych"
+          ],
+          "dative": [
+            "osobnym"
+          ],
+          "accusative": [
+            "osobnych"
+          ],
+          "instrumental": [
+            "osobnymi"
+          ],
+          "locative": [
+            "osobnych"
+          ],
+          "vocative": [
+            "osobni"
+          ]
+        },
+        "nonmasculine_personal": {
+          "nominative": [
+            "osobne"
+          ],
+          "genitive": [
+            "osobnych"
+          ],
+          "dative": [
+            "osobnym"
+          ],
+          "accusative": [
+            "osobne"
+          ],
+          "instrumental": [
+            "osobnymi"
+          ],
+          "locative": [
+            "osobnych"
+          ],
+          "vocative": [
+            "osobne"
+          ]
+        }
+      }
+    },
+    "noun_ids": [
+      326,
+      563,
+      33,
+      42
+    ],
+    "noun_ids_plural": [
+      326,
+      563,
+      33,
+      42
+    ],
+    "sentences": [
+      "nie-mam",
+      "potrzebuje"
+    ],
+    "cefr": "A2"
+  },
+  {
+    "id": 300,
+    "adjective": "pewien",
+    "english": "certain",
+    "declensions": {
+      "singular": {
+        "masculine": {
+          "nominative": [
+            "pewien"
+          ],
+          "genitive": [
+            "pewnego"
+          ],
+          "dative": [
+            "pewnemu"
+          ],
+          "accusative": [
+            "pewnego"
+          ],
+          "instrumental": [
+            "pewnym"
+          ],
+          "locative": [
+            "pewnym"
+          ],
+          "vocative": [
+            "pewien"
+          ]
+        },
+        "masculine_inanimate": {
+          "nominative": [
+            "pewien"
+          ],
+          "genitive": [
+            "pewnego"
+          ],
+          "dative": [
+            "pewnemu"
+          ],
+          "accusative": [
+            "pewien"
+          ],
+          "instrumental": [
+            "pewnym"
+          ],
+          "locative": [
+            "pewnym"
+          ],
+          "vocative": [
+            "pewien"
+          ]
+        },
+        "feminine": {
+          "nominative": [
+            "pewna"
+          ],
+          "genitive": [
+            "pewnej"
+          ],
+          "dative": [
+            "pewnej"
+          ],
+          "accusative": [
+            "pewną"
+          ],
+          "instrumental": [
+            "pewną"
+          ],
+          "locative": [
+            "pewnej"
+          ],
+          "vocative": [
+            "pewna"
+          ]
+        },
+        "neuter": {
+          "nominative": [
+            "pewne"
+          ],
+          "genitive": [
+            "pewnego"
+          ],
+          "dative": [
+            "pewnemu"
+          ],
+          "accusative": [
+            "pewne"
+          ],
+          "instrumental": [
+            "pewnym"
+          ],
+          "locative": [
+            "pewnym"
+          ],
+          "vocative": [
+            "pewne"
+          ]
+        }
+      },
+      "plural": {
+        "masculine_personal": {
+          "nominative": [
+            "pewni"
+          ],
+          "genitive": [
+            "pewnych"
+          ],
+          "dative": [
+            "pewnym"
+          ],
+          "accusative": [
+            "pewnych"
+          ],
+          "instrumental": [
+            "pewnymi"
+          ],
+          "locative": [
+            "pewnych"
+          ],
+          "vocative": [
+            "pewni"
+          ]
+        },
+        "nonmasculine_personal": {
+          "nominative": [
+            "pewne"
+          ],
+          "genitive": [
+            "pewnych"
+          ],
+          "dative": [
+            "pewnym"
+          ],
+          "accusative": [
+            "pewne"
+          ],
+          "instrumental": [
+            "pewnymi"
+          ],
+          "locative": [
+            "pewnych"
+          ],
+          "vocative": [
+            "pewne"
+          ]
+        }
+      }
+    },
+    "noun_ids": [
+      25,
+      57,
+      370,
+      446
+    ],
+    "noun_ids_plural": [
+      25,
+      57,
+      370,
+      446
+    ],
+    "sentences": [
+      "nie-mam",
+      "potrzebuje"
+    ],
+    "cefr": "A2"
+  },
+  {
+    "id": 301,
+    "adjective": "pojedynczy",
+    "english": "single",
+    "declensions": {
+      "singular": {
+        "masculine": {
+          "nominative": [
+            "pojedynczy"
+          ],
+          "genitive": [
+            "pojedynczego"
+          ],
+          "dative": [
+            "pojedynczemu"
+          ],
+          "accusative": [
+            "pojedynczego"
+          ],
+          "instrumental": [
+            "pojedynczym"
+          ],
+          "locative": [
+            "pojedynczym"
+          ],
+          "vocative": [
+            "pojedynczy"
+          ]
+        },
+        "masculine_inanimate": {
+          "nominative": [
+            "pojedynczy"
+          ],
+          "genitive": [
+            "pojedynczego"
+          ],
+          "dative": [
+            "pojedynczemu"
+          ],
+          "accusative": [
+            "pojedynczy"
+          ],
+          "instrumental": [
+            "pojedynczym"
+          ],
+          "locative": [
+            "pojedynczym"
+          ],
+          "vocative": [
+            "pojedynczy"
+          ]
+        },
+        "feminine": {
+          "nominative": [
+            "pojedyncza"
+          ],
+          "genitive": [
+            "pojedynczej"
+          ],
+          "dative": [
+            "pojedynczej"
+          ],
+          "accusative": [
+            "pojedynczą"
+          ],
+          "instrumental": [
+            "pojedynczą"
+          ],
+          "locative": [
+            "pojedynczej"
+          ],
+          "vocative": [
+            "pojedyncza"
+          ]
+        },
+        "neuter": {
+          "nominative": [
+            "pojedyncze"
+          ],
+          "genitive": [
+            "pojedynczego"
+          ],
+          "dative": [
+            "pojedynczemu"
+          ],
+          "accusative": [
+            "pojedyncze"
+          ],
+          "instrumental": [
+            "pojedynczym"
+          ],
+          "locative": [
+            "pojedynczym"
+          ],
+          "vocative": [
+            "pojedyncze"
+          ]
+        }
+      },
+      "plural": {
+        "masculine_personal": {
+          "nominative": [
+            "pojedynczy"
+          ],
+          "genitive": [
+            "pojedynczych"
+          ],
+          "dative": [
+            "pojedynczym"
+          ],
+          "accusative": [
+            "pojedynczych"
+          ],
+          "instrumental": [
+            "pojedynczymi"
+          ],
+          "locative": [
+            "pojedynczych"
+          ],
+          "vocative": [
+            "pojedynczy"
+          ]
+        },
+        "nonmasculine_personal": {
+          "nominative": [
+            "pojedyncze"
+          ],
+          "genitive": [
+            "pojedynczych"
+          ],
+          "dative": [
+            "pojedynczym"
+          ],
+          "accusative": [
+            "pojedyncze"
+          ],
+          "instrumental": [
+            "pojedynczymi"
+          ],
+          "locative": [
+            "pojedynczych"
+          ],
+          "vocative": [
+            "pojedyncze"
+          ]
+        }
+      }
+    },
+    "noun_ids": [
+      381,
+      175,
+      446,
+      86
+    ],
+    "noun_ids_plural": [
+      381,
+      175,
+      446,
+      86
+    ],
+    "sentences": [
+      "nie-mam",
+      "potrzebuje"
+    ],
+    "cefr": "A2"
+  },
+  {
+    "id": 302,
+    "adjective": "poważny",
+    "english": "serious",
+    "declensions": {
+      "singular": {
+        "masculine": {
+          "nominative": [
+            "poważny"
+          ],
+          "genitive": [
+            "poważnego"
+          ],
+          "dative": [
+            "poważnemu"
+          ],
+          "accusative": [
+            "poważnego"
+          ],
+          "instrumental": [
+            "poważnym"
+          ],
+          "locative": [
+            "poważnym"
+          ],
+          "vocative": [
+            "poważny"
+          ]
+        },
+        "masculine_inanimate": {
+          "nominative": [
+            "poważny"
+          ],
+          "genitive": [
+            "poważnego"
+          ],
+          "dative": [
+            "poważnemu"
+          ],
+          "accusative": [
+            "poważny"
+          ],
+          "instrumental": [
+            "poważnym"
+          ],
+          "locative": [
+            "poważnym"
+          ],
+          "vocative": [
+            "poważny"
+          ]
+        },
+        "feminine": {
+          "nominative": [
+            "poważna"
+          ],
+          "genitive": [
+            "poważnej"
+          ],
+          "dative": [
+            "poważnej"
+          ],
+          "accusative": [
+            "poważną"
+          ],
+          "instrumental": [
+            "poważną"
+          ],
+          "locative": [
+            "poważnej"
+          ],
+          "vocative": [
+            "poważna"
+          ]
+        },
+        "neuter": {
+          "nominative": [
+            "poważne"
+          ],
+          "genitive": [
+            "poważnego"
+          ],
+          "dative": [
+            "poważnemu"
+          ],
+          "accusative": [
+            "poważne"
+          ],
+          "instrumental": [
+            "poważnym"
+          ],
+          "locative": [
+            "poważnym"
+          ],
+          "vocative": [
+            "poważne"
+          ]
+        }
+      },
+      "plural": {
+        "masculine_personal": {
+          "nominative": [
+            "poważni"
+          ],
+          "genitive": [
+            "poważnych"
+          ],
+          "dative": [
+            "poważnym"
+          ],
+          "accusative": [
+            "poważnych"
+          ],
+          "instrumental": [
+            "poważnymi"
+          ],
+          "locative": [
+            "poważnych"
+          ],
+          "vocative": [
+            "poważni"
+          ]
+        },
+        "nonmasculine_personal": {
+          "nominative": [
+            "poważne"
+          ],
+          "genitive": [
+            "poważnych"
+          ],
+          "dative": [
+            "poważnym"
+          ],
+          "accusative": [
+            "poważne"
+          ],
+          "instrumental": [
+            "poważnymi"
+          ],
+          "locative": [
+            "poważnych"
+          ],
+          "vocative": [
+            "poważne"
+          ]
+        }
+      }
+    },
+    "noun_ids": [
+      381,
+      81,
+      458,
+      398
+    ],
+    "noun_ids_plural": [
+      381,
+      81,
+      458,
+      398
+    ],
+    "sentences": [
+      "nie-mam",
+      "potrzebuje"
+    ],
+    "cefr": "A2"
+  },
+  {
+    "id": 303,
+    "adjective": "prosty",
+    "english": "simple",
+    "declensions": {
+      "singular": {
+        "masculine": {
+          "nominative": [
+            "prosty"
+          ],
+          "genitive": [
+            "prostego"
+          ],
+          "dative": [
+            "prostemu"
+          ],
+          "accusative": [
+            "prostego"
+          ],
+          "instrumental": [
+            "prostym"
+          ],
+          "locative": [
+            "prostym"
+          ],
+          "vocative": [
+            "prosty"
+          ]
+        },
+        "masculine_inanimate": {
+          "nominative": [
+            "prosty"
+          ],
+          "genitive": [
+            "prostego"
+          ],
+          "dative": [
+            "prostemu"
+          ],
+          "accusative": [
+            "prosty"
+          ],
+          "instrumental": [
+            "prostym"
+          ],
+          "locative": [
+            "prostym"
+          ],
+          "vocative": [
+            "prosty"
+          ]
+        },
+        "feminine": {
+          "nominative": [
+            "prosta"
+          ],
+          "genitive": [
+            "prostej"
+          ],
+          "dative": [
+            "prostej"
+          ],
+          "accusative": [
+            "prostą"
+          ],
+          "instrumental": [
+            "prostą"
+          ],
+          "locative": [
+            "prostej"
+          ],
+          "vocative": [
+            "prosta"
+          ]
+        },
+        "neuter": {
+          "nominative": [
+            "proste"
+          ],
+          "genitive": [
+            "prostego"
+          ],
+          "dative": [
+            "prostemu"
+          ],
+          "accusative": [
+            "proste"
+          ],
+          "instrumental": [
+            "prostym"
+          ],
+          "locative": [
+            "prostym"
+          ],
+          "vocative": [
+            "proste"
+          ]
+        }
+      },
+      "plural": {
+        "masculine_personal": {
+          "nominative": [
+            "prości"
+          ],
+          "genitive": [
+            "prostych"
+          ],
+          "dative": [
+            "prostym"
+          ],
+          "accusative": [
+            "prostych"
+          ],
+          "instrumental": [
+            "prostymi"
+          ],
+          "locative": [
+            "prostych"
+          ],
+          "vocative": [
+            "prości"
+          ]
+        },
+        "nonmasculine_personal": {
+          "nominative": [
+            "proste"
+          ],
+          "genitive": [
+            "prostych"
+          ],
+          "dative": [
+            "prostym"
+          ],
+          "accusative": [
+            "proste"
+          ],
+          "instrumental": [
+            "prostymi"
+          ],
+          "locative": [
+            "prostych"
+          ],
+          "vocative": [
+            "proste"
+          ]
+        }
+      }
+    },
+    "noun_ids": [
+      370,
+      489,
+      83,
+      160
+    ],
+    "noun_ids_plural": [
+      370,
+      489,
+      83,
+      160
+    ],
+    "sentences": [
+      "nie-mam",
+      "potrzebuje"
+    ],
+    "cefr": "A2"
+  },
+  {
+    "id": 304,
+    "adjective": "publiczny",
+    "english": "public",
+    "declensions": {
+      "singular": {
+        "masculine": {
+          "nominative": [
+            "publiczny"
+          ],
+          "genitive": [
+            "publicznego"
+          ],
+          "dative": [
+            "publicznemu"
+          ],
+          "accusative": [
+            "publicznego"
+          ],
+          "instrumental": [
+            "publicznym"
+          ],
+          "locative": [
+            "publicznym"
+          ],
+          "vocative": [
+            "publiczny"
+          ]
+        },
+        "masculine_inanimate": {
+          "nominative": [
+            "publiczny"
+          ],
+          "genitive": [
+            "publicznego"
+          ],
+          "dative": [
+            "publicznemu"
+          ],
+          "accusative": [
+            "publiczny"
+          ],
+          "instrumental": [
+            "publicznym"
+          ],
+          "locative": [
+            "publicznym"
+          ],
+          "vocative": [
+            "publiczny"
+          ]
+        },
+        "feminine": {
+          "nominative": [
+            "publiczna"
+          ],
+          "genitive": [
+            "publicznej"
+          ],
+          "dative": [
+            "publicznej"
+          ],
+          "accusative": [
+            "publiczną"
+          ],
+          "instrumental": [
+            "publiczną"
+          ],
+          "locative": [
+            "publicznej"
+          ],
+          "vocative": [
+            "publiczna"
+          ]
+        },
+        "neuter": {
+          "nominative": [
+            "publiczne"
+          ],
+          "genitive": [
+            "publicznego"
+          ],
+          "dative": [
+            "publicznemu"
+          ],
+          "accusative": [
+            "publiczne"
+          ],
+          "instrumental": [
+            "publicznym"
+          ],
+          "locative": [
+            "publicznym"
+          ],
+          "vocative": [
+            "publiczne"
+          ]
+        }
+      },
+      "plural": {
+        "masculine_personal": {
+          "nominative": [
+            "publiczni"
+          ],
+          "genitive": [
+            "publicznych"
+          ],
+          "dative": [
+            "publicznym"
+          ],
+          "accusative": [
+            "publicznych"
+          ],
+          "instrumental": [
+            "publicznymi"
+          ],
+          "locative": [
+            "publicznych"
+          ],
+          "vocative": [
+            "publiczni"
+          ]
+        },
+        "nonmasculine_personal": {
+          "nominative": [
+            "publiczne"
+          ],
+          "genitive": [
+            "publicznych"
+          ],
+          "dative": [
+            "publicznym"
+          ],
+          "accusative": [
+            "publiczne"
+          ],
+          "instrumental": [
+            "publicznymi"
+          ],
+          "locative": [
+            "publicznych"
+          ],
+          "vocative": [
+            "publiczne"
+          ]
+        }
+      }
+    },
+    "noun_ids": [
+      709,
+      69,
+      133,
+      333
+    ],
+    "noun_ids_plural": [
+      709,
+      69,
+      133,
+      333
+    ],
+    "sentences": [
+      "nie-mam",
+      "potrzebuje"
+    ],
+    "cefr": "A2"
+  },
+  {
+    "id": 305,
+    "adjective": "płaski",
+    "english": "flat",
+    "declensions": {
+      "singular": {
+        "masculine": {
+          "nominative": [
+            "płaski"
+          ],
+          "genitive": [
+            "płaskiego"
+          ],
+          "dative": [
+            "płaskiemu"
+          ],
+          "accusative": [
+            "płaskiego"
+          ],
+          "instrumental": [
+            "płaskim"
+          ],
+          "locative": [
+            "płaskim"
+          ],
+          "vocative": [
+            "płaski"
+          ]
+        },
+        "masculine_inanimate": {
+          "nominative": [
+            "płaski"
+          ],
+          "genitive": [
+            "płaskiego"
+          ],
+          "dative": [
+            "płaskiemu"
+          ],
+          "accusative": [
+            "płaski"
+          ],
+          "instrumental": [
+            "płaskim"
+          ],
+          "locative": [
+            "płaskim"
+          ],
+          "vocative": [
+            "płaski"
+          ]
+        },
+        "feminine": {
+          "nominative": [
+            "płaska"
+          ],
+          "genitive": [
+            "płaskiej"
+          ],
+          "dative": [
+            "płaskiej"
+          ],
+          "accusative": [
+            "płaską"
+          ],
+          "instrumental": [
+            "płaską"
+          ],
+          "locative": [
+            "płaskiej"
+          ],
+          "vocative": [
+            "płaska"
+          ]
+        },
+        "neuter": {
+          "nominative": [
+            "płaskie"
+          ],
+          "genitive": [
+            "płaskiego"
+          ],
+          "dative": [
+            "płaskiemu"
+          ],
+          "accusative": [
+            "płaskie"
+          ],
+          "instrumental": [
+            "płaskim"
+          ],
+          "locative": [
+            "płaskim"
+          ],
+          "vocative": [
+            "płaskie"
+          ]
+        }
+      },
+      "plural": {
+        "masculine_personal": {
+          "nominative": [
+            "płascy"
+          ],
+          "genitive": [
+            "płaskich"
+          ],
+          "dative": [
+            "płaskim"
+          ],
+          "accusative": [
+            "płaskich"
+          ],
+          "instrumental": [
+            "płaskimi"
+          ],
+          "locative": [
+            "płaskich"
+          ],
+          "vocative": [
+            "płascy"
+          ]
+        },
+        "nonmasculine_personal": {
+          "nominative": [
+            "płaskie"
+          ],
+          "genitive": [
+            "płaskich"
+          ],
+          "dative": [
+            "płaskim"
+          ],
+          "accusative": [
+            "płaskie"
+          ],
+          "instrumental": [
+            "płaskimi"
+          ],
+          "locative": [
+            "płaskich"
+          ],
+          "vocative": [
+            "płaskie"
+          ]
+        }
+      }
+    },
+    "noun_ids": [
+      851,
+      130,
+      31,
+      539
+    ],
+    "noun_ids_plural": [
+      851,
+      130,
+      31,
+      539
+    ],
+    "sentences": [
+      "nie-mam",
+      "potrzebuje"
+    ],
+    "cefr": "A2"
+  },
+  {
+    "id": 306,
+    "adjective": "regularny",
+    "english": "regular",
+    "declensions": {
+      "singular": {
+        "masculine": {
+          "nominative": [
+            "regularny"
+          ],
+          "genitive": [
+            "regularnego"
+          ],
+          "dative": [
+            "regularnemu"
+          ],
+          "accusative": [
+            "regularnego"
+          ],
+          "instrumental": [
+            "regularnym"
+          ],
+          "locative": [
+            "regularnym"
+          ],
+          "vocative": [
+            "regularny"
+          ]
+        },
+        "masculine_inanimate": {
+          "nominative": [
+            "regularny"
+          ],
+          "genitive": [
+            "regularnego"
+          ],
+          "dative": [
+            "regularnemu"
+          ],
+          "accusative": [
+            "regularny"
+          ],
+          "instrumental": [
+            "regularnym"
+          ],
+          "locative": [
+            "regularnym"
+          ],
+          "vocative": [
+            "regularny"
+          ]
+        },
+        "feminine": {
+          "nominative": [
+            "regularna"
+          ],
+          "genitive": [
+            "regularnej"
+          ],
+          "dative": [
+            "regularnej"
+          ],
+          "accusative": [
+            "regularną"
+          ],
+          "instrumental": [
+            "regularną"
+          ],
+          "locative": [
+            "regularnej"
+          ],
+          "vocative": [
+            "regularna"
+          ]
+        },
+        "neuter": {
+          "nominative": [
+            "regularne"
+          ],
+          "genitive": [
+            "regularnego"
+          ],
+          "dative": [
+            "regularnemu"
+          ],
+          "accusative": [
+            "regularne"
+          ],
+          "instrumental": [
+            "regularnym"
+          ],
+          "locative": [
+            "regularnym"
+          ],
+          "vocative": [
+            "regularne"
+          ]
+        }
+      },
+      "plural": {
+        "masculine_personal": {
+          "nominative": [
+            "regularni"
+          ],
+          "genitive": [
+            "regularnych"
+          ],
+          "dative": [
+            "regularnym"
+          ],
+          "accusative": [
+            "regularnych"
+          ],
+          "instrumental": [
+            "regularnymi"
+          ],
+          "locative": [
+            "regularnych"
+          ],
+          "vocative": [
+            "regularni"
+          ]
+        },
+        "nonmasculine_personal": {
+          "nominative": [
+            "regularne"
+          ],
+          "genitive": [
+            "regularnych"
+          ],
+          "dative": [
+            "regularnym"
+          ],
+          "accusative": [
+            "regularne"
+          ],
+          "instrumental": [
+            "regularnymi"
+          ],
+          "locative": [
+            "regularnych"
+          ],
+          "vocative": [
+            "regularne"
+          ]
+        }
+      }
+    },
+    "noun_ids": [
+      578,
+      660,
+      641,
+      385
+    ],
+    "noun_ids_plural": [
+      578,
+      660,
+      641,
+      385
+    ],
+    "sentences": [
+      "nie-mam",
+      "potrzebuje"
+    ],
+    "cefr": "A2"
+  },
+  {
+    "id": 307,
+    "adjective": "równy",
+    "english": "straight",
+    "declensions": {
+      "singular": {
+        "masculine": {
+          "nominative": [
+            "równy"
+          ],
+          "genitive": [
+            "równego"
+          ],
+          "dative": [
+            "równemu"
+          ],
+          "accusative": [
+            "równego"
+          ],
+          "instrumental": [
+            "równym"
+          ],
+          "locative": [
+            "równym"
+          ],
+          "vocative": [
+            "równy"
+          ]
+        },
+        "masculine_inanimate": {
+          "nominative": [
+            "równy"
+          ],
+          "genitive": [
+            "równego"
+          ],
+          "dative": [
+            "równemu"
+          ],
+          "accusative": [
+            "równy"
+          ],
+          "instrumental": [
+            "równym"
+          ],
+          "locative": [
+            "równym"
+          ],
+          "vocative": [
+            "równy"
+          ]
+        },
+        "feminine": {
+          "nominative": [
+            "równa"
+          ],
+          "genitive": [
+            "równej"
+          ],
+          "dative": [
+            "równej"
+          ],
+          "accusative": [
+            "równą"
+          ],
+          "instrumental": [
+            "równą"
+          ],
+          "locative": [
+            "równej"
+          ],
+          "vocative": [
+            "równa"
+          ]
+        },
+        "neuter": {
+          "nominative": [
+            "równe"
+          ],
+          "genitive": [
+            "równego"
+          ],
+          "dative": [
+            "równemu"
+          ],
+          "accusative": [
+            "równe"
+          ],
+          "instrumental": [
+            "równym"
+          ],
+          "locative": [
+            "równym"
+          ],
+          "vocative": [
+            "równe"
+          ]
+        }
+      },
+      "plural": {
+        "masculine_personal": {
+          "nominative": [
+            "równi"
+          ],
+          "genitive": [
+            "równych"
+          ],
+          "dative": [
+            "równym"
+          ],
+          "accusative": [
+            "równych"
+          ],
+          "instrumental": [
+            "równymi"
+          ],
+          "locative": [
+            "równych"
+          ],
+          "vocative": [
+            "równi"
+          ]
+        },
+        "nonmasculine_personal": {
+          "nominative": [
+            "równe"
+          ],
+          "genitive": [
+            "równych"
+          ],
+          "dative": [
+            "równym"
+          ],
+          "accusative": [
+            "równe"
+          ],
+          "instrumental": [
+            "równymi"
+          ],
+          "locative": [
+            "równych"
+          ],
+          "vocative": [
+            "równe"
+          ]
+        }
+      }
+    },
+    "noun_ids": [
+      160,
+      236,
+      625,
+      31
+    ],
+    "noun_ids_plural": [
+      160,
+      236,
+      625,
+      31
+    ],
+    "sentences": [
+      "nie-mam",
+      "potrzebuje"
+    ],
+    "cefr": "A2"
+  },
+  {
+    "id": 308,
+    "adjective": "sam",
+    "english": "alone",
+    "declensions": {
+      "singular": {
+        "masculine": {
+          "nominative": [
+            "sam"
+          ],
+          "genitive": [
+            "samego"
+          ],
+          "dative": [
+            "samemu"
+          ],
+          "accusative": [
+            "samego"
+          ],
+          "instrumental": [
+            "samym"
+          ],
+          "locative": [
+            "samym"
+          ],
+          "vocative": [
+            "sam"
+          ]
+        },
+        "masculine_inanimate": {
+          "nominative": [
+            "sam"
+          ],
+          "genitive": [
+            "samego"
+          ],
+          "dative": [
+            "samemu"
+          ],
+          "accusative": [
+            "sam"
+          ],
+          "instrumental": [
+            "samym"
+          ],
+          "locative": [
+            "samym"
+          ],
+          "vocative": [
+            "sam"
+          ]
+        },
+        "feminine": {
+          "nominative": [
+            "sama"
+          ],
+          "genitive": [
+            "samej"
+          ],
+          "dative": [
+            "samej"
+          ],
+          "accusative": [
+            "samą"
+          ],
+          "instrumental": [
+            "samą"
+          ],
+          "locative": [
+            "samej"
+          ],
+          "vocative": [
+            "sama"
+          ]
+        },
+        "neuter": {
+          "nominative": [
+            "samo"
+          ],
+          "genitive": [
+            "samego"
+          ],
+          "dative": [
+            "samemu"
+          ],
+          "accusative": [
+            "samo"
+          ],
+          "instrumental": [
+            "samym"
+          ],
+          "locative": [
+            "samym"
+          ],
+          "vocative": [
+            "samo"
+          ]
+        }
+      },
+      "plural": {
+        "masculine_personal": {
+          "nominative": [
+            "sami"
+          ],
+          "genitive": [
+            "samych"
+          ],
+          "dative": [
+            "samym"
+          ],
+          "accusative": [
+            "samych"
+          ],
+          "instrumental": [
+            "samymi"
+          ],
+          "locative": [
+            "samych"
+          ],
+          "vocative": [
+            "sami"
+          ]
+        },
+        "nonmasculine_personal": {
+          "nominative": [
+            "same"
+          ],
+          "genitive": [
+            "samych"
+          ],
+          "dative": [
+            "samym"
+          ],
+          "accusative": [
+            "same"
+          ],
+          "instrumental": [
+            "samymi"
+          ],
+          "locative": [
+            "samych"
+          ],
+          "vocative": [
+            "same"
+          ]
+        }
+      }
+    },
+    "noun_ids": [
+      25,
+      175,
+      86,
+      61
+    ],
+    "noun_ids_plural": [
+      25,
+      175,
+      86,
+      61
+    ],
+    "sentences": [
+      "nie-mam",
+      "potrzebuje"
+    ],
+    "cefr": "A2"
+  },
+  {
+    "id": 309,
+    "adjective": "straszny",
+    "english": "scary",
+    "declensions": {
+      "singular": {
+        "masculine": {
+          "nominative": [
+            "straszny"
+          ],
+          "genitive": [
+            "strasznego"
+          ],
+          "dative": [
+            "strasznemu"
+          ],
+          "accusative": [
+            "strasznego"
+          ],
+          "instrumental": [
+            "strasznym"
+          ],
+          "locative": [
+            "strasznym"
+          ],
+          "vocative": [
+            "straszny"
+          ]
+        },
+        "masculine_inanimate": {
+          "nominative": [
+            "straszny"
+          ],
+          "genitive": [
+            "strasznego"
+          ],
+          "dative": [
+            "strasznemu"
+          ],
+          "accusative": [
+            "straszny"
+          ],
+          "instrumental": [
+            "strasznym"
+          ],
+          "locative": [
+            "strasznym"
+          ],
+          "vocative": [
+            "straszny"
+          ]
+        },
+        "feminine": {
+          "nominative": [
+            "straszna"
+          ],
+          "genitive": [
+            "strasznej"
+          ],
+          "dative": [
+            "strasznej"
+          ],
+          "accusative": [
+            "straszną"
+          ],
+          "instrumental": [
+            "straszną"
+          ],
+          "locative": [
+            "strasznej"
+          ],
+          "vocative": [
+            "straszna"
+          ]
+        },
+        "neuter": {
+          "nominative": [
+            "straszne"
+          ],
+          "genitive": [
+            "strasznego"
+          ],
+          "dative": [
+            "strasznemu"
+          ],
+          "accusative": [
+            "straszne"
+          ],
+          "instrumental": [
+            "strasznym"
+          ],
+          "locative": [
+            "strasznym"
+          ],
+          "vocative": [
+            "straszne"
+          ]
+        }
+      },
+      "plural": {
+        "masculine_personal": {
+          "nominative": [
+            "straszni"
+          ],
+          "genitive": [
+            "strasznych"
+          ],
+          "dative": [
+            "strasznym"
+          ],
+          "accusative": [
+            "strasznych"
+          ],
+          "instrumental": [
+            "strasznymi"
+          ],
+          "locative": [
+            "strasznych"
+          ],
+          "vocative": [
+            "straszni"
+          ]
+        },
+        "nonmasculine_personal": {
+          "nominative": [
+            "straszne"
+          ],
+          "genitive": [
+            "strasznych"
+          ],
+          "dative": [
+            "strasznym"
+          ],
+          "accusative": [
+            "straszne"
+          ],
+          "instrumental": [
+            "strasznymi"
+          ],
+          "locative": [
+            "strasznych"
+          ],
+          "vocative": [
+            "straszne"
+          ]
+        }
+      }
+    },
+    "noun_ids": [
+      353,
+      398,
+      458,
+      166
+    ],
+    "noun_ids_plural": [
+      353,
+      398,
+      458,
+      166
+    ],
+    "sentences": [
+      "nie-mam",
+      "potrzebuje"
+    ],
+    "cefr": "A2"
+  },
+  {
+    "id": 310,
+    "adjective": "tajny",
+    "english": "secret",
+    "declensions": {
+      "singular": {
+        "masculine": {
+          "nominative": [
+            "tajny"
+          ],
+          "genitive": [
+            "tajnego"
+          ],
+          "dative": [
+            "tajnemu"
+          ],
+          "accusative": [
+            "tajnego"
+          ],
+          "instrumental": [
+            "tajnym"
+          ],
+          "locative": [
+            "tajnym"
+          ],
+          "vocative": [
+            "tajny"
+          ]
+        },
+        "masculine_inanimate": {
+          "nominative": [
+            "tajny"
+          ],
+          "genitive": [
+            "tajnego"
+          ],
+          "dative": [
+            "tajnemu"
+          ],
+          "accusative": [
+            "tajny"
+          ],
+          "instrumental": [
+            "tajnym"
+          ],
+          "locative": [
+            "tajnym"
+          ],
+          "vocative": [
+            "tajny"
+          ]
+        },
+        "feminine": {
+          "nominative": [
+            "tajna"
+          ],
+          "genitive": [
+            "tajnej"
+          ],
+          "dative": [
+            "tajnej"
+          ],
+          "accusative": [
+            "tajną"
+          ],
+          "instrumental": [
+            "tajną"
+          ],
+          "locative": [
+            "tajnej"
+          ],
+          "vocative": [
+            "tajna"
+          ]
+        },
+        "neuter": {
+          "nominative": [
+            "tajne"
+          ],
+          "genitive": [
+            "tajnego"
+          ],
+          "dative": [
+            "tajnemu"
+          ],
+          "accusative": [
+            "tajne"
+          ],
+          "instrumental": [
+            "tajnym"
+          ],
+          "locative": [
+            "tajnym"
+          ],
+          "vocative": [
+            "tajne"
+          ]
+        }
+      },
+      "plural": {
+        "masculine_personal": {
+          "nominative": [
+            "tajni"
+          ],
+          "genitive": [
+            "tajnych"
+          ],
+          "dative": [
+            "tajnym"
+          ],
+          "accusative": [
+            "tajnych"
+          ],
+          "instrumental": [
+            "tajnymi"
+          ],
+          "locative": [
+            "tajnych"
+          ],
+          "vocative": [
+            "tajni"
+          ]
+        },
+        "nonmasculine_personal": {
+          "nominative": [
+            "tajne"
+          ],
+          "genitive": [
+            "tajnych"
+          ],
+          "dative": [
+            "tajnym"
+          ],
+          "accusative": [
+            "tajne"
+          ],
+          "instrumental": [
+            "tajnymi"
+          ],
+          "locative": [
+            "tajnych"
+          ],
+          "vocative": [
+            "tajne"
+          ]
+        }
+      }
+    },
+    "noun_ids": [
+      428,
+      326,
+      380,
+      373
+    ],
+    "noun_ids_plural": [
+      428,
+      326,
+      380,
+      373
+    ],
+    "sentences": [
+      "nie-mam",
+      "potrzebuje"
+    ],
+    "cefr": "A2"
+  },
+  {
+    "id": 311,
+    "adjective": "zawodowy",
+    "english": "professional",
+    "declensions": {
+      "singular": {
+        "masculine": {
+          "nominative": [
+            "zawodowy"
+          ],
+          "genitive": [
+            "zawodowego"
+          ],
+          "dative": [
+            "zawodowemu"
+          ],
+          "accusative": [
+            "zawodowego"
+          ],
+          "instrumental": [
+            "zawodowym"
+          ],
+          "locative": [
+            "zawodowym"
+          ],
+          "vocative": [
+            "zawodowy"
+          ]
+        },
+        "masculine_inanimate": {
+          "nominative": [
+            "zawodowy"
+          ],
+          "genitive": [
+            "zawodowego"
+          ],
+          "dative": [
+            "zawodowemu"
+          ],
+          "accusative": [
+            "zawodowy"
+          ],
+          "instrumental": [
+            "zawodowym"
+          ],
+          "locative": [
+            "zawodowym"
+          ],
+          "vocative": [
+            "zawodowy"
+          ]
+        },
+        "feminine": {
+          "nominative": [
+            "zawodowa"
+          ],
+          "genitive": [
+            "zawodowej"
+          ],
+          "dative": [
+            "zawodowej"
+          ],
+          "accusative": [
+            "zawodową"
+          ],
+          "instrumental": [
+            "zawodową"
+          ],
+          "locative": [
+            "zawodowej"
+          ],
+          "vocative": [
+            "zawodowa"
+          ]
+        },
+        "neuter": {
+          "nominative": [
+            "zawodowe"
+          ],
+          "genitive": [
+            "zawodowego"
+          ],
+          "dative": [
+            "zawodowemu"
+          ],
+          "accusative": [
+            "zawodowe"
+          ],
+          "instrumental": [
+            "zawodowym"
+          ],
+          "locative": [
+            "zawodowym"
+          ],
+          "vocative": [
+            "zawodowe"
+          ]
+        }
+      },
+      "plural": {
+        "masculine_personal": {
+          "nominative": [
+            "zawodowi"
+          ],
+          "genitive": [
+            "zawodowych"
+          ],
+          "dative": [
+            "zawodowym"
+          ],
+          "accusative": [
+            "zawodowych"
+          ],
+          "instrumental": [
+            "zawodowymi"
+          ],
+          "locative": [
+            "zawodowych"
+          ],
+          "vocative": [
+            "zawodowi"
+          ]
+        },
+        "nonmasculine_personal": {
+          "nominative": [
+            "zawodowe"
+          ],
+          "genitive": [
+            "zawodowych"
+          ],
+          "dative": [
+            "zawodowym"
+          ],
+          "accusative": [
+            "zawodowe"
+          ],
+          "instrumental": [
+            "zawodowymi"
+          ],
+          "locative": [
+            "zawodowych"
+          ],
+          "vocative": [
+            "zawodowe"
+          ]
+        }
+      }
+    },
+    "noun_ids": [
+      760,
+      19,
+      208,
+      778
+    ],
+    "noun_ids_plural": [
+      760,
+      19,
+      208,
+      778
+    ],
+    "sentences": [
+      "nie-mam",
+      "potrzebuje"
+    ],
+    "cefr": "A2"
+  },
+  {
+    "id": 312,
+    "adjective": "śpiący",
+    "english": "asleep",
+    "declensions": {
+      "singular": {
+        "masculine": {
+          "nominative": [
+            "śpiący"
+          ],
+          "genitive": [
+            "śpiącego"
+          ],
+          "dative": [
+            "śpiącemu"
+          ],
+          "accusative": [
+            "śpiącego"
+          ],
+          "instrumental": [
+            "śpiącym"
+          ],
+          "locative": [
+            "śpiącym"
+          ],
+          "vocative": [
+            "śpiący"
+          ]
+        },
+        "masculine_inanimate": {
+          "nominative": [
+            "śpiący"
+          ],
+          "genitive": [
+            "śpiącego"
+          ],
+          "dative": [
+            "śpiącemu"
+          ],
+          "accusative": [
+            "śpiący"
+          ],
+          "instrumental": [
+            "śpiącym"
+          ],
+          "locative": [
+            "śpiącym"
+          ],
+          "vocative": [
+            "śpiący"
+          ]
+        },
+        "feminine": {
+          "nominative": [
+            "śpiąca"
+          ],
+          "genitive": [
+            "śpiącej"
+          ],
+          "dative": [
+            "śpiącej"
+          ],
+          "accusative": [
+            "śpiącą"
+          ],
+          "instrumental": [
+            "śpiącą"
+          ],
+          "locative": [
+            "śpiącej"
+          ],
+          "vocative": [
+            "śpiąca"
+          ]
+        },
+        "neuter": {
+          "nominative": [
+            "śpiące"
+          ],
+          "genitive": [
+            "śpiącego"
+          ],
+          "dative": [
+            "śpiącemu"
+          ],
+          "accusative": [
+            "śpiące"
+          ],
+          "instrumental": [
+            "śpiącym"
+          ],
+          "locative": [
+            "śpiącym"
+          ],
+          "vocative": [
+            "śpiące"
+          ]
+        }
+      },
+      "plural": {
+        "masculine_personal": {
+          "nominative": [
+            "śpiący"
+          ],
+          "genitive": [
+            "śpiących"
+          ],
+          "dative": [
+            "śpiącym"
+          ],
+          "accusative": [
+            "śpiących"
+          ],
+          "instrumental": [
+            "śpiącymi"
+          ],
+          "locative": [
+            "śpiących"
+          ],
+          "vocative": [
+            "śpiący"
+          ]
+        },
+        "nonmasculine_personal": {
+          "nominative": [
+            "śpiące"
+          ],
+          "genitive": [
+            "śpiących"
+          ],
+          "dative": [
+            "śpiącym"
+          ],
+          "accusative": [
+            "śpiące"
+          ],
+          "instrumental": [
+            "śpiącymi"
+          ],
+          "locative": [
+            "śpiących"
+          ],
+          "vocative": [
+            "śpiące"
+          ]
+        }
+      }
+    },
+    "noun_ids": [
+      86,
+      2,
+      25,
+      775
+    ],
+    "noun_ids_plural": [
+      86,
+      2,
+      25,
+      775
+    ],
+    "sentences": [
+      "nie-mam",
+      "potrzebuje"
+    ],
+    "cefr": "A2"
+  },
+  {
+    "id": 313,
+    "adjective": "żeński",
+    "english": "female",
+    "declensions": {
+      "singular": {
+        "masculine": {
+          "nominative": [
+            "żeński"
+          ],
+          "genitive": [
+            "żeńskiego"
+          ],
+          "dative": [
+            "żeńskiemu"
+          ],
+          "accusative": [
+            "żeńskiego"
+          ],
+          "instrumental": [
+            "żeńskim"
+          ],
+          "locative": [
+            "żeńskim"
+          ],
+          "vocative": [
+            "żeński"
+          ]
+        },
+        "masculine_inanimate": {
+          "nominative": [
+            "żeński"
+          ],
+          "genitive": [
+            "żeńskiego"
+          ],
+          "dative": [
+            "żeńskiemu"
+          ],
+          "accusative": [
+            "żeński"
+          ],
+          "instrumental": [
+            "żeńskim"
+          ],
+          "locative": [
+            "żeńskim"
+          ],
+          "vocative": [
+            "żeński"
+          ]
+        },
+        "feminine": {
+          "nominative": [
+            "żeńska"
+          ],
+          "genitive": [
+            "żeńskiej"
+          ],
+          "dative": [
+            "żeńskiej"
+          ],
+          "accusative": [
+            "żeńską"
+          ],
+          "instrumental": [
+            "żeńską"
+          ],
+          "locative": [
+            "żeńskiej"
+          ],
+          "vocative": [
+            "żeńska"
+          ]
+        },
+        "neuter": {
+          "nominative": [
+            "żeńskie"
+          ],
+          "genitive": [
+            "żeńskiego"
+          ],
+          "dative": [
+            "żeńskiemu"
+          ],
+          "accusative": [
+            "żeńskie"
+          ],
+          "instrumental": [
+            "żeńskim"
+          ],
+          "locative": [
+            "żeńskim"
+          ],
+          "vocative": [
+            "żeńskie"
+          ]
+        }
+      },
+      "plural": {
+        "masculine_personal": {
+          "nominative": [
+            "żeńscy"
+          ],
+          "genitive": [
+            "żeńskich"
+          ],
+          "dative": [
+            "żeńskim"
+          ],
+          "accusative": [
+            "żeńskich"
+          ],
+          "instrumental": [
+            "żeńskimi"
+          ],
+          "locative": [
+            "żeńskich"
+          ],
+          "vocative": [
+            "żeńscy"
+          ]
+        },
+        "nonmasculine_personal": {
+          "nominative": [
+            "żeńskie"
+          ],
+          "genitive": [
+            "żeńskich"
+          ],
+          "dative": [
+            "żeńskim"
+          ],
+          "accusative": [
+            "żeńskie"
+          ],
+          "instrumental": [
+            "żeńskimi"
+          ],
+          "locative": [
+            "żeńskich"
+          ],
+          "vocative": [
+            "żeńskie"
+          ]
+        }
+      }
+    },
+    "noun_ids": [
+      482,
+      78,
+      61,
+      1087
+    ],
+    "noun_ids_plural": [
+      482,
+      78,
+      61,
+      1087
+    ],
+    "sentences": [
+      "nie-mam",
+      "potrzebuje"
+    ],
+    "cefr": "A2"
   }
 ]
