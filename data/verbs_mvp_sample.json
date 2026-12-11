@@ -20580,7 +20580,7 @@
     "id": 184,
     "verb": "pozwalać",
     "aspect": "imperfective",
-    "perfective": null,
+    "perfective": "pozwolić",
     "imperfective": null,
     "english": "allow",
     "class": "regular",
@@ -25261,7 +25261,7 @@
     "id": 222,
     "verb": "przyznawać",
     "aspect": "imperfective",
-    "perfective": null,
+    "perfective": "przyznać",
     "imperfective": null,
     "english": "award",
     "class": "regular",
@@ -26635,7 +26635,7 @@
     "id": 234,
     "verb": "doceniać",
     "aspect": "imperfective",
-    "perfective": null,
+    "perfective": "docenić",
     "imperfective": null,
     "english": "appreciate",
     "class": "regular",
@@ -26760,7 +26760,7 @@
     "id": 235,
     "verb": "doradzać",
     "aspect": "imperfective",
-    "perfective": null,
+    "perfective": "doradzić",
     "imperfective": null,
     "english": "advise",
     "class": "regular",
@@ -26992,7 +26992,7 @@
     "id": 237,
     "verb": "klikać",
     "aspect": "imperfective",
-    "perfective": null,
+    "perfective": "kliknąć",
     "imperfective": null,
     "english": "click",
     "class": "regular",
@@ -31865,7 +31865,7 @@
     "id": 278,
     "verb": "ustanawiać",
     "aspect": "imperfective",
-    "perfective": null,
+    "perfective": "ustanowić",
     "imperfective": null,
     "english": "establish",
     "class": "regular",
@@ -33329,7 +33329,7 @@
     "id": 290,
     "verb": "zawodzić",
     "aspect": "imperfective",
-    "perfective": null,
+    "perfective": "zawieść",
     "imperfective": null,
     "english": "fail",
     "class": "regular",
@@ -34971,7 +34971,7 @@
     "id": 304,
     "verb": "ranić",
     "aspect": "imperfective",
-    "perfective": null,
+    "perfective": "zranić",
     "imperfective": null,
     "english": "injure",
     "class": "regular",
@@ -35810,7 +35810,7 @@
     "id": 311,
     "verb": "wymyślać",
     "aspect": "imperfective",
-    "perfective": null,
+    "perfective": "wynaleźć",
     "imperfective": null,
     "english": "invent",
     "class": "regular",
@@ -38453,7 +38453,7 @@
     "id": 333,
     "verb": "uderzać",
     "aspect": "imperfective",
-    "perfective": null,
+    "perfective": "uderzyć",
     "imperfective": null,
     "english": "hit",
     "class": "regular",
@@ -39162,5 +39162,1895 @@
       "uśmiechanie się",
       "nieuśmiechanie się"
     ]
+  },
+  {
+    "id": 339,
+    "verb": "cieszyć się",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "cheer",
+    "class": "regular",
+    "reflexive": "always",
+    "cefr": "A2",
+    "present": {
+      "ja": "cieszę się",
+      "ty": "cieszysz się",
+      "on": "cieszy się",
+      "my": "cieszymy się",
+      "wy": "cieszycie się",
+      "oni": "cieszą się"
+    },
+    "past": {
+      "s1": {
+        "m": "cieszyłem się",
+        "f": "cieszyłam się",
+        "n": "cieszyłom się"
+      },
+      "s2": {
+        "m": "cieszyłeś się",
+        "f": "cieszyłaś się",
+        "n": "cieszyłoś się"
+      },
+      "s3": {
+        "m": "cieszył się",
+        "f": "cieszyła się",
+        "n": "cieszyło się"
+      },
+      "p1": {
+        "vr": "cieszyliśmy się",
+        "nv": "cieszyłyśmy się"
+      },
+      "p2": {
+        "vr": "cieszyliście się",
+        "nv": "cieszyłyście się"
+      },
+      "p3": {
+        "vr": "cieszyli się",
+        "nv": "cieszyły się"
+      },
+      "impers": "cieszono się"
+    },
+    "imperative": {
+      "ty": "ciesz się",
+      "my": "cieszmy się",
+      "wy": "cieszcie się"
+    }
+  },
+  {
+    "id": 340,
+    "verb": "drażnić",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "annoy",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "A2",
+    "present": {
+      "ja": "drażnię",
+      "ty": "drażnisz",
+      "on": "drażni",
+      "my": "drażnimy",
+      "wy": "drażnicie",
+      "oni": "drażnią"
+    },
+    "past": {
+      "s1": {
+        "m": "drażniłem",
+        "f": "drażniłam",
+        "n": "drażniłom"
+      },
+      "s2": {
+        "m": "drażniłeś",
+        "f": "drażniłaś",
+        "n": "drażniłoś"
+      },
+      "s3": {
+        "m": "drażnił",
+        "f": "drażniła",
+        "n": "drażniło"
+      },
+      "p1": {
+        "vr": "drażniliśmy",
+        "nv": "drażniłyśmy"
+      },
+      "p2": {
+        "vr": "drażniliście",
+        "nv": "drażniłyście"
+      },
+      "p3": {
+        "vr": "drażnili",
+        "nv": "drażniły"
+      },
+      "impers": "drażniono"
+    },
+    "imperative": {
+      "ty": "drażnij",
+      "my": "drażnijmy",
+      "wy": "drażnijcie"
+    }
+  },
+  {
+    "id": 341,
+    "verb": "gromadzić",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "gather",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "A2",
+    "present": {
+      "ja": "gromadzę",
+      "ty": "gromadzisz",
+      "on": "gromadzi",
+      "my": "gromadzimy",
+      "wy": "gromadzicie",
+      "oni": "gromadzą"
+    },
+    "past": {
+      "s1": {
+        "m": "gromadziłem",
+        "f": "gromadziłam",
+        "n": "gromadziłom"
+      },
+      "s2": {
+        "m": "gromadziłeś",
+        "f": "gromadziłaś",
+        "n": "gromadziłoś"
+      },
+      "s3": {
+        "m": "gromadził",
+        "f": "gromadziła",
+        "n": "gromadziło"
+      },
+      "p1": {
+        "vr": "gromadziliśmy",
+        "nv": "gromadziłyśmy"
+      },
+      "p2": {
+        "vr": "gromadziliście",
+        "nv": "gromadziłyście"
+      },
+      "p3": {
+        "vr": "gromadzili",
+        "nv": "gromadziły"
+      },
+      "impers": "gromadzono"
+    },
+    "imperative": {
+      "ty": "gromadź",
+      "my": "gromadźmy",
+      "wy": "gromadźcie"
+    }
+  },
+  {
+    "id": 342,
+    "verb": "kliknąć",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "klikać",
+    "english": "click",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "A2",
+    "future": {
+      "ja": "kliknę",
+      "ty": "klikniesz",
+      "on": "kliknie",
+      "my": "klikniemy",
+      "wy": "klikniecie",
+      "oni": "klikną"
+    },
+    "past": {
+      "s1": {
+        "m": "kliknąłem",
+        "f": "kliknęłam",
+        "n": "kliknęłom"
+      },
+      "s2": {
+        "m": "kliknąłeś",
+        "f": "kliknęłaś",
+        "n": "kliknęłoś"
+      },
+      "s3": {
+        "m": "kliknął",
+        "f": "kliknęła",
+        "n": "kliknęło"
+      },
+      "p1": {
+        "vr": "kliknęliśmy",
+        "nv": "kliknęłyśmy"
+      },
+      "p2": {
+        "vr": "kliknęliście",
+        "nv": "kliknęłyście"
+      },
+      "p3": {
+        "vr": "kliknęli",
+        "nv": "kliknęły"
+      },
+      "impers": "kliknięto"
+    },
+    "imperative": {
+      "ty": "kliknij",
+      "my": "kliknijmy",
+      "wy": "kliknijcie"
+    }
+  },
+  {
+    "id": 343,
+    "verb": "marznąć",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "freeze",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "A2",
+    "present": {
+      "ja": "marznę",
+      "ty": "marzniesz",
+      "on": "marznie",
+      "my": "marzniemy",
+      "wy": "marzniecie",
+      "oni": "marzną"
+    },
+    "past": {
+      "s1": {
+        "m": "marzłem",
+        "f": "marzłam",
+        "n": "marzłom"
+      },
+      "s2": {
+        "m": "marzłeś",
+        "f": "marzłaś",
+        "n": "marzłoś"
+      },
+      "s3": {
+        "m": "marzł",
+        "f": "marzła",
+        "n": "marzło"
+      },
+      "p1": {
+        "vr": "marzliśmy",
+        "nv": "marzłyśmy"
+      },
+      "p2": {
+        "vr": "marzliście",
+        "nv": "marzłyście"
+      },
+      "p3": {
+        "vr": "marzli",
+        "nv": "marzły"
+      },
+      "impers": "marznięto"
+    },
+    "imperative": {
+      "ty": "marznij",
+      "my": "marznijmy",
+      "wy": "marznijcie"
+    }
+  },
+  {
+    "id": 344,
+    "verb": "mijać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "pass",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "A2",
+    "present": {
+      "ja": "mijam",
+      "ty": "mijasz",
+      "on": "mija",
+      "my": "mijamy",
+      "wy": "mijacie",
+      "oni": "mijają"
+    },
+    "past": {
+      "s1": {
+        "m": "mijałem",
+        "f": "mijałam",
+        "n": "mijałom"
+      },
+      "s2": {
+        "m": "mijałeś",
+        "f": "mijałaś",
+        "n": "mijałoś"
+      },
+      "s3": {
+        "m": "mijał",
+        "f": "mijała",
+        "n": "mijało"
+      },
+      "p1": {
+        "vr": "mijaliśmy",
+        "nv": "mijałyśmy"
+      },
+      "p2": {
+        "vr": "mijaliście",
+        "nv": "mijałyście"
+      },
+      "p3": {
+        "vr": "mijali",
+        "nv": "mijały"
+      },
+      "impers": "mijano"
+    },
+    "imperative": {
+      "ty": "mijaj",
+      "my": "mijajmy",
+      "wy": "mijajcie"
+    }
+  },
+  {
+    "id": 345,
+    "verb": "oferować",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "offer",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "A2",
+    "present": {
+      "ja": "oferuję",
+      "ty": "oferujesz",
+      "on": "oferuje",
+      "my": "oferujemy",
+      "wy": "oferujecie",
+      "oni": "oferują"
+    },
+    "past": {
+      "s1": {
+        "m": "oferowałem",
+        "f": "oferowałam",
+        "n": "oferowałom"
+      },
+      "s2": {
+        "m": "oferowałeś",
+        "f": "oferowałaś",
+        "n": "oferowałoś"
+      },
+      "s3": {
+        "m": "oferował",
+        "f": "oferowała",
+        "n": "oferowało"
+      },
+      "p1": {
+        "vr": "oferowaliśmy",
+        "nv": "oferowałyśmy"
+      },
+      "p2": {
+        "vr": "oferowaliście",
+        "nv": "oferowałyście"
+      },
+      "p3": {
+        "vr": "oferowali",
+        "nv": "oferowały"
+      },
+      "impers": "oferowano"
+    },
+    "imperative": {
+      "ty": "oferuj",
+      "my": "oferujmy",
+      "wy": "oferujcie"
+    }
+  },
+  {
+    "id": 346,
+    "verb": "operować",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "operate",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "A2",
+    "present": {
+      "ja": "operuję",
+      "ty": "operujesz",
+      "on": "operuje",
+      "my": "operujemy",
+      "wy": "operujecie",
+      "oni": "operują"
+    },
+    "past": {
+      "s1": {
+        "m": "operowałem",
+        "f": "operowałam",
+        "n": "operowałom"
+      },
+      "s2": {
+        "m": "operowałeś",
+        "f": "operowałaś",
+        "n": "operowałoś"
+      },
+      "s3": {
+        "m": "operował",
+        "f": "operowała",
+        "n": "operowało"
+      },
+      "p1": {
+        "vr": "operowaliśmy",
+        "nv": "operowałyśmy"
+      },
+      "p2": {
+        "vr": "operowaliście",
+        "nv": "operowałyście"
+      },
+      "p3": {
+        "vr": "operowali",
+        "nv": "operowały"
+      },
+      "impers": "operowano"
+    },
+    "imperative": {
+      "ty": "operuj",
+      "my": "operujmy",
+      "wy": "operujcie"
+    }
+  },
+  {
+    "id": 347,
+    "verb": "oznaczać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "mark",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "A2",
+    "present": {
+      "ja": "oznaczam",
+      "ty": "oznaczasz",
+      "on": "oznacza",
+      "my": "oznaczamy",
+      "wy": "oznaczacie",
+      "oni": "oznaczają"
+    },
+    "past": {
+      "s1": {
+        "m": "oznaczałem",
+        "f": "oznaczałam",
+        "n": "oznaczałom"
+      },
+      "s2": {
+        "m": "oznaczałeś",
+        "f": "oznaczałaś",
+        "n": "oznaczałoś"
+      },
+      "s3": {
+        "m": "oznaczał",
+        "f": "oznaczała",
+        "n": "oznaczało"
+      },
+      "p1": {
+        "vr": "oznaczaliśmy",
+        "nv": "oznaczałyśmy"
+      },
+      "p2": {
+        "vr": "oznaczaliście",
+        "nv": "oznaczałyście"
+      },
+      "p3": {
+        "vr": "oznaczali",
+        "nv": "oznaczały"
+      },
+      "impers": "oznaczano"
+    },
+    "imperative": {
+      "ty": "oznaczaj",
+      "my": "oznaczajmy",
+      "wy": "oznaczajcie"
+    }
+  },
+  {
+    "id": 348,
+    "verb": "przewidywać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "predict",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "A2",
+    "present": {
+      "ja": "przewiduję",
+      "ty": "przewidujesz",
+      "on": "przewiduje",
+      "my": "przewidujemy",
+      "wy": "przewidujecie",
+      "oni": "przewidują"
+    },
+    "past": {
+      "s1": {
+        "m": "przewidywałem",
+        "f": "przewidywałam",
+        "n": "przewidywałom"
+      },
+      "s2": {
+        "m": "przewidywałeś",
+        "f": "przewidywałaś",
+        "n": "przewidywałoś"
+      },
+      "s3": {
+        "m": "przewidywał",
+        "f": "przewidywała",
+        "n": "przewidywało"
+      },
+      "p1": {
+        "vr": "przewidywaliśmy",
+        "nv": "przewidywałyśmy"
+      },
+      "p2": {
+        "vr": "przewidywaliście",
+        "nv": "przewidywałyście"
+      },
+      "p3": {
+        "vr": "przewidywali",
+        "nv": "przewidywały"
+      },
+      "impers": "przewidywano"
+    },
+    "imperative": {
+      "ty": "przewiduj",
+      "my": "przewidujmy",
+      "wy": "przewidujcie"
+    }
+  },
+  {
+    "id": 349,
+    "verb": "schylać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "bend",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "A2",
+    "present": {
+      "ja": "schylam",
+      "ty": "schylasz",
+      "on": "schyla",
+      "my": "schylamy",
+      "wy": "schylacie",
+      "oni": "schylają"
+    },
+    "past": {
+      "s1": {
+        "m": "schylałem",
+        "f": "schylałam",
+        "n": "schylałom"
+      },
+      "s2": {
+        "m": "schylałeś",
+        "f": "schylałaś",
+        "n": "schylałoś"
+      },
+      "s3": {
+        "m": "schylał",
+        "f": "schylała",
+        "n": "schylało"
+      },
+      "p1": {
+        "vr": "schylaliśmy",
+        "nv": "schylałyśmy"
+      },
+      "p2": {
+        "vr": "schylaliście",
+        "nv": "schylałyście"
+      },
+      "p3": {
+        "vr": "schylali",
+        "nv": "schylały"
+      },
+      "impers": "schylano"
+    },
+    "imperative": {
+      "ty": "schylaj",
+      "my": "schylajmy",
+      "wy": "schylajcie"
+    }
+  },
+  {
+    "id": 350,
+    "verb": "skupiać się",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "concentrate",
+    "class": "regular",
+    "reflexive": "always",
+    "cefr": "A2",
+    "present": {
+      "ja": "skupiam się",
+      "ty": "skupiasz się",
+      "on": "skupia się",
+      "my": "skupiamy się",
+      "wy": "skupiacie się",
+      "oni": "skupiają się"
+    },
+    "past": {
+      "s1": {
+        "m": "skupiałem się",
+        "f": "skupiałam się",
+        "n": "skupiałom się"
+      },
+      "s2": {
+        "m": "skupiałeś się",
+        "f": "skupiałaś się",
+        "n": "skupiałoś się"
+      },
+      "s3": {
+        "m": "skupiał się",
+        "f": "skupiała się",
+        "n": "skupiało się"
+      },
+      "p1": {
+        "vr": "skupialiśmy się",
+        "nv": "skupiałyśmy się"
+      },
+      "p2": {
+        "vr": "skupialiście się",
+        "nv": "skupiałyście się"
+      },
+      "p3": {
+        "vr": "skupiali się",
+        "nv": "skupiały się"
+      },
+      "impers": "skupiano się"
+    },
+    "imperative": {
+      "ty": "skupiaj się",
+      "my": "skupiajmy się",
+      "wy": "skupiajcie się"
+    }
+  },
+  {
+    "id": 351,
+    "verb": "spieszyć",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "hurry",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "A2",
+    "present": {
+      "ja": "spieszę",
+      "ty": "spieszysz",
+      "on": "spieszy",
+      "my": "spieszymy",
+      "wy": "spieszycie",
+      "oni": "spieszą"
+    },
+    "past": {
+      "s1": {
+        "m": "spieszyłem",
+        "f": "spieszyłam",
+        "n": "spieszyłom"
+      },
+      "s2": {
+        "m": "spieszyłeś",
+        "f": "spieszyłaś",
+        "n": "spieszyłoś"
+      },
+      "s3": {
+        "m": "spieszył",
+        "f": "spieszyła",
+        "n": "spieszyło"
+      },
+      "p1": {
+        "vr": "spieszyliśmy",
+        "nv": "spieszyłyśmy"
+      },
+      "p2": {
+        "vr": "spieszyliście",
+        "nv": "spieszyłyście"
+      },
+      "p3": {
+        "vr": "spieszyli",
+        "nv": "spieszyły"
+      },
+      "impers": "spieszono"
+    },
+    "imperative": {
+      "ty": "spiesz",
+      "my": "spieszmy",
+      "wy": "spieszcie"
+    }
+  },
+  {
+    "id": 352,
+    "verb": "udawać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "pretend",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "A2",
+    "present": {
+      "ja": "udaję",
+      "ty": "udajesz",
+      "on": "udaje",
+      "my": "udajemy",
+      "wy": "udajecie",
+      "oni": "udają"
+    },
+    "past": {
+      "s1": {
+        "m": "udawałem",
+        "f": "udawałam",
+        "n": "udawałom"
+      },
+      "s2": {
+        "m": "udawałeś",
+        "f": "udawałaś",
+        "n": "udawałoś"
+      },
+      "s3": {
+        "m": "udawał",
+        "f": "udawała",
+        "n": "udawało"
+      },
+      "p1": {
+        "vr": "udawaliśmy",
+        "nv": "udawałyśmy"
+      },
+      "p2": {
+        "vr": "udawaliście",
+        "nv": "udawałyście"
+      },
+      "p3": {
+        "vr": "udawali",
+        "nv": "udawały"
+      },
+      "impers": "udawano"
+    },
+    "imperative": {
+      "ty": "udawaj",
+      "my": "udawajmy",
+      "wy": "udawajcie"
+    }
+  },
+  {
+    "id": 353,
+    "verb": "uderzyć",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "uderzać",
+    "english": "hit",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "A2",
+    "future": {
+      "ja": "uderzę",
+      "ty": "uderzysz",
+      "on": "uderzy",
+      "my": "uderzymy",
+      "wy": "uderzycie",
+      "oni": "uderzą"
+    },
+    "past": {
+      "s1": {
+        "m": "uderzyłem",
+        "f": "uderzyłam",
+        "n": "uderzyłom"
+      },
+      "s2": {
+        "m": "uderzyłeś",
+        "f": "uderzyłaś",
+        "n": "uderzyłoś"
+      },
+      "s3": {
+        "m": "uderzył",
+        "f": "uderzyła",
+        "n": "uderzyło"
+      },
+      "p1": {
+        "vr": "uderzyliśmy",
+        "nv": "uderzyłyśmy"
+      },
+      "p2": {
+        "vr": "uderzyliście",
+        "nv": "uderzyłyście"
+      },
+      "p3": {
+        "vr": "uderzyli",
+        "nv": "uderzyły"
+      },
+      "impers": "uderzono"
+    },
+    "imperative": {
+      "ty": "uderz",
+      "my": "uderzmy",
+      "wy": "uderzcie"
+    }
+  },
+  {
+    "id": 354,
+    "verb": "ustanowić",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "ustanawiać",
+    "english": "establish",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "A2",
+    "future": {
+      "ja": "ustanowię",
+      "ty": "ustanowisz",
+      "on": "ustanowi",
+      "my": "ustanowimy",
+      "wy": "ustanowicie",
+      "oni": "ustanowią"
+    },
+    "past": {
+      "s1": {
+        "m": "ustanowiłem",
+        "f": "ustanowiłam",
+        "n": "ustanowiłom"
+      },
+      "s2": {
+        "m": "ustanowiłeś",
+        "f": "ustanowiłaś",
+        "n": "ustanowiłoś"
+      },
+      "s3": {
+        "m": "ustanowił",
+        "f": "ustanowiła",
+        "n": "ustanowiło"
+      },
+      "p1": {
+        "vr": "ustanowiliśmy",
+        "nv": "ustanowiłyśmy"
+      },
+      "p2": {
+        "vr": "ustanowiliście",
+        "nv": "ustanowiłyście"
+      },
+      "p3": {
+        "vr": "ustanowili",
+        "nv": "ustanowiły"
+      },
+      "impers": "ustanowiono"
+    },
+    "imperative": {
+      "ty": "ustanów",
+      "my": "ustanówmy",
+      "wy": "ustanówcie"
+    }
+  },
+  {
+    "id": 355,
+    "verb": "wykonywać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "perform",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "A2",
+    "present": {
+      "ja": "wykonuję",
+      "ty": "wykonujesz",
+      "on": "wykonuje",
+      "my": "wykonujemy",
+      "wy": "wykonujecie",
+      "oni": "wykonują"
+    },
+    "past": {
+      "s1": {
+        "m": "wykonywałem",
+        "f": "wykonywałam",
+        "n": "wykonywałom"
+      },
+      "s2": {
+        "m": "wykonywałeś",
+        "f": "wykonywałaś",
+        "n": "wykonywałoś"
+      },
+      "s3": {
+        "m": "wykonywał",
+        "f": "wykonywała",
+        "n": "wykonywało"
+      },
+      "p1": {
+        "vr": "wykonywaliśmy",
+        "nv": "wykonywałyśmy"
+      },
+      "p2": {
+        "vr": "wykonywaliście",
+        "nv": "wykonywałyście"
+      },
+      "p3": {
+        "vr": "wykonywali",
+        "nv": "wykonywały"
+      },
+      "impers": "wykonywano"
+    },
+    "imperative": {
+      "ty": "wykonuj",
+      "my": "wykonujmy",
+      "wy": "wykonujcie"
+    }
+  },
+  {
+    "id": 356,
+    "verb": "zależeć",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "depend",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "A2",
+    "present": {
+      "ja": "zależę",
+      "ty": "zależysz",
+      "on": "zależy",
+      "my": "zależymy",
+      "wy": "zależycie",
+      "oni": "zależą"
+    },
+    "past": {
+      "s1": {
+        "m": "zależałem",
+        "f": "zależałam",
+        "n": "zależałom"
+      },
+      "s2": {
+        "m": "zależałeś",
+        "f": "zależałaś",
+        "n": "zależałoś"
+      },
+      "s3": {
+        "m": "zależał",
+        "f": "zależała",
+        "n": "zależało"
+      },
+      "p1": {
+        "vr": "zależeliśmy",
+        "nv": "zależałyśmy"
+      },
+      "p2": {
+        "vr": "zależeliście",
+        "nv": "zależałyście"
+      },
+      "p3": {
+        "vr": "zależeli",
+        "nv": "zależały"
+      },
+      "impers": "zależano"
+    },
+    "imperative": {
+      "ty": "zależ",
+      "my": "zależmy",
+      "wy": "zależcie"
+    }
+  },
+  {
+    "id": 357,
+    "verb": "zanieczyszczać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "pollute",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "A2",
+    "present": {
+      "ja": "zanieczyszczam",
+      "ty": "zanieczyszczasz",
+      "on": "zanieczyszcza",
+      "my": "zanieczyszczamy",
+      "wy": "zanieczyszczacie",
+      "oni": "zanieczyszczają"
+    },
+    "past": {
+      "s1": {
+        "m": "zanieczyszczałem",
+        "f": "zanieczyszczałam",
+        "n": "zanieczyszczałom"
+      },
+      "s2": {
+        "m": "zanieczyszczałeś",
+        "f": "zanieczyszczałaś",
+        "n": "zanieczyszczałoś"
+      },
+      "s3": {
+        "m": "zanieczyszczał",
+        "f": "zanieczyszczała",
+        "n": "zanieczyszczało"
+      },
+      "p1": {
+        "vr": "zanieczyszczaliśmy",
+        "nv": "zanieczyszczałyśmy"
+      },
+      "p2": {
+        "vr": "zanieczyszczaliście",
+        "nv": "zanieczyszczałyście"
+      },
+      "p3": {
+        "vr": "zanieczyszczali",
+        "nv": "zanieczyszczały"
+      },
+      "impers": "zanieczyszczano"
+    },
+    "imperative": {
+      "ty": "zanieczyszczaj",
+      "my": "zanieczyszczajmy",
+      "wy": "zanieczyszczajcie"
+    }
+  },
+  {
+    "id": 358,
+    "verb": "zapobiegać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "prevent",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "A2",
+    "present": {
+      "ja": "zapobiegam",
+      "ty": "zapobiegasz",
+      "on": "zapobiega",
+      "my": "zapobiegamy",
+      "wy": "zapobiegacie",
+      "oni": "zapobiegają"
+    },
+    "past": {
+      "s1": {
+        "m": "zapobiegałem",
+        "f": "zapobiegałam",
+        "n": "zapobiegałom"
+      },
+      "s2": {
+        "m": "zapobiegałeś",
+        "f": "zapobiegałaś",
+        "n": "zapobiegałoś"
+      },
+      "s3": {
+        "m": "zapobiegał",
+        "f": "zapobiegała",
+        "n": "zapobiegało"
+      },
+      "p1": {
+        "vr": "zapobiegaliśmy",
+        "nv": "zapobiegałyśmy"
+      },
+      "p2": {
+        "vr": "zapobiegaliście",
+        "nv": "zapobiegałyście"
+      },
+      "p3": {
+        "vr": "zapobiegali",
+        "nv": "zapobiegały"
+      },
+      "impers": "zapobiegano"
+    },
+    "imperative": {
+      "ty": "zapobiegaj",
+      "my": "zapobiegajmy",
+      "wy": "zapobiegajcie"
+    }
+  },
+  {
+    "id": 359,
+    "verb": "zarządzać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "manage",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "A2",
+    "present": {
+      "ja": "zarządzam",
+      "ty": "zarządzasz",
+      "on": "zarządza",
+      "my": "zarządzamy",
+      "wy": "zarządzacie",
+      "oni": "zarządzają"
+    },
+    "past": {
+      "s1": {
+        "m": "zarządzałem",
+        "f": "zarządzałam",
+        "n": "zarządzałom"
+      },
+      "s2": {
+        "m": "zarządzałeś",
+        "f": "zarządzałaś",
+        "n": "zarządzałoś"
+      },
+      "s3": {
+        "m": "zarządzał",
+        "f": "zarządzała",
+        "n": "zarządzało"
+      },
+      "p1": {
+        "vr": "zarządzaliśmy",
+        "nv": "zarządzałyśmy"
+      },
+      "p2": {
+        "vr": "zarządzaliście",
+        "nv": "zarządzałyście"
+      },
+      "p3": {
+        "vr": "zarządzali",
+        "nv": "zarządzały"
+      },
+      "impers": "zarządzano"
+    },
+    "imperative": {
+      "ty": "zarządzaj",
+      "my": "zarządzajmy",
+      "wy": "zarządzajcie"
+    }
+  },
+  {
+    "id": 360,
+    "verb": "zranić",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "ranić",
+    "english": "injure",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "A2",
+    "future": {
+      "ja": "zranię",
+      "ty": "zranisz",
+      "on": "zrani",
+      "my": "zranimy",
+      "wy": "zranicie",
+      "oni": "zranią"
+    },
+    "past": {
+      "s1": {
+        "m": "zraniłem",
+        "f": "zraniłam",
+        "n": "zraniłom"
+      },
+      "s2": {
+        "m": "zraniłeś",
+        "f": "zraniłaś",
+        "n": "zraniłoś"
+      },
+      "s3": {
+        "m": "zranił",
+        "f": "zraniła",
+        "n": "zraniło"
+      },
+      "p1": {
+        "vr": "zraniliśmy",
+        "nv": "zraniłyśmy"
+      },
+      "p2": {
+        "vr": "zraniliście",
+        "nv": "zraniłyście"
+      },
+      "p3": {
+        "vr": "zranili",
+        "nv": "zraniły"
+      },
+      "impers": "zraniono"
+    },
+    "imperative": {
+      "ty": "zrań",
+      "my": "zrańmy",
+      "wy": "zrańcie"
+    }
+  },
+  {
+    "id": 361,
+    "verb": "zwiedzać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "explore",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "A2",
+    "present": {
+      "ja": "zwiedzam",
+      "ty": "zwiedzasz",
+      "on": "zwiedza",
+      "my": "zwiedzamy",
+      "wy": "zwiedzacie",
+      "oni": "zwiedzają"
+    },
+    "past": {
+      "s1": {
+        "m": "zwiedzałem",
+        "f": "zwiedzałam",
+        "n": "zwiedzałom"
+      },
+      "s2": {
+        "m": "zwiedzałeś",
+        "f": "zwiedzałaś",
+        "n": "zwiedzałoś"
+      },
+      "s3": {
+        "m": "zwiedzał",
+        "f": "zwiedzała",
+        "n": "zwiedzało"
+      },
+      "p1": {
+        "vr": "zwiedzaliśmy",
+        "nv": "zwiedzałyśmy"
+      },
+      "p2": {
+        "vr": "zwiedzaliście",
+        "nv": "zwiedzałyście"
+      },
+      "p3": {
+        "vr": "zwiedzali",
+        "nv": "zwiedzały"
+      },
+      "impers": "zwiedzano"
+    },
+    "imperative": {
+      "ty": "zwiedzaj",
+      "my": "zwiedzajmy",
+      "wy": "zwiedzajcie"
+    }
+  },
+  {
+    "id": 362,
+    "verb": "śnić",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "dream",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "A2",
+    "present": {
+      "ja": "śnię",
+      "ty": "śnisz",
+      "on": "śni",
+      "my": "śnimy",
+      "wy": "śnicie",
+      "oni": "śnią"
+    },
+    "past": {
+      "s1": {
+        "m": "śniłem",
+        "f": "śniłam",
+        "n": "śniłom"
+      },
+      "s2": {
+        "m": "śniłeś",
+        "f": "śniłaś",
+        "n": "śniłoś"
+      },
+      "s3": {
+        "m": "śnił",
+        "f": "śniła",
+        "n": "śniło"
+      },
+      "p1": {
+        "vr": "śniliśmy",
+        "nv": "śniłyśmy"
+      },
+      "p2": {
+        "vr": "śniliście",
+        "nv": "śniłyście"
+      },
+      "p3": {
+        "vr": "śnili",
+        "nv": "śniły"
+      },
+      "impers": "śniono"
+    },
+    "imperative": {
+      "ty": "śnij",
+      "my": "śnijmy",
+      "wy": "śnijcie"
+    }
+  },
+  {
+    "id": 363,
+    "verb": "docenić",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "doceniać",
+    "english": "appreciate",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "A2",
+    "future": {
+      "ja": "docenię",
+      "ty": "docenisz",
+      "on": "doceni",
+      "my": "docenimy",
+      "wy": "docenicie",
+      "oni": "docenią"
+    },
+    "past": {
+      "s1": {
+        "m": "doceniłem",
+        "f": "doceniłam",
+        "n": "doceniłom"
+      },
+      "s2": {
+        "m": "doceniłeś",
+        "f": "doceniłaś",
+        "n": "doceniłoś"
+      },
+      "s3": {
+        "m": "docenił",
+        "f": "doceniła",
+        "n": "doceniło"
+      },
+      "p1": {
+        "vr": "doceniliśmy",
+        "nv": "doceniłyśmy"
+      },
+      "p2": {
+        "vr": "doceniliście",
+        "nv": "doceniłyście"
+      },
+      "p3": {
+        "vr": "docenili",
+        "nv": "doceniły"
+      },
+      "impers": "doceniono"
+    },
+    "imperative": {
+      "ty": "doceń",
+      "my": "doceńmy",
+      "wy": "doceńcie"
+    }
+  },
+  {
+    "id": 364,
+    "verb": "doradzić",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "doradzać",
+    "english": "advise",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "A2",
+    "future": {
+      "ja": "doradzę",
+      "ty": "doradzisz",
+      "on": "doradzi",
+      "my": "doradzimy",
+      "wy": "doradzicie",
+      "oni": "doradzą"
+    },
+    "past": {
+      "s1": {
+        "m": "doradziłem",
+        "f": "doradziłam",
+        "n": "doradziłom"
+      },
+      "s2": {
+        "m": "doradziłeś",
+        "f": "doradziłaś",
+        "n": "doradziłoś"
+      },
+      "s3": {
+        "m": "doradził",
+        "f": "doradziła",
+        "n": "doradziło"
+      },
+      "p1": {
+        "vr": "doradziliśmy",
+        "nv": "doradziłyśmy"
+      },
+      "p2": {
+        "vr": "doradziliście",
+        "nv": "doradziłyście"
+      },
+      "p3": {
+        "vr": "doradzili",
+        "nv": "doradziły"
+      },
+      "impers": "doradzono"
+    },
+    "imperative": {
+      "ty": "doradź",
+      "my": "doradźmy",
+      "wy": "doradźcie"
+    }
+  },
+  {
+    "id": 365,
+    "verb": "dostosować",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "adjust",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "A2",
+    "future": {
+      "ja": "dostosuję",
+      "ty": "dostosujesz",
+      "on": "dostosuje",
+      "my": "dostosujemy",
+      "wy": "dostosujecie",
+      "oni": "dostosują"
+    },
+    "past": {
+      "s1": {
+        "m": "dostosowałem",
+        "f": "dostosowałam",
+        "n": "dostosowałom"
+      },
+      "s2": {
+        "m": "dostosowałeś",
+        "f": "dostosowałaś",
+        "n": "dostosowałoś"
+      },
+      "s3": {
+        "m": "dostosował",
+        "f": "dostosowała",
+        "n": "dostosowało"
+      },
+      "p1": {
+        "vr": "dostosowaliśmy",
+        "nv": "dostosowałyśmy"
+      },
+      "p2": {
+        "vr": "dostosowaliście",
+        "nv": "dostosowałyście"
+      },
+      "p3": {
+        "vr": "dostosowali",
+        "nv": "dostosowały"
+      },
+      "impers": "dostosowano"
+    },
+    "imperative": {
+      "ty": "dostosuj",
+      "my": "dostosujmy",
+      "wy": "dostosujcie"
+    }
+  },
+  {
+    "id": 366,
+    "verb": "ożenić się",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "get married (of a man)",
+    "class": "regular",
+    "reflexive": "always",
+    "cefr": "A2",
+    "future": {
+      "ja": "ożenię się",
+      "ty": "ożenisz się",
+      "on": "ożeni się",
+      "my": "ożenimy się",
+      "wy": "ożenicie się",
+      "oni": "ożenią się"
+    },
+    "past": {
+      "s1": {
+        "m": "ożeniłem się",
+        "f": "ożeniłam się",
+        "n": "ożeniłom się"
+      },
+      "s2": {
+        "m": "ożeniłeś się",
+        "f": "ożeniłaś się",
+        "n": "ożeniłoś się"
+      },
+      "s3": {
+        "m": "ożenił się",
+        "f": "ożeniła się",
+        "n": "ożeniło się"
+      },
+      "p1": {
+        "vr": "ożeniliśmy się",
+        "nv": "ożeniłyśmy się"
+      },
+      "p2": {
+        "vr": "ożeniliście się",
+        "nv": "ożeniłyście się"
+      },
+      "p3": {
+        "vr": "ożenili się",
+        "nv": "ożeniły się"
+      },
+      "impers": "ożeniono się"
+    },
+    "imperative": {
+      "ty": "ożeń się",
+      "my": "ożeńmy się",
+      "wy": "ożeńcie się"
+    }
+  },
+  {
+    "id": 367,
+    "verb": "pozwolić",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "pozwalać",
+    "english": "allow / let",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "A2",
+    "future": {
+      "ja": "pozwolę",
+      "ty": "pozwolisz",
+      "on": "pozwoli",
+      "my": "pozwolimy",
+      "wy": "pozwolicie",
+      "oni": "pozwolą"
+    },
+    "past": {
+      "s1": {
+        "m": "pozwoliłem",
+        "f": "pozwoliłam",
+        "n": "pozwoliłom"
+      },
+      "s2": {
+        "m": "pozwoliłeś",
+        "f": "pozwoliłaś",
+        "n": "pozwoliłoś"
+      },
+      "s3": {
+        "m": "pozwolił",
+        "f": "pozwoliła",
+        "n": "pozwoliło"
+      },
+      "p1": {
+        "vr": "pozwoliliśmy",
+        "nv": "pozwoliłyśmy"
+      },
+      "p2": {
+        "vr": "pozwoliliście",
+        "nv": "pozwoliłyście"
+      },
+      "p3": {
+        "vr": "pozwolili",
+        "nv": "pozwoliły"
+      },
+      "impers": "pozwolono"
+    },
+    "imperative": {
+      "ty": "pozwól",
+      "my": "pozwólmy",
+      "wy": "pozwólcie"
+    }
+  },
+  {
+    "id": 368,
+    "verb": "przyjąć",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "accept / receive",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "A2",
+    "future": {
+      "ja": "przyjmę",
+      "ty": "przyjmiesz",
+      "on": "przyjmie",
+      "my": "przyjmiemy",
+      "wy": "przyjmiecie",
+      "oni": "przyjmą"
+    },
+    "past": {
+      "s1": {
+        "m": "przyjąłem",
+        "f": "przyjęłam",
+        "n": "przyjęłom"
+      },
+      "s2": {
+        "m": "przyjąłeś",
+        "f": "przyjęłaś",
+        "n": "przyjęłoś"
+      },
+      "s3": {
+        "m": "przyjął",
+        "f": "przyjęła",
+        "n": "przyjęło"
+      },
+      "p1": {
+        "vr": "przyjęliśmy",
+        "nv": "przyjęłyśmy"
+      },
+      "p2": {
+        "vr": "przyjęliście",
+        "nv": "przyjęłyście"
+      },
+      "p3": {
+        "vr": "przyjęli",
+        "nv": "przyjęły"
+      },
+      "impers": "przyjęto"
+    },
+    "imperative": {
+      "ty": "przyjmij",
+      "my": "przyjmijmy",
+      "wy": "przyjmijcie"
+    }
+  },
+  {
+    "id": 369,
+    "verb": "przyznać",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "przyznawać",
+    "english": "admit / concede",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "A2",
+    "future": {
+      "ja": "przyznam",
+      "ty": "przyznasz",
+      "on": "przyzna",
+      "my": "przyznamy",
+      "wy": "przyznacie",
+      "oni": "przyznają"
+    },
+    "past": {
+      "s1": {
+        "m": "przyznałem",
+        "f": "przyznałam",
+        "n": "przyznałom"
+      },
+      "s2": {
+        "m": "przyznałeś",
+        "f": "przyznałaś",
+        "n": "przyznałoś"
+      },
+      "s3": {
+        "m": "przyznał",
+        "f": "przyznała",
+        "n": "przyznało"
+      },
+      "p1": {
+        "vr": "przyznaliśmy",
+        "nv": "przyznałyśmy"
+      },
+      "p2": {
+        "vr": "przyznaliście",
+        "nv": "przyznałyście"
+      },
+      "p3": {
+        "vr": "przyznali",
+        "nv": "przyznały"
+      },
+      "impers": "przyznano"
+    },
+    "imperative": {
+      "ty": "przyznaj",
+      "my": "przyznajmy",
+      "wy": "przyznajcie"
+    }
+  },
+  {
+    "id": 370,
+    "verb": "ukończyć",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "finish / complete",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "A2",
+    "future": {
+      "ja": "ukończę",
+      "ty": "ukończysz",
+      "on": "ukończy",
+      "my": "ukończymy",
+      "wy": "ukończycie",
+      "oni": "ukończą"
+    },
+    "past": {
+      "s1": {
+        "m": "ukończyłem",
+        "f": "ukończyłam",
+        "n": "ukończyłom"
+      },
+      "s2": {
+        "m": "ukończyłeś",
+        "f": "ukończyłaś",
+        "n": "ukończyłoś"
+      },
+      "s3": {
+        "m": "ukończył",
+        "f": "ukończyła",
+        "n": "ukończyło"
+      },
+      "p1": {
+        "vr": "ukończyliśmy",
+        "nv": "ukończyłyśmy"
+      },
+      "p2": {
+        "vr": "ukończyliście",
+        "nv": "ukończyłyście"
+      },
+      "p3": {
+        "vr": "ukończyli",
+        "nv": "ukończyły"
+      },
+      "impers": "ukończono"
+    },
+    "imperative": {
+      "ty": "ukończ",
+      "my": "ukończmy",
+      "wy": "ukończcie"
+    }
+  },
+  {
+    "id": 371,
+    "verb": "wynaleźć",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "wymyślać",
+    "english": "invent",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "A2",
+    "future": {
+      "ja": "wynajdę",
+      "ty": "wynajdziesz",
+      "on": "wynajdzie",
+      "my": "wynajdziemy",
+      "wy": "wynajdziecie",
+      "oni": "wynajdą"
+    },
+    "past": {
+      "s1": {
+        "m": "wynalazłem",
+        "f": "wynalazłam",
+        "n": "wynalazłom"
+      },
+      "s2": {
+        "m": "wynalazłeś",
+        "f": "wynalazłaś",
+        "n": "wynalazłoś"
+      },
+      "s3": {
+        "m": "wynalazł",
+        "f": "wynalazła",
+        "n": "wynalazło"
+      },
+      "p1": {
+        "vr": "wynaleźliśmy",
+        "nv": "wynalazłyśmy"
+      },
+      "p2": {
+        "vr": "wynaleźliście",
+        "nv": "wynalazłyście"
+      },
+      "p3": {
+        "vr": "wynaleźli",
+        "nv": "wynalazły"
+      },
+      "impers": "wynaleziono"
+    },
+    "imperative": {
+      "ty": "wynajdź",
+      "my": "wynajdźmy",
+      "wy": "wynajdźcie"
+    }
+  },
+  {
+    "id": 372,
+    "verb": "zastosować",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "apply / use",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "A2",
+    "future": {
+      "ja": "zastosuję",
+      "ty": "zastosujesz",
+      "on": "zastosuje",
+      "my": "zastosujemy",
+      "wy": "zastosujecie",
+      "oni": "zastosują"
+    },
+    "past": {
+      "s1": {
+        "m": "zastosowałem",
+        "f": "zastosowałam",
+        "n": "zastosowałom"
+      },
+      "s2": {
+        "m": "zastosowałeś",
+        "f": "zastosowałaś",
+        "n": "zastosowałoś"
+      },
+      "s3": {
+        "m": "zastosował",
+        "f": "zastosowała",
+        "n": "zastosowało"
+      },
+      "p1": {
+        "vr": "zastosowaliśmy",
+        "nv": "zastosowałyśmy"
+      },
+      "p2": {
+        "vr": "zastosowaliście",
+        "nv": "zastosowałyście"
+      },
+      "p3": {
+        "vr": "zastosowali",
+        "nv": "zastosowały"
+      },
+      "impers": "zastosowano"
+    },
+    "imperative": {
+      "ty": "zastosuj",
+      "my": "zastosujmy",
+      "wy": "zastosujcie"
+    }
+  },
+  {
+    "id": 373,
+    "verb": "zawieść",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": "zawodzić",
+    "english": "disappoint / let down",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "A2",
+    "future": {
+      "ja": "zawiodę",
+      "ty": "zawiedziesz",
+      "on": "zawiedzie",
+      "my": "zawiedziemy",
+      "wy": "zawiedziecie",
+      "oni": "zawiodą"
+    },
+    "past": {
+      "s1": {
+        "m": "zawiodłem",
+        "f": "zawiodłam",
+        "n": "zawiodłom"
+      },
+      "s2": {
+        "m": "zawiodłeś",
+        "f": "zawiodłaś",
+        "n": "zawiodłoś"
+      },
+      "s3": {
+        "m": "zawiódł",
+        "f": "zawiodła",
+        "n": "zawiodło"
+      },
+      "p1": {
+        "vr": "zawiedliśmy",
+        "nv": "zawiodłyśmy"
+      },
+      "p2": {
+        "vr": "zawiedliście",
+        "nv": "zawiodłyście"
+      },
+      "p3": {
+        "vr": "zawiedli",
+        "nv": "zawiodły"
+      },
+      "impers": "zawiedziono"
+    },
+    "imperative": {
+      "ty": "zawiedź",
+      "my": "zawiedźmy",
+      "wy": "zawiedźcie"
+    }
   }
 ]

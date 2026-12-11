@@ -202,6 +202,16 @@ def diff_fits(difficulty, ceiling):
     return DIFF_ORDER.get(difficulty, 0) <= DIFF_ORDER[ceiling]
 
 
+# Review picks one authored sentence per word. Higher-difficulty
+# sentences are weighted up, so at ceiling C the literary C sentences
+# come up more often than the plain A ones (A=1, B=2, C=3).
+DIFF_WEIGHTS = {"A": 1, "B": 2, "C": 3}
+
+def _pick_review_sentence(authored):
+    weights = [DIFF_WEIGHTS.get(s.get("difficulty", "A"), 1) for s in authored]
+    return random.choices(authored, weights=weights, k=1)[0]
+
+
 def normalize(s):
     """Canonical form for comparing answers.
 
@@ -1550,7 +1560,7 @@ def _vocab_noun_plan(noun, is_new, max_diff="A"):
                 if diff_fits(s.get("difficulty", "A"), max_diff)]
     plans = []
     if authored:
-        chosen = authored if is_new else [random.choice(authored)]
+        chosen = authored if is_new else [_pick_review_sentence(authored)]
         for s in chosen:
             payload = {
                 "idx": s["idx"],
@@ -1616,7 +1626,7 @@ def _vocab_verb_plan(verb, is_new, max_diff="A"):
                 if diff_fits(s.get("difficulty", "A"), max_diff)]
     plans = []
     if authored:
-        chosen = authored if is_new else [random.choice(authored)]
+        chosen = authored if is_new else [_pick_review_sentence(authored)]
         for s in chosen:
             payload = {
                 "idx": s["idx"],
@@ -1677,7 +1687,7 @@ def _vocab_adj_plan(adj, is_new, noun_by_id, max_diff="A"):
                 if diff_fits(s.get("difficulty", "A"), max_diff)]
     plans = []
     if authored:
-        chosen = authored if is_new else [random.choice(authored)]
+        chosen = authored if is_new else [_pick_review_sentence(authored)]
         for s in chosen:
             payload = {
                 "idx": s["idx"],

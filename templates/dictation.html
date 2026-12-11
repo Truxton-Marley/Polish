@@ -40,6 +40,12 @@ textarea:focus { outline: 2px solid var(--accent-border); border-color: var(--ac
 .w.miss { color: var(--accent); background: var(--accent-soft); border-bottom: 2px dashed var(--accent); }
 .w.extra { color: var(--grey); background: var(--hover); text-decoration: line-through; }
 .text p { font-size: 1.05rem; line-height: 1.7; margin: 0 0 10px; }
+  /* Partial dictation: the text is shown, a random share of its
+     sentences are inline inputs. */
+.fillpara { font-size: 1.05rem; line-height: 2.1; margin: 0 0 10px; }
+input.blank { font: inherit; padding: 2px 8px; border: 1px dashed var(--accent-border);
+  border-radius: 6px; background: var(--accent-soft); color: inherit; }
+input.blank:focus { outline: 2px solid var(--accent-border); background: var(--card); }
 .translation { font-size: .9rem; color: var(--muted); font-style: italic; line-height: 1.55; margin: 0; }
 .voicewarn { display: none; margin: 8px 0 0; padding: 8px 12px; background: var(--warn-bg); border: 1px solid var(--warn-border); border-radius: 8px; font-size: .85rem; color: var(--warn-text); }
 </style>
@@ -61,9 +67,10 @@ textarea:focus { outline: 2px solid var(--accent-border); border-color: var(--ac
      sound off. Adding a Polish text-to-speech voice (System Settings &rarr; Accessibility &rarr;
      Spoken Content) fixes it.</p>
 
-  <h2>Napisz (write what you hear)</h2>
+  <h2 id="writeH">Napisz (write what you hear)</h2>
   <textarea id="answer" placeholder="write what you hear, then press Check&#8230;"
             spellcheck="false" autocorrect="off" autocapitalize="off"></textarea>
+  <div id="fill" hidden></div>
   <p class="feedback" id="feedback"></p>
   <button class="btn" id="check" disabled title="Ctrl+Enter or Cmd+Enter">Check</button>
 
@@ -95,6 +102,51 @@ textarea:focus { outline: 2px solid var(--accent-border); border-color: var(--ac
 const SLUG = {{ slug | tojson }};
 let paragraphs = null;   // the text, never rendered before Check
 let translation = "";
+// Partial mode: a random share of the sentences is blanked inline and
+// only those are checked; a fresh shuffle happens on every load/retry.
+let partial = false, blankShare = 0.25;
+let blankKeys = new Set();      // "paraIdx:sentIdx" currently blanked
+let blankInputs = {};           // "paraIdx:sentIdx" -> input element
+
+function splitSentences(p) {
+  return p.split(/(?<=[.!?])\s+/).filter(Boolean);
+}
+
+function pickBlanks() {
+  const all = [];
+  paragraphs.forEach((p, pi) => splitSentences(p).forEach((s, si) => all.push(pi + ":" + si)));
+  for (let i = all.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [all[i], all[j]] = [all[j], all[i]];
+  }
+  blankKeys = new Set(all.slice(0, Math.max(1, Math.round(all.length * blankShare))));
+}
+
+function renderFill() {
+  const fill = document.getElementById("fill");
+  fill.replaceChildren();
+  blankInputs = {};
+  paragraphs.forEach((p, pi) => {
+    const el = document.createElement("p");
+    el.className = "fillpara";
+    splitSentences(p).forEach((s, si) => {
+      const key = pi + ":" + si;
+      if (blankKeys.has(key)) {
+        const inp = document.createElement("input");
+        inp.className = "blank";
+        inp.size = Math.max(12, Math.min(70, Math.round(s.length / 1.6)));
+        inp.spellcheck = false;
+        inp.autocapitalize = "off";
+        inp.setAttribute("aria-label", "Fill in the missing sentence");
+        blankInputs[key] = inp;
+        el.append(inp, document.createTextNode(" "));
+      } else {
+        el.append(document.createTextNode(s + " "));
+      }
+    });
+    fill.append(el);
+  });
+}
 
 const playBtn  = document.getElementById("play");
 const slowBtn  = document.getElementById("playSlow");
@@ -238,14 +290,37 @@ function span(cls, text, typed) {
 
 function runCheck() {
   if (!paragraphs) return;
-  const expected = tokens(paragraphs.join(" "));
-  const typed = tokens(answer.value).filter(t => norm(t));
-  if (!typed.length) {
-    feedback.textContent = "Write what you hear first, then check.";
-    feedback.className = "feedback bad";
-    return;
+  let expected, typed, ops;
+  if (partial) {
+    expected = [];
+    ops = [];
+    let anyTyped = false;
+    paragraphs.forEach((p, pi) => {
+      splitSentences(p).forEach((s, si) => {
+        const key = pi + ":" + si;
+        if (!blankKeys.has(key)) return;
+        const inp = blankInputs[key];
+        const t = tokens(inp.value).filter(x => norm(x));
+        if (t.length) anyTyped = true;
+        expected.push(...tokens(s));
+        ops.push(...wordDiff(tokens(s), t));
+      });
+    });
+    if (!anyTyped) {
+      feedback.textContent = "Fill in the missing sentences first, then check.";
+      feedback.className = "feedback bad";
+      return;
+    }
+  } else {
+    expected = tokens(paragraphs.join(" "));
+    typed = tokens(answer.value).filter(t => norm(t));
+    if (!typed.length) {
+      feedback.textContent = "Write what you hear first, then check.";
+      feedback.className = "feedback bad";
+      return;
+    }
+    ops = wordDiff(expected, typed);
   }
-  const ops = wordDiff(expected, typed);
   const matches = ops.filter(o => o.type === "match").length;
   const extras = ops.filter(o => o.type === "extra").length;
 
@@ -312,9 +387,21 @@ answer.addEventListener("keydown", e => {
 
 document.getElementById("retry").addEventListener("click", () => {
   result.hidden = true;
-  answer.value = "";
   feedback.textContent = "";
-  answer.focus();
+  if (partial) {
+    pickBlanks();          // a fresh random set of blanked sentences
+    renderFill();
+    const first = document.querySelector("#fill input.blank");
+    if (first) first.focus();
+  } else {
+    answer.value = "";
+    answer.focus();
+  }
+});
+
+// Ctrl/Cmd+Enter inside a blank input also triggers the check
+document.getElementById("fill").addEventListener("keydown", e => {
+  if (e.key === "Enter" && (e.metaKey || e.ctrlKey)) runCheck();
 });
 
 // ---------------------------------------------------------------
@@ -329,11 +416,26 @@ fetch(`/api/dictation/${SLUG}`)
   .then(item => {
     paragraphs = item.paragraphs;
     translation = item.translation;
+    partial = !!item.partial;
+    blankShare = item.blank_share || 0.25;
     if (item.audio) attachAudio(item.audio);
+    if (partial) {
+      answer.hidden = true;
+      document.getElementById("fill").hidden = false;
+      document.getElementById("writeH").textContent =
+        "Uzupełnij zdania (fill in the missing sentences — a new random set every visit)";
+      pickBlanks();
+      renderFill();
+    }
     playBtn.disabled = false;
     slowBtn.disabled = false;
     checkBtn.disabled = false;
-    answer.focus();
+    if (partial) {
+      const first = document.querySelector("#fill input.blank");
+      if (first) first.focus();
+    } else {
+      answer.focus();
+    }
   })
   .catch(err => {
     feedback.textContent = `Could not load this dictation: ${err.message}`;

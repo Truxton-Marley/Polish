@@ -1520,7 +1520,7 @@
   {
     "verb_id": 55,
     "idx": 1,
-    "sentence": "___ się z każdym sąsiadem.",
+    "sentence": "Ja ___ się z każdym sąsiadem.",
     "answers": [
       "witam",
       "witam się"
@@ -1535,7 +1535,7 @@
   {
     "verb_id": 55,
     "idx": 2,
-    "sentence": "___ się ciepło!",
+    "sentence": "Wy ___ się ciepło!",
     "answers": [
       "witacie",
       "witacie się"
@@ -1550,7 +1550,7 @@
   {
     "verb_id": 56,
     "idx": 1,
-    "sentence": "___ z wami w piłkę.",
+    "sentence": "Ja ___ z wami w piłkę.",
     "answers": [
       "zagram"
     ],
@@ -1564,7 +1564,7 @@
   {
     "verb_id": 56,
     "idx": 2,
-    "sentence": "___ jutro mecz.",
+    "sentence": "Oni ___ jutro mecz.",
     "answers": [
       "zagrają"
     ],
@@ -1606,7 +1606,7 @@
   {
     "verb_id": 58,
     "idx": 1,
-    "sentence": "___ drzwi na noc.",
+    "sentence": "Ja ___ drzwi na noc.",
     "answers": [
       "zamykam"
     ],
@@ -1620,21 +1620,21 @@
   {
     "verb_id": 58,
     "idx": 2,
-    "sentence": "___ okno, jest zimno!",
+    "sentence": "___ okno, jest zimno! (Wy, rozkaz)",
     "answers": [
-      "zamykacie"
+      "zamykajcie"
     ],
     "person": "wy",
-    "tense": "present",
+    "tense": "imperative",
     "audio": null,
-    "difficulty": "A",
+    "difficulty": "B",
     "translation": null,
     "source": null
   },
   {
     "verb_id": 59,
     "idx": 1,
-    "sentence": "___ ten adres.",
+    "sentence": "Ja ___ ten adres.",
     "answers": [
       "zapamiętam"
     ],
@@ -1648,7 +1648,7 @@
   {
     "verb_id": 59,
     "idx": 2,
-    "sentence": "___ to na jutro.",
+    "sentence": "Oni ___ to na jutro.",
     "answers": [
       "zapamiętają"
     ],
@@ -1662,7 +1662,7 @@
   {
     "verb_id": 60,
     "idx": 1,
-    "sentence": "___ o tym.",
+    "sentence": "Ja ___ o tym.",
     "answers": [
       "zapominam"
     ],
@@ -1676,14 +1676,14 @@
   {
     "verb_id": 60,
     "idx": 2,
-    "sentence": "Nie ___ kluczy!",
+    "sentence": "Nie ___ kluczy! (Wy, rozkaz)",
     "answers": [
-      "zapominacie"
+      "zapominajcie"
     ],
     "person": "wy",
-    "tense": "present",
+    "tense": "imperative",
     "audio": null,
-    "difficulty": "A",
+    "difficulty": "B",
     "translation": null,
     "source": null
   },
@@ -1746,7 +1746,7 @@
   {
     "verb_id": 63,
     "idx": 1,
-    "sentence": "___ tego człowieka.",
+    "sentence": "Ja ___ tego człowieka.",
     "answers": [
       "znam"
     ],
@@ -1760,7 +1760,7 @@
   {
     "verb_id": 63,
     "idx": 2,
-    "sentence": "___ się z dzieciństwa.",
+    "sentence": "My ___ się z dzieciństwa.",
     "answers": [
       "znamy"
     ],
@@ -5123,7 +5123,7 @@
     "person": "ona",
     "tense": "past",
     "difficulty": "C",
-    "translation": "For she ___ through all those rooms...",
+    "translation": "For she run through all those rooms...",
     "source": "Bolesław Prus, Lalka",
     "audio": null
   },
@@ -5137,7 +5137,7 @@
     "person": "ona",
     "tense": "past",
     "difficulty": "C",
-    "translation": "The rest ___ for others, who were arriving in a dense crowd at a run.",
+    "translation": "The rest wait for others, who were arriving in a dense crowd at a run.",
     "source": "Henryk Sienkiewicz, Ogniem i mieczem",
     "audio": null
   },
@@ -5151,7 +5151,7 @@
     "person": "ty",
     "tense": "imperative",
     "difficulty": "C",
-    "translation": "Another doesn't ask what he'll get the money for, he just ___...",
+    "translation": "Another doesn't ask what he'll get the money for, he just give...",
     "source": "Bolesław Prus, Lalka",
     "audio": null
   },
@@ -5165,7 +5165,7 @@
     "person": "ona",
     "tense": "past",
     "difficulty": "C",
-    "translation": "Soldiers of various arms were milling about and somewhere an orchestra ___.",
+    "translation": "Soldiers of various arms were milling about and somewhere an orchestra play.",
     "source": "Bolesław Prus, Lalka",
     "audio": null
   },
@@ -5179,7 +5179,7 @@
     "person": "wy",
     "tense": "imperative",
     "difficulty": "C",
-    "translation": "I'll ride around the camp, and you ___ with me.",
+    "translation": "I'll ride around the camp, and you go (by vehicle) with me.",
     "source": "Henryk Sienkiewicz, Ogniem i mieczem",
     "audio": null
   },
@@ -5193,7 +5193,7 @@
     "person": "ona",
     "tense": "past",
     "difficulty": "C",
-    "translation": "Why didn't you ___ me then?",
+    "translation": "Why didn't you love me then?",
     "source": "Henryk Sienkiewicz, Ogniem i mieczem",
     "audio": null
   },
@@ -5207,7 +5207,7 @@
     "person": "oni",
     "tense": "present",
     "difficulty": "C",
-    "translation": "There's almost no food left, and what's worse, the gunpowder is also running ___.",
+    "translation": "There's almost no food left, and what's worse, the gunpowder is also running finish, to end.",
     "source": "Henryk Sienkiewicz, Ogniem i mieczem",
     "audio": null
   },
@@ -5221,7 +5221,7 @@
     "person": "ono",
     "tense": "past",
     "difficulty": "C",
-    "translation": "And it ___ under the ceiling until it broke from hitting the wall.",
+    "translation": "And it fly under the ceiling until it broke from hitting the wall.",
     "source": "Bolesław Prus, Lalka",
     "audio": null
   },
@@ -5235,7 +5235,7 @@
     "person": "ona",
     "tense": "past",
     "difficulty": "C",
-    "translation": "In the hall of the house where she ___, there was an antique shop.",
+    "translation": "In the hall of the house where she live, reside, there was an antique shop.",
     "source": "Bolesław Prus, Lalka",
     "audio": null
   },
@@ -5250,7 +5250,7 @@
     "person": "on",
     "tense": "present",
     "difficulty": "C",
-    "translation": "The commercial house not in vain ___ itself a house...",
+    "translation": "The commercial house not in vain be called itself a house...",
     "source": "Bolesław Prus, Lalka",
     "audio": null
   },
@@ -5264,7 +5264,7 @@
     "person": "ono",
     "tense": "past",
     "difficulty": "C",
-    "translation": "The interior of the house by no means ___ its shabby outward appearance.",
+    "translation": "The interior of the house by no means answer its shabby outward appearance.",
     "source": "Henryk Sienkiewicz, Ogniem i mieczem",
     "audio": null
   },
@@ -5278,7 +5278,7 @@
     "person": "ona",
     "tense": "past",
     "difficulty": "C",
-    "translation": "A third wave of guests ___ Wokulski, who knows why.",
+    "translation": "A third wave of guests visit Wokulski, who knows why.",
     "source": "Bolesław Prus, Lalka",
     "audio": null
   },
@@ -5292,7 +5292,7 @@
     "person": "ona",
     "tense": "past",
     "difficulty": "C",
-    "translation": "She sat down and ___ around the room.",
+    "translation": "She sat down and watch around the room.",
     "source": "Bolesław Prus, Lalka",
     "audio": null
   },
@@ -5306,7 +5306,7 @@
     "person": "ja",
     "tense": "past",
     "difficulty": "C",
-    "translation": "At six I ___ the main door and the shutter.",
+    "translation": "At six I open the main door and the shutter.",
     "source": "Bolesław Prus, Lalka",
     "audio": null
   },
@@ -5320,7 +5320,7 @@
     "person": "wy",
     "tense": "imperative",
     "difficulty": "C",
-    "translation": "Just ___ to testify when needed.",
+    "translation": "Just remember to testify when needed.",
     "source": "Henryk Sienkiewicz, Ogniem i mieczem",
     "audio": null
   },
@@ -5334,7 +5334,7 @@
     "person": "on",
     "tense": "past",
     "difficulty": "C",
-    "translation": "At that moment Wokulski ___ himself to Miss Izabela differently than before.",
+    "translation": "At that moment Wokulski introduce oneself himself to Miss Izabela differently than before.",
     "source": "Bolesław Prus, Lalka",
     "audio": null
   },
@@ -5348,7 +5348,7 @@
     "person": "on",
     "tense": "past",
     "difficulty": "C",
-    "translation": "He, who didn't ___ a word of Italian!",
+    "translation": "He, who didn't understand a word of Italian!",
     "source": "Bolesław Prus, Lalka",
     "audio": null
   },
@@ -5362,7 +5362,7 @@
     "person": "on",
     "tense": "past",
     "difficulty": "C",
-    "translation": "And yet he ___ all this without any impression.",
+    "translation": "And yet he meet all this without any impression.",
     "source": "Bolesław Prus, Lalka",
     "audio": null
   },
@@ -5376,7 +5376,7 @@
     "person": "on",
     "tense": "past",
     "difficulty": "C",
-    "translation": "The proposal that he ___, somehow didn't fit the young man's worn-out appearance and uncertain glances.",
+    "translation": "The proposal that he hear, somehow didn't fit the young man's worn-out appearance and uncertain glances.",
     "source": "Bolesław Prus, Lalka",
     "audio": null
   },
@@ -5390,7 +5390,7 @@
     "person": "ty",
     "tense": "present",
     "difficulty": "C",
-    "translation": "How can you tell right away that you ___ from the provinces?",
+    "translation": "How can you tell right away that you come back, to return from the provinces?",
     "source": "Bolesław Prus, Lalka",
     "audio": null
   },
@@ -5404,7 +5404,7 @@
     "person": "my",
     "tense": "imperative",
     "difficulty": "C",
-    "translation": "After the holidays I have my first session, and in God's name ___!",
+    "translation": "After the holidays I have my first session, and in God's name start, to begin!",
     "source": "Bolesław Prus, Lalka",
     "audio": null
   },
@@ -5418,7 +5418,7 @@
     "person": "on",
     "tense": "past",
     "difficulty": "C",
-    "translation": "What fine fame it would be if a gentleman like you ___ in rags, according to today's fashion!",
+    "translation": "What fine fame it would be if a gentleman like you go by vehicle (regularly) in rags, according to today's fashion!",
     "source": "Adam Mickiewicz, Pan Tadeusz",
     "audio": null
   },
@@ -5432,7 +5432,7 @@
     "person": "on",
     "tense": "past",
     "difficulty": "C",
-    "translation": "Kahamlik gleamed purple as well; the day was ___ down to sleep, quieter, milder, warmer.",
+    "translation": "Kahamlik gleamed purple as well; the day was put, lay down to sleep, quieter, milder, warmer.",
     "source": "Henryk Sienkiewicz, Ogniem i mieczem",
     "audio": null
   },
@@ -5460,7 +5460,7 @@
     "person": "on",
     "tense": "past",
     "difficulty": "C",
-    "translation": "He ___ several times that he would take me...",
+    "translation": "He promise several times that he would take me...",
     "source": "Bolesław Prus, Lalka",
     "audio": null
   },
@@ -5474,7 +5474,7 @@
     "person": "on",
     "tense": "past",
     "difficulty": "C",
-    "translation": "He blushed, politely ___ the soldier in the cloak, but did not admit to the loss.",
+    "translation": "He blushed, politely thank the soldier in the cloak, but did not admit to the loss.",
     "source": "Bolesław Prus, Lalka",
     "audio": null
   },
@@ -5502,7 +5502,7 @@
     "person": "on",
     "tense": "past",
     "difficulty": "C",
-    "translation": "And that fearsome lion ___ down at the threshold of the rebellious land and rested.",
+    "translation": "And that fearsome lion put, lay, lie down down at the threshold of the rebellious land and rested.",
     "source": "Henryk Sienkiewicz, Ogniem i mieczem",
     "audio": null
   },
@@ -5516,7 +5516,7 @@
     "person": "on",
     "tense": "past",
     "difficulty": "C",
-    "translation": "Once, twice and a third time he ___ the letter.",
+    "translation": "Once, twice and a third time he read the letter.",
     "source": "Bolesław Prus, Lalka",
     "audio": null
   },
@@ -5530,7 +5530,7 @@
     "person": "on",
     "tense": "past",
     "difficulty": "C",
-    "translation": "Around one o'clock ___ Wokulski.",
+    "translation": "Around one o'clock come Wokulski.",
     "source": "Bolesław Prus, Lalka",
     "audio": null
   },
@@ -5544,7 +5544,7 @@
     "person": "ona",
     "tense": "past",
     "difficulty": "C",
-    "translation": "Miss Izabela lowered her head and ___ some signs on the rubble with the tip of her parasol.",
+    "translation": "Miss Izabela lowered her head and draw some signs on the rubble with the tip of her parasol.",
     "source": "Bolesław Prus, Lalka",
     "audio": null
   },
@@ -5558,7 +5558,7 @@
     "person": "ja",
     "tense": "past",
     "difficulty": "C",
-    "translation": "But I, damn it, never ___ myself to fashion...",
+    "translation": "But I, damn it, never apply myself to fashion...",
     "source": "Bolesław Prus, Lalka",
     "audio": null
   },
@@ -5572,7 +5572,7 @@
     "person": "ono",
     "tense": "past",
     "difficulty": "C",
-    "translation": "What would it ___ me?",
+    "translation": "What would it harm me?",
     "source": "Bolesław Prus, Lalka",
     "audio": null
   },
@@ -5586,7 +5586,7 @@
     "person": "ona",
     "tense": "past",
     "difficulty": "C",
-    "translation": "He didn't even have time to notice that Helunia ___ in a new scarf.",
+    "translation": "He didn't even have time to notice that Helunia get dressed in a new scarf.",
     "source": "Bolesław Prus, Lalka",
     "audio": null
   },
@@ -5600,7 +5600,7 @@
     "person": "on",
     "tense": "past",
     "difficulty": "C",
-    "translation": "After Suzin left, Wokulski closed his eyes and ___ to fall asleep.",
+    "translation": "After Suzin left, Wokulski closed his eyes and attempt to fall asleep.",
     "source": "Bolesław Prus, Lalka",
     "audio": null
   },
@@ -5614,7 +5614,7 @@
     "person": "on",
     "tense": "present",
     "difficulty": "C",
-    "translation": "Christ ___ even to take revenge on an enemy!",
+    "translation": "Christ forbid even to take revenge on an enemy!",
     "source": "Adam Mickiewicz, Pan Tadeusz",
     "audio": null
   },
@@ -5628,7 +5628,7 @@
     "person": "on",
     "tense": "past",
     "difficulty": "C",
-    "translation": "At the coach box the countess's footman ___ in half-whispers with the driver that Wokulski would win.",
+    "translation": "At the coach box the countess's footman assume in half-whispers with the driver that Wokulski would win.",
     "source": "Bolesław Prus, Lalka",
     "audio": null
   },
@@ -5642,7 +5642,7 @@
     "person": "ty",
     "tense": "imperative",
     "difficulty": "C",
-    "translation": "Careful now, and in turn ___ your eyes.",
+    "translation": "Careful now, and in turn close your eyes.",
     "source": "Bolesław Prus, Lalka",
     "audio": null
   },
@@ -5656,7 +5656,1470 @@
     "person": "ty",
     "tense": "imperative",
     "difficulty": "C",
-    "translation": "May God ___ you for all good.",
+    "translation": "May God pay you for all good.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 19,
+    "idx": 3,
+    "sentence": "Skończywszy jedną książkę, ___ się do drugiej, trzeciej... i znowu powracał do pierwszej.",
+    "answers": [
+      "brał"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "Having finished one book, he take up the second, the third... and returned to the first again.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 1,
+    "idx": 3,
+    "sentence": "Ciemno już ___, gdy się znowu zeszli nad brzegiem Taśminowej przystani.",
+    "answers": [
+      "było"
+    ],
+    "person": "ono",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "It was already be when they gathered again by the landing of the Taśmin river.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 5,
+    "idx": 3,
+    "sentence": "I okazywało się, że nie ___ niczego.",
+    "answers": [
+      "chciał"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "And it turned out that he didn't want anything.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 13,
+    "idx": 3,
+    "sentence": "Bronił się gorączce i ___, coraz mniej zachowując ostrożności.",
+    "answers": [
+      "szedł"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "He defended himself against the fever and go on, keeping less and less caution.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 14,
+    "idx": 3,
+    "sentence": "Tadeusz i Zofia do stołu nie siedli; Zajęci częstowaniem włościan, chodząc ___.",
+    "answers": [
+      "jedli"
+    ],
+    "person": "oni",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "Tadeusz and Zofia did not sit at the table; busy entertaining the villagers, they walked about eat.",
+    "source": "Adam Mickiewicz, Pan Tadeusz",
+    "audio": null
+  },
+  {
+    "verb_id": 2,
+    "idx": 3,
+    "sentence": "Jak się to wszystko ___ skończyć?",
+    "answers": [
+      "miało"
+    ],
+    "person": "ono",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "How is it all going to have?",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 4,
+    "idx": 3,
+    "sentence": "Myślę, że w zamku ___ coś kiedyś zajść między nim a tą... tą potępienicą...",
+    "answers": [
+      "musiało"
+    ],
+    "person": "ono",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "I think something must someday have to, must in the castle between him and that... that damned woman...",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 3,
+    "idx": 3,
+    "sentence": "Przede wszystkim dzięki mnóstwu instytucyj ___ więcej nauczyć się w dzieciństwie.",
+    "answers": [
+      "mógłby"
+    ],
+    "person": "on",
+    "tense": "conditional",
+    "difficulty": "C",
+    "translation": "Above all, thanks to the many institutions he was able to can, to be able to more in childhood.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 7,
+    "idx": 3,
+    "sentence": "Kogo z nich ubyło, Jakże tam o nim czule się ___!",
+    "answers": [
+      "mówiło"
+    ],
+    "person": "ono",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "How tenderly they speak, to say of him there!",
+    "source": "Adam Mickiewicz, Pan Tadeusz",
+    "audio": null
+  },
+  {
+    "verb_id": 10,
+    "idx": 3,
+    "sentence": "Nu, a oni mnie dzisiaj ___ w „Kurierku”, że to niepolitycznie i niegramatycznie!...",
+    "answers": [
+      "piszą"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "difficulty": "C",
+    "translation": "Well, and today they write about me in the 'Courier', saying it's unpolitical and ungrammatical!...",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 15,
+    "idx": 3,
+    "sentence": "___ i radowali się w duszy.",
+    "answers": [
+      "pili"
+    ],
+    "person": "oni",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "They drink and rejoiced in their souls.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 45,
+    "idx": 3,
+    "sentence": "Zagłoba spojrzał i zimny pot oblał go od stóp do głowy: ___ Kozaków Bohunowych.",
+    "answers": [
+      "poznał"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "Zagłoba looked, and a cold sweat broke over him from head to toe: he know, get to know the Bohun Cossacks.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 17,
+    "idx": 3,
+    "sentence": "Tymczasem wstrząśnienie nie ___, a codzienny bieg wypadków pogrążał Wokulskiego w coraz głębszej apatii.",
+    "answers": [
+      "przychodziło"
+    ],
+    "person": "ono",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "Meanwhile the shock did not come, and the daily course of events plunged Wokulski into ever deeper apathy.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 48,
+    "idx": 3,
+    "sentence": "Ja jeszcze wstąpię do Berlina popatrzyć na Bismarcka, a ty ___...",
+    "answers": [
+      "przyjeżdżaj"
+    ],
+    "person": "ty",
+    "tense": "imperative",
+    "difficulty": "C",
+    "translation": "I'll still stop in Berlin to look at Bismarck, and you arrive (by vehicle)...",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 6,
+    "idx": 3,
+    "sentence": "Nie ___ już sekretu, że ja kupiłem kamienicę Łęckich.",
+    "answers": [
+      "rób"
+    ],
+    "person": "ty",
+    "tense": "imperative",
+    "difficulty": "C",
+    "translation": "Don't do, to make a secret of it anymore — I bought the Łęcki tenement house.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 50,
+    "idx": 3,
+    "sentence": "Około siódmej sklep już stanowczo wyludnił się, subiekci ___, Wokulski wciąż rachował.",
+    "answers": [
+      "rozmawiali"
+    ],
+    "person": "oni",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "Around seven the shop had decisively emptied, the clerks talk, Wokulski still calculating.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 51,
+    "idx": 3,
+    "sentence": "Nie ___ klaczy i sam puścił ją w szranki.",
+    "answers": [
+      "sprzedał"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "He didn't sell the mare and released her into the fray himself.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 53,
+    "idx": 3,
+    "sentence": "Wokulski ___ przechwałek Mraczewskiego bez ruchu.",
+    "answers": [
+      "słuchał"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "Wokulski listen to Mraczewski's boasts without moving.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 8,
+    "idx": 3,
+    "sentence": "Zdawało mu się, że już kiedyś ją ___ i że ją dobrze zna.",
+    "answers": [
+      "widział"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "It seemed to him that he had already see her once and knew her well.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 16,
+    "idx": 3,
+    "sentence": "Nie darłbyś paru tysięcy, gdybyś ___, jak ciężko nieraz trzeba na nie pracować.",
+    "answers": [
+      "wiedział"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "You wouldn't tear up a couple thousand if you know (a fact) how hard you sometimes have to work for them.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 339,
+    "idx": 1,
+    "sentence": "On ___ się z wygranej.",
+    "answers": [
+      "cieszy się",
+      "cieszy"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 339,
+    "idx": 2,
+    "sentence": "My ___ się każdym sukcesem.",
+    "answers": [
+      "cieszymy się",
+      "cieszymy"
+    ],
+    "person": "my",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 340,
+    "idx": 1,
+    "sentence": "On ciągle ___ młodszego brata.",
+    "answers": [
+      "drażni"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 340,
+    "idx": 2,
+    "sentence": "Oni ___ wszystkich w biurze.",
+    "answers": [
+      "drażnią"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 341,
+    "idx": 1,
+    "sentence": "___ pieniądze na wakacje.",
+    "answers": [
+      "gromadzimy"
+    ],
+    "person": "my",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 341,
+    "idx": 2,
+    "sentence": "Ty ___ stare gazety.",
+    "answers": [
+      "gromadzisz"
+    ],
+    "person": "ty",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 342,
+    "idx": 1,
+    "sentence": "___ dwa razy.",
+    "answers": [
+      "klikniesz"
+    ],
+    "person": "ty",
+    "tense": "future",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 342,
+    "idx": 2,
+    "sentence": "On ___ przycisk myszy.",
+    "answers": [
+      "kliknie"
+    ],
+    "person": "on",
+    "tense": "future",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 343,
+    "idx": 1,
+    "sentence": "On bardzo ___ zimą.",
+    "answers": [
+      "marznie"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 343,
+    "idx": 2,
+    "sentence": "My ___ bez szalika.",
+    "answers": [
+      "marzniemy"
+    ],
+    "person": "my",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 344,
+    "idx": 1,
+    "sentence": "Szybko ___ czas.",
+    "answers": [
+      "mija"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 344,
+    "idx": 2,
+    "sentence": "___ lata.",
+    "answers": [
+      "mijają"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 345,
+    "idx": 1,
+    "sentence": "Ona ___ nam pomoc.",
+    "answers": [
+      "oferuje"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 345,
+    "idx": 2,
+    "sentence": "Zawsze ___ dobrą cenę.",
+    "answers": [
+      "oferujemy"
+    ],
+    "person": "my",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 346,
+    "idx": 1,
+    "sentence": "Lekarz ___ pacjenta jutro.",
+    "answers": [
+      "operuje"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 346,
+    "idx": 2,
+    "sentence": "Oni ___ w szpitalu miejskim.",
+    "answers": [
+      "operują"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 347,
+    "idx": 1,
+    "sentence": "To ___ dla mnie dużo.",
+    "answers": [
+      "oznacza"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 347,
+    "idx": 2,
+    "sentence": "My to ___ inaczej.",
+    "answers": [
+      "oznaczamy"
+    ],
+    "person": "my",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 348,
+    "idx": 1,
+    "sentence": "On ___ przyszłość firmy.",
+    "answers": [
+      "przewiduje"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 348,
+    "idx": 2,
+    "sentence": "My ___ tylko pogodę.",
+    "answers": [
+      "przewidujemy"
+    ],
+    "person": "my",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 349,
+    "idx": 1,
+    "sentence": "On ___ się po długopis.",
+    "answers": [
+      "schyla"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 349,
+    "idx": 2,
+    "sentence": "Zawsze ___ się, żeby podnieść.",
+    "answers": [
+      "schylamy"
+    ],
+    "person": "my",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 350,
+    "idx": 1,
+    "sentence": "On ___ się na pracy.",
+    "answers": [
+      "skupia się",
+      "skupia"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 350,
+    "idx": 2,
+    "sentence": "___ się na egzaminie!",
+    "answers": [
+      "skupiacie się",
+      "skupiacie"
+    ],
+    "person": "wy",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 351,
+    "idx": 1,
+    "sentence": "On zawsze ___ się rano.",
+    "answers": [
+      "spieszy"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 351,
+    "idx": 2,
+    "sentence": "My ___ się na pociąg.",
+    "answers": [
+      "spieszymy"
+    ],
+    "person": "my",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 352,
+    "idx": 1,
+    "sentence": "On ___ chorego.",
+    "answers": [
+      "udaje"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 352,
+    "idx": 2,
+    "sentence": "My ___ uśmiech.",
+    "answers": [
+      "udajemy"
+    ],
+    "person": "my",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 353,
+    "idx": 1,
+    "sentence": "On ___ pięścią w stół.",
+    "answers": [
+      "uderzy"
+    ],
+    "person": "on",
+    "tense": "future",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 353,
+    "idx": 2,
+    "sentence": "Nie ___ tak mocno!",
+    "answers": [
+      "uderzysz"
+    ],
+    "person": "ty",
+    "tense": "future",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 355,
+    "idx": 1,
+    "sentence": "On ___ tę pracę sumiennie.",
+    "answers": [
+      "wykonuje"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 355,
+    "idx": 2,
+    "sentence": "___ swoje obowiązki!",
+    "answers": [
+      "wykonujecie"
+    ],
+    "person": "wy",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 356,
+    "idx": 1,
+    "sentence": "To ___ tylko od nas.",
+    "answers": [
+      "zależy"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 356,
+    "idx": 2,
+    "sentence": "Wszystko ___ od pogody.",
+    "answers": [
+      "zależymy"
+    ],
+    "person": "my",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 357,
+    "idx": 1,
+    "sentence": "Ta fabryka ___ rzekę.",
+    "answers": [
+      "zanieczyszcza"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 357,
+    "idx": 2,
+    "sentence": "Samochody ___ powietrze.",
+    "answers": [
+      "zanieczyszczają"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 358,
+    "idx": 1,
+    "sentence": "On ___ chorobom.",
+    "answers": [
+      "zapobiega"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 358,
+    "idx": 2,
+    "sentence": "My ___ wypadkom.",
+    "answers": [
+      "zapobiegamy"
+    ],
+    "person": "my",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 359,
+    "idx": 1,
+    "sentence": "On ___ dużą firmą.",
+    "answers": [
+      "zarządza"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 359,
+    "idx": 2,
+    "sentence": "Oni ___ całym miastem.",
+    "answers": [
+      "zarządzają"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 360,
+    "idx": 1,
+    "sentence": "On ___ się w palec.",
+    "answers": [
+      "zrani"
+    ],
+    "person": "on",
+    "tense": "future",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 360,
+    "idx": 2,
+    "sentence": "Uważaj, żebyś się nie ___.",
+    "answers": [
+      "zranisz"
+    ],
+    "person": "ty",
+    "tense": "future",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 361,
+    "idx": 1,
+    "sentence": "On ___ miasto z przewodnikiem.",
+    "answers": [
+      "zwiedza"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 361,
+    "idx": 2,
+    "sentence": "___ to muzeum jutro.",
+    "answers": [
+      "zwiedzamy"
+    ],
+    "person": "my",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 362,
+    "idx": 1,
+    "sentence": "On ___ o wakacjach.",
+    "answers": [
+      "śni"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 362,
+    "idx": 2,
+    "sentence": "Często o tobie ___.",
+    "answers": [
+      "śnisz"
+    ],
+    "person": "ty",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 339,
+    "idx": 3,
+    "sentence": "Uwiędną jedni, powschodzą inni, Chociaż mniej piękni, cóż temu winni? Strzeż naszej barwy, ___ z okrasy, A z nas dawniejsze wspominaj czasy. Nie wzdychaj, starcze, w próżnej tęsknocie, Wielu straciłeś, zostały krocie.",
+    "answers": [
+      "ciesz się"
+    ],
+    "person": "ty",
+    "tense": "imperative",
+    "difficulty": "C",
+    "translation": "Some wither, others fade, though less beautiful — what fault is theirs? Guard our colors, delight in the trimmings, and remember older times with us. Don't sigh, old man, in vain longing — you have lost many, but croci remain.",
+    "source": "Adam Mickiewicz, Dziady",
+    "audio": null
+  },
+  {
+    "verb_id": 340,
+    "idx": 3,
+    "sentence": "Na których nie mogę patrzeć...” — dodał po chwili. Ale wszystko ___ go: ruch powozów, bieganina pieszych, ich zafrasowane lub uśmiechnięte twarze. Najbardziej zaś rozstrajał go widok kobiet.",
+    "answers": [
+      "drażniło"
+    ],
+    "person": "ono",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "'...whom I cannot bear to look at...' — he added after a moment. But everything irritated him: the rumble of carriages, the bustle of pedestrians, their worried or smiling faces. The sight of women most of all unnerved him.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 341,
+    "idx": 3,
+    "sentence": "Wtem zabrzmiał trochę drżący głos Zagłoby: — W imię Boże! Szlachta zaś ___ się zwykle w rynku, w tak zwanym Dzwonieckim Kącie, u Dopuła. Żołnierza takiej eksperiencji w wojskowych rzeczach nie masz może w całej Rzeczypospolitej.",
+    "answers": [
+      "gromadziła"
+    ],
+    "person": "ona",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "So there is a similar little wheel in Wokulski that rusts and spoils... But he, like a miser, hoarded emotional capital, and we see the effect of this thrift. One thing is a man with a good appetite, another is one whose hunger twists his insides...",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 344,
+    "idx": 3,
+    "sentence": "Bracie, znasz tego człowieka? Myślałem, że pan także przy Boga pomocy ___ się z prawem. Mam honor mu polecić siebie, moich braci...",
+    "answers": [
+      "mijasz"
+    ],
+    "person": "ty",
+    "tense": "present",
+    "difficulty": "C",
+    "translation": "Brother, do you know this man? I thought you too skirted the law with God's help. I have the honor to recommend myself, my brothers...",
+    "source": "Juliusz Słowacki, Kordian",
+    "audio": null
+  },
+  {
+    "verb_id": 348,
+    "idx": 3,
+    "sentence": "Jezus, Maria! — szepcze. — Więc już nawet przy licytacjach mówią o Wokulskim i o niej... I jeszcze ___, że go zgubi... W kilka zaś minut po adwokacie wchodzi do sali nowa grupa osób.",
+    "answers": [
+      "przewidują"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "difficulty": "C",
+    "translation": "Jesus, Mary! — she whispers. — So even at the auctions they speak of Wokulski and her... And they even foresee that she will ruin him... A few minutes after the lawyer, a new group of people entered the hall.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 351,
+    "idx": 3,
+    "sentence": "Zabierała się do odejścia, ale zatrzymał ją Wokulski. — Poczekaj. Jest ktoś, który chciałby ci dopomóc, więc nie ___ się i odpowiadaj szczerze... Znowu przypatrzyła mu się.",
+    "answers": [
+      "spiesz"
+    ],
+    "person": "ty",
+    "tense": "imperative",
+    "difficulty": "C",
+    "translation": "She was getting ready to leave, but Wokulski stopped her. — Wait. There is someone who would like to help you, so don't hurry and answer honestly... She looked at him again.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 353,
+    "idx": 3,
+    "sentence": "Woźny przyniósł syfon i cytryny. Nieumiejętność panny Izabeli w opiekowaniu się chorymi w przykry sposób ___ Wokulskiego. Ale tylko na chwilę.",
+    "answers": [
+      "uderzyła"
+    ],
+    "person": "ona",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "At last, at the end of the avenue, two women's figures appeared, black and grey. The blood rushed to Wokulski's head. Yes, that is Miss Izabela: she is leading her aunt and talking to her about something.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 356,
+    "idx": 3,
+    "sentence": "Za to też nam zapłaciła dzika baba dziesięć tysięcy rubli... Ach, gdyby to ode mnie ___, wydusiłbym ze sto tysięcy. Niechby płakała, niechby spazmowała, niechby nawet umarła...",
+    "answers": [
+      "zależało"
+    ],
+    "person": "ono",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "And that wild woman paid us ten thousand rubles for it... Ah, if it depended on me, I would squeeze out a hundred thousand. Let her cry, let her sob, let her even die...",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 361,
+    "idx": 3,
+    "sentence": "Raz tylko niższy świat zrobił na niej potężne wrażenie. Pewnego dnia, we Francji, ___ fabrykę żelazną. Więc szybko dodała: — A jeżeli nam, to i wam nie zrobią nic złego...",
+    "answers": [
+      "zwiedzała"
+    ],
+    "person": "ona",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "Only once did the lower world make a powerful impression on her. One day, in France, she visited an ironworks. So she quickly added: — And if they mean us, they won't do us any harm either...",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 362,
+    "idx": 3,
+    "sentence": "Oto piwnica Hopfera, gdzie poznał się z Wokulskim... Czy ja to wszystko istotnie widziałem, czy mi się tylko ___?... Stopniowo jednak obraz przedmieścia zatarł mu się przed oczyma i został tylko dymnik.",
+    "answers": [
+      "śniło"
+    ],
+    "person": "ono",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "The wind moaned in the cracks of the hut, as if all Hungary were weeping, and sleep overcame us. I dreamed that I was a little boy and that it was Christmas. I woke up sobbing with grief for my childhood.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 363,
+    "idx": 1,
+    "sentence": "___ twoją pomoc.",
+    "answers": [
+      "docenię"
+    ],
+    "person": "ja",
+    "tense": "future",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 363,
+    "idx": 2,
+    "sentence": "Oni ___ naszą pracę.",
+    "answers": [
+      "docenią"
+    ],
+    "person": "oni",
+    "tense": "future",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 364,
+    "idx": 1,
+    "sentence": "___ mi dobrą restaurację.",
+    "answers": [
+      "doradzisz"
+    ],
+    "person": "ty",
+    "tense": "future",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 364,
+    "idx": 2,
+    "sentence": "Kto nam ___?",
+    "answers": [
+      "doradzi"
+    ],
+    "person": "on",
+    "tense": "future",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 365,
+    "idx": 1,
+    "sentence": "___ ceny do konkurencji.",
+    "answers": [
+      "dostosujemy"
+    ],
+    "person": "my",
+    "tense": "future",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 365,
+    "idx": 2,
+    "sentence": "___ się do nowych warunków.",
+    "answers": [
+      "dostosujesz"
+    ],
+    "person": "ty",
+    "tense": "future",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 366,
+    "idx": 1,
+    "sentence": "___ w przyszłym roku.",
+    "answers": [
+      "ożenimy się",
+      "ożenimy"
+    ],
+    "person": "my",
+    "tense": "future",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 366,
+    "idx": 2,
+    "sentence": "Kiedy się ___?",
+    "answers": [
+      "ożenisz się",
+      "ożenisz"
+    ],
+    "person": "ty",
+    "tense": "future",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 367,
+    "idx": 1,
+    "sentence": "Nie ___ na to.",
+    "answers": [
+      "pozwolę"
+    ],
+    "person": "ja",
+    "tense": "future",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 367,
+    "idx": 2,
+    "sentence": "Czy ___ mi wejść?",
+    "answers": [
+      "pozwolisz"
+    ],
+    "person": "ty",
+    "tense": "future",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 368,
+    "idx": 1,
+    "sentence": "___ twoje przeprosiny.",
+    "answers": [
+      "przyjmę"
+    ],
+    "person": "ja",
+    "tense": "future",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 368,
+    "idx": 2,
+    "sentence": "Oni ___ nasz prezent.",
+    "answers": [
+      "przyjmą"
+    ],
+    "person": "oni",
+    "tense": "future",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 369,
+    "idx": 1,
+    "sentence": "___ się do błędu.",
+    "answers": [
+      "przyznam"
+    ],
+    "person": "ja",
+    "tense": "future",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 369,
+    "idx": 2,
+    "sentence": "Nie ___ tego głośno.",
+    "answers": [
+      "przyznają"
+    ],
+    "person": "oni",
+    "tense": "future",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 370,
+    "idx": 1,
+    "sentence": "___ pracę do piątku.",
+    "answers": [
+      "ukończę"
+    ],
+    "person": "ja",
+    "tense": "future",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 370,
+    "idx": 2,
+    "sentence": "Czy ___ ten projekt w tym miesiącu?",
+    "answers": [
+      "ukończycie"
+    ],
+    "person": "wy",
+    "tense": "future",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 371,
+    "idx": 1,
+    "sentence": "Kto ___ telefon?",
+    "answers": [
+      "wynajdzie"
+    ],
+    "person": "on",
+    "tense": "future",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 371,
+    "idx": 2,
+    "sentence": "Nikt tego nie ___.",
+    "answers": [
+      "wynajdą"
+    ],
+    "person": "oni",
+    "tense": "future",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 372,
+    "idx": 1,
+    "sentence": "___ nową metodę.",
+    "answers": [
+      "zastosujemy"
+    ],
+    "person": "my",
+    "tense": "future",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 372,
+    "idx": 2,
+    "sentence": "___ to w praktyce.",
+    "answers": [
+      "zastosujesz"
+    ],
+    "person": "ty",
+    "tense": "future",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 373,
+    "idx": 1,
+    "sentence": "Nie ___ mnie!",
+    "answers": [
+      "zawiedziesz"
+    ],
+    "person": "ty",
+    "tense": "future",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 373,
+    "idx": 2,
+    "sentence": "___ ich oczekiwania.",
+    "answers": [
+      "zawiedzie"
+    ],
+    "person": "on",
+    "tense": "future",
+    "difficulty": "A",
+    "translation": null,
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 366,
+    "idx": 3,
+    "sentence": "A panna Łęcka nie wyszła za mąż? — Nie. — A nie wychodzi?... — Bardzo wątpię. Kto dziś ___ z panną mającą wielkie wymagania, a żadnego posagu? Zestarzeje się, choć ładna.",
+    "answers": [
+      "ożeni się",
+      "ożeni"
+    ],
+    "person": "on",
+    "tense": "future",
+    "difficulty": "C",
+    "translation": "And did Miss Łęcka not get married? — No. — Isn't she getting married?... — I very much doubt it. Who today would marry a young lady with great demands and no dowry? She'll grow old, though she is pretty.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 367,
+    "idx": 3,
+    "sentence": "Było to męskie stąpanie, miarowe, spokojne. Ona podniosła się z szezlonga, ale ojciec nie ___ na to. Za to nie możesz mieć do niej żalu. — Gdyby tylko żal.",
+    "answers": [
+      "pozwolił"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "It was a man's measured, calm tread. She rose from the chaise longue, but her father did not allow it. You can't hold it against her, though. — If only there were something to hold against her.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 368,
+    "idx": 3,
+    "sentence": "Jutro jedziemy do magazynu zamówić dla ciebie kostium wiosenny. Umarłabym, gdybyś go nie ___.” Panna Izabela była rozpromieniona. Pannie Izabeli wypadł z ręki widelec.",
+    "answers": [
+      "przyjęła"
+    ],
+    "person": "ona",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "Tomorrow we are going to the warehouse to order a spring suit for you. I would have died if you had not accepted it.' Miss Izabela was radiant. The fork slipped from Miss Izabela's hand.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 369,
+    "idx": 3,
+    "sentence": "Gdyby to zrobił kto inny, nie miałbym nic przeciw temu, ale Wokulski!... ___ pan, że ten człowiek szkodzi naszemu przemysłowi... Ale z moim kupcem nie było gawędy.",
+    "answers": [
+      "przyznaj"
+    ],
+    "person": "ty",
+    "tense": "imperative",
+    "difficulty": "C",
+    "translation": "If someone else had done it, I would have nothing against it, but Wokulski!... Admit, sir, that this man harms our industry... But there was no talk with my merchant.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 371,
+    "idx": 3,
+    "sentence": "Tysiące próżnują, a jeden względem nich ma obowiązki!... Tobie się zdaje, że dopiero ty ___ miłość. Znam i ja ją, bah!...",
+    "answers": [
+      "wynalazłeś"
+    ],
+    "person": "ty",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "Thousands idle, while one of them has duties!... You imagine that you were the first to invent love. I know it too, bah!...",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 373,
+    "idx": 3,
+    "sentence": "Dobrym byłem im wodzem, nie ma co mówić! ___ ich psu w gardło. Wstyd będzie oczy pokazać, jeśli mnie Bóg wróci wolność.",
+    "answers": [
+      "zawiodłem"
+    ],
+    "person": "ja",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "I was a good leader to them, there's no denying it! I let them down, damn it. I'll be ashamed to show my face if God lets me return to freedom.",
     "source": "Henryk Sienkiewicz, Ogniem i mieczem",
     "audio": null
   }

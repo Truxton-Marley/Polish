@@ -31,5 +31,26 @@
     ],
     "translation": "Every day I wake up at six thirty. First I turn off the alarm and open the window. I am very sleepy, but I drink a glass of water and I cannot sleep anymore. Then I take a shower, brush my teeth and get dressed. For breakfast I eat porridge with a banana, because it is healthy. Sometimes I eat sandwiches with egg. At eight I leave home and go to classes. On the tram I listen to music or read a book. I like calm mornings!",
     "audio": "/static/audio/poranek-zuzi.mp3"
+  },
+  {
+    "id": 3,
+    "slug": "swieta-u-zuzi",
+    "type": "letter",
+    "level": "A2",
+    "title": "Święta u Zuzi",
+    "subtitle": "Zuzia answers Piotr's question about Christmas at her family's house",
+    "blurb": "Zuzia tells Piotr the Penguin how her family celebrates Christmas in Poland: the tree, the twelve meatless dishes, the carp in the bathtub, the wafer wishes, St Nicholas' Day and midnight mass. About 260 words. Listen as often as you like; on every visit a random quarter of the sentences is blanked out for you to fill in, then check word by word.",
+    "paragraphs": [
+      "Choinkę ubieramy już przed Wigilią, zwykle tydzień wcześniej. Stoi w salonie i ma mnóstwo kolorowych bombek.",
+      "W Wigilię, 24 grudnia, siedzimy razem przy stole, ale nie jemy mięsa. Mama gotuje dwanaście potraw bez mięsa: barszcz czerwony z uszkami, czyli małymi pierożkami z grzybami, śledzie, makowiec — to słodkie ciasto z makiem — i pierniki. Barszcz to tradycyjna zupa na Wigilię.",
+      "Mamy też żywego karpia w wannie! Tak, karp pływa sobie w wannie przez kilka dni. To jest okrutne, biedny karp! W Wigilię mama go przyrządza na kolację. Ja nie patrzę!",
+      "Przed kolacją dzielimy się opłatkiem. Łamiemy biały opłatek i każdy życzy drugiemu wszystkiego najlepszego: zdrowia, miłości, pieniędzy i żeby nam się dobrze żyło. To bardzo miły zwyczaj.",
+      "Prezenty dostajemy szóstejo grudnia, w dzień świętego Mikołaja, a nie w Wigilię! Mikołaj zostawia prezenty pod choinką. W Wigilię dostajemy tylko małe upominki.",
+      "O północy idziemy na pasterkę do kościoła. Potem wracamy do domu i rozmawiamy do rana."
+    ],
+    "translation": "We put up the Christmas tree before Christmas Eve, usually a week earlier. It stands in the living room and has lots of colourful baubles. On Christmas Eve, December 24th, we sit together at the table, but we don't eat meat. Mum cooks twelve meatless dishes: red borscht with uszka, that is little dumplings with mushrooms, herring, makowiec — a sweet poppy seed cake — and gingerbread. Borscht is the traditional Christmas Eve soup. We also have a live carp in the bathtub! Yes, the carp swims in the bathtub for a few days. It's cruel, poor carp! On Christmas Eve mum prepares it for supper. I don't watch! Before supper we share the Christmas wafer. We break the white wafer and everyone wishes each other all the best: health, love, money, and a good life. It's a very nice custom. We get presents on December 6th, St Nicholas' Day, not on Christmas Eve! Santa leaves the presents under the tree. On Christmas Eve we only get small gifts. At midnight we go to midnight mass at church. Then we come home and talk until the morning.",
+    "audio": "/static/audio/swieta-u-zuzi.mp3",
+    "partial": true,
+    "blank_share": 0.25
   }
 ]
