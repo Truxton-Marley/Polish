@@ -146,12 +146,11 @@ data/adjectives_mvp_sample.json  239 adjectives with full declensions
                             A1 gap-fill adjectives (colors, weather,
                             size and physical, feelings, quality and
                             opinion, position and time) fetched from
-                            pl.wiktionary via scripts/fetch_wiktionary_raw.sh.
-                            Collision headwords are kept as separate
-                            records per English gloss (zły = bad/angry/
-                            wrong, wolny = slow/free, wysoki = tall/high),
-                            each record with its own 3-7 curated drill
-                            nouns covering all gender columns. Excited
+                            pl.wiktionary via scripts/fetch_paradigms.sh.
+                            One record per headword; secondary senses live
+                            in the english field (zły = "angry; bad; wrong").
+                            Each record has 3-7 curated drill nouns covering
+                            all gender columns. Excited
                             (podekscytowany) is queued for a later fetch.
 data/vocab_sentences_mvp_sample.json  authored vocab sentences, nouns:
                             190 records, 2 per word (one blank,

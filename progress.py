@@ -47,12 +47,16 @@ def get_progress(conn, user_id, total_words):
         "SELECT answered, correct FROM daily_activity"
         " WHERE user_id = ? AND day = ?", (user_id, today)).fetchone()
 
+    # Per-word progress lives in vocab_cards (the SRS): a card with
+    # reps >= 3 counts as known, any other studied card as learning,
+    # and the absence of a row is "new". Drill answers never write
+    # here — they only earn points via daily_activity.
     words = {"learning": 0, "known": 0}
     rows = conn.execute(
-        "SELECT status, seen, correct, streak FROM word_progress"
+        "SELECT reps, lapses FROM vocab_cards"
         " WHERE user_id = ?", (user_id,)).fetchall()
     for r in rows:
-        words[r["status"]] += 1
+        words["known" if r["reps"] >= 3 else "learning"] += 1
     seen_words = len(rows)
     words["new"] = total_words - seen_words
 
@@ -64,7 +68,7 @@ def get_progress(conn, user_id, total_words):
         "streak": day_streak(conn, user_id),
         "words": words,
         "avg_mastery": round(sum(
-            mastery(r["seen"], r["correct"], r["streak"]) for r in rows
+            mastery(r["reps"] + r["lapses"], r["reps"], r["reps"]) for r in rows
         ) / seen_words) if seen_words else 0,
         "week": dict(conn.execute(
             "SELECT COALESCE(SUM(answered), 0) AS answered,"
@@ -73,6 +77,6 @@ def get_progress(conn, user_id, total_words):
             (user_id, week_start)).fetchone()),
         "points": conn.execute(
             "SELECT COALESCE(SUM(correct), 0) * 10 AS points"
-            " FROM word_progress WHERE user_id = ?",
+            " FROM daily_activity WHERE user_id = ?",
             (user_id,)).fetchone()["points"],
     }

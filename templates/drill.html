@@ -60,6 +60,7 @@ button.option:disabled { cursor: default; opacity: .9; }
 </main>
 
 <script src="/static/js/repeat-queue.js"></script>
+<script src="/static/js/common.js"></script>
 <script>
 // ---------------------------------------------------------------
 // 1. QUIZ FETCH
@@ -98,20 +99,6 @@ async function checkAnswer(quizId, questionId, response) {
 // ---------------------------------------------------------------
 // 2. HELPERS
 // ---------------------------------------------------------------
-// Speak Polish text with the browser's built-in TTS. We explicitly
-// look for a Polish voice so the system doesn't read Polish with
-// an English one (the default on many machines).
-function speak(text) {
-  if (!("speechSynthesis" in window)) return;
-  const u = new SpeechSynthesisUtterance(text);
-  u.lang = "pl-PL";
-  const plVoice = speechSynthesis.getVoices().find(v => v.lang.startsWith("pl"));
-  if (plVoice) u.voice = plVoice;
-  speechSynthesis.cancel();   // stop anything still playing
-  speechSynthesis.speak(u);
-}
-
-// ---------------------------------------------------------------
 // 3. GAME STATE
 //    The round is a QUEUE, not an index. A correct answer leaves
 //    the queue; a wrong answer goes to the back and returns until
@@ -128,11 +115,6 @@ let queue = null;   // a RepeatQueue (static/js/repeat-queue.js)
 // /api/progress on load, then incremented locally per answer:
 // the server already told us `correct`, so no refetch needed).
 let todayAnswered = 0, todayCorrect = 0;
-
-function updateTodayChip() {
-  document.getElementById("todayChip").textContent =
-    `today: ${todayCorrect}/${todayAnswered}`;
-}
 
 function renderQuestion() {
   const q = queue.current;
@@ -203,7 +185,7 @@ function revealAnswer(result, picked) {
   const ok = result.correct;
   if (ok && !q.attempted) score++;
   todayAnswered++; if (ok) todayCorrect++;
-  updateTodayChip();
+  updateTodayChip(todayCorrect, todayAnswered);
 
   if (q.type === "choice") {
     stage.querySelectorAll("button.option").forEach(b => {
@@ -311,7 +293,7 @@ refToggle.addEventListener("click", () => {
 fetch("/api/progress").then(r => r.json()).then(pr => {
   todayAnswered = pr.today.answered;
   todayCorrect = pr.today.correct;
-  updateTodayChip();
+  updateTodayChip(todayCorrect, todayAnswered);
 }).catch(() => {});   // chip just stays "—" if this fails
 
 fetchQuiz().then(data => {

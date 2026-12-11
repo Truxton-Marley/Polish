@@ -63,6 +63,7 @@ table.decl { border-collapse: collapse; width: 100%; margin: 8px 0 18px; }
 </main>
 
 <script src="/static/js/repeat-queue.js"></script>
+<script src="/static/js/common.js"></script>
 <script>
 // ---------------------------------------------------------------
 // 1. SESSION FETCH
@@ -103,28 +104,13 @@ async function answer(card, ex, response) {
 // ---------------------------------------------------------------
 // 2. HELPERS
 // ---------------------------------------------------------------
-// Same TTS setup as the drill page: find a Polish voice so Polish
-// is never read with an English one.
-function speak(text) {
-  if (!("speechSynthesis" in window)) return;
-  const u = new SpeechSynthesisUtterance(text);
-  u.lang = "pl-PL";
-  const plVoice = speechSynthesis.getVoices().find(v => v.lang.startsWith("pl"));
-  if (plVoice) u.voice = plVoice;
-  speechSynthesis.cancel();
-  speechSynthesis.speak(u);
-}
+// TTS helpers (speak, plVoice) live in static/js/common.js.
 
 // An authored sentence may carry a recorded clip (audio); without
 // one the completed sentence is read aloud with TTS.
 function playSentence(text, audio) {
   if (audio) new Audio(audio).play();
   else speak(text);
-}
-
-function updateTodayChip() {
-  document.getElementById("todayChip").textContent =
-    `today: ${todayCorrect}/${todayAnswered}`;
 }
 
 function updateStats(stats, mode) {
@@ -413,7 +399,7 @@ function reveal(card, ex, result, picked) {
     totalEx++;
     if (ok) firstTry++;
     todayAnswered++; if (ok) todayCorrect++;
-    updateTodayChip();
+    updateTodayChip(todayCorrect, todayAnswered);
   }
 
   const input = document.getElementById("response");
@@ -504,7 +490,7 @@ function renderSummary() {
 fetch("/api/progress").then(r => r.json()).then(pr => {
   todayAnswered = pr.today.answered;
   todayCorrect = pr.today.correct;
-  updateTodayChip();
+  updateTodayChip(todayCorrect, todayAnswered);
 }).catch(() => {});   // chip just stays "—" if this fails
 
 // Both entry points (the day's session and the review drill) play

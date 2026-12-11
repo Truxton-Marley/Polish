@@ -93,6 +93,7 @@ input.blank:focus { outline: 2px solid var(--accent-border); background: var(--c
   </div>
 </main>
 
+<script src="/static/js/common.js"></script>
 <script>
 // The page ships WITHOUT the text, the same way drill.html ships
 // without its answers: the browser fetches the entry from
@@ -195,13 +196,8 @@ function playFile(btn, rate) {
   audioEl.play();
 }
 
-function plVoice() {
-  return speechSynthesis.getVoices().find(v => v.lang.startsWith("pl"));
-}
-
-if ("speechSynthesis" in window) {
-  speechSynthesis.getVoices();   // prime the async voice list
-}
+// plVoice() and voice priming come from static/js/common.js
+primeVoices();
 
 function speak(rate, btn) {
   if (!("speechSynthesis" in window) || !paragraphs) return;

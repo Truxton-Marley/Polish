@@ -267,6 +267,70 @@ def frame_accepts(frame, noun):
     return any(t in noun.get("tags", []) for t in required)
 
 
+def _make_q(qtype, hint, english, before, after, label):
+    """The question scaffold every drill builder returns: the same
+    shape for nouns, verbs, adjectives, culture and time, so
+    drill.html needs no per-kind rendering path."""
+    return {
+        "id": uuid.uuid4().hex,
+        "type": qtype,
+        "noun": hint,
+        "english": english,
+        "before": before,
+        "after": after,
+        "label": label,
+    }
+
+
+def _make_key(accepted, answer, sentence):
+    """The server-side answer key registered per question id: every
+    accepted form, the primary answer, the full sentence."""
+    return {
+        "accepted": accepted,
+        "answer": answer,
+        "sentence": sentence,
+    }
+
+
+def _sample_pool(pool, n=3):
+    """Draw up to n distinct distractors from a pool."""
+    return random.sample(pool, min(n, len(pool)))
+
+
+def _add_choice_options(q, answer, distractors):
+    """Attach shuffled options to a choice question: the answer plus
+    the given distractors."""
+    q["options"] = random.sample([answer] + distractors,
+                                 len([answer] + distractors))
+
+
+def _reflexive_accepted(answer, suffix, full):
+    """Accepted forms for a reflexive verb question: the bare form,
+    plus the full form with the particle when there is one."""
+    accepted = [answer]
+    if suffix:
+        accepted.append(full)
+    return accepted
+
+
+def _build_questions(items, make, qtype_fn=None):
+    """Build one question per item, alternating choice/type by index
+    (or via qtype_fn), collecting questions and their answer keys."""
+    questions, key = [], {}
+    for i, item in enumerate(items):
+        qtype = qtype_fn(i) if qtype_fn else ("choice" if i % 2 == 0 else "type")
+        question, answer_key = make(item, qtype)
+        questions.append(question)
+        key[question["id"]] = answer_key
+    return questions, key
+
+
+def _register_quiz(questions, key):
+    quiz_id = uuid.uuid4().hex
+    QUIZZES[quiz_id] = key
+    return jsonify({"quiz_id": quiz_id, "questions": questions})
+
+
 def build_question(noun, frame, qtype):
     case = frame["case"]
     number = frame.get("number", "singular")
@@ -275,15 +339,8 @@ def build_question(noun, frame, qtype):
         return None
     answer = forms[0]
 
-    q = {
-        "id": uuid.uuid4().hex,
-        "type": qtype,
-        "noun": noun["noun"],
-        "english": noun["english"],
-        "before": frame["before"],
-        "after": frame["after"],
-        "label": frame["label"],
-    }
+    q = _make_q(qtype, noun["noun"], noun["english"],
+                frame["before"], frame["after"], frame["label"])
     if qtype == "choice":
         # Distractors: any noun that fits this frame, not just this
         # quiz's nouns — so even a thin quiz gets plausible options.
@@ -291,15 +348,11 @@ def build_question(noun, frame, qtype):
                 if n["id"] != noun["id"] and frame_accepts(frame, n)]
         if len(pool) < 3:
             pool = [n for n in NOUNS if n["id"] != noun["id"]]
-        others = random.sample(pool, min(3, len(pool)))
-        wrong = [forms_for(n, case, number)[0] for n in others if forms_for(n, case, number)]
-        q["options"] = random.sample([answer] + wrong, len([answer] + wrong))
-    return q, {
-        "noun_id": noun["id"],
-        "accepted": forms,
-        "answer": answer,
-        "sentence": sentence_for(frame, answer),
-    }
+        wrong = [forms_for(n, case, number)[0]
+                 for n in _sample_pool(pool)
+                 if forms_for(n, case, number)]
+        _add_choice_options(q, answer, wrong)
+    return q, _make_key(forms, answer, sentence_for(frame, answer))
 
 
 def verb_drillable(verb):
@@ -359,20 +412,14 @@ def build_verb_question(verb, person, qtype, tense="present"):
     """
     forms = verb[tense]
     answer, suffix = split_reflexive(verb, forms[person])
-    q = {
-        "id": uuid.uuid4().hex,
-        "type": qtype,
-        "noun": verb["verb"],
-        "english": verb["english"],
-        "before": "(" + person + ")",
-        "after": suffix,
-        # "future simple", not "future tense": this drill serves only
-        # the perfective records' forms (zrobię, czas przyszły
-        # prosty). The compound future (będę robić, czas przyszły
-        # złożony) is a separate later grammar point and saying just
-        # "future" made it unclear which one was being asked for.
-        "label": "future simple" if tense == "future" else tense + " tense",
-    }
+    # "future simple", not "future tense": this drill serves only
+    # the perfective records' forms (zrobię, czas przyszły
+    # prosty). The compound future (będę robić, czas przyszły
+    # złożony) is a separate later grammar point and saying just
+    # "future" made it unclear which one was being asked for.
+    label = "future simple" if tense == "future" else tense + " tense"
+    q = _make_q(qtype, verb["verb"], verb["english"],
+                "(" + person + ")", suffix, label)
     if qtype == "choice":
         # Distractors are the SAME verb's other persons: telling
         # robimy from robisz is the skill, not telling robić from
@@ -382,20 +429,11 @@ def build_verb_question(verb, person, qtype, tense="present"):
             if p != person:
                 bare, _ = split_reflexive(verb, f)
                 pool.append(bare)
-        others = random.sample(pool, min(3, len(pool)))
-        q["options"] = random.sample([answer] + others,
-                                     len([answer] + others))
+        _add_choice_options(q, answer, _sample_pool(pool))
     full = forms[person]
     sentence = person[0].upper() + person[1:] + " " + full + "."
-    accepted = [answer]
-    if suffix:
-        accepted.append(full)
-    return q, {
-        "noun_id": None,           # verbs don't map onto word_progress
-        "accepted": accepted,
-        "answer": answer,
-        "sentence": sentence,
-    }
+    return q, _make_key(_reflexive_accepted(answer, suffix, full),
+                       answer, sentence)
 
 
 def build_verb_past_question(verb, combo, qtype):
@@ -409,34 +447,18 @@ def build_verb_past_question(verb, combo, qtype):
     flat = {c[0]: verb["past"][c[2]][c[3]] for c in PAST_COMBOS}
     full = flat[prompt]
     answer, suffix = split_reflexive(verb, full)
-    q = {
-        "id": uuid.uuid4().hex,
-        "type": qtype,
-        "noun": verb["verb"],
-        "english": verb["english"],
-        "before": "(" + prompt + ")",
-        "after": suffix,
-        "label": "past tense",
-    }
+    q = _make_q(qtype, verb["verb"], verb["english"],
+                "(" + prompt + ")", suffix, "past tense")
     if qtype == "choice":
         pool = []
         for k, f in flat.items():
             if k != prompt and f != full and f not in pool:
                 bare, _ = split_reflexive(verb, f)
                 pool.append(bare)
-        others = random.sample(pool, min(3, len(pool)))
-        q["options"] = random.sample([answer] + others,
-                                     len([answer] + others))
+        _add_choice_options(q, answer, _sample_pool(pool))
     sentence = (person[0].upper() + person[1:] + " " + full + ".")
-    accepted = [answer]
-    if suffix:
-        accepted.append(full)
-    return q, {
-        "noun_id": None,
-        "accepted": accepted,
-        "answer": answer,
-        "sentence": sentence,
-    }
+    return q, _make_key(_reflexive_accepted(answer, suffix, full),
+                       answer, sentence)
 
 
 def build_verb_imperative_question(verb, qtype):
@@ -446,32 +468,17 @@ def build_verb_imperative_question(verb, qtype):
     imp = verb["imperative"]
     full = imp["ty"]
     answer, suffix = split_reflexive(verb, full)
-    q = {
-        "id": uuid.uuid4().hex,
-        "type": qtype,
-        "noun": verb["verb"],
-        "english": verb["english"],
-        "before": "(ty)",
-        "after": suffix + "!",
-        "label": "imperative",
-    }
+    q = _make_q(qtype, verb["verb"], verb["english"],
+                "(ty)", suffix + "!", "imperative")
     if qtype == "choice":
         pool = []
         for p in ("my", "wy"):
             bare, _ = split_reflexive(verb, imp[p])
             pool.append(bare)
-        q["options"] = random.sample([answer] + pool,
-                                     len([answer] + pool))
+        _add_choice_options(q, answer, pool)
     sentence = full[0].upper() + full[1:] + "!"
-    accepted = [answer]
-    if suffix:
-        accepted.append(full)
-    return q, {
-        "noun_id": None,
-        "accepted": accepted,
-        "answer": answer,
-        "sentence": sentence,
-    }
+    return q, _make_key(_reflexive_accepted(answer, suffix, full),
+                       answer, sentence)
 
 
 def adj_plural_column(noun):
@@ -514,15 +521,10 @@ def build_adjective_question(adj, noun, sentence_id, qtype, plural=False):
         answer = forms[0]
         noun_pl = noun["declensions"]["plural"]["nominative"][0]
         sg = ADJ_GENDERS[noun["gender"]]
-        q = {
-            "id": uuid.uuid4().hex,
-            "type": qtype,
-            "noun": adj["declensions"]["singular"][sg]["nominative"][0] + " " + noun["noun"],
-            "english": adj["english"] + " " + noun["english"],
-            "before": noun_pl + " są",
-            "after": ".",
-            "label": "nominative plural agreement",
-        }
+        q = _make_q(qtype,
+                    adj["declensions"]["singular"][sg]["nominative"][0] + " " + noun["noun"],
+                    adj["english"] + " " + noun["english"],
+                    noun_pl + " są", ".", "nominative plural agreement")
         if qtype == "choice":
             # Distractors are the SAME adjective's other real forms:
             # the singular nominatives plus the other plural column.
@@ -537,30 +539,18 @@ def build_adjective_question(adj, noun, sentence_id, qtype, plural=False):
                 for form in adj["declensions"]["plural"][col]["nominative"]:
                     if form != answer and form not in pool:
                         pool.append(form)
-            others = random.sample(pool, min(3, len(pool)))
-            q["options"] = random.sample([answer] + others,
-                                         len([answer] + others))
+            _add_choice_options(q, answer, _sample_pool(pool))
         sentence = noun_pl[0].upper() + noun_pl[1:] + " są " + answer + "."
-        return q, {
-            "noun_id": None,       # adjectives don't map onto word_progress
-            "accepted": forms,
-            "answer": answer,
-            "sentence": sentence,
-        }
+        return q, _make_key(forms, answer, sentence)
 
     g = ADJ_GENDERS[noun["gender"]]
     answer = adj["declensions"]["singular"][g]["genitive"][0]
     noun_gen = noun["declensions"]["singular"]["genitive"][0]
     before, after = ADJ_SENTENCES[sentence_id]
-    q = {
-        "id": uuid.uuid4().hex,
-        "type": qtype,
-        "noun": adj["declensions"]["singular"][g]["nominative"][0] + " " + noun["noun"],
-        "english": adj["english"] + " " + noun["english"],
-        "before": before,
-        "after": noun_gen + after,
-        "label": "genitive agreement",
-    }
+    q = _make_q(qtype,
+                adj["declensions"]["singular"][g]["nominative"][0] + " " + noun["noun"],
+                adj["english"] + " " + noun["english"],
+                before, noun_gen + after, "genitive agreement")
     if qtype == "choice":
         # Distractors are the SAME adjective's wrong endings:
         # telling nowego from nowej is the agreement skill, not
@@ -571,16 +561,10 @@ def build_adjective_question(adj, noun, sentence_id, qtype, plural=False):
                 for form in adj["declensions"]["singular"][gk][case]:
                     if form != answer and form not in pool:
                         pool.append(form)
-        others = random.sample(pool, min(3, len(pool)))
-        q["options"] = random.sample([answer] + others,
-                                     len([answer] + others))
+        _add_choice_options(q, answer, _sample_pool(pool))
     sentence = before + " " + answer + " " + noun_gen + after
-    return q, {
-        "noun_id": None,           # adjectives don't map onto word_progress
-        "accepted": adj["declensions"]["singular"][g]["genitive"],
-        "answer": answer,
-        "sentence": sentence,
-    }
+    return q, _make_key(adj["declensions"]["singular"][g]["genitive"],
+                         answer, sentence)
 
 
 def _adjective_quiz(tags, number):
@@ -644,22 +628,19 @@ def _adjective_quiz(tags, number):
                 served.add(shape(chosen))
                 picked.append((adj, chosen))
 
-    questions, key = [], {}
+    def make(item, qtype):
+        adj, noun, sentence_id = item
+        return build_adjective_question(adj, noun, sentence_id, qtype,
+                                        plural=(number == "plural"))
+    items = []
     for i, (adj, noun) in enumerate(picked):
-        qtype = "choice" if i % 2 == 0 else "type"
         if number == "plural":
-            question, answer_key = build_adjective_question(
-                adj, noun, None, qtype, plural=True)
+            items.append((adj, noun, None))
         else:
             choices = adj.get("sentences") or ["nie-mam"]
-            question, answer_key = build_adjective_question(
-                adj, noun, choices[i % len(choices)], qtype)
-        questions.append(question)
-        key[question["id"]] = answer_key
-
-    quiz_id = uuid.uuid4().hex
-    QUIZZES[quiz_id] = key
-    return jsonify({"quiz_id": quiz_id, "questions": questions})
+            items.append((adj, noun, choices[i % len(choices)]))
+    questions, key = _build_questions(items, make)
+    return _register_quiz(questions, key)
 
 
 def build_culture_question(item, blank, qtype):
@@ -670,21 +651,13 @@ def build_culture_question(item, blank, qtype):
     like a noun drill: (hairdresser: fryzjer) → fryzjera. The answer
     is the exact form the text uses."""
     answer = blank["answer"]
-    q = {
-        "id": uuid.uuid4().hex,
-        "type": qtype,
-        "noun": blank["word"],
-        "english": blank["english"],
-        "before": blank["before"],
-        "after": blank.get("after") or "",
-        "label": "form from the text",
-    }
+    q = _make_q(qtype, blank["word"], blank["english"], blank["before"],
+                blank.get("after") or "", "form from the text")
     if qtype == "choice":
         # Distractors are curated per blank: real forms of the same
         # word that fit other cases — telling fryzjera from
         # fryzjerowi is the skill, not telling fryzjer from ser.
-        q["options"] = random.sample([answer] + blank["options"],
-                                     1 + len(blank["options"]))
+        _add_choice_options(q, answer, blank["options"])
     # A blank linked to a noun record accepts every form of that
     # noun's cell (dual forms included); unlinked words (verbs,
     # diminutives, rare words, the poem's one archaic form) accept
@@ -695,12 +668,7 @@ def build_culture_question(item, blank, qtype):
         if noun:
             accepted = forms_for(noun, blank["case"],
                                  blank.get("number") or "singular") or [answer]
-    return q, {
-        "noun_id": None,   # culture answers don't touch word_progress yet
-        "accepted": accepted,
-        "answer": answer,
-        "sentence": sentence_for(q, answer),
-    }
+    return q, _make_key(accepted, answer, sentence_for(q, answer))
 
 
 def _culture_quiz(item):
@@ -712,15 +680,9 @@ def _culture_quiz(item):
     blanks = random.sample(item["blanks"],
                            min(QUIZ_SIZE, len(item["blanks"])))
     random.shuffle(blanks)
-    questions, key = [], {}
-    for i, blank in enumerate(blanks):
-        qtype = "choice" if i % 2 == 0 else "type"
-        question, answer_key = build_culture_question(item, blank, qtype)
-        questions.append(question)
-        key[question["id"]] = answer_key
-    quiz_id = uuid.uuid4().hex
-    QUIZZES[quiz_id] = key
-    return jsonify({"quiz_id": quiz_id, "questions": questions})
+    questions, key = _build_questions(
+        blanks, lambda blank, qtype: build_culture_question(item, blank, qtype))
+    return _register_quiz(questions, key)
 
 
 
@@ -795,21 +757,60 @@ def _hour_traps(target, target_case, accepted):
     return traps[:3]
 
 
-def build_time_question(hour, minute, direction, qtype):
-    """One telling-the-time question, in either direction.
+def build_time_question(hour, minute, direction, qtype, at=False):
+    """One time question, in either direction.
 
-    "pl" (digital -> Polish): the scaffold is a clock reading
-    (13:15) and the blank is the hour word, case included — the
-    pattern decides it: Jest trzynasta (nominative), Jest kwadrans
-    po trzynastej (genitive), Jest wpół do czternastej (genitive),
-    Jest za kwadrans czternasta (nominative), Jest kwadrans do
-    czternastej (genitive). "za" and "do" are both primary, so
-    minutes-to-the-hour alternate between them.
+    Telling the time (at=False), "pl" (digital -> Polish): the
+    scaffold is a clock reading (13:15) and the blank is the hour
+    word, case included — the pattern decides it: Jest trzynasta
+    (nominative), Jest kwadrans po trzynastej (genitive), Jest
+    wpół do czternastej (genitive), Jest za kwadrans czternasta
+    (nominative), Jest kwadrans do czternastej (genitive). "za"
+    and "do" are both primary, so minutes-to-the-hour alternate
+    between them.
+
+    At what time (at=True, "o której godzinie?"): o + the feminine
+    locative, the minutes read plainly past the hour — o pierwszej
+    (1:00), o piątej dziesięć (5:10), o dziewiątej czterdzieści
+    pięć (9:45). Noon is o dwunastej (never o południu, the phrase
+    that means "in the afternoon"); midnight is o północy. The
+    blank is the hour word, case included.
 
     "en" (Polish -> digital): the scaffold is the whole Polish
     sentence, and the blank in parentheses is the clock reading.
     Choice only: telling 13:15 from 13:45 is a reading exercise,
     not a spelling one."""
+    if at:
+        accepted = hour_forms(hour, "locative")
+        answer = accepted[0]
+        minutes = " " + TIME_O_MINUTES[minute] if minute else ""
+        sentence = "O " + answer + minutes + "."
+        if direction == "en":
+            digital = f"{hour}:{minute:02d}"
+            if minute == 0:
+                wrong = [f"{(hour + 1) % 24}:00", f"{(hour - 1) % 24}:00",
+                         f"{(hour + 12) % 24}:00"]
+            else:
+                # The mirrored reading (5:10 vs 5:50) is the real trap:
+                # reading backwards is the skill here, not spelling.
+                wrong = [f"{hour}:{60 - minute:02d}",
+                         f"{(hour + 1) % 24}:{minute:02d}",
+                         f"{(hour - 1) % 24}:{minute:02d}"]
+            q = _make_q(qtype, "O której godzinie?", "time",
+                        "O " + answer + minutes + " (", ")", "read the clock")
+            q["options"] = random.sample([digital] + wrong, 4)
+            return q, _make_key([digital], digital,
+                                "O " + answer + minutes + " (" + digital + ").")
+        q = _make_q(qtype, f"{hour}:{minute:02d}", "time", "O",
+                    TIME_O_MINUTES[minute] + "." if minute else ".",
+                    "o + locative (at what time)")
+        if qtype == "choice":
+            # The same traps as telling the time: o piątej vs o piąta
+            # is the case lesson, o piątej vs o szóstej the arithmetic.
+            q["options"] = random.sample(
+                [answer] + _hour_traps(hour, "locative", accepted), 4)
+            return q, _make_key(accepted, answer, sentence)
+
     if minute == 0:
         family, target, target_case = "onhour", hour, "nominative"
         pattern = "Jest"
@@ -849,32 +850,13 @@ def build_time_question(hour, minute, direction, qtype):
             wrong = [f"{hour}:{60 - minute:02d}",
                      f"{(hour + 1) % 24}:{minute:02d}",
                      f"{(hour - 1) % 24}:{minute:02d}"]
-        q = {
-            "id": uuid.uuid4().hex,
-            "type": qtype,
-            "noun": "Która godzina?",
-            "english": "time",
-            "before": base + " (",
-            "after": ")",
-            "label": "read the clock",
-            "options": random.sample([digital] + wrong, 4),
-        }
-        return q, {
-            "noun_id": None,       # time answers don't touch word_progress
-            "accepted": [digital],
-            "answer": digital,
-            "sentence": base + " (" + digital + ").",
-        }
+        q = _make_q(qtype, "Która godzina?", "time",
+                    base + " (", ")", "read the clock")
+        q["options"] = random.sample([digital] + wrong, 4)
+        return q, _make_key([digital], digital, base + " (" + digital + ").")
 
-    q = {
-        "id": uuid.uuid4().hex,
-        "type": qtype,
-        "noun": f"{hour}:{minute:02d}",
-        "english": "time",
-        "before": pattern,
-        "after": ".",
-        "label": labels[family],
-    }
+    q = _make_q(qtype, f"{hour}:{minute:02d}", "time",
+                pattern, ".", labels[family])
     sentence = pattern + " " + answer + "."
     if qtype == "choice":
         # Traps are the same hour in the OTHER case plus the
@@ -883,123 +865,33 @@ def build_time_question(hour, minute, direction, qtype):
         # "czternastej" is the arithmetic lesson.
         q["options"] = random.sample(
             [answer] + _hour_traps(target, target_case, accepted), 4)
-    return q, {
-        "noun_id": None,           # time answers don't touch word_progress
-        "accepted": accepted,
-        "answer": answer,
-        "sentence": sentence,
-    }
+    return q, _make_key(accepted, answer, sentence)
 
 
-def _time_quiz(tags):
-    """Ten telling-the-time questions drawn from all 24 hours and
-    the five-minute buckets: on the hour, po, wpół do, za and do.
-    No level ceiling: the ordinals aren't CEFR-labeled words,
-    and reading a clock isn't vocabulary. Most questions go
-    digital -> Polish (typing the pattern's case, or choosing it
-    from traps); every third goes Polish -> digital, choice only."""
+def _time_quiz(tags, at=False):
+    """Ten time questions drawn from all 24 hours and the five-minute
+    buckets. at=False: telling the time — on the hour, po, wpół do, za
+    and do. at=True: at what time (o której godzinie?), o + locative
+    with the minutes read plainly past the hour. No level ceiling
+    either way: the ordinals aren't CEFR-labeled words, and reading
+    a clock isn't vocabulary. Most questions go digital -> Polish
+    (typing the pattern's case, or choosing it from traps); every
+    third goes Polish -> digital, choice only."""
     combos = [(h, m) for h in range(24) for m in TIME_BUCKETS]
     picked = random.sample(combos, QUIZ_SIZE)
-    questions, key = [], {}
-    for i, (h, m) in enumerate(picked):
-        if i % 3 == 2:
-            direction, qtype = "en", "choice"
-        else:
-            direction = "pl"
-            qtype = "choice" if i % 2 == 0 else "type"
-        question, answer_key = build_time_question(h, m, direction, qtype)
-        questions.append(question)
-        key[question["id"]] = answer_key
-    quiz_id = uuid.uuid4().hex
-    QUIZZES[quiz_id] = key
-    return jsonify({"quiz_id": quiz_id, "questions": questions})
 
+    def make(item, qtype):
+        h, m, direction = item
+        return build_time_question(h, m, direction, qtype, at=at)
 
-def build_o_time_question(hour, minute, direction, qtype):
-    """One at-what-time question (o której godzinie?): o + the
-    feminine locative, the minutes read plainly past the hour —
-    o pierwszej (1:00), o piątej dziesięć (5:10), o dziewiątej
-    czterdzieści pięć (9:45). Noon is o dwunastej (never
-    o południu, the phrase that means "in the afternoon");
-    midnight is o północy. The blank is the hour word, case
-    included; the "en" direction reads the whole phrase back to
-    the clock."""
-    accepted = hour_forms(hour, "locative")
-    answer = accepted[0]
-    minutes = " " + TIME_O_MINUTES[minute] if minute else ""
-    sentence = "O " + answer + minutes + "."
+    items = [(h, m, "en" if i % 3 == 2 else "pl")
+             for i, (h, m) in enumerate(picked)]
 
-    if direction == "en":
-        digital = f"{hour}:{minute:02d}"
-        if minute == 0:
-            wrong = [f"{(hour + 1) % 24}:00", f"{(hour - 1) % 24}:00",
-                     f"{(hour + 12) % 24}:00"]
-        else:
-            # The mirrored reading (5:10 vs 5:50) is the real trap:
-            # reading backwards is the skill here, not spelling.
-            wrong = [f"{hour}:{60 - minute:02d}",
-                     f"{(hour + 1) % 24}:{minute:02d}",
-                     f"{(hour - 1) % 24}:{minute:02d}"]
-        q = {
-            "id": uuid.uuid4().hex,
-            "type": qtype,
-            "noun": "O której godzinie?",
-            "english": "time",
-            "before": "O " + answer + minutes + " (",
-            "after": ")",
-            "label": "read the clock",
-            "options": random.sample([digital] + wrong, 4),
-        }
-        return q, {
-            "noun_id": None,       # time answers don't touch word_progress
-            "accepted": [digital],
-            "answer": digital,
-            "sentence": "O " + answer + minutes + " (" + digital + ").",
-        }
+    def qtype_fn(i):
+        return "choice" if (i % 3 == 2 or i % 2 == 0) else "type"
 
-    q = {
-        "id": uuid.uuid4().hex,
-        "type": qtype,
-        "noun": f"{hour}:{minute:02d}",
-        "english": "time",
-        "before": "O",
-        "after": TIME_O_MINUTES[minute] + "." if minute else ".",
-        "label": "o + locative (at what time)",
-    }
-    if qtype == "choice":
-        # The same traps as telling the time: o piątej vs o piąta
-        # is the case lesson, o piątej vs o szóstej the arithmetic.
-        q["options"] = random.sample(
-            [answer] + _hour_traps(hour, "locative", accepted), 4)
-    return q, {
-        "noun_id": None,           # time answers don't touch word_progress
-        "accepted": accepted,
-        "answer": answer,
-        "sentence": sentence,
-    }
-
-
-def _o_time_quiz(tags):
-    """Ten at-what-time questions (o której godzinie?) over the
-    same 24 hours and five-minute buckets: o + the feminine
-    locative, minutes read plainly past the hour. Same shape as
-    telling the time — mostly digital -> Polish, every third
-    Polish -> digital, choice only — and no level ceiling either."""
-    combos = [(h, m) for h in range(24) for m in TIME_BUCKETS]
-    picked = random.sample(combos, QUIZ_SIZE)
-    questions, key = [], {}
-    for i, (h, m) in enumerate(picked):
-        if i % 3 == 2:
-            direction, qtype = "en", "choice"
-        else:
-            direction = "pl"
-            qtype = "choice" if i % 2 == 0 else "type"
-        question, answer_key = build_o_time_question(h, m, direction, qtype)
-        questions.append(question)
-        key[question["id"]] = answer_key
-    quiz_id = uuid.uuid4().hex
-    QUIZZES[quiz_id] = key
-    return jsonify({"quiz_id": quiz_id, "questions": questions})
+    questions, key = _build_questions(items, make, qtype_fn)
+    return _register_quiz(questions, key)
 
 
 @app.before_request
@@ -1041,7 +933,7 @@ def api_quiz():
         if set(tags) == {"time"}:
             return _time_quiz(tags)
         if set(tags) == {"time", "o"}:
-            return _o_time_quiz(tags)
+            return _time_quiz(tags, at=True)
         return jsonify({"error": "the time drill takes no other tags yet"}), 400
 
     # The verb quizzes are a different question shape (conjugation,
@@ -1175,57 +1067,26 @@ def api_quiz():
         return jsonify({"error": "no noun fits these frames"}), 400
 
     picked = random.sample(usable, min(QUIZ_SIZE, len(usable)))
-    questions, key = [], {}
-    for i, noun in enumerate(picked):
+
+    def make(item, qtype):
+        noun, frame = item
+        return build_question(noun, frame, qtype)
+
+    items = []
+    for noun in picked:
         fitting = [f for f in frames if frame_accepts(f, noun)]
-        frame = random.choice(fitting)
+        items.append((noun, random.choice(fitting)))
+    # build_question can still return None (empty cell): skip those
+    questions, key = [], {}
+    for i, item in enumerate(items):
         qtype = "choice" if i % 2 == 0 else "type"
-        built = build_question(noun, frame, qtype)
+        built = make(item, qtype)
         if not built:
             continue
         question, answer_key = built
         questions.append(question)
         key[question["id"]] = answer_key
-
-    quiz_id = uuid.uuid4().hex
-    QUIZZES[quiz_id] = key
-    return jsonify({"quiz_id": quiz_id, "questions": questions})
-
-
-def _record_word_answer(conn, user_id, noun_id, correct, now):
-    """Fact 1: this word was answered. Verb and adjective questions
-    carry no noun_id (None), so they count toward the day but not
-    the per-word table. A streak of 3 promotes a word to 'known';
-    a miss undoes mastery."""
-    row = conn.execute(
-        "SELECT seen, correct, streak, status FROM word_progress"
-        " WHERE user_id = ? AND noun_id = ?",
-        (user_id, noun_id),
-    ).fetchone()
-
-    if row is None:
-        seen, correct_count, streak = 1, int(correct), int(correct)
-        status = "learning"                    # first answer: new -> learning
-    else:
-        seen = row["seen"] + 1
-        correct_count = row["correct"] + int(correct)
-        streak = row["streak"] + 1 if correct else 0
-        status = row["status"]
-        if correct and status == "learning" and streak >= 3:
-            status = "known"                    # streak of 3: learned
-        elif not correct and status == "known":
-            status = "learning"                 # a miss undoes mastery
-
-    conn.execute(
-        "INSERT INTO word_progress"
-        " (user_id, noun_id, status, seen, correct, streak, last_seen)"
-        " VALUES (?, ?, ?, ?, ?, ?, ?)"
-        " ON CONFLICT(user_id, noun_id) DO UPDATE SET"
-        "  status=excluded.status, seen=excluded.seen,"
-        "  correct=excluded.correct, streak=excluded.streak,"
-        "  last_seen=excluded.last_seen",
-        (user_id, noun_id, status, seen, correct_count, streak, now),
-    )
+    return _register_quiz(questions, key)
 
 
 def _record_daily(conn, user_id, today, correct):
@@ -1253,20 +1114,14 @@ def api_answer():
     correct = normalize(response) in (normalize(f) for f in entry["accepted"])
     user_id = session["user_id"]
     conn = db.get_db()
-    now = datetime.now().isoformat(timespec="seconds")
     today = date.today().isoformat()
 
-    # Fact 1: this word was answered. Verb and adjective questions
-    # carry no noun_id (None), so they count toward the day below
-    # but not the per-word table — verbs need their own progress
-    # shape before they can join word_progress.
-    if entry["noun_id"] is not None:
-        _record_word_answer(conn, user_id, entry["noun_id"], correct, now)
-
-    # Fact 2: something was answered today.
+    # Drill answers are activity only: they earn points and count
+    # toward the day below, but the SRS (vocab_cards) is updated
+    # exclusively by the vocab tab's own drills.
     _record_daily(conn, user_id, today, correct)
 
-    conn.commit()   # both facts become visible together, or not at all
+    conn.commit()
     return jsonify({
         "correct": correct,
         "answer": entry["answer"],
@@ -1274,10 +1129,15 @@ def api_answer():
     })
 
 
+def _deck_size():
+    """Every word in the vocab deck, all three parts of speech."""
+    return len(NOUNS) + len(VERBS) + len(ADJECTIVES)
+
+
 @app.get("/api/progress")
 def api_progress():
     return jsonify(progress.get_progress(
-        db.get_db(), session["user_id"], len(NOUNS)))
+        db.get_db(), session["user_id"], _deck_size()))
 
 # Reference material for the drill page, matched on the same ?tags=
 # that selects the quiz, so a drill and its cheat sheet can never
@@ -1546,6 +1406,48 @@ def _paradigm_plans(cells, start_idx):
     return plans
 
 
+TENSE_LABELS = {"present": "present tense", "future": "future simple",
+                "past": "past tense", "imperative": "imperative",
+                "conditional": "conditional"}
+
+
+def _sentence_plan(s, label, placeholder):
+    """One authored vocab sentence -> (payload, key): the browser gets
+    the blank's surroundings, the session registry keeps the answers."""
+    return ({
+        "idx": s["idx"],
+        "before": s["sentence"].split("___")[0],
+        "after": s["sentence"].split("___")[1],
+        "label": label,
+        "placeholder": placeholder,
+        "audio": s.get("audio"),
+        "translation": s.get("translation"),
+        "source": s.get("source"),
+    }, {
+        "accepted": s["answers"],
+        "answer": s["answers"][0],
+        "sentence": s["sentence"].replace("___", s["answers"][0]),
+    })
+
+
+def _authored_plans(authored, is_new, label_fn, placeholder_fn):
+    """All of a word's authored sentences on a new card, one weighted
+    random pick on a review."""
+    chosen = authored if is_new else [_pick_review_sentence(authored)]
+    return [_sentence_plan(s, label_fn(s), placeholder_fn(s)) for s in chosen]
+
+
+def _maybe_paradigm(plans, is_new, cells_fn):
+    """A new card also gets a paradigm test: a few blanked cells of
+    its own table. cells_fn is only called for a new card, so the
+    RNG stream is unchanged on reviews."""
+    if is_new:
+        cells = cells_fn()
+        picked = random.sample(cells, min(VOCAB_PARADIGM_CELLS, len(cells)))
+        plans += _paradigm_plans(picked, len(plans) + 1)
+    return plans
+
+
 def _vocab_noun_plan(noun, is_new, max_diff="A"):
     """One noun card's exercises: payloads for the browser, answer
     keys for the session registry. A word with authored sentences
@@ -1560,24 +1462,10 @@ def _vocab_noun_plan(noun, is_new, max_diff="A"):
                 if diff_fits(s.get("difficulty", "A"), max_diff)]
     plans = []
     if authored:
-        chosen = authored if is_new else [_pick_review_sentence(authored)]
-        for s in chosen:
-            payload = {
-                "idx": s["idx"],
-                "before": s["sentence"].split("___")[0],
-                "after": s["sentence"].split("___")[1],
-                "label": s["case"] + " " + s["number"],
-                "placeholder": "type the " + s["case"] + "…",
-                "audio": s.get("audio"),
-                "translation": s.get("translation"),
-                "source": s.get("source"),
-            }
-            key = {
-                "accepted": s["answers"],
-                "answer": s["answers"][0],
-                "sentence": s["sentence"].replace("___", s["answers"][0]),
-            }
-            plans.append((payload, key))
+        plans += _authored_plans(
+            authored, is_new,
+            lambda s: s["case"] + " " + s["number"],
+            lambda s: "type the " + s["case"] + "…")
     else:
         fitting = [f for f in FRAMES
                    if forms_for(noun, f["case"], f.get("number", "singular"))
@@ -1598,15 +1486,13 @@ def _vocab_noun_plan(noun, is_new, max_diff="A"):
             "audio": None,
         }
         plans.append((payload, key))
-    if is_new:
+    def noun_cells():
         cells = [(f"{number}:{case}", f"{case} {number}",
                   noun["declensions"][number].get(case) or [])
                  for number in ("singular", "plural")
                  for case in VOCAB_CASES]
-        cells = [c for c in cells if c[2]]
-        picked = random.sample(cells, min(VOCAB_PARADIGM_CELLS, len(cells)))
-        plans += _paradigm_plans(picked, len(plans) + 1)
-    return plans
+        return [c for c in cells if c[2]]
+    return _maybe_paradigm(plans, is_new, noun_cells)
 
 
 def _vocab_verb_plan(verb, is_new, max_diff="A"):
@@ -1626,26 +1512,10 @@ def _vocab_verb_plan(verb, is_new, max_diff="A"):
                 if diff_fits(s.get("difficulty", "A"), max_diff)]
     plans = []
     if authored:
-        chosen = authored if is_new else [_pick_review_sentence(authored)]
-        for s in chosen:
-            payload = {
-                "idx": s["idx"],
-                "before": s["sentence"].split("___")[0],
-                "after": s["sentence"].split("___")[1],
-                "label": {"present": "present tense", "future": "future simple",
-                          "past": "past tense", "imperative": "imperative",
-                          "conditional": "conditional"}[s["tense"]],
-                "placeholder": "type the conjugated form…",
-                "audio": s.get("audio"),
-                "translation": s.get("translation"),
-                "source": s.get("source"),
-            }
-            key = {
-                "accepted": s["answers"],
-                "answer": s["answers"][0],
-                "sentence": s["sentence"].replace("___", s["answers"][0]),
-            }
-            plans.append((payload, key))
+        plans += _authored_plans(
+            authored, is_new,
+            lambda s: TENSE_LABELS[s["tense"]],
+            lambda s: "type the conjugated form…")
     else:
         tense = "future" if verb["aspect"] == "perfective" else "present"
         count = 2 if is_new else 1
@@ -1660,13 +1530,12 @@ def _vocab_verb_plan(verb, is_new, max_diff="A"):
                 "placeholder": "type the conjugated form…",
                 "audio": None,
             }, key))
-    if is_new:
+    def verb_cells():
         tense = "future" if verb["aspect"] == "perfective" else "present"
         forms = verb[tense]
         persons = random.sample(PERSONS, min(VOCAB_PARADIGM_CELLS, len(PERSONS)))
-        cells = [(p, f"{p} · {tense}", [forms[p]]) for p in persons]
-        plans += _paradigm_plans(cells, len(plans) + 1)
-    return plans
+        return [(p, f"{p} · {tense}", [forms[p]]) for p in persons]
+    return _maybe_paradigm(plans, is_new, verb_cells)
 
 
 def _vocab_adj_plan(adj, is_new, noun_by_id, max_diff="A"):
@@ -1687,26 +1556,12 @@ def _vocab_adj_plan(adj, is_new, noun_by_id, max_diff="A"):
                 if diff_fits(s.get("difficulty", "A"), max_diff)]
     plans = []
     if authored:
-        chosen = authored if is_new else [_pick_review_sentence(authored)]
-        for s in chosen:
-            payload = {
-                "idx": s["idx"],
-                "before": s["sentence"].split("___")[0],
-                "after": s["sentence"].split("___")[1],
-                "label": s["case"] + " " + s["number"],
-                "placeholder": ("type the plural adjective…"
-                                if s["number"] == "plural"
-                                else "type the genitive adjective…"),
-                "audio": s.get("audio"),
-                "translation": s.get("translation"),
-                "source": s.get("source"),
-            }
-            key = {
-                "accepted": s["answers"],
-                "answer": s["answers"][0],
-                "sentence": s["sentence"].replace("___", s["answers"][0]),
-            }
-            plans.append((payload, key))
+        plans += _authored_plans(
+            authored, is_new,
+            lambda s: s["case"] + " " + s["number"],
+            lambda s: ("type the plural adjective…"
+                       if s["number"] == "plural"
+                       else "type the genitive adjective…"))
     else:
         pairs = []
         for nid in adj.get("noun_ids", []):
@@ -1748,7 +1603,7 @@ def _vocab_adj_plan(adj, is_new, noun_by_id, max_diff="A"):
                 "placeholder": placeholder,
                 "audio": None,
             }, key))
-    if is_new:
+    def adj_cells():
         sg_cols = ["masculine", "masculine_inanimate", "feminine", "neuter"]
         pl_cols = ["masculine_personal", "nonmasculine_personal"]
         cells = []
@@ -1760,9 +1615,8 @@ def _vocab_adj_plan(adj, is_new, noun_by_id, max_diff="A"):
                     if forms:
                         cells.append((f"{number}:{col}:{case}",
                                       f"{case} {number} {col}", forms))
-        picked = random.sample(cells, min(VOCAB_PARADIGM_CELLS, len(cells)))
-        plans += _paradigm_plans(picked, len(plans) + 1)
-    return plans
+        return cells
+    return _maybe_paradigm(plans, is_new, adj_cells)
 
 
 def _vocab_build_card(kind, wid, is_new, noun_by_id, verb_by_id,
@@ -2021,13 +1875,9 @@ def api_vocab_answer():
     now = datetime.now().isoformat(timespec="seconds")
     today = date.today().isoformat()
 
-    # The same two facts every drill answer records — vocab answers
-    # are full citizens of the scoreboard. Only nouns map onto
-    # word_progress (its per-word table is the noun deck); verbs
-    # and adjectives count toward the day, exactly like their
-    # drill answers.
-    if data["kind"] == "noun":
-        _record_word_answer(conn, user_id, data["word_id"], correct, now)
+    # Vocab answers are the only ones that touch the SRS
+    # (vocab_cards, finalized when the card's last exercise is
+    # answered); every answer, drill or vocab, counts toward the day.
     _record_daily(conn, user_id, today, correct)
 
     payload = {
@@ -2131,7 +1981,7 @@ def vocab_counts(conn, user_id):
 @app.get("/")
 def home():
     conn = db.get_db()
-    p = progress.get_progress(conn, session["user_id"], len(NOUNS))
+    p = progress.get_progress(conn, session["user_id"], _deck_size())
     s = settings.get_settings(conn, session["user_id"])
     v = vocab_counts(conn, session["user_id"])
     return render_template("home.html", p=p, s=s, v=v,

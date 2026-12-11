@@ -23,6 +23,15 @@ def init_db():
         db.executescript(f.read().decode("utf-8"))
     _migrate_vocab_cards(db)
     _migrate_user_settings(db)
+    _migrate_drop_word_progress(db)
+
+
+def _migrate_drop_word_progress(db):
+    """word_progress (the old streak table) was retired when all
+    per-word progress unified onto vocab_cards; drill answers now only
+    feed daily_activity."""
+    db.execute("DROP TABLE IF EXISTS word_progress")
+    db.commit()
 
 
 def _migrate_user_settings(db):

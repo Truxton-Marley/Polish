@@ -1846,7 +1846,7 @@
   {
     "id": 12,
     "adjective": "drogi",
-    "english": "expensive",
+    "english": "expensive; dear",
     "declensions": {
       "singular": {
         "masculine": {
@@ -1996,7 +1996,9 @@
       33,
       38,
       121,
-      418
+      418,
+      47,
+      10
     ],
     "noun_ids_plural": [
       10,
@@ -5471,7 +5473,7 @@
   {
     "id": 34,
     "adjective": "wysoki",
-    "english": "tall",
+    "english": "tall; high",
     "declensions": {
       "singular": {
         "masculine": {
@@ -5638,170 +5640,6 @@
   },
   {
     "id": 35,
-    "adjective": "wysoki",
-    "english": "high",
-    "declensions": {
-      "singular": {
-        "masculine": {
-          "nominative": [
-            "wysoki"
-          ],
-          "genitive": [
-            "wysokiego"
-          ],
-          "dative": [
-            "wysokiemu"
-          ],
-          "accusative": [
-            "wysokiego"
-          ],
-          "instrumental": [
-            "wysokim"
-          ],
-          "locative": [
-            "wysokim"
-          ],
-          "vocative": [
-            "wysoki"
-          ]
-        },
-        "masculine_inanimate": {
-          "nominative": [
-            "wysoki"
-          ],
-          "genitive": [
-            "wysokiego"
-          ],
-          "dative": [
-            "wysokiemu"
-          ],
-          "accusative": [
-            "wysoki"
-          ],
-          "instrumental": [
-            "wysokim"
-          ],
-          "locative": [
-            "wysokim"
-          ],
-          "vocative": [
-            "wysoki"
-          ]
-        },
-        "feminine": {
-          "nominative": [
-            "wysoka"
-          ],
-          "genitive": [
-            "wysokiej"
-          ],
-          "dative": [
-            "wysokiej"
-          ],
-          "accusative": [
-            "wysoką"
-          ],
-          "instrumental": [
-            "wysoką"
-          ],
-          "locative": [
-            "wysokiej"
-          ],
-          "vocative": [
-            "wysoka"
-          ]
-        },
-        "neuter": {
-          "nominative": [
-            "wysokie"
-          ],
-          "genitive": [
-            "wysokiego"
-          ],
-          "dative": [
-            "wysokiemu"
-          ],
-          "accusative": [
-            "wysokie"
-          ],
-          "instrumental": [
-            "wysokim"
-          ],
-          "locative": [
-            "wysokim"
-          ],
-          "vocative": [
-            "wysokie"
-          ]
-        }
-      },
-      "plural": {
-        "masculine_personal": {
-          "nominative": [
-            "wysocy"
-          ],
-          "genitive": [
-            "wysokich"
-          ],
-          "dative": [
-            "wysokim"
-          ],
-          "accusative": [
-            "wysokich"
-          ],
-          "instrumental": [
-            "wysokimi"
-          ],
-          "locative": [
-            "wysokich"
-          ],
-          "vocative": [
-            "wysocy"
-          ]
-        },
-        "nonmasculine_personal": {
-          "nominative": [
-            "wysokie"
-          ],
-          "genitive": [
-            "wysokich"
-          ],
-          "dative": [
-            "wysokim"
-          ],
-          "accusative": [
-            "wysokie"
-          ],
-          "instrumental": [
-            "wysokimi"
-          ],
-          "locative": [
-            "wysokich"
-          ],
-          "vocative": [
-            "wysokie"
-          ]
-        }
-      }
-    },
-    "noun_ids": [
-      328,
-      337,
-      289
-    ],
-    "noun_ids_plural": [
-      328,
-      337,
-      289
-    ],
-    "sentences": [
-      "nie-mam",
-      "potrzebuje"
-    ],
-    "cefr": "A1"
-  },
-  {
-    "id": 36,
     "adjective": "krótki",
     "english": "short",
     "declensions": {
@@ -5966,7 +5804,7 @@
     "cefr": "A1"
   },
   {
-    "id": 37,
+    "id": 36,
     "adjective": "długi",
     "english": "long",
     "declensions": {
@@ -6130,9 +5968,9 @@
     "cefr": "A1"
   },
   {
-    "id": 38,
+    "id": 37,
     "adjective": "gruby",
-    "english": "fat",
+    "english": "fat; thick",
     "declensions": {
       "singular": {
         "masculine": {
@@ -6281,173 +6119,12 @@
       2,
       26,
       70,
-      309
-    ],
-    "noun_ids_plural": [
-      2,
-      70
-    ],
-    "sentences": [
-      "nie-mam",
-      "potrzebuje"
-    ],
-    "cefr": "A1"
-  },
-  {
-    "id": 39,
-    "adjective": "gruby",
-    "english": "thick",
-    "declensions": {
-      "singular": {
-        "masculine": {
-          "nominative": [
-            "gruby"
-          ],
-          "genitive": [
-            "grubego"
-          ],
-          "dative": [
-            "grubemu"
-          ],
-          "accusative": [
-            "grubego"
-          ],
-          "instrumental": [
-            "grubym"
-          ],
-          "locative": [
-            "grubym"
-          ],
-          "vocative": [
-            "gruby"
-          ]
-        },
-        "masculine_inanimate": {
-          "nominative": [
-            "gruby"
-          ],
-          "genitive": [
-            "grubego"
-          ],
-          "dative": [
-            "grubemu"
-          ],
-          "accusative": [
-            "gruby"
-          ],
-          "instrumental": [
-            "grubym"
-          ],
-          "locative": [
-            "grubym"
-          ],
-          "vocative": [
-            "gruby"
-          ]
-        },
-        "feminine": {
-          "nominative": [
-            "gruba"
-          ],
-          "genitive": [
-            "grubej"
-          ],
-          "dative": [
-            "grubej"
-          ],
-          "accusative": [
-            "grubą"
-          ],
-          "instrumental": [
-            "grubą"
-          ],
-          "locative": [
-            "grubej"
-          ],
-          "vocative": [
-            "gruba"
-          ]
-        },
-        "neuter": {
-          "nominative": [
-            "grube"
-          ],
-          "genitive": [
-            "grubego"
-          ],
-          "dative": [
-            "grubemu"
-          ],
-          "accusative": [
-            "grube"
-          ],
-          "instrumental": [
-            "grubym"
-          ],
-          "locative": [
-            "grubym"
-          ],
-          "vocative": [
-            "grube"
-          ]
-        }
-      },
-      "plural": {
-        "masculine_personal": {
-          "nominative": [
-            "grubi"
-          ],
-          "genitive": [
-            "grubych"
-          ],
-          "dative": [
-            "grubym"
-          ],
-          "accusative": [
-            "grubych"
-          ],
-          "instrumental": [
-            "grubymi"
-          ],
-          "locative": [
-            "grubych"
-          ],
-          "vocative": [
-            "grubi"
-          ]
-        },
-        "nonmasculine_personal": {
-          "nominative": [
-            "grube"
-          ],
-          "genitive": [
-            "grubych"
-          ],
-          "dative": [
-            "grubym"
-          ],
-          "accusative": [
-            "grube"
-          ],
-          "instrumental": [
-            "grubymi"
-          ],
-          "locative": [
-            "grubych"
-          ],
-          "vocative": [
-            "grube"
-          ]
-        }
-      }
-    },
-    "noun_ids": [
-      313,
-      70,
       309,
+      313,
       31
     ],
     "noun_ids_plural": [
+      2,
       70,
       31,
       309
@@ -6459,7 +6136,7 @@
     "cefr": "A1"
   },
   {
-    "id": 40,
+    "id": 38,
     "adjective": "chudy",
     "english": "thin",
     "declensions": {
@@ -6624,7 +6301,7 @@
     "cefr": "A1"
   },
   {
-    "id": 41,
+    "id": 39,
     "adjective": "ciężki",
     "english": "heavy",
     "declensions": {
@@ -6788,7 +6465,7 @@
     "cefr": "A1"
   },
   {
-    "id": 42,
+    "id": 40,
     "adjective": "lekki",
     "english": "light",
     "declensions": {
@@ -6952,7 +6629,7 @@
     "cefr": "A1"
   },
   {
-    "id": 43,
+    "id": 41,
     "adjective": "silny",
     "english": "strong",
     "declensions": {
@@ -7116,9 +6793,9 @@
     "cefr": "A1"
   },
   {
-    "id": 44,
+    "id": 42,
     "adjective": "szybki",
-    "english": "fast",
+    "english": "fast; quick",
     "declensions": {
       "singular": {
         "masculine": {
@@ -7282,173 +6959,9 @@
     "cefr": "A1"
   },
   {
-    "id": 45,
-    "adjective": "szybki",
-    "english": "quick",
-    "declensions": {
-      "singular": {
-        "masculine": {
-          "nominative": [
-            "szybki"
-          ],
-          "genitive": [
-            "szybkiego"
-          ],
-          "dative": [
-            "szybkiemu"
-          ],
-          "accusative": [
-            "szybkiego"
-          ],
-          "instrumental": [
-            "szybkim"
-          ],
-          "locative": [
-            "szybkim"
-          ],
-          "vocative": [
-            "szybki"
-          ]
-        },
-        "masculine_inanimate": {
-          "nominative": [
-            "szybki"
-          ],
-          "genitive": [
-            "szybkiego"
-          ],
-          "dative": [
-            "szybkiemu"
-          ],
-          "accusative": [
-            "szybki"
-          ],
-          "instrumental": [
-            "szybkim"
-          ],
-          "locative": [
-            "szybkim"
-          ],
-          "vocative": [
-            "szybki"
-          ]
-        },
-        "feminine": {
-          "nominative": [
-            "szybka"
-          ],
-          "genitive": [
-            "szybkiej"
-          ],
-          "dative": [
-            "szybkiej"
-          ],
-          "accusative": [
-            "szybką"
-          ],
-          "instrumental": [
-            "szybką"
-          ],
-          "locative": [
-            "szybkiej"
-          ],
-          "vocative": [
-            "szybka"
-          ]
-        },
-        "neuter": {
-          "nominative": [
-            "szybkie"
-          ],
-          "genitive": [
-            "szybkiego"
-          ],
-          "dative": [
-            "szybkiemu"
-          ],
-          "accusative": [
-            "szybkie"
-          ],
-          "instrumental": [
-            "szybkim"
-          ],
-          "locative": [
-            "szybkim"
-          ],
-          "vocative": [
-            "szybkie"
-          ]
-        }
-      },
-      "plural": {
-        "masculine_personal": {
-          "nominative": [
-            "szybcy"
-          ],
-          "genitive": [
-            "szybkich"
-          ],
-          "dative": [
-            "szybkim"
-          ],
-          "accusative": [
-            "szybkich"
-          ],
-          "instrumental": [
-            "szybkimi"
-          ],
-          "locative": [
-            "szybkich"
-          ],
-          "vocative": [
-            "szybcy"
-          ]
-        },
-        "nonmasculine_personal": {
-          "nominative": [
-            "szybkie"
-          ],
-          "genitive": [
-            "szybkich"
-          ],
-          "dative": [
-            "szybkim"
-          ],
-          "accusative": [
-            "szybkie"
-          ],
-          "instrumental": [
-            "szybkimi"
-          ],
-          "locative": [
-            "szybkich"
-          ],
-          "vocative": [
-            "szybkie"
-          ]
-        }
-      }
-    },
-    "noun_ids": [
-      33,
-      35,
-      37
-    ],
-    "noun_ids_plural": [
-      33,
-      35,
-      37
-    ],
-    "sentences": [
-      "nie-mam",
-      "potrzebuje"
-    ],
-    "cefr": "A1"
-  },
-  {
-    "id": 46,
+    "id": 43,
     "adjective": "wolny",
-    "english": "slow",
+    "english": "slow; free",
     "declensions": {
       "singular": {
         "masculine": {
@@ -7596,12 +7109,19 @@
     "noun_ids": [
       3,
       33,
-      229
+      229,
+      57,
+      440,
+      326,
+      97
     ],
     "noun_ids_plural": [
       3,
       33,
-      229
+      229,
+      57,
+      440,
+      97
     ],
     "sentences": [
       "nie-mam",
@@ -7610,7 +7130,7 @@
     "cefr": "A1"
   },
   {
-    "id": 47,
+    "id": 44,
     "adjective": "ciasny",
     "english": "tight",
     "declensions": {
@@ -7775,7 +7295,7 @@
     "cefr": "A1"
   },
   {
-    "id": 48,
+    "id": 45,
     "adjective": "pełny",
     "english": "full",
     "declensions": {
@@ -7940,7 +7460,7 @@
     "cefr": "A1"
   },
   {
-    "id": 49,
+    "id": 46,
     "adjective": "czysty",
     "english": "clean",
     "declensions": {
@@ -8106,7 +7626,7 @@
     "cefr": "A1"
   },
   {
-    "id": 50,
+    "id": 47,
     "adjective": "brudny",
     "english": "dirty",
     "declensions": {
@@ -8272,7 +7792,7 @@
     "cefr": "A1"
   },
   {
-    "id": 51,
+    "id": 48,
     "adjective": "suchy",
     "english": "dry",
     "declensions": {
@@ -8436,7 +7956,7 @@
     "cefr": "A1"
   },
   {
-    "id": 52,
+    "id": 49,
     "adjective": "otwarty",
     "english": "open",
     "declensions": {
@@ -8602,7 +8122,7 @@
     "cefr": "A1"
   },
   {
-    "id": 53,
+    "id": 50,
     "adjective": "zamknięty",
     "english": "closed",
     "declensions": {
@@ -8768,7 +8288,7 @@
     "cefr": "A1"
   },
   {
-    "id": 54,
+    "id": 51,
     "adjective": "zepsuty",
     "english": "broken",
     "declensions": {
@@ -8936,7 +8456,7 @@
     "cefr": "A1"
   },
   {
-    "id": 55,
+    "id": 52,
     "adjective": "ciemny",
     "english": "dark",
     "declensions": {
@@ -9101,7 +8621,7 @@
     "cefr": "A1"
   },
   {
-    "id": 56,
+    "id": 53,
     "adjective": "jasny",
     "english": "bright",
     "declensions": {
@@ -9266,7 +8786,7 @@
     "cefr": "A1"
   },
   {
-    "id": 57,
+    "id": 54,
     "adjective": "pusty",
     "english": "blank",
     "declensions": {
@@ -9434,7 +8954,7 @@
     "cefr": "A1"
   },
   {
-    "id": 58,
+    "id": 55,
     "adjective": "miły",
     "english": "nice",
     "declensions": {
@@ -9602,9 +9122,9 @@
     "cefr": "A1"
   },
   {
-    "id": 59,
+    "id": 56,
     "adjective": "szczęśliwy",
-    "english": "happy",
+    "english": "happy; lucky",
     "declensions": {
       "singular": {
         "masculine": {
@@ -9753,174 +9273,16 @@
       86,
       63,
       61,
-      26
-    ],
-    "noun_ids_plural": [
-      86,
-      63,
-      61,
-      26
-    ],
-    "sentences": [
-      "nie-mam",
-      "potrzebuje"
-    ],
-    "cefr": "A1"
-  },
-  {
-    "id": 60,
-    "adjective": "szczęśliwy",
-    "english": "lucky",
-    "declensions": {
-      "singular": {
-        "masculine": {
-          "nominative": [
-            "szczęśliwy"
-          ],
-          "genitive": [
-            "szczęśliwego"
-          ],
-          "dative": [
-            "szczęśliwemu"
-          ],
-          "accusative": [
-            "szczęśliwego"
-          ],
-          "instrumental": [
-            "szczęśliwym"
-          ],
-          "locative": [
-            "szczęśliwym"
-          ],
-          "vocative": [
-            "szczęśliwy"
-          ]
-        },
-        "masculine_inanimate": {
-          "nominative": [
-            "szczęśliwy"
-          ],
-          "genitive": [
-            "szczęśliwego"
-          ],
-          "dative": [
-            "szczęśliwemu"
-          ],
-          "accusative": [
-            "szczęśliwy"
-          ],
-          "instrumental": [
-            "szczęśliwym"
-          ],
-          "locative": [
-            "szczęśliwym"
-          ],
-          "vocative": [
-            "szczęśliwy"
-          ]
-        },
-        "feminine": {
-          "nominative": [
-            "szczęśliwa"
-          ],
-          "genitive": [
-            "szczęśliwej"
-          ],
-          "dative": [
-            "szczęśliwej"
-          ],
-          "accusative": [
-            "szczęśliwą"
-          ],
-          "instrumental": [
-            "szczęśliwą"
-          ],
-          "locative": [
-            "szczęśliwej"
-          ],
-          "vocative": [
-            "szczęśliwa"
-          ]
-        },
-        "neuter": {
-          "nominative": [
-            "szczęśliwe"
-          ],
-          "genitive": [
-            "szczęśliwego"
-          ],
-          "dative": [
-            "szczęśliwemu"
-          ],
-          "accusative": [
-            "szczęśliwe"
-          ],
-          "instrumental": [
-            "szczęśliwym"
-          ],
-          "locative": [
-            "szczęśliwym"
-          ],
-          "vocative": [
-            "szczęśliwe"
-          ]
-        }
-      },
-      "plural": {
-        "masculine_personal": {
-          "nominative": [
-            "szczęśliwi"
-          ],
-          "genitive": [
-            "szczęśliwych"
-          ],
-          "dative": [
-            "szczęśliwym"
-          ],
-          "accusative": [
-            "szczęśliwych"
-          ],
-          "instrumental": [
-            "szczęśliwymi"
-          ],
-          "locative": [
-            "szczęśliwych"
-          ],
-          "vocative": [
-            "szczęśliwi"
-          ]
-        },
-        "nonmasculine_personal": {
-          "nominative": [
-            "szczęśliwe"
-          ],
-          "genitive": [
-            "szczęśliwych"
-          ],
-          "dative": [
-            "szczęśliwym"
-          ],
-          "accusative": [
-            "szczęśliwe"
-          ],
-          "instrumental": [
-            "szczęśliwymi"
-          ],
-          "locative": [
-            "szczęśliwych"
-          ],
-          "vocative": [
-            "szczęśliwe"
-          ]
-        }
-      }
-    },
-    "noun_ids": [
+      26,
       25,
       213,
       57
     ],
     "noun_ids_plural": [
+      86,
+      63,
+      61,
+      26,
       25,
       213
     ],
@@ -9931,7 +9293,7 @@
     "cefr": "A1"
   },
   {
-    "id": 61,
+    "id": 57,
     "adjective": "smutny",
     "english": "sad",
     "declensions": {
@@ -10096,9 +9458,9 @@
     "cefr": "A1"
   },
   {
-    "id": 62,
+    "id": 58,
     "adjective": "zły",
-    "english": "angry",
+    "english": "angry; bad; wrong",
     "declensions": {
       "singular": {
         "masculine": {
@@ -10248,342 +9610,25 @@
       16,
       15,
       18,
-      626
-    ],
-    "noun_ids_plural": [
-      4,
-      16,
-      15,
-      18
-    ],
-    "sentences": [
-      "nie-mam",
-      "potrzebuje"
-    ],
-    "cefr": "A1"
-  },
-  {
-    "id": 63,
-    "adjective": "zły",
-    "english": "bad",
-    "declensions": {
-      "singular": {
-        "masculine": {
-          "nominative": [
-            "zły"
-          ],
-          "genitive": [
-            "złego"
-          ],
-          "dative": [
-            "złemu"
-          ],
-          "accusative": [
-            "złego"
-          ],
-          "instrumental": [
-            "złym"
-          ],
-          "locative": [
-            "złym"
-          ],
-          "vocative": [
-            "zły"
-          ]
-        },
-        "masculine_inanimate": {
-          "nominative": [
-            "zły"
-          ],
-          "genitive": [
-            "złego"
-          ],
-          "dative": [
-            "złemu"
-          ],
-          "accusative": [
-            "zły"
-          ],
-          "instrumental": [
-            "złym"
-          ],
-          "locative": [
-            "złym"
-          ],
-          "vocative": [
-            "zły"
-          ]
-        },
-        "feminine": {
-          "nominative": [
-            "zła"
-          ],
-          "genitive": [
-            "złej"
-          ],
-          "dative": [
-            "złej"
-          ],
-          "accusative": [
-            "złą"
-          ],
-          "instrumental": [
-            "złą"
-          ],
-          "locative": [
-            "złej"
-          ],
-          "vocative": [
-            "zła"
-          ]
-        },
-        "neuter": {
-          "nominative": [
-            "złe"
-          ],
-          "genitive": [
-            "złego"
-          ],
-          "dative": [
-            "złemu"
-          ],
-          "accusative": [
-            "złe"
-          ],
-          "instrumental": [
-            "złym"
-          ],
-          "locative": [
-            "złym"
-          ],
-          "vocative": [
-            "złe"
-          ]
-        }
-      },
-      "plural": {
-        "masculine_personal": {
-          "nominative": [
-            "źli"
-          ],
-          "genitive": [
-            "złych"
-          ],
-          "dative": [
-            "złym"
-          ],
-          "accusative": [
-            "złych"
-          ],
-          "instrumental": [
-            "złymi"
-          ],
-          "locative": [
-            "złych"
-          ],
-          "vocative": [
-            "źli"
-          ]
-        },
-        "nonmasculine_personal": {
-          "nominative": [
-            "złe"
-          ],
-          "genitive": [
-            "złych"
-          ],
-          "dative": [
-            "złym"
-          ],
-          "accusative": [
-            "złe"
-          ],
-          "instrumental": [
-            "złymi"
-          ],
-          "locative": [
-            "złych"
-          ],
-          "vocative": [
-            "złe"
-          ]
-        }
-      }
-    },
-    "noun_ids": [
+      626,
       353,
       166,
       57,
       416,
-      626
-    ],
-    "noun_ids_plural": [
-      353,
-      57,
-      626,
-      97
-    ],
-    "sentences": [
-      "nie-mam",
-      "potrzebuje"
-    ],
-    "cefr": "A1"
-  },
-  {
-    "id": 64,
-    "adjective": "zły",
-    "english": "wrong",
-    "declensions": {
-      "singular": {
-        "masculine": {
-          "nominative": [
-            "zły"
-          ],
-          "genitive": [
-            "złego"
-          ],
-          "dative": [
-            "złemu"
-          ],
-          "accusative": [
-            "złego"
-          ],
-          "instrumental": [
-            "złym"
-          ],
-          "locative": [
-            "złym"
-          ],
-          "vocative": [
-            "zły"
-          ]
-        },
-        "masculine_inanimate": {
-          "nominative": [
-            "zły"
-          ],
-          "genitive": [
-            "złego"
-          ],
-          "dative": [
-            "złemu"
-          ],
-          "accusative": [
-            "zły"
-          ],
-          "instrumental": [
-            "złym"
-          ],
-          "locative": [
-            "złym"
-          ],
-          "vocative": [
-            "zły"
-          ]
-        },
-        "feminine": {
-          "nominative": [
-            "zła"
-          ],
-          "genitive": [
-            "złej"
-          ],
-          "dative": [
-            "złej"
-          ],
-          "accusative": [
-            "złą"
-          ],
-          "instrumental": [
-            "złą"
-          ],
-          "locative": [
-            "złej"
-          ],
-          "vocative": [
-            "zła"
-          ]
-        },
-        "neuter": {
-          "nominative": [
-            "złe"
-          ],
-          "genitive": [
-            "złego"
-          ],
-          "dative": [
-            "złemu"
-          ],
-          "accusative": [
-            "złe"
-          ],
-          "instrumental": [
-            "złym"
-          ],
-          "locative": [
-            "złym"
-          ],
-          "vocative": [
-            "złe"
-          ]
-        }
-      },
-      "plural": {
-        "masculine_personal": {
-          "nominative": [
-            "źli"
-          ],
-          "genitive": [
-            "złych"
-          ],
-          "dative": [
-            "złym"
-          ],
-          "accusative": [
-            "złych"
-          ],
-          "instrumental": [
-            "złymi"
-          ],
-          "locative": [
-            "złych"
-          ],
-          "vocative": [
-            "źli"
-          ]
-        },
-        "nonmasculine_personal": {
-          "nominative": [
-            "złe"
-          ],
-          "genitive": [
-            "złych"
-          ],
-          "dative": [
-            "złym"
-          ],
-          "accusative": [
-            "złe"
-          ],
-          "instrumental": [
-            "złymi"
-          ],
-          "locative": [
-            "złych"
-          ],
-          "vocative": [
-            "złe"
-          ]
-        }
-      }
-    },
-    "noun_ids": [
       82,
       372,
       374,
       365
     ],
     "noun_ids_plural": [
+      4,
+      16,
+      15,
+      18,
+      353,
+      57,
+      626,
+      97,
       82,
       374,
       365
@@ -10595,7 +9640,7 @@
     "cefr": "A1"
   },
   {
-    "id": 65,
+    "id": 59,
     "adjective": "piękny",
     "english": "beautiful",
     "declensions": {
@@ -10762,7 +9807,7 @@
     "cefr": "A1"
   },
   {
-    "id": 66,
+    "id": 60,
     "adjective": "brzydki",
     "english": "ugly",
     "declensions": {
@@ -10927,7 +9972,7 @@
     "cefr": "A1"
   },
   {
-    "id": 67,
+    "id": 61,
     "adjective": "przystojny",
     "english": "handsome",
     "declensions": {
@@ -11093,9 +10138,9 @@
     "cefr": "A1"
   },
   {
-    "id": 68,
+    "id": 62,
     "adjective": "uroczy",
-    "english": "cute",
+    "english": "cute; lovely",
     "declensions": {
       "singular": {
         "masculine": {
@@ -11258,171 +10303,7 @@
     "cefr": "A1"
   },
   {
-    "id": 69,
-    "adjective": "uroczy",
-    "english": "lovely",
-    "declensions": {
-      "singular": {
-        "masculine": {
-          "nominative": [
-            "uroczy"
-          ],
-          "genitive": [
-            "uroczego"
-          ],
-          "dative": [
-            "uroczemu"
-          ],
-          "accusative": [
-            "uroczego"
-          ],
-          "instrumental": [
-            "uroczym"
-          ],
-          "locative": [
-            "uroczym"
-          ],
-          "vocative": [
-            "uroczy"
-          ]
-        },
-        "masculine_inanimate": {
-          "nominative": [
-            "uroczy"
-          ],
-          "genitive": [
-            "uroczego"
-          ],
-          "dative": [
-            "uroczemu"
-          ],
-          "accusative": [
-            "uroczy"
-          ],
-          "instrumental": [
-            "uroczym"
-          ],
-          "locative": [
-            "uroczym"
-          ],
-          "vocative": [
-            "uroczy"
-          ]
-        },
-        "feminine": {
-          "nominative": [
-            "urocza"
-          ],
-          "genitive": [
-            "uroczej"
-          ],
-          "dative": [
-            "uroczej"
-          ],
-          "accusative": [
-            "uroczą"
-          ],
-          "instrumental": [
-            "uroczą"
-          ],
-          "locative": [
-            "uroczej"
-          ],
-          "vocative": [
-            "urocza"
-          ]
-        },
-        "neuter": {
-          "nominative": [
-            "urocze"
-          ],
-          "genitive": [
-            "uroczego"
-          ],
-          "dative": [
-            "uroczemu"
-          ],
-          "accusative": [
-            "urocze"
-          ],
-          "instrumental": [
-            "uroczym"
-          ],
-          "locative": [
-            "uroczym"
-          ],
-          "vocative": [
-            "urocze"
-          ]
-        }
-      },
-      "plural": {
-        "masculine_personal": {
-          "nominative": [
-            "uroczy"
-          ],
-          "genitive": [
-            "uroczych"
-          ],
-          "dative": [
-            "uroczym"
-          ],
-          "accusative": [
-            "uroczych"
-          ],
-          "instrumental": [
-            "uroczymi"
-          ],
-          "locative": [
-            "uroczych"
-          ],
-          "vocative": [
-            "uroczy"
-          ]
-        },
-        "nonmasculine_personal": {
-          "nominative": [
-            "urocze"
-          ],
-          "genitive": [
-            "uroczych"
-          ],
-          "dative": [
-            "uroczym"
-          ],
-          "accusative": [
-            "urocze"
-          ],
-          "instrumental": [
-            "uroczymi"
-          ],
-          "locative": [
-            "uroczych"
-          ],
-          "vocative": [
-            "urocze"
-          ]
-        }
-      }
-    },
-    "noun_ids": [
-      86,
-      155,
-      2
-    ],
-    "noun_ids_plural": [
-      86,
-      155,
-      2
-    ],
-    "sentences": [
-      "nie-mam",
-      "potrzebuje"
-    ],
-    "cefr": "A1"
-  },
-  {
-    "id": 70,
+    "id": 63,
     "adjective": "zabawny",
     "english": "funny",
     "declensions": {
@@ -11588,7 +10469,7 @@
     "cefr": "A1"
   },
   {
-    "id": 71,
+    "id": 64,
     "adjective": "przyjazny",
     "english": "friendly",
     "declensions": {
@@ -11756,7 +10637,7 @@
     "cefr": "A1"
   },
   {
-    "id": 72,
+    "id": 65,
     "adjective": "niegrzeczny",
     "english": "rude",
     "declensions": {
@@ -11922,7 +10803,7 @@
     "cefr": "A1"
   },
   {
-    "id": 73,
+    "id": 66,
     "adjective": "ostrożny",
     "english": "careful",
     "declensions": {
@@ -12088,7 +10969,7 @@
     "cefr": "A1"
   },
   {
-    "id": 74,
+    "id": 67,
     "adjective": "sprytny",
     "english": "clever",
     "declensions": {
@@ -12253,7 +11134,7 @@
     "cefr": "A1"
   },
   {
-    "id": 75,
+    "id": 68,
     "adjective": "inteligentny",
     "english": "smart",
     "declensions": {
@@ -12419,7 +11300,7 @@
     "cefr": "A1"
   },
   {
-    "id": 76,
+    "id": 69,
     "adjective": "nieśmiały",
     "english": "shy",
     "declensions": {
@@ -12585,7 +11466,7 @@
     "cefr": "A1"
   },
   {
-    "id": 77,
+    "id": 70,
     "adjective": "leniwy",
     "english": "lazy",
     "declensions": {
@@ -12751,7 +11632,7 @@
     "cefr": "A1"
   },
   {
-    "id": 78,
+    "id": 71,
     "adjective": "zajęty",
     "english": "busy",
     "declensions": {
@@ -12918,172 +11799,7 @@
     "cefr": "A1"
   },
   {
-    "id": 79,
-    "adjective": "wolny",
-    "english": "free",
-    "declensions": {
-      "singular": {
-        "masculine": {
-          "nominative": [
-            "wolny"
-          ],
-          "genitive": [
-            "wolnego"
-          ],
-          "dative": [
-            "wolnemu"
-          ],
-          "accusative": [
-            "wolnego"
-          ],
-          "instrumental": [
-            "wolnym"
-          ],
-          "locative": [
-            "wolnym"
-          ],
-          "vocative": [
-            "wolny"
-          ]
-        },
-        "masculine_inanimate": {
-          "nominative": [
-            "wolny"
-          ],
-          "genitive": [
-            "wolnego"
-          ],
-          "dative": [
-            "wolnemu"
-          ],
-          "accusative": [
-            "wolny"
-          ],
-          "instrumental": [
-            "wolnym"
-          ],
-          "locative": [
-            "wolnym"
-          ],
-          "vocative": [
-            "wolny"
-          ]
-        },
-        "feminine": {
-          "nominative": [
-            "wolna"
-          ],
-          "genitive": [
-            "wolnej"
-          ],
-          "dative": [
-            "wolnej"
-          ],
-          "accusative": [
-            "wolną"
-          ],
-          "instrumental": [
-            "wolną"
-          ],
-          "locative": [
-            "wolnej"
-          ],
-          "vocative": [
-            "wolna"
-          ]
-        },
-        "neuter": {
-          "nominative": [
-            "wolne"
-          ],
-          "genitive": [
-            "wolnego"
-          ],
-          "dative": [
-            "wolnemu"
-          ],
-          "accusative": [
-            "wolne"
-          ],
-          "instrumental": [
-            "wolnym"
-          ],
-          "locative": [
-            "wolnym"
-          ],
-          "vocative": [
-            "wolne"
-          ]
-        }
-      },
-      "plural": {
-        "masculine_personal": {
-          "nominative": [
-            "wolni"
-          ],
-          "genitive": [
-            "wolnych"
-          ],
-          "dative": [
-            "wolnym"
-          ],
-          "accusative": [
-            "wolnych"
-          ],
-          "instrumental": [
-            "wolnymi"
-          ],
-          "locative": [
-            "wolnych"
-          ],
-          "vocative": [
-            "wolni"
-          ]
-        },
-        "nonmasculine_personal": {
-          "nominative": [
-            "wolne"
-          ],
-          "genitive": [
-            "wolnych"
-          ],
-          "dative": [
-            "wolnym"
-          ],
-          "accusative": [
-            "wolne"
-          ],
-          "instrumental": [
-            "wolnymi"
-          ],
-          "locative": [
-            "wolnych"
-          ],
-          "vocative": [
-            "wolne"
-          ]
-        }
-      }
-    },
-    "noun_ids": [
-      57,
-      440,
-      326,
-      97
-    ],
-    "noun_ids_plural": [
-      57,
-      440,
-      97
-    ],
-    "sentences": [
-      "nie-mam",
-      "potrzebuje"
-    ],
-    "cefr": "A1"
-  },
-  {
-    "id": 80,
+    "id": 72,
     "adjective": "gotowy",
     "english": "ready",
     "declensions": {
@@ -13248,7 +11964,7 @@
     "cefr": "A1"
   },
   {
-    "id": 81,
+    "id": 73,
     "adjective": "pewny",
     "english": "sure",
     "declensions": {
@@ -13413,7 +12129,7 @@
     "cefr": "A1"
   },
   {
-    "id": 82,
+    "id": 74,
     "adjective": "głodny",
     "english": "hungry",
     "declensions": {
@@ -13581,7 +12297,7 @@
     "cefr": "A1"
   },
   {
-    "id": 83,
+    "id": 75,
     "adjective": "spragniony",
     "english": "thirsty",
     "declensions": {
@@ -13746,7 +12462,7 @@
     "cefr": "A1"
   },
   {
-    "id": 84,
+    "id": 76,
     "adjective": "zmęczony",
     "english": "tired",
     "declensions": {
@@ -13913,7 +12629,7 @@
     "cefr": "A1"
   },
   {
-    "id": 85,
+    "id": 77,
     "adjective": "chory",
     "english": "sick",
     "declensions": {
@@ -14080,7 +12796,7 @@
     "cefr": "A1"
   },
   {
-    "id": 86,
+    "id": 78,
     "adjective": "zdrowy",
     "english": "healthy",
     "declensions": {
@@ -14247,7 +12963,7 @@
     "cefr": "A1"
   },
   {
-    "id": 87,
+    "id": 79,
     "adjective": "samotny",
     "english": "lonely",
     "declensions": {
@@ -14412,7 +13128,7 @@
     "cefr": "A1"
   },
   {
-    "id": 88,
+    "id": 80,
     "adjective": "zainteresowany",
     "english": "interested",
     "declensions": {
@@ -14577,7 +13293,7 @@
     "cefr": "A1"
   },
   {
-    "id": 89,
+    "id": 81,
     "adjective": "biedny",
     "english": "poor",
     "declensions": {
@@ -14743,7 +13459,7 @@
     "cefr": "A1"
   },
   {
-    "id": 90,
+    "id": 82,
     "adjective": "bogaty",
     "english": "rich",
     "declensions": {
@@ -14908,7 +13624,7 @@
     "cefr": "A1"
   },
   {
-    "id": 91,
+    "id": 83,
     "adjective": "surowy",
     "english": "strict",
     "declensions": {
@@ -15074,7 +13790,7 @@
     "cefr": "A1"
   },
   {
-    "id": 92,
+    "id": 84,
     "adjective": "żonaty",
     "english": "married",
     "declensions": {
@@ -15240,7 +13956,7 @@
     "cefr": "A1"
   },
   {
-    "id": 93,
+    "id": 85,
     "adjective": "świetny",
     "english": "great",
     "declensions": {
@@ -15407,9 +14123,9 @@
     "cefr": "A1"
   },
   {
-    "id": 94,
+    "id": 86,
     "adjective": "doskonały",
-    "english": "excellent",
+    "english": "excellent; perfect",
     "declensions": {
       "singular": {
         "masculine": {
@@ -15558,173 +14274,15 @@
       416,
       353,
       70,
-      576
-    ],
-    "noun_ids_plural": [
-      353,
-      70,
-      576
-    ],
-    "sentences": [
-      "nie-mam",
-      "potrzebuje"
-    ],
-    "cefr": "A1"
-  },
-  {
-    "id": 95,
-    "adjective": "doskonały",
-    "english": "perfect",
-    "declensions": {
-      "singular": {
-        "masculine": {
-          "nominative": [
-            "doskonały"
-          ],
-          "genitive": [
-            "doskonałego"
-          ],
-          "dative": [
-            "doskonałemu"
-          ],
-          "accusative": [
-            "doskonałego"
-          ],
-          "instrumental": [
-            "doskonałym"
-          ],
-          "locative": [
-            "doskonałym"
-          ],
-          "vocative": [
-            "doskonały"
-          ]
-        },
-        "masculine_inanimate": {
-          "nominative": [
-            "doskonały"
-          ],
-          "genitive": [
-            "doskonałego"
-          ],
-          "dative": [
-            "doskonałemu"
-          ],
-          "accusative": [
-            "doskonały"
-          ],
-          "instrumental": [
-            "doskonałym"
-          ],
-          "locative": [
-            "doskonałym"
-          ],
-          "vocative": [
-            "doskonały"
-          ]
-        },
-        "feminine": {
-          "nominative": [
-            "doskonała"
-          ],
-          "genitive": [
-            "doskonałej"
-          ],
-          "dative": [
-            "doskonałej"
-          ],
-          "accusative": [
-            "doskonałą"
-          ],
-          "instrumental": [
-            "doskonałą"
-          ],
-          "locative": [
-            "doskonałej"
-          ],
-          "vocative": [
-            "doskonała"
-          ]
-        },
-        "neuter": {
-          "nominative": [
-            "doskonałe"
-          ],
-          "genitive": [
-            "doskonałego"
-          ],
-          "dative": [
-            "doskonałemu"
-          ],
-          "accusative": [
-            "doskonałe"
-          ],
-          "instrumental": [
-            "doskonałym"
-          ],
-          "locative": [
-            "doskonałym"
-          ],
-          "vocative": [
-            "doskonałe"
-          ]
-        }
-      },
-      "plural": {
-        "masculine_personal": {
-          "nominative": [
-            "doskonali"
-          ],
-          "genitive": [
-            "doskonałych"
-          ],
-          "dative": [
-            "doskonałym"
-          ],
-          "accusative": [
-            "doskonałych"
-          ],
-          "instrumental": [
-            "doskonałymi"
-          ],
-          "locative": [
-            "doskonałych"
-          ],
-          "vocative": [
-            "doskonali"
-          ]
-        },
-        "nonmasculine_personal": {
-          "nominative": [
-            "doskonałe"
-          ],
-          "genitive": [
-            "doskonałych"
-          ],
-          "dative": [
-            "doskonałym"
-          ],
-          "accusative": [
-            "doskonałe"
-          ],
-          "instrumental": [
-            "doskonałymi"
-          ],
-          "locative": [
-            "doskonałych"
-          ],
-          "vocative": [
-            "doskonałe"
-          ]
-        }
-      }
-    },
-    "noun_ids": [
+      576,
       449,
       492,
       166
     ],
     "noun_ids_plural": [
+      353,
+      70,
+      576,
       492,
       97
     ],
@@ -15735,7 +14293,7 @@
     "cefr": "A1"
   },
   {
-    "id": 96,
+    "id": 87,
     "adjective": "idealny",
     "english": "ideal",
     "declensions": {
@@ -15900,7 +14458,7 @@
     "cefr": "A1"
   },
   {
-    "id": 97,
+    "id": 88,
     "adjective": "niesamowity",
     "english": "amazing",
     "declensions": {
@@ -16065,7 +14623,7 @@
     "cefr": "A1"
   },
   {
-    "id": 98,
+    "id": 89,
     "adjective": "fantastyczny",
     "english": "fantastic",
     "declensions": {
@@ -16230,7 +14788,7 @@
     "cefr": "A1"
   },
   {
-    "id": 99,
+    "id": 90,
     "adjective": "cudowny",
     "english": "wonderful",
     "declensions": {
@@ -16395,7 +14953,7 @@
     "cefr": "A1"
   },
   {
-    "id": 100,
+    "id": 91,
     "adjective": "okropny",
     "english": "terrible",
     "declensions": {
@@ -16560,7 +15118,7 @@
     "cefr": "A1"
   },
   {
-    "id": 101,
+    "id": 92,
     "adjective": "ważny",
     "english": "important",
     "declensions": {
@@ -16726,7 +15284,7 @@
     "cefr": "A1"
   },
   {
-    "id": 102,
+    "id": 93,
     "adjective": "słynny",
     "english": "famous",
     "declensions": {
@@ -16893,7 +15451,7 @@
     "cefr": "A1"
   },
   {
-    "id": 103,
+    "id": 94,
     "adjective": "popularny",
     "english": "popular",
     "declensions": {
@@ -17060,9 +15618,9 @@
     "cefr": "A1"
   },
   {
-    "id": 104,
+    "id": 95,
     "adjective": "prawdziwy",
-    "english": "real",
+    "english": "real; true",
     "declensions": {
       "singular": {
         "masculine": {
@@ -17211,174 +15769,14 @@
       10,
       267,
       398,
-      419
+      419,
+      82,
+      469
     ],
     "noun_ids_plural": [
       10,
-      398
-    ],
-    "sentences": [
-      "nie-mam",
-      "potrzebuje"
-    ],
-    "cefr": "A1"
-  },
-  {
-    "id": 105,
-    "adjective": "prawdziwy",
-    "english": "true",
-    "declensions": {
-      "singular": {
-        "masculine": {
-          "nominative": [
-            "prawdziwy"
-          ],
-          "genitive": [
-            "prawdziwego"
-          ],
-          "dative": [
-            "prawdziwemu"
-          ],
-          "accusative": [
-            "prawdziwego"
-          ],
-          "instrumental": [
-            "prawdziwym"
-          ],
-          "locative": [
-            "prawdziwym"
-          ],
-          "vocative": [
-            "prawdziwy"
-          ]
-        },
-        "masculine_inanimate": {
-          "nominative": [
-            "prawdziwy"
-          ],
-          "genitive": [
-            "prawdziwego"
-          ],
-          "dative": [
-            "prawdziwemu"
-          ],
-          "accusative": [
-            "prawdziwy"
-          ],
-          "instrumental": [
-            "prawdziwym"
-          ],
-          "locative": [
-            "prawdziwym"
-          ],
-          "vocative": [
-            "prawdziwy"
-          ]
-        },
-        "feminine": {
-          "nominative": [
-            "prawdziwa"
-          ],
-          "genitive": [
-            "prawdziwej"
-          ],
-          "dative": [
-            "prawdziwej"
-          ],
-          "accusative": [
-            "prawdziwą"
-          ],
-          "instrumental": [
-            "prawdziwą"
-          ],
-          "locative": [
-            "prawdziwej"
-          ],
-          "vocative": [
-            "prawdziwa"
-          ]
-        },
-        "neuter": {
-          "nominative": [
-            "prawdziwe"
-          ],
-          "genitive": [
-            "prawdziwego"
-          ],
-          "dative": [
-            "prawdziwemu"
-          ],
-          "accusative": [
-            "prawdziwe"
-          ],
-          "instrumental": [
-            "prawdziwym"
-          ],
-          "locative": [
-            "prawdziwym"
-          ],
-          "vocative": [
-            "prawdziwe"
-          ]
-        }
-      },
-      "plural": {
-        "masculine_personal": {
-          "nominative": [
-            "prawdziwi"
-          ],
-          "genitive": [
-            "prawdziwych"
-          ],
-          "dative": [
-            "prawdziwym"
-          ],
-          "accusative": [
-            "prawdziwych"
-          ],
-          "instrumental": [
-            "prawdziwymi"
-          ],
-          "locative": [
-            "prawdziwych"
-          ],
-          "vocative": [
-            "prawdziwi"
-          ]
-        },
-        "nonmasculine_personal": {
-          "nominative": [
-            "prawdziwe"
-          ],
-          "genitive": [
-            "prawdziwych"
-          ],
-          "dative": [
-            "prawdziwym"
-          ],
-          "accusative": [
-            "prawdziwe"
-          ],
-          "instrumental": [
-            "prawdziwymi"
-          ],
-          "locative": [
-            "prawdziwych"
-          ],
-          "vocative": [
-            "prawdziwe"
-          ]
-        }
-      }
-    },
-    "noun_ids": [
-      82,
       398,
-      469
-    ],
-    "noun_ids_plural": [
       82,
-      398,
       469
     ],
     "sentences": [
@@ -17388,7 +15786,7 @@
     "cefr": "A1"
   },
   {
-    "id": 106,
+    "id": 96,
     "adjective": "fałszywy",
     "english": "false",
     "declensions": {
@@ -17553,7 +15951,7 @@
     "cefr": "A1"
   },
   {
-    "id": 107,
+    "id": 97,
     "adjective": "poprawny",
     "english": "correct",
     "declensions": {
@@ -17719,9 +16117,9 @@
     "cefr": "A1"
   },
   {
-    "id": 108,
+    "id": 98,
     "adjective": "inny",
-    "english": "different",
+    "english": "different; other",
     "declensions": {
       "singular": {
         "masculine": {
@@ -17887,171 +16285,7 @@
     "cefr": "A1"
   },
   {
-    "id": 109,
-    "adjective": "inny",
-    "english": "other",
-    "declensions": {
-      "singular": {
-        "masculine": {
-          "nominative": [
-            "inny"
-          ],
-          "genitive": [
-            "innego"
-          ],
-          "dative": [
-            "innemu"
-          ],
-          "accusative": [
-            "innego"
-          ],
-          "instrumental": [
-            "innym"
-          ],
-          "locative": [
-            "innym"
-          ],
-          "vocative": [
-            "inny"
-          ]
-        },
-        "masculine_inanimate": {
-          "nominative": [
-            "inny"
-          ],
-          "genitive": [
-            "innego"
-          ],
-          "dative": [
-            "innemu"
-          ],
-          "accusative": [
-            "inny"
-          ],
-          "instrumental": [
-            "innym"
-          ],
-          "locative": [
-            "innym"
-          ],
-          "vocative": [
-            "inny"
-          ]
-        },
-        "feminine": {
-          "nominative": [
-            "inna"
-          ],
-          "genitive": [
-            "innej"
-          ],
-          "dative": [
-            "innej"
-          ],
-          "accusative": [
-            "inną"
-          ],
-          "instrumental": [
-            "inną"
-          ],
-          "locative": [
-            "innej"
-          ],
-          "vocative": [
-            "inna"
-          ]
-        },
-        "neuter": {
-          "nominative": [
-            "inne"
-          ],
-          "genitive": [
-            "innego"
-          ],
-          "dative": [
-            "innemu"
-          ],
-          "accusative": [
-            "inne"
-          ],
-          "instrumental": [
-            "innym"
-          ],
-          "locative": [
-            "innym"
-          ],
-          "vocative": [
-            "inne"
-          ]
-        }
-      },
-      "plural": {
-        "masculine_personal": {
-          "nominative": [
-            "inni"
-          ],
-          "genitive": [
-            "innych"
-          ],
-          "dative": [
-            "innym"
-          ],
-          "accusative": [
-            "innych"
-          ],
-          "instrumental": [
-            "innymi"
-          ],
-          "locative": [
-            "innych"
-          ],
-          "vocative": [
-            "inni"
-          ]
-        },
-        "nonmasculine_personal": {
-          "nominative": [
-            "inne"
-          ],
-          "genitive": [
-            "innych"
-          ],
-          "dative": [
-            "innym"
-          ],
-          "accusative": [
-            "inne"
-          ],
-          "instrumental": [
-            "innymi"
-          ],
-          "locative": [
-            "innych"
-          ],
-          "vocative": [
-            "inne"
-          ]
-        }
-      }
-    },
-    "noun_ids": [
-      55,
-      226,
-      370
-    ],
-    "noun_ids_plural": [
-      55,
-      226,
-      370
-    ],
-    "sentences": [
-      "nie-mam",
-      "potrzebuje"
-    ],
-    "cefr": "A1"
-  },
-  {
-    "id": 110,
+    "id": 99,
     "adjective": "dziwny",
     "english": "strange",
     "declensions": {
@@ -18219,7 +16453,7 @@
     "cefr": "A1"
   },
   {
-    "id": 111,
+    "id": 100,
     "adjective": "powszechny",
     "english": "common",
     "declensions": {
@@ -18385,7 +16619,7 @@
     "cefr": "A1"
   },
   {
-    "id": 112,
+    "id": 101,
     "adjective": "kompletny",
     "english": "complete",
     "declensions": {
@@ -18548,7 +16782,7 @@
     "cefr": "A1"
   },
   {
-    "id": 113,
+    "id": 102,
     "adjective": "możliwy",
     "english": "possible",
     "declensions": {
@@ -18711,7 +16945,7 @@
     "cefr": "A1"
   },
   {
-    "id": 114,
+    "id": 103,
     "adjective": "użyteczny",
     "english": "useful",
     "declensions": {
@@ -18879,7 +17113,7 @@
     "cefr": "A1"
   },
   {
-    "id": 115,
+    "id": 104,
     "adjective": "niebezpieczny",
     "english": "dangerous",
     "declensions": {
@@ -19047,7 +17281,7 @@
     "cefr": "A1"
   },
   {
-    "id": 116,
+    "id": 105,
     "adjective": "cichy",
     "english": "quiet",
     "declensions": {
@@ -19214,7 +17448,7 @@
     "cefr": "A1"
   },
   {
-    "id": 117,
+    "id": 106,
     "adjective": "słodki",
     "english": "sweet",
     "declensions": {
@@ -19381,7 +17615,7 @@
     "cefr": "A1"
   },
   {
-    "id": 118,
+    "id": 107,
     "adjective": "ulubiony",
     "english": "favorite",
     "declensions": {
@@ -19550,7 +17784,7 @@
     "cefr": "A1"
   },
   {
-    "id": 119,
+    "id": 108,
     "adjective": "nudny",
     "english": "boring",
     "declensions": {
@@ -19717,7 +17951,7 @@
     "cefr": "A1"
   },
   {
-    "id": 120,
+    "id": 109,
     "adjective": "specjalny",
     "english": "special",
     "declensions": {
@@ -19881,7 +18115,7 @@
     "cefr": "A1"
   },
   {
-    "id": 121,
+    "id": 110,
     "adjective": "osobisty",
     "english": "personal",
     "declensions": {
@@ -20047,7 +18281,7 @@
     "cefr": "A1"
   },
   {
-    "id": 122,
+    "id": 111,
     "adjective": "naturalny",
     "english": "natural",
     "declensions": {
@@ -20211,7 +18445,7 @@
     "cefr": "A1"
   },
   {
-    "id": 123,
+    "id": 112,
     "adjective": "nowoczesny",
     "english": "modern",
     "declensions": {
@@ -20378,7 +18612,7 @@
     "cefr": "A1"
   },
   {
-    "id": 124,
+    "id": 113,
     "adjective": "negatywny",
     "english": "negative",
     "declensions": {
@@ -20544,7 +18778,7 @@
     "cefr": "A1"
   },
   {
-    "id": 125,
+    "id": 114,
     "adjective": "pozytywny",
     "english": "positive",
     "declensions": {
@@ -20710,7 +18944,7 @@
     "cefr": "A1"
   },
   {
-    "id": 126,
+    "id": 115,
     "adjective": "podobny",
     "english": "similar",
     "declensions": {
@@ -20878,7 +19112,7 @@
     "cefr": "A1"
   },
   {
-    "id": 127,
+    "id": 116,
     "adjective": "uczciwy",
     "english": "fair",
     "declensions": {
@@ -21044,7 +19278,7 @@
     "cefr": "A1"
   },
   {
-    "id": 128,
+    "id": 117,
     "adjective": "fajny",
     "english": "cool",
     "declensions": {
@@ -21212,7 +19446,7 @@
     "cefr": "A1"
   },
   {
-    "id": 129,
+    "id": 118,
     "adjective": "wczesny",
     "english": "early",
     "declensions": {
@@ -21377,7 +19611,7 @@
     "cefr": "A1"
   },
   {
-    "id": 130,
+    "id": 119,
     "adjective": "późny",
     "english": "late",
     "declensions": {
@@ -21543,7 +19777,7 @@
     "cefr": "A1"
   },
   {
-    "id": 131,
+    "id": 120,
     "adjective": "następny",
     "english": "next",
     "declensions": {
@@ -21709,7 +19943,7 @@
     "cefr": "A1"
   },
   {
-    "id": 132,
+    "id": 121,
     "adjective": "ostateczny",
     "english": "final",
     "declensions": {
@@ -21875,7 +20109,7 @@
     "cefr": "A1"
   },
   {
-    "id": 133,
+    "id": 122,
     "adjective": "codzienny",
     "english": "everyday",
     "declensions": {
@@ -22040,7 +20274,7 @@
     "cefr": "A1"
   },
   {
-    "id": 134,
+    "id": 123,
     "adjective": "lewy",
     "english": "left",
     "declensions": {
@@ -22205,7 +20439,7 @@
     "cefr": "A1"
   },
   {
-    "id": 135,
+    "id": 124,
     "adjective": "prawy",
     "english": "right",
     "declensions": {
@@ -22371,9 +20605,9 @@
     "cefr": "A1"
   },
   {
-    "id": 136,
+    "id": 125,
     "adjective": "bliski",
-    "english": "near",
+    "english": "near; close",
     "declensions": {
       "singular": {
         "masculine": {
@@ -22522,175 +20756,17 @@
       330,
       87,
       235,
-      279
+      279,
+      10,
+      63,
+      15,
+      9
     ],
     "noun_ids_plural": [
       330,
       87,
       235,
-      279
-    ],
-    "sentences": [
-      "nie-mam",
-      "potrzebuje"
-    ],
-    "cefr": "A1"
-  },
-  {
-    "id": 137,
-    "adjective": "bliski",
-    "english": "close",
-    "declensions": {
-      "singular": {
-        "masculine": {
-          "nominative": [
-            "bliski"
-          ],
-          "genitive": [
-            "bliskiego"
-          ],
-          "dative": [
-            "bliskiemu"
-          ],
-          "accusative": [
-            "bliskiego"
-          ],
-          "instrumental": [
-            "bliskim"
-          ],
-          "locative": [
-            "bliskim"
-          ],
-          "vocative": [
-            "bliski"
-          ]
-        },
-        "masculine_inanimate": {
-          "nominative": [
-            "bliski"
-          ],
-          "genitive": [
-            "bliskiego"
-          ],
-          "dative": [
-            "bliskiemu"
-          ],
-          "accusative": [
-            "bliski"
-          ],
-          "instrumental": [
-            "bliskim"
-          ],
-          "locative": [
-            "bliskim"
-          ],
-          "vocative": [
-            "bliski"
-          ]
-        },
-        "feminine": {
-          "nominative": [
-            "bliska"
-          ],
-          "genitive": [
-            "bliskiej"
-          ],
-          "dative": [
-            "bliskiej"
-          ],
-          "accusative": [
-            "bliską"
-          ],
-          "instrumental": [
-            "bliską"
-          ],
-          "locative": [
-            "bliskiej"
-          ],
-          "vocative": [
-            "bliska"
-          ]
-        },
-        "neuter": {
-          "nominative": [
-            "bliskie"
-          ],
-          "genitive": [
-            "bliskiego"
-          ],
-          "dative": [
-            "bliskiemu"
-          ],
-          "accusative": [
-            "bliskie"
-          ],
-          "instrumental": [
-            "bliskim"
-          ],
-          "locative": [
-            "bliskim"
-          ],
-          "vocative": [
-            "bliskie"
-          ]
-        }
-      },
-      "plural": {
-        "masculine_personal": {
-          "nominative": [
-            "bliscy"
-          ],
-          "genitive": [
-            "bliskich"
-          ],
-          "dative": [
-            "bliskim"
-          ],
-          "accusative": [
-            "bliskich"
-          ],
-          "instrumental": [
-            "bliskimi"
-          ],
-          "locative": [
-            "bliskich"
-          ],
-          "vocative": [
-            "bliscy"
-          ]
-        },
-        "nonmasculine_personal": {
-          "nominative": [
-            "bliskie"
-          ],
-          "genitive": [
-            "bliskich"
-          ],
-          "dative": [
-            "bliskim"
-          ],
-          "accusative": [
-            "bliskie"
-          ],
-          "instrumental": [
-            "bliskimi"
-          ],
-          "locative": [
-            "bliskich"
-          ],
-          "vocative": [
-            "bliskie"
-          ]
-        }
-      }
-    },
-    "noun_ids": [
-      10,
-      63,
-      15,
-      9
-    ],
-    "noun_ids_plural": [
+      279,
       10,
       63,
       15,
@@ -22703,7 +20779,7 @@
     "cefr": "A1"
   },
   {
-    "id": 138,
+    "id": 126,
     "adjective": "przeciwny",
     "english": "opposite",
     "declensions": {
@@ -22867,7 +20943,7 @@
     "cefr": "A1"
   },
   {
-    "id": 139,
+    "id": 127,
     "adjective": "środkowy",
     "english": "middle",
     "declensions": {
@@ -23032,7 +21108,7 @@
     "cefr": "A1"
   },
   {
-    "id": 140,
+    "id": 128,
     "adjective": "główny",
     "english": "main",
     "declensions": {
@@ -23197,7 +21273,7 @@
     "cefr": "A1"
   },
   {
-    "id": 141,
+    "id": 129,
     "adjective": "lokalny",
     "english": "local",
     "declensions": {
@@ -23363,7 +21439,7 @@
     "cefr": "A1"
   },
   {
-    "id": 142,
+    "id": 130,
     "adjective": "zagraniczny",
     "english": "foreign",
     "declensions": {
@@ -23529,7 +21605,7 @@
     "cefr": "A1"
   },
   {
-    "id": 143,
+    "id": 131,
     "adjective": "wschodni",
     "english": "east",
     "declensions": {
@@ -23693,7 +21769,7 @@
     "cefr": "A1"
   },
   {
-    "id": 144,
+    "id": 132,
     "adjective": "północny",
     "english": "north",
     "declensions": {
@@ -23859,7 +21935,7 @@
     "cefr": "A1"
   },
   {
-    "id": 145,
+    "id": 133,
     "adjective": "południowy",
     "english": "south",
     "declensions": {
@@ -24025,7 +22101,7 @@
     "cefr": "A1"
   },
   {
-    "id": 146,
+    "id": 134,
     "adjective": "zachodni",
     "english": "west",
     "declensions": {
@@ -24189,7 +22265,7 @@
     "cefr": "A1"
   },
   {
-    "id": 147,
+    "id": 135,
     "adjective": "znudzony",
     "english": "bored",
     "declensions": {
@@ -24355,168 +22431,7 @@
     "cefr": "A1"
   },
   {
-    "id": 148,
-    "adjective": "drogi",
-    "english": "dear",
-    "declensions": {
-      "singular": {
-        "masculine": {
-          "nominative": [
-            "drogi"
-          ],
-          "genitive": [
-            "drogiego"
-          ],
-          "dative": [
-            "drogiemu"
-          ],
-          "accusative": [
-            "drogiego"
-          ],
-          "instrumental": [
-            "drogim"
-          ],
-          "locative": [
-            "drogim"
-          ],
-          "vocative": [
-            "drogi"
-          ]
-        },
-        "masculine_inanimate": {
-          "nominative": [
-            "drogi"
-          ],
-          "genitive": [
-            "drogiego"
-          ],
-          "dative": [
-            "drogiemu"
-          ],
-          "accusative": [
-            "drogi"
-          ],
-          "instrumental": [
-            "drogim"
-          ],
-          "locative": [
-            "drogim"
-          ],
-          "vocative": [
-            "drogi"
-          ]
-        },
-        "feminine": {
-          "nominative": [
-            "droga"
-          ],
-          "genitive": [
-            "drogiej"
-          ],
-          "dative": [
-            "drogiej"
-          ],
-          "accusative": [
-            "drogą"
-          ],
-          "instrumental": [
-            "drogą"
-          ],
-          "locative": [
-            "drogiej"
-          ],
-          "vocative": [
-            "droga"
-          ]
-        },
-        "neuter": {
-          "nominative": [
-            "drogie"
-          ],
-          "genitive": [
-            "drogiego"
-          ],
-          "dative": [
-            "drogiemu"
-          ],
-          "accusative": [
-            "drogie"
-          ],
-          "instrumental": [
-            "drogim"
-          ],
-          "locative": [
-            "drogim"
-          ],
-          "vocative": [
-            "drogie"
-          ]
-        }
-      },
-      "plural": {
-        "masculine_personal": {
-          "nominative": [
-            "drodzy"
-          ],
-          "genitive": [
-            "drogich"
-          ],
-          "dative": [
-            "drogim"
-          ],
-          "accusative": [
-            "drogich"
-          ],
-          "instrumental": [
-            "drogimi"
-          ],
-          "locative": [
-            "drogich"
-          ],
-          "vocative": [
-            "drodzy"
-          ]
-        },
-        "nonmasculine_personal": {
-          "nominative": [
-            "drogie"
-          ],
-          "genitive": [
-            "drogich"
-          ],
-          "dative": [
-            "drogim"
-          ],
-          "accusative": [
-            "drogie"
-          ],
-          "instrumental": [
-            "drogimi"
-          ],
-          "locative": [
-            "drogich"
-          ],
-          "vocative": [
-            "drogie"
-          ]
-        }
-      }
-    },
-    "noun_ids": [
-      47,
-      10
-    ],
-    "noun_ids_plural": [
-      10
-    ],
-    "sentences": [
-      "nie-mam",
-      "potrzebuje"
-    ],
-    "cefr": "A1"
-  },
-  {
-    "id": 149,
+    "id": 136,
     "adjective": "podstawowy",
     "english": "elementary",
     "declensions": {
@@ -24678,7 +22593,7 @@
     "cefr": "A1"
   },
   {
-    "id": 150,
+    "id": 137,
     "adjective": "ekscytujący",
     "english": "exciting",
     "declensions": {
@@ -24844,7 +22759,7 @@
     "cefr": "A1"
   },
   {
-    "id": 151,
+    "id": 138,
     "adjective": "dodatkowy",
     "english": "extra",
     "declensions": {
@@ -25009,7 +22924,7 @@
     "cefr": "A1"
   },
   {
-    "id": 152,
+    "id": 139,
     "adjective": "przedni",
     "english": "front",
     "declensions": {
@@ -25171,7 +23086,7 @@
     "cefr": "A1"
   },
   {
-    "id": 153,
+    "id": 140,
     "adjective": "zadowolony",
     "english": "glad",
     "declensions": {
@@ -25339,7 +23254,7 @@
     "cefr": "A1"
   },
   {
-    "id": 154,
+    "id": 141,
     "adjective": "twardy",
     "english": "hard",
     "declensions": {
@@ -25503,7 +23418,7 @@
     "cefr": "A1"
   },
   {
-    "id": 155,
+    "id": 142,
     "adjective": "żywy",
     "english": "living",
     "declensions": {
@@ -25667,7 +23582,7 @@
     "cefr": "A1"
   },
   {
-    "id": 156,
+    "id": 143,
     "adjective": "wesoły",
     "english": "merry",
     "declensions": {
@@ -25833,7 +23748,7 @@
     "cefr": "A1"
   },
   {
-    "id": 157,
+    "id": 144,
     "adjective": "własny",
     "english": "own",
     "declensions": {
@@ -26000,7 +23915,7 @@
     "cefr": "A1"
   },
   {
-    "id": 158,
+    "id": 145,
     "adjective": "przeszły",
     "english": "past",
     "declensions": {
@@ -26162,7 +24077,7 @@
     "cefr": "A1"
   },
   {
-    "id": 159,
+    "id": 146,
     "adjective": "obecny",
     "english": "present",
     "declensions": {
@@ -26328,7 +24243,7 @@
     "cefr": "A1"
   },
   {
-    "id": 160,
+    "id": 147,
     "adjective": "społeczny",
     "english": "social",
     "declensions": {
@@ -26492,7 +24407,7 @@
     "cefr": "A1"
   },
   {
-    "id": 161,
+    "id": 148,
     "adjective": "udany",
     "english": "successful",
     "declensions": {
@@ -26658,7 +24573,7 @@
     "cefr": "A1"
   },
   {
-    "id": 162,
+    "id": 149,
     "adjective": "bezpieczny",
     "english": "safe",
     "declensions": {
@@ -26824,7 +24739,7 @@
     "cefr": "A2"
   },
   {
-    "id": 163,
+    "id": 150,
     "adjective": "cyfrowy",
     "english": "digital",
     "declensions": {
@@ -26990,7 +24905,7 @@
     "cefr": "A2"
   },
   {
-    "id": 164,
+    "id": 151,
     "adjective": "dokładny",
     "english": "precise",
     "declensions": {
@@ -27156,7 +25071,7 @@
     "cefr": "A2"
   },
   {
-    "id": 165,
+    "id": 152,
     "adjective": "dostępny",
     "english": "available",
     "declensions": {
@@ -27322,7 +25237,7 @@
     "cefr": "A2"
   },
   {
-    "id": 166,
+    "id": 153,
     "adjective": "formalny",
     "english": "formal",
     "declensions": {
@@ -27488,7 +25403,7 @@
     "cefr": "A2"
   },
   {
-    "id": 167,
+    "id": 154,
     "adjective": "gładki",
     "english": "smooth",
     "declensions": {
@@ -27654,7 +25569,7 @@
     "cefr": "A2"
   },
   {
-    "id": 168,
+    "id": 155,
     "adjective": "głośny",
     "english": "loud",
     "declensions": {
@@ -27820,7 +25735,7 @@
     "cefr": "A2"
   },
   {
-    "id": 169,
+    "id": 156,
     "adjective": "konieczny",
     "english": "necessary",
     "declensions": {
@@ -27986,7 +25901,7 @@
     "cefr": "A2"
   },
   {
-    "id": 170,
+    "id": 157,
     "adjective": "konkretny",
     "english": "specific",
     "declensions": {
@@ -28152,7 +26067,7 @@
     "cefr": "A2"
   },
   {
-    "id": 171,
+    "id": 158,
     "adjective": "kreatywny",
     "english": "creative",
     "declensions": {
@@ -28318,7 +26233,7 @@
     "cefr": "A2"
   },
   {
-    "id": 172,
+    "id": 159,
     "adjective": "luźny",
     "english": "loose",
     "declensions": {
@@ -28484,7 +26399,7 @@
     "cefr": "A2"
   },
   {
-    "id": 173,
+    "id": 160,
     "adjective": "mokry",
     "english": "wet",
     "declensions": {
@@ -28650,7 +26565,7 @@
     "cefr": "A2"
   },
   {
-    "id": 174,
+    "id": 161,
     "adjective": "niemożliwy",
     "english": "impossible",
     "declensions": {
@@ -28816,7 +26731,7 @@
     "cefr": "A2"
   },
   {
-    "id": 175,
+    "id": 162,
     "adjective": "nieprzyjemny",
     "english": "unpleasant",
     "declensions": {
@@ -28982,7 +26897,7 @@
     "cefr": "A2"
   },
   {
-    "id": 176,
+    "id": 163,
     "adjective": "niski",
     "english": "low",
     "declensions": {
@@ -29148,7 +27063,7 @@
     "cefr": "A2"
   },
   {
-    "id": 177,
+    "id": 164,
     "adjective": "oficjalny",
     "english": "official",
     "declensions": {
@@ -29314,7 +27229,7 @@
     "cefr": "A2"
   },
   {
-    "id": 178,
+    "id": 165,
     "adjective": "ogólny",
     "english": "general",
     "declensions": {
@@ -29480,7 +27395,7 @@
     "cefr": "A2"
   },
   {
-    "id": 179,
+    "id": 166,
     "adjective": "przyjemny",
     "english": "pleasant",
     "declensions": {
@@ -29646,7 +27561,7 @@
     "cefr": "A2"
   },
   {
-    "id": 180,
+    "id": 167,
     "adjective": "rozczarowany",
     "english": "disappointed",
     "declensions": {
@@ -29812,7 +27727,7 @@
     "cefr": "A2"
   },
   {
-    "id": 181,
+    "id": 168,
     "adjective": "sprawny",
     "english": "working",
     "declensions": {
@@ -29978,7 +27893,7 @@
     "cefr": "A2"
   },
   {
-    "id": 182,
+    "id": 169,
     "adjective": "sztuczny",
     "english": "artificial",
     "declensions": {
@@ -30144,7 +28059,7 @@
     "cefr": "A2"
   },
   {
-    "id": 183,
+    "id": 170,
     "adjective": "tajemniczy",
     "english": "mysterious",
     "declensions": {
@@ -30310,7 +28225,7 @@
     "cefr": "A2"
   },
   {
-    "id": 184,
+    "id": 171,
     "adjective": "tygodniowy",
     "english": "weekly",
     "declensions": {
@@ -30476,7 +28391,7 @@
     "cefr": "A2"
   },
   {
-    "id": 185,
+    "id": 172,
     "adjective": "wdzięczny",
     "english": "grateful",
     "declensions": {
@@ -30642,7 +28557,7 @@
     "cefr": "A2"
   },
   {
-    "id": 186,
+    "id": 173,
     "adjective": "wietrzny",
     "english": "windy",
     "declensions": {
@@ -30808,7 +28723,7 @@
     "cefr": "A2"
   },
   {
-    "id": 187,
+    "id": 174,
     "adjective": "wygodny",
     "english": "comfortable",
     "declensions": {
@@ -30974,7 +28889,7 @@
     "cefr": "A2"
   },
   {
-    "id": 188,
+    "id": 175,
     "adjective": "zaskoczony",
     "english": "surprised",
     "declensions": {
@@ -31140,7 +29055,7 @@
     "cefr": "A2"
   },
   {
-    "id": 189,
+    "id": 176,
     "adjective": "zmartwiony",
     "english": "worried",
     "declensions": {
@@ -31306,7 +29221,7 @@
     "cefr": "A2"
   },
   {
-    "id": 190,
+    "id": 177,
     "adjective": "świeży",
     "english": "fresh",
     "declensions": {
@@ -31472,7 +29387,7 @@
     "cefr": "A2"
   },
   {
-    "id": 191,
+    "id": 178,
     "adjective": "abstrakcyjny",
     "english": "abstract",
     "declensions": {
@@ -31638,7 +29553,7 @@
     "cefr": "B1"
   },
   {
-    "id": 192,
+    "id": 179,
     "adjective": "agresywny",
     "english": "aggressive",
     "declensions": {
@@ -31804,7 +29719,7 @@
     "cefr": "B1"
   },
   {
-    "id": 193,
+    "id": 180,
     "adjective": "akademicki",
     "english": "academic",
     "declensions": {
@@ -31970,7 +29885,7 @@
     "cefr": "B1"
   },
   {
-    "id": 194,
+    "id": 181,
     "adjective": "alergiczny",
     "english": "allergic",
     "declensions": {
@@ -32136,7 +30051,7 @@
     "cefr": "B1"
   },
   {
-    "id": 195,
+    "id": 182,
     "adjective": "alkoholowy",
     "english": "alcoholic",
     "declensions": {
@@ -32302,7 +30217,7 @@
     "cefr": "B1"
   },
   {
-    "id": 196,
+    "id": 183,
     "adjective": "alternatywny",
     "english": "alternative",
     "declensions": {
@@ -32468,7 +30383,7 @@
     "cefr": "B1"
   },
   {
-    "id": 197,
+    "id": 184,
     "adjective": "ambitny",
     "english": "ambitious",
     "declensions": {
@@ -32634,7 +30549,7 @@
     "cefr": "B1"
   },
   {
-    "id": 198,
+    "id": 185,
     "adjective": "artystyczny",
     "english": "artistic",
     "declensions": {
@@ -32800,7 +30715,7 @@
     "cefr": "B1"
   },
   {
-    "id": 199,
+    "id": 186,
     "adjective": "atletyczny",
     "english": "athletic",
     "declensions": {
@@ -32966,7 +30881,7 @@
     "cefr": "B1"
   },
   {
-    "id": 200,
+    "id": 187,
     "adjective": "atomowy",
     "english": "atomic",
     "declensions": {
@@ -33132,7 +31047,7 @@
     "cefr": "B1"
   },
   {
-    "id": 201,
+    "id": 188,
     "adjective": "dwujęzyczny",
     "english": "bilingual",
     "declensions": {
@@ -33298,7 +31213,7 @@
     "cefr": "B1"
   },
   {
-    "id": 202,
+    "id": 189,
     "adjective": "gorzki",
     "english": "bitter",
     "declensions": {
@@ -33464,7 +31379,7 @@
     "cefr": "B1"
   },
   {
-    "id": 203,
+    "id": 190,
     "adjective": "kochany",
     "english": "beloved",
     "declensions": {
@@ -33630,7 +31545,7 @@
     "cefr": "B1"
   },
   {
-    "id": 204,
+    "id": 191,
     "adjective": "niezręczny",
     "english": "awkward",
     "declensions": {
@@ -33796,7 +31711,7 @@
     "cefr": "B1"
   },
   {
-    "id": 205,
+    "id": 192,
     "adjective": "odważny",
     "english": "bold",
     "declensions": {
@@ -33962,7 +31877,7 @@
     "cefr": "B1"
   },
   {
-    "id": 206,
+    "id": 193,
     "adjective": "ożywiony",
     "english": "animated",
     "declensions": {
@@ -34128,7 +32043,7 @@
     "cefr": "B1"
   },
   {
-    "id": 207,
+    "id": 194,
     "adjective": "palący",
     "english": "burning",
     "declensions": {
@@ -34294,7 +32209,7 @@
     "cefr": "B1"
   },
   {
-    "id": 208,
+    "id": 195,
     "adjective": "pomocniczy",
     "english": "auxiliary",
     "declensions": {
@@ -34460,7 +32375,7 @@
     "cefr": "B1"
   },
   {
-    "id": 209,
+    "id": 196,
     "adjective": "przypadkowy",
     "english": "accidental",
     "declensions": {
@@ -34626,7 +32541,7 @@
     "cefr": "B1"
   },
   {
-    "id": 210,
+    "id": 197,
     "adjective": "roczny",
     "english": "annual",
     "declensions": {
@@ -34792,7 +32707,7 @@
     "cefr": "B1"
   },
   {
-    "id": 211,
+    "id": 198,
     "adjective": "rolniczy",
     "english": "agricultural",
     "declensions": {
@@ -34958,7 +32873,7 @@
     "cefr": "B1"
   },
   {
-    "id": 212,
+    "id": 199,
     "adjective": "szeroki",
     "english": "broad",
     "declensions": {
@@ -35124,7 +33039,7 @@
     "cefr": "B1"
   },
   {
-    "id": 213,
+    "id": 200,
     "adjective": "wstydliwy",
     "english": "ashamed",
     "declensions": {
@@ -35290,7 +33205,7 @@
     "cefr": "B1"
   },
   {
-    "id": 214,
+    "id": 201,
     "adjective": "łysy",
     "english": "bald",
     "declensions": {
@@ -35456,7 +33371,7 @@
     "cefr": "B1"
   },
   {
-    "id": 215,
+    "id": 202,
     "adjective": "ślepy",
     "english": "blind",
     "declensions": {
@@ -35622,7 +33537,7 @@
     "cefr": "B1"
   },
   {
-    "id": 216,
+    "id": 203,
     "adjective": "świadomy",
     "english": "aware",
     "declensions": {
@@ -35788,7 +33703,7 @@
     "cefr": "B1"
   },
   {
-    "id": 217,
+    "id": 204,
     "adjective": "akceptowalny",
     "english": "acceptable",
     "declensions": {
@@ -35954,7 +33869,7 @@
     "cefr": "A2"
   },
   {
-    "id": 218,
+    "id": 205,
     "adjective": "aktywny",
     "english": "active",
     "declensions": {
@@ -36120,7 +34035,7 @@
     "cefr": "A2"
   },
   {
-    "id": 219,
+    "id": 206,
     "adjective": "atrakcyjny",
     "english": "attractive",
     "declensions": {
@@ -36286,7 +34201,7 @@
     "cefr": "A2"
   },
   {
-    "id": 220,
+    "id": 207,
     "adjective": "bezpośredni",
     "english": "direct",
     "declensions": {
@@ -36452,7 +34367,7 @@
     "cefr": "A2"
   },
   {
-    "id": 221,
+    "id": 208,
     "adjective": "chemiczny",
     "english": "chemical",
     "declensions": {
@@ -36618,7 +34533,7 @@
     "cefr": "A2"
   },
   {
-    "id": 222,
+    "id": 209,
     "adjective": "dolny",
     "english": "bottom",
     "declensions": {
@@ -36784,7 +34699,7 @@
     "cefr": "A2"
   },
   {
-    "id": 223,
+    "id": 210,
     "adjective": "genialny",
     "english": "brilliant",
     "declensions": {
@@ -36950,7 +34865,7 @@
     "cefr": "A2"
   },
   {
-    "id": 224,
+    "id": 211,
     "adjective": "gotowany",
     "english": "boiled",
     "declensions": {
@@ -37116,7 +35031,7 @@
     "cefr": "A2"
   },
   {
-    "id": 225,
+    "id": 212,
     "adjective": "irytujący",
     "english": "annoying",
     "declensions": {
@@ -37282,7 +35197,7 @@
     "cefr": "A2"
   },
   {
-    "id": 226,
+    "id": 213,
     "adjective": "klasyczny",
     "english": "classic",
     "declensions": {
@@ -37448,7 +35363,7 @@
     "cefr": "A2"
   },
   {
-    "id": 227,
+    "id": 214,
     "adjective": "martwy",
     "english": "dead",
     "declensions": {
@@ -37614,7 +35529,7 @@
     "cefr": "A2"
   },
   {
-    "id": 228,
+    "id": 215,
     "adjective": "niespokojny",
     "english": "anxious",
     "declensions": {
@@ -37780,7 +35695,7 @@
     "cefr": "A2"
   },
   {
-    "id": 229,
+    "id": 216,
     "adjective": "nieuczciwy",
     "english": "dishonest",
     "declensions": {
@@ -37946,7 +35861,7 @@
     "cefr": "A2"
   },
   {
-    "id": 230,
+    "id": 217,
     "adjective": "odpowiedni",
     "english": "appropriate",
     "declensions": {
@@ -38112,7 +36027,7 @@
     "cefr": "A2"
   },
   {
-    "id": 231,
+    "id": 218,
     "adjective": "przeciętny",
     "english": "average",
     "declensions": {
@@ -38278,7 +36193,7 @@
     "cefr": "A2"
   },
   {
-    "id": 232,
+    "id": 219,
     "adjective": "rozwiedziony",
     "english": "divorced",
     "declensions": {
@@ -38444,7 +36359,7 @@
     "cefr": "A2"
   },
   {
-    "id": 233,
+    "id": 220,
     "adjective": "rozwinięty",
     "english": "developed",
     "declensions": {
@@ -38610,7 +36525,7 @@
     "cefr": "A2"
   },
   {
-    "id": 234,
+    "id": 221,
     "adjective": "starożytny",
     "english": "ancient",
     "declensions": {
@@ -38776,7 +36691,7 @@
     "cefr": "A2"
   },
   {
-    "id": 235,
+    "id": 222,
     "adjective": "szalony",
     "english": "crazy",
     "declensions": {
@@ -38942,7 +36857,7 @@
     "cefr": "A2"
   },
   {
-    "id": 236,
+    "id": 223,
     "adjective": "uzbrojony",
     "english": "armed",
     "declensions": {
@@ -39108,7 +37023,7 @@
     "cefr": "A2"
   },
   {
-    "id": 237,
+    "id": 224,
     "adjective": "zaawansowany",
     "english": "advanced",
     "declensions": {
@@ -39274,7 +37189,7 @@
     "cefr": "A2"
   },
   {
-    "id": 238,
+    "id": 225,
     "adjective": "zdolny",
     "english": "able",
     "declensions": {
@@ -39440,7 +37355,7 @@
     "cefr": "A2"
   },
   {
-    "id": 239,
+    "id": 226,
     "adjective": "zmieszany",
     "english": "confused",
     "declensions": {
@@ -39606,7 +37521,7 @@
     "cefr": "A2"
   },
   {
-    "id": 240,
+    "id": 227,
     "adjective": "chciwy",
     "english": "greedy",
     "declensions": {
@@ -39772,7 +37687,7 @@
     "cefr": "A2"
   },
   {
-    "id": 241,
+    "id": 228,
     "adjective": "dalszy",
     "english": "further",
     "declensions": {
@@ -39938,7 +37853,7 @@
     "cefr": "A2"
   },
   {
-    "id": 242,
+    "id": 229,
     "adjective": "dany",
     "english": "given",
     "declensions": {
@@ -40104,7 +38019,7 @@
     "cefr": "A2"
   },
   {
-    "id": 243,
+    "id": 230,
     "adjective": "domowy",
     "english": "home",
     "declensions": {
@@ -40270,7 +38185,7 @@
     "cefr": "A2"
   },
   {
-    "id": 244,
+    "id": 231,
     "adjective": "grillowany",
     "english": "grilled",
     "declensions": {
@@ -40436,7 +38351,7 @@
     "cefr": "A2"
   },
   {
-    "id": 245,
+    "id": 232,
     "adjective": "indywidualny",
     "english": "individual",
     "declensions": {
@@ -40602,7 +38517,7 @@
     "cefr": "A2"
   },
   {
-    "id": 246,
+    "id": 233,
     "adjective": "komiczny",
     "english": "comic",
     "declensions": {
@@ -40768,7 +38683,7 @@
     "cefr": "A2"
   },
   {
-    "id": 247,
+    "id": 234,
     "adjective": "kremowy",
     "english": "cream",
     "declensions": {
@@ -40934,7 +38849,7 @@
     "cefr": "A2"
   },
   {
-    "id": 248,
+    "id": 235,
     "adjective": "ludzki",
     "english": "human",
     "declensions": {
@@ -41100,7 +39015,7 @@
     "cefr": "A2"
   },
   {
-    "id": 249,
+    "id": 236,
     "adjective": "niecierpliwy",
     "english": "impatient",
     "declensions": {
@@ -41266,7 +39181,7 @@
     "cefr": "A2"
   },
   {
-    "id": 250,
+    "id": 237,
     "adjective": "niedrogi",
     "english": "inexpensive",
     "declensions": {
@@ -41432,7 +39347,7 @@
     "cefr": "A2"
   },
   {
-    "id": 251,
+    "id": 238,
     "adjective": "nieformalny",
     "english": "informal",
     "declensions": {
@@ -41598,7 +39513,7 @@
     "cefr": "A2"
   },
   {
-    "id": 252,
+    "id": 239,
     "adjective": "nielegalny",
     "english": "illegal",
     "declensions": {
@@ -41764,7 +39679,7 @@
     "cefr": "A2"
   },
   {
-    "id": 253,
+    "id": 240,
     "adjective": "niepełnosprawny",
     "english": "handicapped",
     "declensions": {
@@ -41930,7 +39845,7 @@
     "cefr": "A2"
   },
   {
-    "id": 254,
+    "id": 241,
     "adjective": "niewiarygodny",
     "english": "incredible",
     "declensions": {
@@ -42096,7 +40011,7 @@
     "cefr": "A2"
   },
   {
-    "id": 255,
+    "id": 242,
     "adjective": "niezależny",
     "english": "independent",
     "declensions": {
@@ -42262,7 +40177,7 @@
     "cefr": "A2"
   },
   {
-    "id": 256,
+    "id": 243,
     "adjective": "ogromny",
     "english": "huge",
     "declensions": {
@@ -42428,7 +40343,7 @@
     "cefr": "A2"
   },
   {
-    "id": 257,
+    "id": 244,
     "adjective": "pomocny",
     "english": "helpful",
     "declensions": {
@@ -42594,7 +40509,7 @@
     "cefr": "A2"
   },
   {
-    "id": 258,
+    "id": 245,
     "adjective": "przejrzysty",
     "english": "clear",
     "declensions": {
@@ -42760,7 +40675,7 @@
     "cefr": "A2"
   },
   {
-    "id": 259,
+    "id": 246,
     "adjective": "przerażający",
     "english": "frightening",
     "declensions": {
@@ -42926,7 +40841,7 @@
     "cefr": "A2"
   },
   {
-    "id": 260,
+    "id": 247,
     "adjective": "przyszły",
     "english": "future",
     "declensions": {
@@ -43092,7 +41007,7 @@
     "cefr": "A2"
   },
   {
-    "id": 261,
+    "id": 248,
     "adjective": "szkodliwy",
     "english": "harmful",
     "declensions": {
@@ -43258,7 +41173,7 @@
     "cefr": "A2"
   },
   {
-    "id": 262,
+    "id": 249,
     "adjective": "tylny",
     "english": "back",
     "declensions": {
@@ -43424,7 +41339,7 @@
     "cefr": "A2"
   },
   {
-    "id": 263,
+    "id": 250,
     "adjective": "wewnętrzny",
     "english": "indoor",
     "declensions": {
@@ -43590,7 +41505,7 @@
     "cefr": "A2"
   },
   {
-    "id": 264,
+    "id": 251,
     "adjective": "łagodny",
     "english": "gentle",
     "declensions": {
@@ -43756,7 +41671,7 @@
     "cefr": "A2"
   },
   {
-    "id": 265,
+    "id": 252,
     "adjective": "hałaśliwy",
     "english": "noisy",
     "declensions": {
@@ -43922,7 +41837,7 @@
     "cefr": "A2"
   },
   {
-    "id": 266,
+    "id": 253,
     "adjective": "komórkowy",
     "english": "mobile",
     "declensions": {
@@ -44088,7 +42003,7 @@
     "cefr": "A2"
   },
   {
-    "id": 267,
+    "id": 254,
     "adjective": "lewostronny",
     "english": "left-hand",
     "declensions": {
@@ -44254,7 +42169,7 @@
     "cefr": "A2"
   },
   {
-    "id": 268,
+    "id": 255,
     "adjective": "liryczny",
     "english": "lyric",
     "declensions": {
@@ -44420,7 +42335,7 @@
     "cefr": "A2"
   },
   {
-    "id": 269,
+    "id": 256,
     "adjective": "medyczny",
     "english": "medical",
     "declensions": {
@@ -44586,7 +42501,7 @@
     "cefr": "A2"
   },
   {
-    "id": 270,
+    "id": 257,
     "adjective": "muzyczny",
     "english": "musical",
     "declensions": {
@@ -44752,7 +42667,7 @@
     "cefr": "A2"
   },
   {
-    "id": 271,
+    "id": 258,
     "adjective": "męski",
     "english": "male",
     "declensions": {
@@ -44918,7 +42833,7 @@
     "cefr": "A2"
   },
   {
-    "id": 272,
+    "id": 259,
     "adjective": "młodszy",
     "english": "junior",
     "declensions": {
@@ -45084,7 +42999,7 @@
     "cefr": "A2"
   },
   {
-    "id": 273,
+    "id": 260,
     "adjective": "narodowy",
     "english": "national",
     "declensions": {
@@ -45250,7 +43165,7 @@
     "cefr": "A2"
   },
   {
-    "id": 274,
+    "id": 261,
     "adjective": "natychmiastowy",
     "english": "instant",
     "declensions": {
@@ -45416,7 +43331,7 @@
     "cefr": "A2"
   },
   {
-    "id": 275,
+    "id": 262,
     "adjective": "nerwowy",
     "english": "nervous",
     "declensions": {
@@ -45582,7 +43497,7 @@
     "cefr": "A2"
   },
   {
-    "id": 276,
+    "id": 263,
     "adjective": "normalny",
     "english": "normal",
     "declensions": {
@@ -45748,7 +43663,7 @@
     "cefr": "A2"
   },
   {
-    "id": 277,
+    "id": 264,
     "adjective": "olimpijski",
     "english": "olympic",
     "declensions": {
@@ -45914,7 +43829,7 @@
     "cefr": "A2"
   },
   {
-    "id": 278,
+    "id": 265,
     "adjective": "prawdopodobny",
     "english": "likely",
     "declensions": {
@@ -46080,7 +43995,7 @@
     "cefr": "A2"
   },
   {
-    "id": 279,
+    "id": 266,
     "adjective": "późniejszy",
     "english": "later",
     "declensions": {
@@ -46246,7 +44161,7 @@
     "cefr": "A2"
   },
   {
-    "id": 280,
+    "id": 267,
     "adjective": "rodzimy",
     "english": "native",
     "declensions": {
@@ -46412,7 +44327,7 @@
     "cefr": "A2"
   },
   {
-    "id": 281,
+    "id": 268,
     "adjective": "uprzejmy",
     "english": "kind",
     "declensions": {
@@ -46578,7 +44493,7 @@
     "cefr": "A2"
   },
   {
-    "id": 282,
+    "id": 269,
     "adjective": "wojskowy",
     "english": "military",
     "declensions": {
@@ -46744,7 +44659,7 @@
     "cefr": "A2"
   },
   {
-    "id": 283,
+    "id": 270,
     "adjective": "wąski",
     "english": "narrow",
     "declensions": {
@@ -46910,7 +44825,7 @@
     "cefr": "A2"
   },
   {
-    "id": 284,
+    "id": 271,
     "adjective": "wściekły",
     "english": "mad",
     "declensions": {
@@ -47076,7 +44991,7 @@
     "cefr": "A2"
   },
   {
-    "id": 285,
+    "id": 272,
     "adjective": "zaginiony",
     "english": "missing",
     "declensions": {
@@ -47242,7 +45157,7 @@
     "cefr": "A2"
   },
   {
-    "id": 286,
+    "id": 273,
     "adjective": "zagubiony",
     "english": "lost",
     "declensions": {
@@ -47408,7 +45323,7 @@
     "cefr": "A2"
   },
   {
-    "id": 287,
+    "id": 274,
     "adjective": "złośliwy",
     "english": "mean",
     "declensions": {
@@ -47574,7 +45489,7 @@
     "cefr": "A2"
   },
   {
-    "id": 288,
+    "id": 275,
     "adjective": "żywiołowy",
     "english": "lively",
     "declensions": {
@@ -47740,7 +45655,7 @@
     "cefr": "A2"
   },
   {
-    "id": 289,
+    "id": 276,
     "adjective": "ekstremalny",
     "english": "extreme",
     "declensions": {
@@ -47906,7 +45821,7 @@
     "cefr": "A2"
   },
   {
-    "id": 290,
+    "id": 277,
     "adjective": "elektroniczny",
     "english": "electronic",
     "declensions": {
@@ -48072,7 +45987,7 @@
     "cefr": "A2"
   },
   {
-    "id": 291,
+    "id": 278,
     "adjective": "elektryczny",
     "english": "electric",
     "declensions": {
@@ -48238,7 +46153,7 @@
     "cefr": "A2"
   },
   {
-    "id": 292,
+    "id": 279,
     "adjective": "głęboki",
     "english": "deep",
     "declensions": {
@@ -48404,7 +46319,7 @@
     "cefr": "A2"
   },
   {
-    "id": 293,
+    "id": 280,
     "adjective": "kwadratowy",
     "english": "square",
     "declensions": {
@@ -48570,7 +46485,7 @@
     "cefr": "A2"
   },
   {
-    "id": 294,
+    "id": 281,
     "adjective": "międzynarodowy",
     "english": "international",
     "declensions": {
@@ -48736,7 +46651,7 @@
     "cefr": "A2"
   },
   {
-    "id": 295,
+    "id": 282,
     "adjective": "miękki",
     "english": "soft",
     "declensions": {
@@ -48902,7 +46817,7 @@
     "cefr": "A2"
   },
   {
-    "id": 296,
+    "id": 283,
     "adjective": "narciarski",
     "english": "ski",
     "declensions": {
@@ -49068,7 +46983,7 @@
     "cefr": "A2"
   },
   {
-    "id": 297,
+    "id": 284,
     "adjective": "niedawny",
     "english": "recent",
     "declensions": {
@@ -49234,7 +47149,7 @@
     "cefr": "A2"
   },
   {
-    "id": 298,
+    "id": 285,
     "adjective": "okrągły",
     "english": "round",
     "declensions": {
@@ -49400,7 +47315,7 @@
     "cefr": "A2"
   },
   {
-    "id": 299,
+    "id": 286,
     "adjective": "osobny",
     "english": "separate",
     "declensions": {
@@ -49566,7 +47481,7 @@
     "cefr": "A2"
   },
   {
-    "id": 300,
+    "id": 287,
     "adjective": "pewien",
     "english": "certain",
     "declensions": {
@@ -49732,7 +47647,7 @@
     "cefr": "A2"
   },
   {
-    "id": 301,
+    "id": 288,
     "adjective": "pojedynczy",
     "english": "single",
     "declensions": {
@@ -49898,7 +47813,7 @@
     "cefr": "A2"
   },
   {
-    "id": 302,
+    "id": 289,
     "adjective": "poważny",
     "english": "serious",
     "declensions": {
@@ -50064,7 +47979,7 @@
     "cefr": "A2"
   },
   {
-    "id": 303,
+    "id": 290,
     "adjective": "prosty",
     "english": "simple",
     "declensions": {
@@ -50230,7 +48145,7 @@
     "cefr": "A2"
   },
   {
-    "id": 304,
+    "id": 291,
     "adjective": "publiczny",
     "english": "public",
     "declensions": {
@@ -50396,7 +48311,7 @@
     "cefr": "A2"
   },
   {
-    "id": 305,
+    "id": 292,
     "adjective": "płaski",
     "english": "flat",
     "declensions": {
@@ -50562,7 +48477,7 @@
     "cefr": "A2"
   },
   {
-    "id": 306,
+    "id": 293,
     "adjective": "regularny",
     "english": "regular",
     "declensions": {
@@ -50728,7 +48643,7 @@
     "cefr": "A2"
   },
   {
-    "id": 307,
+    "id": 294,
     "adjective": "równy",
     "english": "straight",
     "declensions": {
@@ -50894,7 +48809,7 @@
     "cefr": "A2"
   },
   {
-    "id": 308,
+    "id": 295,
     "adjective": "sam",
     "english": "alone",
     "declensions": {
@@ -51060,7 +48975,7 @@
     "cefr": "A2"
   },
   {
-    "id": 309,
+    "id": 296,
     "adjective": "straszny",
     "english": "scary",
     "declensions": {
@@ -51226,7 +49141,7 @@
     "cefr": "A2"
   },
   {
-    "id": 310,
+    "id": 297,
     "adjective": "tajny",
     "english": "secret",
     "declensions": {
@@ -51392,7 +49307,7 @@
     "cefr": "A2"
   },
   {
-    "id": 311,
+    "id": 298,
     "adjective": "zawodowy",
     "english": "professional",
     "declensions": {
@@ -51558,7 +49473,7 @@
     "cefr": "A2"
   },
   {
-    "id": 312,
+    "id": 299,
     "adjective": "śpiący",
     "english": "asleep",
     "declensions": {
@@ -51724,7 +49639,7 @@
     "cefr": "A2"
   },
   {
-    "id": 313,
+    "id": 300,
     "adjective": "żeński",
     "english": "female",
     "declensions": {
@@ -51890,7 +49805,7 @@
     "cefr": "A2"
   },
   {
-    "id": 314,
+    "id": 301,
     "adjective": "automatyczny",
     "english": "automatic",
     "declensions": {
@@ -52056,7 +49971,7 @@
     "cefr": "A2"
   },
   {
-    "id": 315,
+    "id": 302,
     "adjective": "dogodny",
     "english": "convenient",
     "declensions": {
@@ -52222,7 +50137,7 @@
     "cefr": "A2"
   },
   {
-    "id": 316,
+    "id": 303,
     "adjective": "energetyczny",
     "english": "energetic",
     "declensions": {
@@ -52388,7 +50303,7 @@
     "cefr": "A2"
   },
   {
-    "id": 317,
+    "id": 304,
     "adjective": "fascynujący",
     "english": "fascinating",
     "declensions": {
@@ -52554,7 +50469,7 @@
     "cefr": "A2"
   },
   {
-    "id": 318,
+    "id": 305,
     "adjective": "hojny",
     "english": "generous",
     "declensions": {
@@ -52720,7 +50635,7 @@
     "cefr": "A2"
   },
   {
-    "id": 319,
+    "id": 306,
     "adjective": "logiczny",
     "english": "logical",
     "declensions": {
@@ -52886,7 +50801,7 @@
     "cefr": "A2"
   },
   {
-    "id": 320,
+    "id": 307,
     "adjective": "magiczny",
     "english": "magic",
     "declensions": {
@@ -53052,7 +50967,7 @@
     "cefr": "A2"
   },
   {
-    "id": 321,
+    "id": 308,
     "adjective": "ojczysty",
     "english": "native",
     "declensions": {
@@ -53218,7 +51133,7 @@
     "cefr": "A2"
   },
   {
-    "id": 322,
+    "id": 309,
     "adjective": "podeszły",
     "english": "elderly",
     "declensions": {
@@ -53384,7 +51299,7 @@
     "cefr": "A2"
   },
   {
-    "id": 323,
+    "id": 310,
     "adjective": "podwójny",
     "english": "double",
     "declensions": {
@@ -53550,7 +51465,7 @@
     "cefr": "A2"
   },
   {
-    "id": 324,
+    "id": 311,
     "adjective": "ruchomy",
     "english": "mobile",
     "declensions": {
@@ -53716,7 +51631,7 @@
     "cefr": "A2"
   },
   {
-    "id": 325,
+    "id": 312,
     "adjective": "smażony",
     "english": "fried",
     "declensions": {
@@ -53882,7 +51797,7 @@
     "cefr": "A2"
   },
   {
-    "id": 326,
+    "id": 313,
     "adjective": "szczery",
     "english": "frank",
     "declensions": {
@@ -54048,7 +51963,7 @@
     "cefr": "A2"
   },
   {
-    "id": 327,
+    "id": 314,
     "adjective": "wyszukany",
     "english": "fancy",
     "declensions": {
@@ -54214,7 +52129,7 @@
     "cefr": "A2"
   },
   {
-    "id": 328,
+    "id": 315,
     "adjective": "zagrożony",
     "english": "endangered",
     "declensions": {
@@ -54380,7 +52295,7 @@
     "cefr": "A2"
   },
   {
-    "id": 329,
+    "id": 316,
     "adjective": "znakomity",
     "english": "brilliant",
     "declensions": {
@@ -54546,7 +52461,7 @@
     "cefr": "A2"
   },
   {
-    "id": 330,
+    "id": 317,
     "adjective": "znany",
     "english": "familiar",
     "declensions": {
@@ -54712,7 +52627,7 @@
     "cefr": "A2"
   },
   {
-    "id": 331,
+    "id": 318,
     "adjective": "żenujący",
     "english": "embarrassing",
     "declensions": {
@@ -54878,7 +52793,7 @@
     "cefr": "A2"
   },
   {
-    "id": 332,
+    "id": 319,
     "adjective": "pełen",
     "english": "energetic",
     "declensions": {
@@ -55044,7 +52959,7 @@
     "cefr": "A2"
   },
   {
-    "id": 333,
+    "id": 320,
     "adjective": "świąteczny",
     "english": "festive / Christmas",
     "declensions": {
