@@ -5123,7 +5123,7 @@
     "person": "ona",
     "tense": "past",
     "difficulty": "C",
-    "translation": "For she run through all those rooms...",
+    "translation": "And yet she had been running through all those rooms...",
     "source": "Bolesław Prus, Lalka",
     "audio": null
   },
@@ -5188,12 +5188,13 @@
     "idx": 3,
     "sentence": "Czemu ty mnie wtedy nie ___?",
     "answers": [
-      "kochała"
+      "kochała",
+      "kochałaś"
     ],
     "person": "ona",
     "tense": "past",
     "difficulty": "C",
-    "translation": "Why didn't you love me then?",
+    "translation": "Why didn't you love me then? (original uses kochała rather than kochałaś as part of Bohun's accent",
     "source": "Henryk Sienkiewicz, Ogniem i mieczem",
     "audio": null
   },
@@ -5404,7 +5405,7 @@
     "person": "my",
     "tense": "imperative",
     "difficulty": "C",
-    "translation": "After the holidays I have my first session, and in God's name start, to begin!",
+    "translation": "After the holidays I have my first exam session, and so in God's name let's start!",
     "source": "Bolesław Prus, Lalka",
     "audio": null
   },
@@ -7121,6 +7122,2905 @@
     "difficulty": "C",
     "translation": "I was a good leader to them, there's no denying it! I let them down, damn it. I'll be ashamed to show my face if God lets me return to freedom.",
     "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 374,
+    "idx": 1,
+    "sentence": "Lekarz ___ pacjenta każdego ranka.",
+    "answers": [
+      "bada"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": "The doctor examines the patient every morning.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 374,
+    "idx": 2,
+    "sentence": "My ___ ten problem jutro.",
+    "answers": [
+      "badamy"
+    ],
+    "person": "my",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": "We will examine this problem tomorrow.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 375,
+    "idx": 1,
+    "sentence": "Oni ___ miasto od trzech dni.",
+    "answers": [
+      "bombardują"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": "They have been bombing the city for three days.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 375,
+    "idx": 2,
+    "sentence": "Ja nigdy nikogo nie ___.",
+    "answers": [
+      "bombarduję"
+    ],
+    "person": "ja",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": "I would never bomb anyone.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 376,
+    "idx": 1,
+    "sentence": "On ___ tą firmą od roku.",
+    "answers": [
+      "kieruje"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": "He has been running this company for a year.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 376,
+    "idx": 2,
+    "sentence": "My ___ tym projektem razem.",
+    "answers": [
+      "kierujemy"
+    ],
+    "person": "my",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": "We are directing this project together.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 377,
+    "idx": 1,
+    "sentence": "On ___ całą decyzję na plotkach.",
+    "answers": [
+      "opiera"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": "He bases the whole decision on gossip.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 377,
+    "idx": 2,
+    "sentence": "Wy ___ decyzję na dobrych argumentach.",
+    "answers": [
+      "opieracie"
+    ],
+    "person": "wy",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": "You base the decision on good arguments.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 378,
+    "idx": 1,
+    "sentence": "On ___ ludzi od wielu lat.",
+    "answers": [
+      "oszukuje"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": "He has been cheating people for many years.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 378,
+    "idx": 2,
+    "sentence": "Ja nie ___ innych ludzi.",
+    "answers": [
+      "oszukuję"
+    ],
+    "person": "ja",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": "I don't cheat other people.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 379,
+    "idx": 1,
+    "sentence": "Ty ___ dyplom w czerwcu.",
+    "answers": [
+      "otrzymasz"
+    ],
+    "person": "ty",
+    "tense": "future",
+    "difficulty": "A",
+    "translation": "You will receive your diploma in June.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 379,
+    "idx": 2,
+    "sentence": "My ___ wyniki jutro rano.",
+    "answers": [
+      "otrzymamy"
+    ],
+    "person": "my",
+    "tense": "future",
+    "difficulty": "A",
+    "translation": "We will get the results tomorrow morning.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 380,
+    "idx": 1,
+    "sentence": "On ___ wózek z zakupami.",
+    "answers": [
+      "pcha"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": "He is pushing the shopping trolley.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 380,
+    "idx": 2,
+    "sentence": "Nie ___ mnie, proszę!",
+    "answers": [
+      "pchasz"
+    ],
+    "person": "ty",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": "Don't push me, please!",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 381,
+    "idx": 1,
+    "sentence": "Oni ___ wszystkich o zmianie terminu.",
+    "answers": [
+      "powiadamiają"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": "They are informing everyone about the change of date.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 381,
+    "idx": 2,
+    "sentence": "Ja ___ cię o tym jutro.",
+    "answers": [
+      "powiadamiam"
+    ],
+    "person": "ja",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": "I will inform you about it tomorrow.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 382,
+    "idx": 1,
+    "sentence": "Nauczyciel ___ pytanie dwa razy.",
+    "answers": [
+      "powtarza"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": "The teacher repeats the question twice.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 382,
+    "idx": 2,
+    "sentence": "Wy ___ to już trzy razy.",
+    "answers": [
+      "powtarzacie"
+    ],
+    "person": "wy",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": "You have already said that three times.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 383,
+    "idx": 1,
+    "sentence": "On ___ mi w połowie zdania.",
+    "answers": [
+      "przerywa"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": "He interrupts me in the middle of a sentence.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 383,
+    "idx": 2,
+    "sentence": "Ty nigdy mi nie ___.",
+    "answers": [
+      "przerywasz"
+    ],
+    "person": "ty",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": "You never interrupt me.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 384,
+    "idx": 1,
+    "sentence": "My ___ namiot nad jeziorem jutro.",
+    "answers": [
+      "rozłożymy"
+    ],
+    "person": "my",
+    "tense": "future",
+    "difficulty": "A",
+    "translation": "We will pitch the tent by the lake tomorrow.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 384,
+    "idx": 2,
+    "sentence": "Oni ___ mapę na stole.",
+    "answers": [
+      "rozłożą"
+    ],
+    "person": "oni",
+    "tense": "future",
+    "difficulty": "A",
+    "translation": "They are spreading the map on the table.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 385,
+    "idx": 1,
+    "sentence": "Słońce ___ śnieg na wiosnę.",
+    "answers": [
+      "topi"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": "The sun melts the snow in spring.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 385,
+    "idx": 2,
+    "sentence": "Oni ___ wszystkie dowody w wannie.",
+    "answers": [
+      "topią"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": "They are destroying all the evidence in the bathtub.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 386,
+    "idx": 1,
+    "sentence": "Oni ___ palenia w tym budynku.",
+    "answers": [
+      "zakazują"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": "They ban smoking in this building.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 386,
+    "idx": 2,
+    "sentence": "Ty ___ mi wychodzić wieczorem.",
+    "answers": [
+      "zakazujesz"
+    ],
+    "person": "ty",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": "You forbid me to go out in the evening.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 387,
+    "idx": 1,
+    "sentence": "Lekarz ___ dziecko dokładnie.",
+    "answers": [
+      "zbada"
+    ],
+    "person": "on",
+    "tense": "future",
+    "difficulty": "A",
+    "translation": "The doctor will examine the child thoroughly.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 387,
+    "idx": 2,
+    "sentence": "My ___ to jutro sami.",
+    "answers": [
+      "zbadamy"
+    ],
+    "person": "my",
+    "tense": "future",
+    "difficulty": "A",
+    "translation": "We will check it ourselves tomorrow.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 388,
+    "idx": 1,
+    "sentence": "On ___ bardzo szybko po chorobie.",
+    "answers": [
+      "zdrowieje"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": "He is recovering very quickly after the illness.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 388,
+    "idx": 2,
+    "sentence": "My ___ powoli, ale zdrowiejemy.",
+    "answers": [
+      "zdrowiejemy"
+    ],
+    "person": "my",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": "We are recovering slowly, but we will get well.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 389,
+    "idx": 1,
+    "sentence": "Ty ___ klucze w domu każdego dnia.",
+    "answers": [
+      "zostawiasz"
+    ],
+    "person": "ty",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": "You leave the keys at home every day.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 389,
+    "idx": 2,
+    "sentence": "Oni ___ dzieci u babci na weekend.",
+    "answers": [
+      "zostawiają"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "difficulty": "A",
+    "translation": "They leave the children at grandma's for the weekend.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 374,
+    "idx": 3,
+    "sentence": "Nie miałbyś ochoty wyjść na spacer? Ale ja miałem zajęcie, ___ ludzkie włosy i myślałem o sławie. Nade wszystko zaś nie miałem na karku interesów cudzych i swoich.",
+    "answers": [
+      "badałem"
+    ],
+    "person": "ja",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "Wouldn't you like to go for a walk? But I was busy, I was examining human hair and thinking about fame. Above all, I did not have other people's and my own business weighing on me.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 378,
+    "idx": 3,
+    "sentence": "Dobrze, ale jeżeli ta panna naprawdę go kocha?... Boć trudno przypuścić, ażeby go ___. Dlaczego więc baron ma wyłamywać się spod prawa przywiązania, które przenika całą naturę?",
+    "answers": [
+      "oszukiwała"
+    ],
+    "person": "ona",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "All right, but if this young lady really loves him?... For it is hard to suppose that she was deceiving him. Why then should the baron exempt himself from the law of attachment that permeates all of nature?",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 379,
+    "idx": 3,
+    "sentence": "Wiem tylko, że jak Bohunowi rogi przyprawię, to się będzie nazywać pani jeleniowa. Żebym tylko waści opowiedział, za co palmę w Galacie ___! Widzisz tę dziurę na moim czele?",
+    "answers": [
+      "otrzymałem"
+    ],
+    "person": "ja",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "I only know that if I put horns on Bohun, she will be called the lady of the deer. If only you would tell me what I received the palm in Galatia for! Do you see this dent on my forehead?",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 380,
+    "idx": 3,
+    "sentence": "Ustąpcie, ditki, żeby paraliż powytrząsał wam wszystkie członki, żebyście polegli, żebyście na palach pozdychali. Czego się tak ___?... Prom zatopicie, jak was tyle się tu napcha.",
+    "answers": [
+      "pchacie"
+    ],
+    "person": "wy",
+    "tense": "present",
+    "difficulty": "C",
+    "translation": "Stand back, children, so that paralysis may shake all your limbs, so that you may fall and die on the stakes. Why are you pushing in like that?... You will sink the ferry with as many of you as crowd in here.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 382,
+    "idx": 3,
+    "sentence": "Przyszłe łupy miały zapłacić hulatykę. Zjawisko owo ___ się tak stale, że później doświadczeni ludzie ukraińscy zwykli mawiać: „Oho! Trzęsą się szynki od Niżowców — w Ukrainie coś się gotuje”.",
+    "answers": [
+      "powtarzało"
+    ],
+    "person": "ono",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "The future spoils were to pay for the revelry. The phenomenon repeated itself so constantly that later experienced Ukrainian men used to say: 'Ho! The hams are trembling from the Niżowce — something is brewing in Ukraine.'",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 383,
+    "idx": 3,
+    "sentence": "Wkrótce też ogniska poczęły gasnąć jedne po drugich. Ciszę ___ tylko ogólne potężne chrapanie i nawoływania strażników czuwających za obozem. Ale sen nie na długo skleił ciężkie powieki żołnierzy.",
+    "answers": [
+      "przerywało"
+    ],
+    "person": "ono",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "Soon the fires began to go out one after another. The silence was broken only by the general loud snoring and the calls of the guards keeping watch beyond the camp. But sleep did not seal the soldiers' heavy eyelids for long.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 384,
+    "idx": 3,
+    "sentence": "Ale gdy wyjdę stąd... ___ ręce w sposób desperacki. Prędzej zniknie, aniżeli zdradzi mój sekret...",
+    "answers": [
+      "rozłożył"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "But when I get out of here... he spread his hands desperately. He will disappear sooner than betray my secret...",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 387,
+    "idx": 3,
+    "sentence": "Nieraz już mi o uszy obiła się mowa: «To Czartoryski wyniósł tak Nowosilcowa». Doktor wymknął się z pewnym słówkiem nieumyślnie, ___ go, a śledztwo ostatek wyciśnie. I ja go zepchnę, i tak, że już nie powstanie. do Senatora Zaraz wracam.",
+    "answers": [
+      "zbadałem"
+    ],
+    "person": "ja",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "Many times already I had heard it said: 'Czartoryski brought Nowosilcov up this way.' The doctor let slip an unintentional word, examined him, and the investigation will squeeze out the rest. And I will push him over so that he never gets up again. I will be right back to the Senator.",
+    "source": "Adam Mickiewicz, Dziady",
+    "audio": null
+  },
+  {
+    "verb_id": 389,
+    "idx": 3,
+    "sentence": "Wyjechać łatwo, ale wrócić trudno. A przecie każdy część jakowąś duszy w tych miejscach ___ i pamięć słodką. Żal więc był we wszystkich duszach.",
+    "answers": [
+      "zostawiał"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "It is easy to leave, but hard to return. For everyone leaves some part of their soul in these places, and a sweet memory. So there was regret in all souls.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 376,
+    "idx": 3,
+    "sentence": "Ta rozkosz niezlokalizowana i rozlewna wystarczała na teraz zupełnie. Może więc nie ___ nim ani delikatność uczuć, ani miłosna ambicja. Może nie był delikatny, tylko nie dość silnie pragnący.",
+    "answers": [
+      "kierowała"
+    ],
+    "person": "ona",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "This unlocalized, diffuse delight was quite enough for now. Perhaps neither delicacy of feeling nor loving ambition directed him. Perhaps he was not delicate, only not desiring strongly enough.",
+    "source": "Zofia Nałkowska, Granica",
+    "audio": null
+  },
+  {
+    "verb_id": 374,
+    "idx": 4,
+    "sentence": "Lecz Ryków nastawał: «Cóż, czy Płut będzie milczeć, czy słowem zaręczył?» Klucznik zły, że go Ryków pytaniami dręczył, Poważnie palec wielki ku ziemi naginał, A potem machnął ręką, jak gdyby przecinał Dalszą rozmowę i rzekł: «Klnę się Scyzorykiem, Że Płut nie wyda! gadać już nie będzie z nikim!» Potem dłonie opuścił i palcami chrząsnął, Jak gdyby tajemnicę całą z rąk wytrząsnął. Ten ciemny gest pojęli słuchacze i stali, Patrząc z dziwem na siebie, wzajem się ___ I posępne milczenie trwało minut kilka. Aż Ryków rzekł: «Nosił wilk, ponieśli i wilka!» «Requiescat in pace!» dodał Podkomorzy; «Już ci — zakończył Sędzia — był w tym palec Boży!",
+    "answers": [
+      "badali"
+    ],
+    "person": "oni",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "But Ryków insisted: 'Well, will Plut be silent, or has he pledged his word?' The steward, angry that Ryków tormented him with questions, seriously bent his thumb toward the ground, and then waved his hand as if cutting off further conversation, and said: 'I swear by the Penknife that Plut will not speak! He will never speak with anyone again!' Then he lowered his hands and snapped his fingers, as if shaking the whole secret out of his hands. The listeners understood this dark gesture and stood looking at each other in amazement, examining one another, and a grim silence lasted several minutes. Until Ryków said: 'The wolf carried it off, and they carried off the wolf!' 'Requiescat in pace!' added the Podkomorzy; 'Already the finger of God was in it — concluded the Judge.",
+    "source": "Adam Mickiewicz, Pan Tadeusz",
+    "audio": null
+  },
+  {
+    "verb_id": 376,
+    "idx": 4,
+    "sentence": "W jego uszy wrzynał się śmiech wszystkich tamtych. Przeciwko niemu ___ wszystkie te straszliwe historie i swój śmiech bezlitosny. Czego chcieli od niego?",
+    "answers": [
+      "kierowali"
+    ],
+    "person": "oni",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "The laughter of all those people grated in his ears. All those terrible stories and their merciless laughter were directed against him. What did they want from him?",
+    "source": "Stefan Żeromski, Przedwiośnie",
+    "audio": null
+  },
+  {
+    "verb_id": 377,
+    "idx": 3,
+    "sentence": "Przycichło ździebko, a on znowu wołał: — Zabierzta, co wasze, i idźta z Bogiem, rąbać wzbraniamy, a któren by nie usłuchał, z całym narodem miał będzie sprawę… Nie ___ się, boć srogie twarze, kije, widły, cepy i tyla narodu rozgniewanego, gotowego do bitki, strachem przejmowało, to zaczęli się zmawiać, skrzykiwać, topory za pas zakładać, piły zbierać i kupić się do się z pomrukiem gniewnym, a zwłaszcza Rzepczaki, że to szlachta była i od wieków w kłótniach sąsiedzkich z Lipczakami, to wyklinali w głos, trzaskali toporami, odgrażali się, ale chcąc nie chcąc ustępowali przed siłą, a naród zaś krzykał groźnie, następował na nich i wypierał w bór. Insi zaś rozbiegli się po porębie gasić ogniska i rozwalać poukładane sążnie, a baby, z Kozłową na przedzie, dojrzawszy budy zbite z desek na kraju poręby pognały tam i nuż je rozdzierać a rozwłóczyć po lesie, by i śladu nie zostało.",
+    "answers": [
+      "opierali"
+    ],
+    "person": "oni",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "The little bit fell quiet, and he called again: — Take what is yours and go in God's name, we are chopping the borderland, and whoever does not obey will have a reckoning with the whole people... They did not resist, for the stern faces, sticks, pitchforks, flails and such a crowd of angry people ready to fight terrified them; so they began to confer, shout, tuck axes behind their belts, gather and buy saws and group themselves with an angry rumble, especially the Rzepczakis, who were nobility and had been quarreling with the Lipczaks for ages over neighborly disputes, cursed aloud, clashed axes, threatened, but willingly or not they gave way before the force, and the people shouted threateningly, advanced on them and drove them into the forest. Others ran off to the clearing to extinguish the fires and smash the stacked faggots, and the women, with Kozłowa at the front, seeing the huts made of planks at the edge of the clearing, drove there and began to tear them apart and drag them through the forest so that not a trace would remain.",
+    "source": "Władysław Reymont, Chłopi",
+    "audio": null
+  },
+  {
+    "verb_id": 379,
+    "idx": 4,
+    "sentence": "Po długim szukaniu znalazło się wolne miejsce przy stoliku, już przez kilku paskarzy zajętym. Baryka poprosił skinieniem głowy o pozwolenie zajęcia miejsca i ___ niechętne skinienie. Kazał podać sobie herbaty z odrobiną rumu.",
+    "answers": [
+      "otrzymał"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "After a long search a free place was found at a table already occupied by several profiteers. Baryka asked with a nod for permission to take the seat and received an unwilling nod. He ordered tea with a dash of rum.",
+    "source": "Stefan Żeromski, Przedwiośnie",
+    "audio": null
+  },
+  {
+    "verb_id": 380,
+    "idx": 4,
+    "sentence": "Niektórzy chcieli w nim widzieć następcę Stefana Chmieleckiego, który rozpocząwszy zawód jako prosty rycerz stepowy, skończył go jako wojewoda kijowski i senator Rzeczypospolitej. Od Krzeczowskiego zależało pójść tą samą drogą, na którą ___ go męstwo, dzika energia i niepohamowana ambicja, głodna zarówno bogactw, jak i dostojeństw. Gwoli tej to ambicji silnie przed niedawnym czasem zabiegał o starostwo lityńskie, a gdy na koniec otrzymał je pan Korbut, Krzeczowski głęboko zakopał w sercu zawód, ale prawie że odchorował z zawiści i zmartwienia.",
+    "answers": [
+      "pchało"
+    ],
+    "person": "ono",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "Some wanted to see in him the successor of Stefan Chmielecki, who having begun his career as a simple steppe knight ended it as voivode of Kiev and senator of the Commonwealth. It was up to Krzeczowski to follow the same path onto which courage, wild energy and unbridled ambition, hungry for both wealth and dignities, were pushing him. For the sake of this ambition he had recently been eagerly seeking the Lityn starosty, and when in the end Mr. Korbut received it, Krzeczowski buried the offense deep in his heart but nearly fell ill from envy and vexation.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 382,
+    "idx": 4,
+    "sentence": "W zacisznym gabinecie, wysłanym puszystym dywanem, tak puszystym, że w nim stopa ginęła, ojciec i syn spędzali jak najczęściej rozkoszne sam na sam. Chłopiec pierwszoklasista, leżąc na piersiach ojca, z głową przy jego głowie, i ojciec, kołyszący się na bujającym fotelu, wcałowywali sobie z ust w usta tabliczkę mnożenia, bajkę francuską, którą srogi nauczyciel francuskiego zadał na jutro, albo ___ do upadłego jakiś mały wierszyczek polski, żeby zaś nie zapomnieć dobrego wymawiania tej trudnej mowy. Czaruś stokroć lepiej mówił po rosyjsku niż po polsku.",
+    "answers": [
+      "powtarzali"
+    ],
+    "person": "oni",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "In a secluded study, carpeted with a plush carpet so plush that one's foot sank into it, father and son spent as often as possible delightful tête-à-têtes. The first-form boy, lying on his father's chest with his head by his father's head, and the father rocking in a rocking chair, recited to each other mouth to mouth the multiplication table, a French fairy tale that the strict French teacher had set for the next day, or repeated to the point of collapse some little Polish poem, so as not to forget the good pronunciation of that difficult language. Czaruś spoke Russian a hundred times better than Polish.",
+    "source": "Stefan Żeromski, Przedwiośnie",
+    "audio": null
+  },
+  {
+    "verb_id": 383,
+    "idx": 4,
+    "sentence": "Byle jakie słowa wystarczyły. Nie ___, pozwoliła mu mówić, do końca to ze sobą załatwić. Widziała, jak przekonywał sam siebie, widziała, że szło mu to jak z płatka.",
+    "answers": [
+      "przerywała"
+    ],
+    "person": "ona",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "Any words would do. She did not interrupt him, she let him speak, to settle it all between them to the end. She saw how he convinced himself, she saw that it came easily to him.",
+    "source": "Zofia Nałkowska, Granica",
+    "audio": null
+  },
+  {
+    "verb_id": 384,
+    "idx": 4,
+    "sentence": "Na stacji przesiedziały parę godzin, bo pociąg szedł dopiero w nocy. W wagonie Justyna zezuła matce buty, wypakowała poduszkę i ___ chustkę na ławie. Bogutowa położyła się wygodnie, wzięła jeszcze jeden proszek i popiła zimną, słodką herbatą, która miała smak rozmoczonego korka.",
+    "answers": [
+      "rozłożyła"
+    ],
+    "person": "ona",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "They sat at the station for a couple of hours because the train left only at night. In the carriage Justyna took off her mother's shoes, unpacked the pillow and spread a kerchief on the bench. Bogutowa lay down comfortably, took another powder and washed it down with cold, sweet tea that tasted of soaked cork.",
+    "source": "Zofia Nałkowska, Granica",
+    "audio": null
+  },
+  {
+    "verb_id": 385,
+    "idx": 3,
+    "sentence": "Nie bacząc jednak na pogodę, zaraz z pierwszego południa Hanka ze starym Bylicą, a z nimi jeszcze parę komornic, wybrali się po susz do lasu. Czas był nieopowiedzianie przykry; wiatr tłukł się po polach, ciepał drzewinami, hurkotał po wsi, a co trochę podrywał tumany śniegów, zakręcał z poświstem i wytrzepywał je nad światem kieby te chusty pełne białych a kłujących paździerzy, że wszystko ___ się w nierozpoznanej mątwie i świstach. Zaraz za wsią poszli gęsiego przywianymi miedzami ku borom ledwie czubami widnym w kurzawie, a jeszcze dalekim.",
+    "answers": [
+      "topiło"
+    ],
+    "person": "ono",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "However, notwithstanding the weather, right after noon Hanka with old Bylica, and with them a couple of maidservants, set off into the forest for the drying racks. The weather was indescribably foul; the wind beat across the fields, struck the wood, rumbled through the village, and every now and then snatched up drifts of snow, whirled them with a hiss and shook them over the world like cloths full of white and stinging frosts, so that everything drowned in unrecognizable gloom and whistling. Right behind the village they went in single file along the barely visible tops of the forests in the blowing snow, still far away.",
+    "source": "Władysław Reymont, Chłopi",
+    "audio": null
+  },
+  {
+    "verb_id": 386,
+    "idx": 3,
+    "sentence": "Jakoś późną jesienią przyszła jedna noc tak wiejna, że wicher zerwał dach z chałupy i powyrywał wszystkie drzwi i okna, wraz zaś zleciała się cała hurma diabłów i nuż tańcować koło węgłów, a cisnąć się z widłami do środka, bo Jastrząb już był na skonaniu… Kobieta broniła go, jak mogła, obrazem świętym osłaniając, to kredą poświęcaną znacząc progi a okna, ale już ustawała z wielkiej turbacji, by nie pomarł bez Sakramentów i pojednania z Bogiem; to chociaż ___, tak był jeszcze w tej ostatniej godzinie zatwardziały, chociaż złe przeszkadzało, upatrzyła porę i poleciała na plebanię. Ale ksiądz szykował się gdziesik do drogi, a do bezbożnika iść nie chciał. — Co Pan Bóg opuścił, diabli zabrać muszą, nic tam już po mnie… — i pojechał na karty do dworu.",
+    "answers": [
+      "zakazywał"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "One late autumn night there came a storm so fierce that the wind tore the roof off the cottage and ripped out all the doors and windows, and a whole host of devils came flying in and began to dance around the hearth and push in with pitchforks, for Jastrząb was already dying... The woman defended him as she could, shielding him with a holy picture, marking the thresholds and windows with blessed chalk, but she was already fading from great distress, so that he not die without the Sacraments and reconciliation with God; yet he forbade it, still so hardened in that last hour, although evil hindered, she saw her chance and flew to the parish. But the priest was preparing somewhere for the road and did not want to go to the godless man. — What God has forsaken, the devils must take, there is nothing more for me there... — and he drove off to play cards at the manor.",
+    "source": "Władysław Reymont, Chłopi",
+    "audio": null
+  },
+  {
+    "verb_id": 387,
+    "idx": 4,
+    "sentence": "Pewnej nocy, gdy twardo spał, zeszła do piwnicy ze ślepą latarką i wykopała znaczną część skarbu złożonego przez męża. Tę większą i cenniejszą część wyniosła za miasto i ukryła w murach starych zwalisk, w pewnej wnęce, którą najprzód z premedytacją ___. Ta jej przezorność — wynikająca z głuchego rozumienia prostackiego, z instynktu, jakim się w wojnach i rewolucjach rządzą i kierują ludzie przyziemni, tak zwani ciemni, chłopi, kupczyki, mali przemysłowcy, podmiejscy rzemieślnicy i drobni zarobnicy — wnet wzięła swój skutek.",
+    "answers": [
+      "zbadała"
+    ],
+    "person": "ona",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "One night, when he was sleeping soundly, she went down to the cellar with a dark lantern and dug out a considerable part of the treasure deposited by her husband. She carried the larger and more valuable part out of town and hid it in the walls of old ruins, in a niche which she first examined with premeditation. This prudence of hers — resulting from the crude understanding, from the instinct by which earthly people, so-called common folk, peasants, merchants, small industrialists, suburban craftsmen and petty earners are governed and guided in wars and revolutions — soon bore its fruit.",
+    "source": "Stefan Żeromski, Przedwiośnie",
+    "audio": null
+  },
+  {
+    "verb_id": 388,
+    "idx": 3,
+    "sentence": "Już nie drażnił go ruch uliczny, a cieszyły tłumy. Niebo miało ciemniejszą barwę, domy wyglądały ___, a nawet kurz nasycony potokami światła był piękny. Największą jednak przyjemność robił mu widok młodych kobiet, ich giętkich ruchów, uśmiechających się ust i wabiących spojrzeń.",
+    "answers": [
+      "zdrowiej"
+    ],
+    "person": "ty",
+    "tense": "imperative",
+    "difficulty": "C",
+    "translation": "He was no longer irritated by the street bustle, and the crowds delighted him. The sky had a darker hue, the houses looked healthier, and even the dust saturated with streams of light was beautiful. But the greatest pleasure was the sight of young women, their supple movements, smiling lips and inviting glances.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 389,
+    "idx": 4,
+    "sentence": "Miał po trepanacji za uchem otwierający się co jakiś czas ropień. Chodził wtedy z główką obandażowaną, a struchlała Władziowa ___ niedokończony obiad na blasze i prowadziła dziecko do szpitala na opatrunki. Zbysio nie bał się doktorów ani bólu, przystawał na wszystko, uśmiechał się łaskawie, mrużąc wspaniałe jasne rzęsy na wąskich oczach.",
+    "answers": [
+      "zostawiała"
+    ],
+    "person": "ona",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "He had, after trepanation behind the ear, an abscess that opened from time to time. He then walked with a bandaged head, and the terrified Władziowa left the unfinished dinner on the tray and led the child to the hospital for dressings. Zbysio was not afraid of doctors or pain, agreed to everything, smiled graciously, lowering his magnificent bright lashes over his narrow eyes.",
+    "source": "Zofia Nałkowska, Granica",
+    "audio": null
+  },
+  {
+    "verb_id": 390,
+    "idx": 1,
+    "sentence": "Ona ___ mu przy każdej operacji, chociaż sama jeszcze się uczy.",
+    "answers": [
+      "asystuje"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "She assists him at every operation, although she is still learning herself.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 390,
+    "idx": 2,
+    "sentence": "Kiedyś ___ profesorowi, który był bardzo wymagający.",
+    "answers": [
+      "asystowałem"
+    ],
+    "person": "ja",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "I once assisted a professor who was very demanding.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 391,
+    "idx": 1,
+    "sentence": "On ___ na kierownika, bo pracuje u nas od dziesięciu lat.",
+    "answers": [
+      "awansuje"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "He is being promoted to manager because he has worked with us for ten years.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 391,
+    "idx": 2,
+    "sentence": "___ tylko ci, którzy umieli przekonać zarząd.",
+    "answers": [
+      "awansowali"
+    ],
+    "person": "oni",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "Only the one who could convince the board got promoted.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 392,
+    "idx": 1,
+    "sentence": "Oni ___ się o spadek, który ojciec zostawił im w testamencie.",
+    "answers": [
+      "biją"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "They are fighting over the inheritance their father left them in his will.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 392,
+    "idx": 2,
+    "sentence": "___ się z bratem, gdy byliśmy dziećmi.",
+    "answers": [
+      "biłem"
+    ],
+    "person": "ja",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "I used to fight with my brother when we were children.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 393,
+    "idx": 1,
+    "sentence": "Adwokat ___ swojego klienta, mimo że wszyscy uważali go za winnego.",
+    "answers": [
+      "broni"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "The lawyer is defending his client even though everyone considered him guilty.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 393,
+    "idx": 2,
+    "sentence": "___ miasta tak długo, jak tylko mogliśmy.",
+    "answers": [
+      "broniliśmy"
+    ],
+    "person": "my",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "We defended the city for as long as we could.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 394,
+    "idx": 1,
+    "sentence": "Każdy człowiek ___ smutku, ale nie każdy potrafi o tym mówić.",
+    "answers": [
+      "doświadcza"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "Every person experiences sadness, but not everyone can talk about it.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 394,
+    "idx": 2,
+    "sentence": "___ wielu trudności, zanim w końcu zrozumiałem, o co chodzi.",
+    "answers": [
+      "doświadczałem"
+    ],
+    "person": "ja",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "I went through many difficulties before I understood what it was about.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 395,
+    "idx": 1,
+    "sentence": "Flagi ___ na wietrze, który wiał znad morza.",
+    "answers": [
+      "falują"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "The flags were waving in the wind blowing in from the sea.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 395,
+    "idx": 2,
+    "sentence": "Fala ___ mocno, gdy burza nadchodziła nad zatokę.",
+    "answers": [
+      "falowała"
+    ],
+    "person": "ona",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "The wave rose high when the storm was approaching the bay.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 396,
+    "idx": 1,
+    "sentence": "Mięso ___ się w garnku, który mama postawiła na małym ogniu.",
+    "answers": [
+      "garuje"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "The meat is simmering in the pot that mum put on a low flame.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 396,
+    "idx": 2,
+    "sentence": "___ nad książką do późna w nocy.",
+    "answers": [
+      "garowałem"
+    ],
+    "person": "ja",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "I pored over the book until late at night.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 397,
+    "idx": 1,
+    "sentence": "Polska ___ z Niemcami na zachodzie kraju.",
+    "answers": [
+      "graniczy"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "Poland borders Germany in the west of the country.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 397,
+    "idx": 2,
+    "sentence": "Te działki ___ z lasem, który należy do sąsiada.",
+    "answers": [
+      "graniczyli"
+    ],
+    "person": "oni",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "This plot bordered the forest that belonged to the neighbor.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 398,
+    "idx": 1,
+    "sentence": "Firma ___ w nowe technologie, bo chce być konkurencyjna.",
+    "answers": [
+      "inwestuje"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "The company is investing in new technology because it wants to be competitive.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 398,
+    "idx": 2,
+    "sentence": "___ w akcje, gdy tylko miałem wolne pieniądze.",
+    "answers": [
+      "inwestowałem"
+    ],
+    "person": "ja",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "I invested in stocks whenever I had spare money.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 399,
+    "idx": 1,
+    "sentence": "Naukowcy ___ geny roślin, żeby były odporniejsze na suszę.",
+    "answers": [
+      "modyfikują"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "Scientists are modifying plant genes to make them more drought-resistant.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 399,
+    "idx": 2,
+    "sentence": "___ projekt trzy razy, zanim klient był zadowolony.",
+    "answers": [
+      "modyfikowałem"
+    ],
+    "person": "ja",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "I modified the design three times before the client was satisfied.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 400,
+    "idx": 1,
+    "sentence": "Chcę ___ mieszkanie w centrum, ale ceny są teraz bardzo wysokie.",
+    "answers": [
+      "nabędę"
+    ],
+    "person": "ja",
+    "tense": "future",
+    "difficulty": "B",
+    "translation": "I want to buy a flat in the centre, but prices are very high now.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 400,
+    "idx": 2,
+    "sentence": "___ samochód, który okazał się straszną ruiną.",
+    "answers": [
+      "nabył"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "He bought a car that turned out to be a terrible wreck.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 401,
+    "idx": 1,
+    "sentence": "Policja ___ podejrzanego od tygodnia, żeby zebrać dowody.",
+    "answers": [
+      "obserwuje"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "The police have been observing the suspect for a week to gather evidence.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 401,
+    "idx": 2,
+    "sentence": "___ ptaki przez lornetkę, siedząc na balkonie.",
+    "answers": [
+      "obserwowałem"
+    ],
+    "person": "ja",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "I watched birds through binoculars while sitting on the balcony.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 402,
+    "idx": 1,
+    "sentence": "Nie ___ mnie o to, czego nie zrobiłem!",
+    "answers": [
+      "obwiniasz"
+    ],
+    "person": "ty",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "Don't blame me for something I didn't do!",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 402,
+    "idx": 2,
+    "sentence": "___ go wszyscy, choć wina była wspólna.",
+    "answers": [
+      "obwiniali"
+    ],
+    "person": "oni",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "Everyone blamed him, even though the fault was shared.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 403,
+    "idx": 1,
+    "sentence": "Trudno ___ człowieka po pierwszym spotkaniu.",
+    "answers": [
+      "ocenia"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "It's hard to judge a person after the first meeting.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 403,
+    "idx": 2,
+    "sentence": "___ jego pracę bardzo wysoko, dopóki nie wyszły pewne fakty.",
+    "answers": [
+      "oceniałem"
+    ],
+    "person": "ja",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "I rated his work very highly until certain facts came to light.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 404,
+    "idx": 1,
+    "sentence": "Rzeka ___ dwie wsie, które kiedyś były jedną.",
+    "answers": [
+      "oddziela"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "The river separates two villages that were once one.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 404,
+    "idx": 2,
+    "sentence": "___ białe od kolorowego, żeby nie zafarbować ubrań.",
+    "answers": [
+      "oddzielałem"
+    ],
+    "person": "ja",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "I separated whites from colours so as not to stain the clothes.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 405,
+    "idx": 1,
+    "sentence": "Dyrektor ___ wyniki konkursu, na które czekaliśmy cały tydzień.",
+    "answers": [
+      "ogłosi"
+    ],
+    "person": "on",
+    "tense": "future",
+    "difficulty": "B",
+    "translation": "The director will announce the competition results we've been waiting for all week.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 405,
+    "idx": 2,
+    "sentence": "___, że firma zostanie zamknięta, i wszyscy zamilkli.",
+    "answers": [
+      "ogłosili"
+    ],
+    "person": "oni",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "He announced that the company would be closed, and everyone fell silent.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 406,
+    "idx": 1,
+    "sentence": "Prawo ___ dokładnie, jakie są nasze obowiązki.",
+    "answers": [
+      "określa"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "The law defines precisely what our duties are.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 406,
+    "idx": 2,
+    "sentence": "___ tylko ogólne zasady, a szczegóły zostawialiśmy na później.",
+    "answers": [
+      "określaliśmy"
+    ],
+    "person": "my",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "He couldn't say when it happened.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 407,
+    "idx": 1,
+    "sentence": "Prokurator ___ mężczyznę o zabójstwo, choć dowodów było mało.",
+    "answers": [
+      "oskarży"
+    ],
+    "person": "on",
+    "tense": "future",
+    "difficulty": "B",
+    "translation": "The prosecutor will accuse the man of murder even though there was little evidence.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 407,
+    "idx": 2,
+    "sentence": "___ mnie o kradzież, której nie popełniłam.",
+    "answers": [
+      "oskarżyła"
+    ],
+    "person": "ona",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "She accused me of a theft I didn't commit.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 408,
+    "idx": 1,
+    "sentence": "Drzewa ___ dom z każdej strony, więc latem jest tam cień.",
+    "answers": [
+      "otaczają"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "Trees surround the house on every side, so there is shade there in summer.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 408,
+    "idx": 2,
+    "sentence": "___ go troską, gdy zachorował.",
+    "answers": [
+      "otaczaliście"
+    ],
+    "person": "wy",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "His friends surrounded him with care when he fell ill.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 409,
+    "idx": 1,
+    "sentence": "Ta oferta ___ klientów niską ceną, ale wysoką jakością.",
+    "answers": [
+      "pociąga"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "This offer attracts customers with its low price but high quality.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 409,
+    "idx": 2,
+    "sentence": "___ mnie wszystko, co było związane z morzem.",
+    "answers": [
+      "pociągało"
+    ],
+    "person": "ono",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "Everything connected with the sea attracted me.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 410,
+    "idx": 1,
+    "sentence": "Na urodziny ___ jej pierścionek, który kupił w antykwariacie.",
+    "answers": [
+      "podaruje"
+    ],
+    "person": "on",
+    "tense": "future",
+    "difficulty": "B",
+    "translation": "For her birthday he will give her a ring he bought in an antique shop.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 410,
+    "idx": 2,
+    "sentence": "___ książkę bratu, choć sam chciałem ją przeczytać.",
+    "answers": [
+      "podarowałem"
+    ],
+    "person": "ja",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "I gave the book to my brother even though I wanted to read it myself.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 411,
+    "idx": 1,
+    "sentence": "Codziennie rano ___ kwiaty, które stoją na parapecie.",
+    "answers": [
+      "podlewam"
+    ],
+    "person": "ja",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "Every morning I water the flowers standing on the windowsill.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 411,
+    "idx": 2,
+    "sentence": "___ ogródek, gdy nagle zaczęło padać.",
+    "answers": [
+      "podlewał"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "He was watering the garden when it suddenly started to rain.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 412,
+    "idx": 1,
+    "sentence": "Na końcu spotkania dyrektor ___ wszystkie ustalenia.",
+    "answers": [
+      "podsumowuje"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "At the end of the meeting the director will summarize all the arrangements.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 412,
+    "idx": 2,
+    "sentence": "___ rok, pisząc długi raport dla zarządu.",
+    "answers": [
+      "podsumowywałem"
+    ],
+    "person": "ja",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "I was summing up the year by writing a long report for the board.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 413,
+    "idx": 1,
+    "sentence": "Muszę ___ wszystkie wydatki, zanim zdecyduję, czy wyjechać.",
+    "answers": [
+      "policzę"
+    ],
+    "person": "ja",
+    "tense": "future",
+    "difficulty": "B",
+    "translation": "I have to count all my expenses before I decide whether to go away.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 413,
+    "idx": 2,
+    "sentence": "___ pieniądze dwa razy, bo nie wierzył własnym oczom.",
+    "answers": [
+      "policzył"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "He counted the money twice because he didn't believe his eyes.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 414,
+    "idx": 1,
+    "sentence": "Myśliwi ___ na dziki w lesie, który należy do nadleśnictwa.",
+    "answers": [
+      "polują"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "The hunters are hunting wild boar in the forest owned by the forestry office.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 414,
+    "idx": 2,
+    "sentence": "___ na okazje, gdy sklep ogłosił wyprzedaż.",
+    "answers": [
+      "polowałem"
+    ],
+    "person": "ja",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "I hunted for bargains when the shop announced a sale.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 415,
+    "idx": 1,
+    "sentence": "Każdy ___ szczęścia, ale nie każdy wie, jak je znaleźć.",
+    "answers": [
+      "pragnie"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "Everyone desires happiness, but not everyone knows how to find it.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 415,
+    "idx": 2,
+    "sentence": "___, żeby czas się zatrzymał w tej chwili.",
+    "answers": [
+      "pragnęliśmy"
+    ],
+    "person": "my",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "He wished time would stop at that moment.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 416,
+    "idx": 1,
+    "sentence": "Studenci ___ przeciwko podwyżce czesnego na uczelni.",
+    "answers": [
+      "protestują"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "The students are protesting against the tuition fee increase at the university.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 416,
+    "idx": 2,
+    "sentence": "___, dopóki ktoś mnie nie posłuchał.",
+    "answers": [
+      "protestowałem"
+    ],
+    "person": "ja",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "I protested until someone listened to me.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 417,
+    "idx": 1,
+    "sentence": "Nie każdy ___ łatwo, szczególnie gdy ktoś bardzo zawinił.",
+    "answers": [
+      "przebacza"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "Not everyone forgives easily, especially when someone is really at fault.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 417,
+    "idx": 2,
+    "sentence": "___ mi za każdym razem, choć wiedziała, że zrobiłem źle.",
+    "answers": [
+      "przebaczała"
+    ],
+    "person": "ona",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "She forgave me even though she knew I had done wrong.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 418,
+    "idx": 1,
+    "sentence": "Próbuję ___ rodziców, żeby pozwolili mi wyjechać za granicę.",
+    "answers": [
+      "przekonuję"
+    ],
+    "person": "ja",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "I am trying to convince my parents to let me go abroad.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 418,
+    "idx": 2,
+    "sentence": "___ ich godzinami, a oni wciąż mówili „nie”.",
+    "answers": [
+      "przekonywał"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "He tried to persuade them for hours, and they kept saying no.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 419,
+    "idx": 1,
+    "sentence": "Miasto ___ stare fabryki w centra kultury.",
+    "answers": [
+      "przekształca"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "The city is transforming old factories into cultural centres.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 419,
+    "idx": 2,
+    "sentence": "___ garaż w pracownię, co zajęło mi miesiąc.",
+    "answers": [
+      "przekształcałem"
+    ],
+    "person": "ja",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "I was converting the garage into a workshop, which took me a month.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 420,
+    "idx": 1,
+    "sentence": "Musimy ___ biurko do drugiego pokoju, bo tu jest za ciasno.",
+    "answers": [
+      "przeniesiemy"
+    ],
+    "person": "my",
+    "tense": "future",
+    "difficulty": "B",
+    "translation": "We have to move the desk to the other room because it's too cramped here.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 420,
+    "idx": 2,
+    "sentence": "___ stół na zewnątrz, gdy zaczęło padać.",
+    "answers": [
+      "przenieśli"
+    ],
+    "person": "oni",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "They moved the table outside when it started to rain.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 421,
+    "idx": 1,
+    "sentence": "On ___ tej orkiestrze od dwudziestu lat i zna każdego muzyka.",
+    "answers": [
+      "przewodzi"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "He has been conducting this orchestra for twenty years and knows every musician.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 421,
+    "idx": 2,
+    "sentence": "___ wycieczce, która okazała się bardzo męcząca.",
+    "answers": [
+      "przewodziłem"
+    ],
+    "person": "ja",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "I led a tour that turned out to be very tiring.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 422,
+    "idx": 1,
+    "sentence": "___ , że on o wszystkim wiedział, ale milczał.",
+    "answers": [
+      "przypuszczam"
+    ],
+    "person": "ja",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "I assume he knew everything but kept quiet.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 422,
+    "idx": 2,
+    "sentence": "___, że to był wypadek, a nie zamach.",
+    "answers": [
+      "przypuszczali"
+    ],
+    "person": "oni",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "They assumed it was an accident, not an attack.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 423,
+    "idx": 1,
+    "sentence": "Lekarze ___ życie kierowcy, który miał wypadek na autostradzie.",
+    "answers": [
+      "ratują"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "The doctors are saving the life of the driver who had an accident on the motorway.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 423,
+    "idx": 2,
+    "sentence": "___ dokumenty, gdy wybuchł pożar w biurze.",
+    "answers": [
+      "ratowałem"
+    ],
+    "person": "ja",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "I was saving documents when a fire broke out in the office.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 424,
+    "idx": 1,
+    "sentence": "Nauczyciel ___ klasę na dwie grupy, żeby było łatwiej pracować.",
+    "answers": [
+      "rozdziela"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "The teacher is dividing the class into two groups to make work easier.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 424,
+    "idx": 2,
+    "sentence": "___ dzieciom cukierki po równo.",
+    "answers": [
+      "rozdzielali"
+    ],
+    "person": "oni",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "He was distributing sweets to the children equally.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 425,
+    "idx": 1,
+    "sentence": "Muszę ___ ten dokument, zanim wyślę go do klienta.",
+    "answers": [
+      "skanuję"
+    ],
+    "person": "ja",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "I have to scan this document before I send it to the client.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 425,
+    "idx": 2,
+    "sentence": "___ stare zdjęcia, żeby mieć je w komputerze.",
+    "answers": [
+      "skanowaliśmy"
+    ],
+    "person": "my",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "I was scanning old photos to have them on my computer.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 426,
+    "idx": 1,
+    "sentence": "Mama ___ kotlety na patelni, a w całym domu pachnie obiadem.",
+    "answers": [
+      "smaży"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "Mum is frying cutlets in the pan, and the whole house smells of dinner.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 426,
+    "idx": 2,
+    "sentence": "___ naleśniki, które wyszły za grube.",
+    "answers": [
+      "smażyłem"
+    ],
+    "person": "ja",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "I fried pancakes that turned out too thick.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 427,
+    "idx": 1,
+    "sentence": "Musisz ___ tego sera, jest naprawdę wyjątkowy.",
+    "answers": [
+      "spróbujesz"
+    ],
+    "person": "ty",
+    "tense": "future",
+    "difficulty": "B",
+    "translation": "You must try this cheese, it's really exceptional.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 427,
+    "idx": 2,
+    "sentence": "___ otworzyć drzwi, ale były zamknięte na klucz.",
+    "answers": [
+      "spróbował"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "He tried to open the door, but it was locked.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 428,
+    "idx": 1,
+    "sentence": "Rzadko mi ___ trafić do kosza z takiej odległości.",
+    "answers": [
+      "trafiam"
+    ],
+    "person": "ja",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "I rarely manage to hit the basket from such a distance.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 428,
+    "idx": 2,
+    "sentence": "___ w dziesiątkę za każdym razem, choć celował na ślepo.",
+    "answers": [
+      "trafiał"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "He hit the ten even though he was aiming blindly.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 429,
+    "idx": 1,
+    "sentence": "Musimy ___ termin, który pasuje wszystkim uczestnikom.",
+    "answers": [
+      "ustalamy"
+    ],
+    "person": "my",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "We have to set a date that suits all participants.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 429,
+    "idx": 2,
+    "sentence": "___ termin, który miał pasować wszystkim uczestnikom.",
+    "answers": [
+      "ustalali"
+    ],
+    "person": "oni",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "They decided the meeting would take place next Friday.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 430,
+    "idx": 1,
+    "sentence": "Ona ___ kontakt z dawnymi przyjaciółmi mimo że mieszka za granicą.",
+    "answers": [
+      "utrzymuje"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "She maintains contact with old friends even though she lives abroad.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 430,
+    "idx": 2,
+    "sentence": "___ porządek w ogrodzie przez całe lato.",
+    "answers": [
+      "utrzymywaliśmy"
+    ],
+    "person": "my",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "We kept the garden tidy all summer.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 431,
+    "idx": 1,
+    "sentence": "Wielu ___ go za najlepszego specjalistę w kraju.",
+    "answers": [
+      "uznają"
+    ],
+    "person": "oni",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "Many consider him the best specialist in the country.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 431,
+    "idx": 2,
+    "sentence": "___, że ma rację, i często przepraszałem go za kłótnię.",
+    "answers": [
+      "uznawałem"
+    ],
+    "person": "ja",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "I acknowledged he was right and apologized for the argument.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 432,
+    "idx": 1,
+    "sentence": "Obraz ___ na ścianie od czasów, gdy kupiliśmy mieszkanie.",
+    "answers": [
+      "wisi"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "The painting has been hanging on the wall since we bought the flat.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 432,
+    "idx": 2,
+    "sentence": "Lampa ___ nad stołem i oświetlała cały pokój.",
+    "answers": [
+      "wisiała"
+    ],
+    "person": "ona",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "The lamp hung over the table and lit the whole room.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 433,
+    "idx": 1,
+    "sentence": "Trudno ___ komuś, kto celowo zranił twoje uczucia.",
+    "answers": [
+      "wybacza"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "It's hard to excuse someone who deliberately hurt your feelings.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 433,
+    "idx": 2,
+    "sentence": "___ mu wszystko, bo wiedziałem, że żałuje.",
+    "answers": [
+      "wybaczałem"
+    ],
+    "person": "ja",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "I excused him everything because I knew he regretted it.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 434,
+    "idx": 1,
+    "sentence": "Lekarz ___ pacjenta od bólu jednym zastrzykiem.",
+    "answers": [
+      "wybawi"
+    ],
+    "person": "on",
+    "tense": "future",
+    "difficulty": "B",
+    "translation": "The doctor will deliver the patient from pain with a single injection.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 434,
+    "idx": 2,
+    "sentence": "___ mnie z opresji, odpowiadając za mnie na trudne pytanie.",
+    "answers": [
+      "wybawili"
+    ],
+    "person": "oni",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "He got me out of trouble by answering the difficult question for me.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 435,
+    "idx": 1,
+    "sentence": "Każdy ___ drogę, którą chce pójść w życiu.",
+    "answers": [
+      "wybiera"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "Everyone chooses the path they want to follow in life.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 435,
+    "idx": 2,
+    "sentence": "___ książki godzinami, zanim zdecydowała się na jedną.",
+    "answers": [
+      "wybierała"
+    ],
+    "person": "ona",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "He spent hours choosing books before deciding on one.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 436,
+    "idx": 1,
+    "sentence": "Muszę ___ stare gazety, bo nie mam już miejsca w szafce.",
+    "answers": [
+      "wyrzucę"
+    ],
+    "person": "ja",
+    "tense": "future",
+    "difficulty": "B",
+    "translation": "I have to throw out the old newspapers because I have no room in the cupboard.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 436,
+    "idx": 2,
+    "sentence": "___ list do kosza, nie czytając go do końca.",
+    "answers": [
+      "wyrzucił"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "He threw the letter in the bin without reading it to the end.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 437,
+    "idx": 1,
+    "sentence": "Wojsko ___ miasto w ciągu jednej nocy.",
+    "answers": [
+      "zajmie"
+    ],
+    "person": "on",
+    "tense": "future",
+    "difficulty": "B",
+    "translation": "The army will take the city within one night.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 437,
+    "idx": 2,
+    "sentence": "___ pierwsze miejsce w konkursie, o którym marzyliśmy od lat.",
+    "answers": [
+      "zajęliśmy"
+    ],
+    "person": "my",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "He took first place in the competition he had dreamed of for years.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 438,
+    "idx": 1,
+    "sentence": "___ wyjechać na wschód, gdy tylko skończę studia.",
+    "answers": [
+      "zamierzam"
+    ],
+    "person": "ja",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "I intend to go east as soon as I finish my studies.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 438,
+    "idx": 2,
+    "sentence": "___ zostać, ale zmienił zdanie w ostatniej chwili.",
+    "answers": [
+      "zamierzał"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "He intended to stay, but changed his mind at the last moment.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 439,
+    "idx": 1,
+    "sentence": "Ta firma ___ szpitale w sprzęt medyczny od lat.",
+    "answers": [
+      "zaopatruje"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "This company has been supplying hospitals with medical equipment for years.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 439,
+    "idx": 2,
+    "sentence": "___ sklep ojca, gdy ojciec zachorował.",
+    "answers": [
+      "zaopatrywaliśmy"
+    ],
+    "person": "my",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "He supplied his father's shop when his father fell ill.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 440,
+    "idx": 1,
+    "sentence": "Musimy ___ bezpieczeństwo gościom podczas konferencji.",
+    "answers": [
+      "zapewnimy"
+    ],
+    "person": "my",
+    "tense": "future",
+    "difficulty": "B",
+    "translation": "We have to ensure the guests' safety during the conference.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 440,
+    "idx": 2,
+    "sentence": "___ mnie, że wszystko będzie dobrze, choć sam się bał.",
+    "answers": [
+      "zapewnił"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "He assured me everything would be fine, even though he was afraid himself.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 441,
+    "idx": 1,
+    "sentence": "Zawsze ___ pasy, gdy tylko wsiadam do samochodu.",
+    "answers": [
+      "zapinam"
+    ],
+    "person": "ja",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "I always fasten my seatbelt as soon as I get into the car.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 441,
+    "idx": 2,
+    "sentence": "___ kurtkę na wszystkie guziki, bo na dworze zrobiło się zimno.",
+    "answers": [
+      "zapinał"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "He buttoned up his jacket because it got cold outside.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 442,
+    "idx": 1,
+    "sentence": "To ___ się tylko wtedy, gdy nikt nie patrzy.",
+    "answers": [
+      "zdarza się",
+      "zdarza"
+    ],
+    "person": "on",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "It only happens when nobody is watching.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 442,
+    "idx": 2,
+    "sentence": "___ się ludzie, którzy nie wierzyli własnym oczom.",
+    "answers": [
+      "zdarzali się"
+    ],
+    "person": "oni",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "Such people used to turn up who did not believe their own eyes.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 443,
+    "idx": 1,
+    "sentence": "___ kolana, gdy podnosisz ciężkie pudełko.",
+    "answers": [
+      "zegniesz"
+    ],
+    "person": "ty",
+    "tense": "future",
+    "difficulty": "B",
+    "translation": "Bend your knees when you lift a heavy box.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 443,
+    "idx": 2,
+    "sentence": "___ kartkę na pół i włożył do koperty.",
+    "answers": [
+      "zgiął"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "He folded the sheet in half and put it in the envelope.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 444,
+    "idx": 1,
+    "sentence": "Najpierw ___ wszystkie składniki w misce.",
+    "answers": [
+      "zmieszasz"
+    ],
+    "person": "ty",
+    "tense": "future",
+    "difficulty": "B",
+    "translation": "First mix all the ingredients in a bowl.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 444,
+    "idx": 2,
+    "sentence": "___ cukier z solą przez nieuwagę.",
+    "answers": [
+      "zmieszał"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "He mixed sugar with salt by accident.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 445,
+    "idx": 1,
+    "sentence": "Nikt nie może mnie ___ do zrobienia czegoś, czego nie chcę.",
+    "answers": [
+      "zmuszasz"
+    ],
+    "person": "ty",
+    "tense": "present",
+    "difficulty": "B",
+    "translation": "Nobody can force me to do something I don't want to do.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 445,
+    "idx": 2,
+    "sentence": "___ nas do pracy w weekendy, więc odeszliśmy.",
+    "answers": [
+      "zmuszali"
+    ],
+    "person": "oni",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "They forced us to work at weekends, so we left.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 446,
+    "idx": 1,
+    "sentence": "Chcemy ___ sprzedaż, więc obniżymy ceny.",
+    "answers": [
+      "zwiększymy"
+    ],
+    "person": "my",
+    "tense": "future",
+    "difficulty": "B",
+    "translation": "We want to increase sales, so we will lower prices.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 446,
+    "idx": 2,
+    "sentence": "___ tempo, gdy zobaczył, że goni go czas.",
+    "answers": [
+      "zwiększył"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "He quickened his pace when he saw time was chasing him.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 447,
+    "idx": 1,
+    "sentence": "Firma ___ nowych klientów dzięki reklamie w internecie.",
+    "answers": [
+      "zyska"
+    ],
+    "person": "on",
+    "tense": "future",
+    "difficulty": "B",
+    "translation": "The company will gain new customers thanks to online advertising.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 447,
+    "idx": 2,
+    "sentence": "___ sławę, pisząc książkę, o której wszyscy mówili.",
+    "answers": [
+      "zyskaliśmy"
+    ],
+    "person": "my",
+    "tense": "past",
+    "difficulty": "B",
+    "translation": "He gained fame by writing a book everyone talked about.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "verb_id": 390,
+    "idx": 3,
+    "sentence": "Istotnie, obawa śmierci jest najkomiczniejszym złudzeniem, jakiemu od tylu wieków ulega ludzkość. Dzicy boją się piorunu, huku broni palnej, nawet zwierciadła; a my, niby to ucywilizowani, lękamy się śmierci!...” Wstał, wyjrzał przez okno i z uśmiechem przypatrywał się ludziom, którzy gdzieś biegli, kłaniali się sobie, ___ damom. Przypatrywał się ich gwałtownym ruchom, wielkiemu zainteresowaniu, bezświadomej szarmanterii mężczyzn, automatycznej kokieterii kobiet, obojętnym minom dorożkarzy, męce ich koni i nie mógł oprzeć się uwadze, że całe to życie, pełne niepokoju i udręczeń, jest kapitalnym głupstwem.",
+    "answers": [
+      "asystowali"
+    ],
+    "person": "oni",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "'Indeed, the fear of death is the most comic delusion to which mankind has been subject for so many centuries. Savages fear thunder, the noise of firearms, even mirrors; and we, supposedly civilized, fear death!...' He got up, looked out the window and with a smile watched the people running somewhere, bowing to each other, ___ [escorting] the ladies. He watched their violent movements, their great excitement, the unconscious gallantry of the men, the automatic coquetry of the women, the indifferent faces of the cabmen, the suffering of their horses, and could not resist the thought that this whole life, full of unrest and torment, was a capital stupidity.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 392,
+    "idx": 3,
+    "sentence": "Jakoż istotnie pewien był swej instancji u hetmana, któremu był znajomy, bo nieraz do niego listy od księcia Jeremiego woził i względy jego umiał pozyskać. Stał tedy trzymając się pod boki i radość ___ mu z oblicza oświeconego blaskiem pożaru. Ot, fala u progu rozbita! — myślał. — Pan Czarniecki miał słuszność: niepożytą jest siła Rzeczypospolitej, niezachwianą jej potęga”.",
+    "answers": [
+      "biła"
+    ],
+    "person": "ona",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "For he was sure of his standing with the hetman, whom he knew, having carried letters from Prince Jeremi to him more than once and won his favour. So he stood with his hands on his hips, and joy ___ [beat] across his face, illuminated by the glow of the conflagration. 'Ah, the wave broken at the threshold!' he thought. 'Mr. Czarniecki was right: inexhaustible is the power of the Commonwealth, unshaken its might.'",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 393,
+    "idx": 3,
+    "sentence": "Nieprzyjaciel, zyskawszy na czasie przez spalenie mostów, gdyż rzekę daleko groblą należało obchodzić, uchodził tak szybko, iż pomęczone konie książęcej jazdy zaledwie go doścignąć mogły. Atoli Kozacy, lubo sławni z obrony w taborach, nie ___ się tak mężnie jak zwykle. Straszna pewność, iż sam książę ich ściga, tak dalece odebrała im serca, że zupełnie o swym ocaleniu zwątpili.",
+    "answers": [
+      "bronili"
+    ],
+    "person": "oni",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "The enemy, having gained time by burning the bridges — for the river had to be circumvented by a long dam — fled so quickly that the prince's exhausted cavalry could barely catch up with him. Yet the Cossacks, though famous for their defence in the camp, did not ___ themselves as bravely as usual. The terrible certainty that the prince himself was pursuing them so robbed them of heart that they completely despaired of their salvation.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 394,
+    "idx": 3,
+    "sentence": "W ujęciu się pod boki, przysiadaniu i niepochwytnych dla oka rzutach nóg była niezmiernie kusząca i powabna melodia jej młodego ciała. Sama tancerka ___ niesamowitej rozkoszy w tym narzucaniu się przed oczy tancerza ze swymi ślicznymi piersiami, sprężystym, wklęsłym brzuchem i wysmukłymi nogami. Hardo, wyniośle i wyzywająco miotała przed jego oczy swe małe stopy, wynurzała i chowała swe piersi.",
+    "answers": [
+      "doświadczała"
+    ],
+    "person": "ona",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "In her putting herself on her hips, squatting and making imperceptible leg throws to the eye, there was an immensely tempting and seductive melody of her young body. The dancer herself ___ [experienced] unbelievable delight in this throwing herself before the dancer's eyes with her beautiful breasts, firm, hollow belly and slender legs. Proudly, loftily and defiantly she flung her small feet before his eyes, brought out and hid her breasts.",
+    "source": "Stefan Żeromski, Przedwiośnie",
+    "audio": null
+  },
+  {
+    "verb_id": 395,
+    "idx": 3,
+    "sentence": "Wokulski powstał z kanapy i oparłszy się obu rękoma na stole, zapytał: — A gdyby mi się podobało rzucić dla niej cały majątek w błoto, to co?... Żyły nabrzmiały mu na czole, gors koszuli gorączkowo ___ na piersiach. W oczach zapalały mu się i gasły te same iskry, jakie już widział Rzecki w chwili pojedynku z baronem. — To co?... — powtórzył Wokulski. — To nic — odpowiedział spokojnie Rzecki. — Przyznałbym tylko, że omyliłem się, nie wiem już który raz w życiu... — Na czym? — Dziś na tobie.",
+    "answers": [
+      "falował"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "Wokulski got up from the sofa and, leaning with both hands on the table, asked: 'And if I liked throwing my whole fortune into the mud for her, then what?...' The veins on his forehead swelled, his shirt ___ [heaved] feverishly on his chest. In his eyes the same sparks flared and died as Rzecki had seen at the moment of the duel with the baron. 'Then what?...' Wokulski repeated. 'Nothing,' Rzecki answered calmly. 'I would only admit that I was mistaken, I don't know which time in my life... — About what? — Today, about you.'",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 400,
+    "idx": 3,
+    "sentence": "Bo przecież o ten zamek dziś toczy się sprawa. My od dzisiaj do zamku ___ prawa I mimo całą strony przeciwnej zajadłość Dowiodę, że zamczysko wzięliśmy w posiadłość. Wszakże kto gości prosi w zamek na wieczerzę, Dowodzi, że posiadłość tam ma albo bierze; Nawet strony przeciwne weźmiemy na świadki: Pamiętam za mych czasów podobne wypadki».",
+    "answers": [
+      "nabyliśmy"
+    ],
+    "person": "my",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "'For after all, it is this castle that is at stake today. We from today ___ [acquired] rights to the castle and despite all the opposing side's animosity I will prove that we took the castle into possession. After all, whoever invites guests to his castle for dinner proves that he has possession there or is taking it; we will even take the opposing side as witnesses: I remember similar cases in my day.'",
+    "source": "Adam Mickiewicz, Pan Tadeusz",
+    "audio": null
+  },
+  {
+    "verb_id": 401,
+    "idx": 3,
+    "sentence": "Atak Szwajcarów, który poszedł jego śladem, zakończył się zwycięstwem. Jana drogą utworzoną przez szpalery wojska, wydarzenie ___ tysiące gapiów. Podczas urządzonej przez niego uczty, na której posilano się ze zrabowanych w świątyni jerozolimskiej naczyń, czcząc przy tym pogańskich bożków, nagle ukazała się ręka, która wypisała tajemnicze słowa: „Mene, Mene, Tekel, Ufarsin”.",
+    "answers": [
+      "obserwowało"
+    ],
+    "person": "ono",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "The Swiss attack, which followed in his footsteps, ended in victory. Along the route created by the ranks of the army, the event ___ [was watched] by thousands of gawkers. During the feast arranged by him, at which they ate from vessels plundered in the Jerusalem temple, worshipping pagan gods, a hand suddenly appeared which wrote mysterious words: 'Mene, Mene, Tekel, Ufarsin'.",
+    "source": "Juliusz Słowacki, Kordian",
+    "audio": null
+  },
+  {
+    "verb_id": 405,
+    "idx": 3,
+    "sentence": "Święciło tę rocznicę jawnie, w obchodzie, a raczej pochodzie publicznym, nie całe społeczeństwo, lecz jego odłam radykalny, publicyści, studenci, młodzież. Kiedy rozrzucono odezwę wzywającą do święcenia rocznicy, cała niemal publicystyka warszawska, prasa tak zwana „poważna”, ___ na widocznym miejscu jednobrzmiący protest przeciwko temu jawnemu obchodowi narodowego święta. Ze względów, oczywista, głęboko politycznych.",
+    "answers": [
+      "ogłosiła"
+    ],
+    "person": "ona",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "The anniversary was celebrated openly, in a procession rather than a ceremony, not by the whole of society but by its radical segment — publicists, students, youth. When the appeal calling for the celebration of the anniversary was distributed, almost the whole Warsaw public press, the so-called 'serious' ___, in a prominent place a unanimous protest against this open celebration of the national holiday. For obviously deeply political reasons.",
+    "source": "Stefan Żeromski, Przedwiośnie",
+    "audio": null
+  },
+  {
+    "verb_id": 408,
+    "idx": 3,
+    "sentence": "Miała na sobie jakiś barchanowy w kratkę kaftan i chustkę wełnianą na głowie, zawiązaną pod brodę. Wyglądała jak stara kucharka, bo nawet jakiś zapach rosołów i frytur ___ ją i rozlewał się po pokoju. Najlepiej się przeto czuła w kuchni z pończochą w ręku, która teraz wyglądała z kieszeni fartucha. — Jakże pani zdrowie? — zapytał w końcu z rozpaczą. — Dobrze, bardzo dobrze — odpowiadała złą polszczyzną i spoglądała niecierpliwie na drzwi, którymi miała wejść Mada. — A pana żona i dziecka? — zapytała po długim namyśle. — Jestem jeszcze kawalerem, łaskawa pani. — Ja, ja!",
+    "answers": [
+      "otaczał"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "She was wearing some checkered barchan kaftan and a woollen kerchief on her head, tied under her chin. She looked like an old cook, for even some smell of broths and frying ___ [surrounded] her and spread through the room. She felt best therefore in the kitchen with a stocking in her hand, which now peeked out of her apron pocket. 'How is the lady's health?' he finally asked in despair. 'Good, very good,' she answered in broken Polish and looked impatiently at the door through which Mada was to enter. 'And the master's wife and children?' she asked after a long pause. 'I am still a bachelor, gracious lady.' 'Yes, yes!'",
+    "source": "Władysław Reymont, Ziemia obiecana",
+    "audio": null
+  },
+  {
+    "verb_id": 409,
+    "idx": 3,
+    "sentence": "Same awantury!... — Pójdziemy do niej, panie — rzekłem schodząc na drugie piętro. Czułem w sobie takie męstwo, że baronowa nie tylko nie trwożyła mnie, lecz prawie ___. Ale kiedy stanęliśmy pode drzwiami i rządca zadzwonił, doznałem skurczu w łydkach.",
+    "answers": [
+      "pociągała"
+    ],
+    "person": "ona",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "'Just scandals!... — Let's go to her, sir,' I said, going down to the second floor. I felt such courage in me that the Baroness not only did not frighten me, but almost ___ [attracted] me. But when we stood at the door and the steward rang, I felt a cramp in my calves.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 413,
+    "idx": 3,
+    "sentence": "Sameś wiedział przecie, że już był nie czas. I ta akuszerka dlatego tyle ___, że było późno, tylko się za takie pieniądze podjęła. Gdybyś ty chciał, tobyś był nie dał tych pieniędzy.",
+    "answers": [
+      "policzyła"
+    ],
+    "person": "ona",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "'You knew yourself that it was already too late. And that midwife charged so much ___ [counted/charged] because it was late, only for such money did she undertake it. If you had wanted, you would not have given that money.'",
+    "source": "Zofia Nałkowska, Granica",
+    "audio": null
+  },
+  {
+    "verb_id": 414,
+    "idx": 3,
+    "sentence": "Z radością widziała, że Zenon staje się wciąż bardziej podobny do ojca. ___ teraz często, nieraz dwa razy w tygodniu, nie bronił się także przed piciem. Jego życie obrosło w cały ceremoniał męskich obrzędów.",
+    "answers": [
+      "polował"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "She was glad to see Zenon becoming more and more like his father. He ___ [hunted] now often, sometimes twice a week, and did not refuse drinking either. His life grew overgrown with the whole ceremonial of men's rites.",
+    "source": "Zofia Nałkowska, Granica",
+    "audio": null
+  },
+  {
+    "verb_id": 415,
+    "idx": 3,
+    "sentence": "Ale gdy skończył szkołę średnią, gimnazjum, poszedł na medycynę. — To i mnie tatko zawsze podsuwał medycynę, gdym jeszcze był sztubakiem w trzeciej klasie… — Tak. ___, żebyś został lekarzem. Ale nie udało się.",
+    "answers": [
+      "pragnąłem"
+    ],
+    "person": "ja",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "'But when he finished secondary school, the gymnasium, he went to study medicine. — My dad also always suggested medicine to me, when I was still a schoolboy in the third form... — Yes. I ___ [wished] you to become a doctor. But it didn't work out.'",
+    "source": "Stefan Żeromski, Przedwiośnie",
+    "audio": null
+  },
+  {
+    "verb_id": 416,
+    "idx": 3,
+    "sentence": "Tyle lat pracy, wszystkie nadzieje, tyle wysiłków, tyle pragnień, cała przyszłość — wszystko to widział ulatujące z dymem. Ból go targał tym sroższy, im bardziej czuł się bezsilnym, im bardziej ___ przeciwko złym, nienawistnym losom. Śnieg padał coraz gęstszy, tak, że pomimo dobrego już dnia nic nie było widać.",
+    "answers": [
+      "protestował"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "'So many years of work, all hopes, so much effort, so many desires, the whole future — he saw it all flying away with the smoke. The pain tore at him the more fiercely the more helpless he felt, the more he ___ [protested] against the evil, hateful fates. The snow fell thicker and thicker, so that despite the good daylight nothing could be seen.'",
+    "source": "Władysław Reymont, Ziemia obiecana",
+    "audio": null
+  },
+  {
+    "verb_id": 418,
+    "idx": 3,
+    "sentence": "A przy tym, codziennie, ze zdumieniem pełnym boleści przekonywała się, że on, ten, który był dla niej ideałem człowieka, którego sobie ubrała we wszystkie blaski własnej szlachetnej duszy, o którym myślała z dumą i radością, którego kochała pierwszym czuciem, który miał być jej mężem — ten jej chłopak kochany, jak go nazywała w duszy, jest taki inny i niepodobny w rzeczywistości do tamtego, którego ubóstwiała. ___ się o tym codziennie i cierpiała coraz boleśniej. Bywał czasem dla niej dobry, kochający, serdeczny, uprzedzający jej życzenia wszystkie, ale bywał i zimny, szorstki, nieubłagany w ironizowaniu jej wiejskich zwyczajów, a wtedy wyśmiewał z ostrością bolesną jej dobre serce, jej opiekowanie się biednymi, jej pojęcia nawet, jak nazywał, parafiańskie, wtedy jego stalowe oczy paliły ją niesłychanym bólem, a surowa twarz pełna była wyrazu zimnej obojętności.",
+    "answers": [
+      "przekonywała"
+    ],
+    "person": "ona",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "And at the same time, every day, with pain-filled amazement she ___ [convinced herself] that he — the one who had been the ideal of a man for her, whom she had dressed in all the splendours of her own noble soul, of whom she thought with pride and joy, whom she loved with her first feeling, who was to be her husband — that her beloved boy, as she called him in her soul, is so different and unlike in reality the one she idolized. She convinced herself of this daily and suffered ever more painfully. He was sometimes good to her, loving, cordial, anticipating all her wishes, but he could also be cold, harsh, inexorable in ironizing about her village customs, and then he mocked with painfully sharp irony her good heart, her care for the poor, even her notions, as he called them, parochial; then his steel eyes burned her with unspeakable pain...",
+    "source": "Władysław Reymont, Ziemia obiecana",
+    "audio": null
+  },
+  {
+    "verb_id": 420,
+    "idx": 3,
+    "sentence": "Ja tam do pogłosek nie przywiązuję wagi. Klejna wciąż nie ma, a Lisiecki ___ się do Astrachania nad Wołgę. Na odjezdne powiedział mi, że tu niedługo zostaną tylko Żydzi, a reszta zżydzieje.",
+    "answers": [
+      "przeniósł"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "'I don't attach any weight to rumours. Glue still hasn't come, and Lisiecki ___ [moved] to Astrakhan on the Volga. At parting he told me that soon only Jews will remain here, and the rest will become Jewish.'",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 422,
+    "idx": 3,
+    "sentence": "Może nie zdawał sobie z tego sprawy i sam Chmielnicki, który tymczasem słał listy do pana krakowskiego, do komisarza kozackiego i do chorążego koronnego, pełne skarg i biadań, a zarazem zaklęć wierności dla Władysława IV i Rzplitej. Chciał-li zyskać na czasie, czy też ___, że jaki układ może jeszcze koniec zatargowi położyć? Różni różnie sądzili — dwóch tylko ludzi nie łudziło się ani przez jedną godzinę.",
+    "answers": [
+      "przypuszczał"
+    ],
+    "person": "on",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "'Perhaps he did not realize it himself, and Chmielnicki meanwhile sent letters to the Kraków castellan, the Cossack commissioner and the crown standard-bearer, full of complaints and lamentations, and at the same time assurances of loyalty to Władysław IV and the Commonwealth. Did he want to gain time, or did he ___ [suppose] that some agreement could still put an end to the dispute? People judged variously — only two men were not deluded for a single hour.'",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 423,
+    "idx": 3,
+    "sentence": "A inni wołają: „Koni! A inni: „Panowie bracia, ___ się! Ręce do góry podnoszą, twarze obłąkane, oczy wytrzeszczone, tłoczą się, depczą, duszą, siadają na koń, lecą na oślep bez broni.",
+    "answers": [
+      "ratujcie"
+    ],
+    "person": "wy",
+    "tense": "imperative",
+    "difficulty": "C",
+    "translation": "'And others shout: “Horses!” And others: “Gentlemen brothers, ___ [save] yourselves!” They raise their hands, faces frenzied, eyes bulging, they jostle, trample, crush, mount the horse, fly blind without weapons.'",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 427,
+    "idx": 3,
+    "sentence": "Obraziła się i rzekła wyzywająco: — Juści, co trzyma z księdzem i trzymał będzie, ale tutaj już więcej jego noga nie postoi. — Mała szkoda, krótki żal! ___ mleć gdzie indziej. Odeszła, wielce skłopotana, bo w domu nie było już ani grosza; lecz natknąwszy się na kowalową, siedzącą pod zawartą kuźnią, rozżaliła się przed nią i zapłakała na młynarza.",
+    "answers": [
+      "spróbujcie"
+    ],
+    "person": "wy",
+    "tense": "imperative",
+    "difficulty": "C",
+    "translation": "'She took offence and said defiantly: — True, he sides with the priest and will keep siding, but his foot will not stand here again. — Small loss, short grief! ___ [try] grinding elsewhere.' She went away, much embarrassed, for there was not a grosz left at home; but meeting the smith's wife sitting under the closed forge, she confided in her and wept about the miller.",
+    "source": "Władysław Reymont, Chłopi",
+    "audio": null
+  },
+  {
+    "verb_id": 428,
+    "idx": 3,
+    "sentence": "Od tej wizyty doktora pan Ignacy sam zaczął zeznawać, że jest z nim niedobrze. Phy! ___ się to lepszym ode mnie... Napoleon III... mały Lulu...",
+    "answers": [
+      "trafiało"
+    ],
+    "person": "ono",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "'Since that visit to the doctor, Mr. Ignacy himself began to testify that he was not well. Phy! ___ [it happens] to someone better than me... Napoleon III... little Lulu...'",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "verb_id": 429,
+    "idx": 3,
+    "sentence": "A gdy gospodyni dłużej się nie pokazywała z chałupy, leciał na drogę i z drugimi chłopakami grzechotał pod płotami, że to od rana dzwony umilkły, jak to było we zwyczaju w kużden Wielki Czwartek. Pogoda się ___ podobna wczorajszej; smutniej jeno było jakoś na świecie i jakby ciszej. W nocy przyszedł ziąb, to ranek podnosił się osiwiały rosami, przemglony a chłodny, że już na dużym dniu, a jeszcze świegotały jaskółki na dachach pokulone i rozgłośniej krzyczały gęsi wypędzone nad staw.",
+    "answers": [
+      "ustalała"
+    ],
+    "person": "ona",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "'And when the mistress did not show herself from the cottage any longer, he ran out to the road and rattled under the fences with the other boys that the bells had fallen silent from morning, as was the custom on Maundy Thursday. The weather ___ [settled] similar to yesterday's; only it was somehow sadder in the world and as if quieter. Frost came at night, so the morning rose grey with dew, misty and cold, and even in broad daylight swallows were still twittering on the crooked roofs and geese driven over the pond cried louder.'",
+    "source": "Władysław Reymont, Chłopi",
+    "audio": null
+  },
+  {
+    "verb_id": 430,
+    "idx": 3,
+    "sentence": "Pani Kolichowska broniła drugiego swego męża z nagłą solidarnością, jak gdyby sama nie miała mu tak wiele do zarzucenia. ___, że Karol nie może znać ówczesnych stosunków i sądzić o tym, jeżeli opuścił kraj jako niedorosły chłopiec. Karol nie upierał się zresztą przy swych sądach i słuchał gniewnych słów matki z cierpliwością, która w jej oczach wyglądała na lekceważenie. — Twój ojciec był innym człowiekiem — mówiła gorączkowo i oczy jej błyszczały. — Wiem przecież, nie potrzebujesz mi mówić, kim był.",
+    "answers": [
+      "utrzymywała"
+    ],
+    "person": "ona",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "'Mrs. Kolichowska defended her second husband with sudden solidarity, as if she herself did not have so much to reproach him for. She ___ [maintained] that Karol could not know the conditions of that time and judge of it, since he had left the country as an underage boy. Karol, for his part, did not insist on his opinions and listened to his mother's angry words with a patience that in her eyes looked like contempt. — Your father was a different man — she said feverishly, her eyes flashing. — I know, you don't need to tell me who he was.'",
+    "source": "Zofia Nałkowska, Granica",
+    "audio": null
+  },
+  {
+    "verb_id": 431,
+    "idx": 3,
+    "sentence": "Gdy jednak zobaczyła, że Elżbieta chmurnieje i milczy, zrezygnowała od razu, poprzestała na tym, co było widoczne, czego w stosunku swoim nie starali się ukryć. Szanowała cudze szczęście, ___ jego nadrzędność wobec własnego, które minęło, gdy ich teraz właśnie miało swój czas. Z radością widziała, że Zenon staje się wciąż bardziej podobny do ojca.",
+    "answers": [
+      "uznawała"
+    ],
+    "person": "ona",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "'But when she saw that Elżbieta was clouding over and silent, she immediately resigned, stopped at what was visible, what in their relationship they had not tried to hide. She respected another's happiness, ___ [acknowledging] its superiority over her own, which had passed, when theirs was now just having its time. She was glad to see Zenon becoming more and more like his father.'",
+    "source": "Zofia Nałkowska, Granica",
+    "audio": null
+  },
+  {
+    "verb_id": 432,
+    "idx": 3,
+    "sentence": "Sami jesteśmy… — Sami!… i taka ciemnica… i… — szeptała rzucając mu się na szyję i obejmując go ze wszystkiej mocy szału i miłości… ------------------------------------------------ Nie wiało już na polach, jeno czasami wiater przegarniał miękkim powiewem i kieby tymi pieszczącymi szeptami przechładzał rozpalone twarze. Nie było gwiazd jarzących ni księżyca, niebo ___ nisko, skłębione brudnymi i poszarpanymi runami chmur, kieby to stado wołów burych zaległo puste i nagie ugory, a dale majaczyły jakoby przez szare, rozwleczone dymy, że świat cały zdał się utkany z mgieł, drgającej wszędy ciemności i wzburzonego mętu. Głęboki, niepokojący, a ledwie odczuty szmer drgał w powietrzu, płynął jakby od borów zatopionych w nocy albo od chmur, z tych dzikich rozpadlin, z których raz po raz wyfruwały stada białych obłoków, uciekających chyżo, kieby klucze wiosennego ptactwa gonione przez jastrzębie.",
+    "answers": [
+      "wisiało"
+    ],
+    "person": "ono",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "'We ourselves... — Ourselves!... and such a dark cell... and...' she whispered, throwing herself on his neck and embracing him with all the force of frenzy and love... ------------------------------------ The wind no longer blew in the fields, only sometimes a soft breeze... There were no shining stars nor moon, the sky ___ [hung] low, heaped with dirty and tattered fleeces of clouds, as if a herd of dun oxen had settled on the empty, bare fallows, and far away, as if through grey, drawn-out smokes... the whole world seemed woven of mists, trembling darkness everywhere and churned gloom. A deep, disturbing, barely felt rustle trembled in the air...",
+    "source": "Władysław Reymont, Chłopi",
+    "audio": null
+  },
+  {
+    "verb_id": 434,
+    "idx": 3,
+    "sentence": "Słychać było tylko jego sapanie coraz głośniejsze i złowrogie szamotanie się w mroku. Panna Szarłatowiczówna rzuciła się kapłanowi na ratunek i rzeczywiście ___ go z opresji. Podchmielony ksiądz Anastazy wlazł w ciemności na młodego świerka, który mu się cały wpakował pod sutannę i między nogi, a w sposób tak wyjątkowo uporczywy, iż żadną miarą nie można było ani przeskoczyć, ani ominąć, ani w ogóle przerwać tego dosiadania świerka z jego bujnymi i sprężystymi gałęźmi. — Diabli z tymi świerkami! — irytował się kapłan. — Co to za pomysł, żeby zostawiać na drodze takie małe koczkodany. — Bo kto widział, żeby nosić tak długie sutanny! — mówiła kuzynka wydobywając księdza na wolność. — Księża za granicą nie chodzą już w takich spódnicach.",
+    "answers": [
+      "wybawiła"
+    ],
+    "person": "ona",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "'Only his panting could be heard, growing louder and more ominous, and a sinister rustling in the dark. Miss Szarłatowiczówna threw herself to the priest's rescue and indeed ___ [delivered] him from his predicament. The tipsy priest Anastazy had climbed a young spruce in the darkness, which got entirely tangled under his cassock and between his legs... — Devils with these spruces! — fumed the priest. — Who ever heard of wearing such long cassocks! — said the cousin, freeing the priest. — Priests abroad no longer wear such skirts.'",
+    "source": "Stefan Żeromski, Przedwiośnie",
+    "audio": null
+  },
+  {
+    "verb_id": 435,
+    "idx": 3,
+    "sentence": "Zresztą, skoro chłop był wam dobry, to jam lepszy. Tedy ___: albo rachunki księciu z opieki złożyć i z Rozłogów ustąpić, albo-li mnie dziewkę oddać, a włość zatrzymać... Rohatyna wysuwała się z wolna z rąk kniahini.",
+    "answers": [
+      "wybierajcie"
+    ],
+    "person": "wy",
+    "tense": "imperative",
+    "difficulty": "C",
+    "translation": "'Besides, if the peasant was good to you, I am better. So ___ [choose]: either render accounts to the prince for the guardianship and leave Rozłogi, or give me the girl and keep the estate...' Rohatyna slowly slipped from the princess's hands.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 436,
+    "idx": 3,
+    "sentence": "Tyle materiału na nic! — klął majster, oglądając poplamiony krwią perkal i zaczął wymyślać robotnikom za nieostrożność i groził, że całej sali każe wytrącić za ten materiał. Borowiecki już nie słyszał tego, bo winda piorunowo zapadła się z nim i ___ go do farbiarni. Nie zrobił ten wypadek na nim żadnego wrażenia, był przyzwyczajonym do tego. — Socha! — zawołał na protegowanego swojej narzeczonej, który dzisiaj pierwszy dzień robił w fabryce, wożąc wózkami materiały.",
+    "answers": [
+      "wyrzuciła"
+    ],
+    "person": "ona",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "'So much material for nothing!' the foreman cursed, looking at the blood-stained calico, and began scolding the workers for carelessness and threatened to have the whole hall ___ [thrown out] for that material. Borowiecki no longer heard this, for the lift plunged lightning-fast with him and ___ [hurled] him into the dye works. This accident made no impression on him, he was used to it. — You blockhead! — he called to his fiancée's protégé, who was working in the factory for the first day today, carting materials.",
+    "source": "Władysław Reymont, Ziemia obiecana",
+    "audio": null
+  },
+  {
+    "verb_id": 437,
+    "idx": 3,
+    "sentence": "Wyjechali szóstkami z okopu i ustawili się pod wałem, a na widok ich spokoju, powagi i sprawności aż łzy radosne ukazały się w oczach pana Skrzetuskiego i zaćmiły mu wzrok na chwilę. Choć siły były tak nierówne, choć naprzeciwko tych kilku chorągwi czerniała cała lawa Zaporożców i Tatarów, którzy jak zwykle ___ skrzydła, choć szyki ich tak rozciągnęły się po stepie, że końca ich trudno było dojrzeć, pan Skrzetuski wierzył już w zwycięstwo. Twarz mu się śmiała, siły wróciły, oczy wytężone na błonie strzelały ogniem, jeno na miejscu ustać nie mógł. — Hej, detyno! — mruknął stary Zachar. — Chciałaby dusza do raju!",
+    "answers": [
+      "zajęli"
+    ],
+    "person": "oni",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "'They rode out in sixes from the earthwork and formed up under the rampart, and at the sight of their calm, gravity and efficiency, joyful tears even appeared in Mr. Skrzetuski's eyes and clouded his vision for a moment. Although the forces were so unequal, although opposite those few banners the whole mass of Zaporozhians and Tatars blackened, who as usual ___ [seized] the wings, although their ranks stretched so far over the steppe that their end was hard to see, Mr. Skrzetuski already believed in victory. His face smiled, his strength returned, his strained eyes shot fire over the plain, only he could not stand still. — Hey, detyno! — muttered old Zachar. — The soul would like to go to paradise!'",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 438,
+    "idx": 3,
+    "sentence": "Kiedy Karolina Szarłatowiczówna, do szpiku kości przemarznięta, wróciła z parku do sal oświetlonych, już skończyła się muzyka Wandy Okszyńskiej. Wyklaskano ją od fortepianu, żeby przypadkiem znowu nie ___ beethovenować. Cała wielka sala pełna teraz była par posuwających się tam i z powrotem do taktu shimmy.",
+    "answers": [
+      "zamierzała"
+    ],
+    "person": "ona",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "'When Karolina Szarłatowiczówna, frozen to the marrow, returned from the park to the lit rooms, Wanda Okszyńska's music had already ended. She was clapped away from the piano, lest she ___ [start] Beethoven-ing again by chance. The whole great hall was now full of couples moving to and fro there and back in time with the shimmy.'",
+    "source": "Stefan Żeromski, Przedwiośnie",
+    "audio": null
+  },
+  {
+    "verb_id": 440,
+    "idx": 3,
+    "sentence": "Ale jeśli ludzi statecznych, przejętych miłością dobra i spokoju oraz niebezpieczeństwem, jakie ojczyźnie groziło, martwiły owe tumulty, siekaniny i pijatyki, natomiast szałapuci, kosterzy i warchołowie czuli się jakoby w swoim żywiole, uważali, że to ich właśnie czas, ich żniwo — i tym śmielej dopuszczali się różnych zdrożności. Nie trzeba zaś mówić, że między nimi rej wodził pan Zagłoba, którą to hegemonię ___ mu i wielka sława rycerska, i nienasycone pragnienie poparte możnością picia, i język tak wyprawny, że żaden inny wyrównać mu nie mógł, i wielka pewność siebie, której nic zachwiać nie zdołało. Chwilami miewał on jednak napady „melankolii” — wówczas zamykał się w izbie lub w namiocie i nie wychodził, a jeśli wyszedł, bywał w gniewliwym humorze, skłonny do zwady i bójki naprawdę.",
+    "answers": [
+      "zapewniła"
+    ],
+    "person": "ona",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "'But if the tumults, brawls and drinking worried men of steady character, filled with love of the good and peace and with the danger threatening the fatherland, while the ruffians, gamblers and rioters felt as if in their element, thought it was their time, their harvest — and all the more boldly indulged in various wickednesses. Needless to say that among them Mr. Zagłoba led, a hegemony ___ [ensured] him by both great knightly fame and an insatiable thirst supported by the ability to drink, and a tongue so practised that no other could equal it, and great self-confidence which nothing could shake. At times he had fits of “melancholy” though — then he shut himself in a room or tent and did not come out, and if he did come out, he was in an angry mood, ready for a quarrel and a real fight.'",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 441,
+    "idx": 3,
+    "sentence": "Elżbieta z ciekawością przyglądała się jej sukni. Była z mszystej, mięciutkiej wełny białej i ___ się na piersiach ukośnie na trzy guziki, trzy okrągłe kawałki różowego koralu. Na szyi nie było pereł, tylko sznurek takich samych, trochę drobniejszych różowych korali.",
+    "answers": [
+      "zapinała"
+    ],
+    "person": "ona",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "Elżbieta looked at her dress with curiosity. It was of soft, fluffy white wool and ___ [fastened] diagonally across the chest with three buttons, three round pieces of pink coral. Around her neck there were no pearls, only a string of the same, somewhat smaller pink corals.",
+    "source": "Zofia Nałkowska, Granica",
+    "audio": null
+  },
+  {
+    "verb_id": 442,
+    "idx": 3,
+    "sentence": "Wynikały jakby z potrzeby mówienia czegokolwiek, z chęci zapełnienia chwil niedogodnych, miejsc pustych i niepokojących. Nie ___ to nigdy prawie, gdy byli sami, zawsze natomiast w obecności ludzi. Wystarczyło, gdy do pokoju weszła pani Żancia lub ktoś ze służby.",
+    "answers": [
+      "zdarzało się"
+    ],
+    "person": "ono",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "They seemed to arise from the need to say anything at all, from the desire to fill uncomfortable moments, empty and disturbing places. It almost never ___ [happened] when they were alone, always, on the other hand, in the presence of people. It was enough if Mrs. Żancia or someone from the servants entered the room.",
+    "source": "Zofia Nałkowska, Granica",
+    "audio": null
+  },
+  {
+    "verb_id": 444,
+    "idx": 3,
+    "sentence": "Nieprzyjaciel rozpoczął atak z daleka. Pluskanie kul po wodzie ___ się ze świstem strzał i jękami rannych. Koli!” i spokojny głos pana Skrzetuskiego powtarzający coraz częściej komendę: — Ognia!",
+    "answers": [
+      "zmieszało"
+    ],
+    "person": "ono",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "The enemy began the attack from afar. The splashing of bullets on the water ___ [mingled] with the whistling of shots and the groans of the wounded. 'Fire!' and the calm voice of Mr. Skrzetuski repeating the command more and more often: — Fire!",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 445,
+    "idx": 3,
+    "sentence": "Tak się pani zamorzy! Niestrzępowa wychodziła, przyniosła trochę własnej zupy, ___ Justynę, żeby wzięła palto i poszła kupić sobie chociaż kawałek kiełbasy u rzeźnika. Justyna słała łóżko, zamiatała podłogę, siadała i patrzyła na ogień, jak się palił i migotał, chodził po każdym drewnie tam i z powrotem, nim się całe nie zajęło.",
+    "answers": [
+      "zmuszała"
+    ],
+    "person": "ona",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "'You'll wear yourself out like that! Niestrzępowa went out, brought some of her own soup, ___ [urged] Justyna to take her coat and go buy herself at least a piece of sausage from the butcher. Justyna made the bed, swept the floor, sat down and looked at the fire as it burned and flickered, walking over each log back and forth until it was all alight.",
+    "source": "Zofia Nałkowska, Granica",
+    "audio": null
+  },
+  {
+    "verb_id": 446,
+    "idx": 3,
+    "sentence": "Szlachty na elekcję zjeżdżało się coraz więcej. W mieście dziesięćkrotnie ___ się ludność, bo razem z tłumami szlachty napływało tysiące kupców i bazarników z całego świata, począwszy od Persji dalekiej aż do Anglii zamorskiej. Na Woli zbudowano szopę dla senatu, a naokół bieliło się już tysiące namiotów, którymi obszerne błonia całkiem okryte zostały.",
+    "answers": [
+      "zwiększyła"
+    ],
+    "person": "ona",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "More and more nobility gathered for the election. The city's population ___ [increased] tenfold, for together with the crowds of nobility thousands of merchants and market traders flowed in from all over the world, from far Persia to overseas England. On Wola a shed was built for the senate, and around it thousands of tents already whitened, with which the vast fields were completely covered.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "verb_id": 447,
+    "idx": 3,
+    "sentence": "Nie dość bowiem, że ranił mi w pojedynku męża (któremu również niech Bóg przebaczy wszystkie podłości, jakich się względem mnie dopuścił), ale jeszcze nabył kamienicę, w której zgasło moje ukochane dziecko, i pewnie każe sobie płacić duże komorne. Wy zaś nie tylko patrzycie na moje klęski, ale jeszcze ___ dwadzieścia tysięcy rubli więcej, niż była warta kamienica. W zamian za moją skruchę, droga Pani, racz wyrobić u W-go Wokulskiego (który nie wiem, za co gniewa się na mnie), ażeby mi prolongował kontrakt na dalsze lata i nie wypędzał przesadnymi żądaniami z domu, gdzie moja jedyna córka skończyła życie.",
+    "answers": [
+      "zyskaliście"
+    ],
+    "person": "wy",
+    "tense": "past",
+    "difficulty": "C",
+    "translation": "'For not only did he wound my husband in a duel (whom may God also forgive all the villainy he committed against me), but he also bought the tenement house in which my beloved child died, and probably makes people pay high rent. And you not only watch my misfortunes, but also ___ [gained] twenty thousand roubles more than the house was worth. In exchange for my repentance, dear Lady, please arrange with His Excellency Wokulski (I don't know why he is angry with me) to extend my contract for further years and not drive me out with excessive demands from the house where my only daughter ended her life.'",
+    "source": "Bolesław Prus, Lalka",
     "audio": null
   }
 ]

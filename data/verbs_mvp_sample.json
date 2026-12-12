@@ -41052,5 +41052,4001 @@
       "my": "zawiedźmy",
       "wy": "zawiedźcie"
     }
+  },
+  {
+    "id": 374,
+    "verb": "badać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "examine",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "badam",
+      "ty": "badasz",
+      "on": "bada",
+      "my": "badamy",
+      "wy": "badacie",
+      "oni": "badają"
+    },
+    "past": {
+      "s1": {
+        "m": "badałem",
+        "f": "badałam",
+        "n": "badałom"
+      },
+      "s2": {
+        "m": "badałeś",
+        "f": "badałaś",
+        "n": "badałoś"
+      },
+      "s3": {
+        "m": "badał",
+        "f": "badała",
+        "n": "badało"
+      },
+      "p1": {
+        "vr": "badaliśmy",
+        "nv": "badałyśmy"
+      },
+      "p2": {
+        "vr": "badaliście",
+        "nv": "badałyście"
+      },
+      "p3": {
+        "vr": "badali",
+        "nv": "badały"
+      },
+      "impers": "badano"
+    },
+    "imperative": {
+      "ty": "badaj",
+      "my": "badajmy",
+      "wy": "badajcie"
+    }
+  },
+  {
+    "id": 375,
+    "verb": "bombardować",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "bomb",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "bombarduję",
+      "ty": "bombardujesz",
+      "on": "bombarduje",
+      "my": "bombardujemy",
+      "wy": "bombardujecie",
+      "oni": "bombardują"
+    },
+    "past": {
+      "s1": {
+        "m": "bombardowałem",
+        "f": "bombardowałam",
+        "n": "bombardowałom"
+      },
+      "s2": {
+        "m": "bombardowałeś",
+        "f": "bombardowałaś",
+        "n": "bombardowałoś"
+      },
+      "s3": {
+        "m": "bombardował",
+        "f": "bombardowała",
+        "n": "bombardowało"
+      },
+      "p1": {
+        "vr": "bombardowaliśmy",
+        "nv": "bombardowałyśmy"
+      },
+      "p2": {
+        "vr": "bombardowaliście",
+        "nv": "bombardowałyście"
+      },
+      "p3": {
+        "vr": "bombardowali",
+        "nv": "bombardowały"
+      },
+      "impers": "bombardowano"
+    },
+    "imperative": {
+      "ty": "bombarduj",
+      "my": "bombardujmy",
+      "wy": "bombardujcie"
+    }
+  },
+  {
+    "id": 376,
+    "verb": "kierować",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "direct",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "kieruję",
+      "ty": "kierujesz",
+      "on": "kieruje",
+      "my": "kierujemy",
+      "wy": "kierujecie",
+      "oni": "kierują"
+    },
+    "past": {
+      "s1": {
+        "m": "kierowałem",
+        "f": "kierowałam",
+        "n": "kierowałom"
+      },
+      "s2": {
+        "m": "kierowałeś",
+        "f": "kierowałaś",
+        "n": "kierowałoś"
+      },
+      "s3": {
+        "m": "kierował",
+        "f": "kierowała",
+        "n": "kierowało"
+      },
+      "p1": {
+        "vr": "kierowaliśmy",
+        "nv": "kierowałyśmy"
+      },
+      "p2": {
+        "vr": "kierowaliście",
+        "nv": "kierowałyście"
+      },
+      "p3": {
+        "vr": "kierowali",
+        "nv": "kierowały"
+      },
+      "impers": "kierowano"
+    },
+    "imperative": {
+      "ty": "kieruj",
+      "my": "kierujmy",
+      "wy": "kierujcie"
+    }
+  },
+  {
+    "id": 377,
+    "verb": "opierać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "resist",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "opieram",
+      "ty": "opierasz",
+      "on": "opiera",
+      "my": "opieramy",
+      "wy": "opieracie",
+      "oni": "opierają"
+    },
+    "past": {
+      "s1": {
+        "m": "opierałem",
+        "f": "opierałam",
+        "n": "opierałom"
+      },
+      "s2": {
+        "m": "opierałeś",
+        "f": "opierałaś",
+        "n": "opierałoś"
+      },
+      "s3": {
+        "m": "opierał",
+        "f": "opierała",
+        "n": "opierało"
+      },
+      "p1": {
+        "vr": "opieraliśmy",
+        "nv": "opierałyśmy"
+      },
+      "p2": {
+        "vr": "opieraliście",
+        "nv": "opierałyście"
+      },
+      "p3": {
+        "vr": "opierali",
+        "nv": "opierały"
+      },
+      "impers": "opierano"
+    },
+    "imperative": {
+      "ty": "opieraj",
+      "my": "opierajmy",
+      "wy": "opierajcie"
+    }
+  },
+  {
+    "id": 378,
+    "verb": "oszukiwać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "cheat",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "oszukuję",
+      "ty": "oszukujesz",
+      "on": "oszukuje",
+      "my": "oszukujemy",
+      "wy": "oszukujecie",
+      "oni": "oszukują"
+    },
+    "past": {
+      "s1": {
+        "m": "oszukiwałem",
+        "f": "oszukiwałam",
+        "n": "oszukiwałom"
+      },
+      "s2": {
+        "m": "oszukiwałeś",
+        "f": "oszukiwałaś",
+        "n": "oszukiwałoś"
+      },
+      "s3": {
+        "m": "oszukiwał",
+        "f": "oszukiwała",
+        "n": "oszukiwało"
+      },
+      "p1": {
+        "vr": "oszukiwaliśmy",
+        "nv": "oszukiwałyśmy"
+      },
+      "p2": {
+        "vr": "oszukiwaliście",
+        "nv": "oszukiwałyście"
+      },
+      "p3": {
+        "vr": "oszukiwali",
+        "nv": "oszukiwały"
+      },
+      "impers": "oszukiwano"
+    },
+    "imperative": {
+      "ty": "oszukuj",
+      "my": "oszukujmy",
+      "wy": "oszukujcie"
+    }
+  },
+  {
+    "id": 379,
+    "verb": "otrzymać",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "obtain",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "future": {
+      "ja": "otrzymam",
+      "ty": "otrzymasz",
+      "on": "otrzyma",
+      "my": "otrzymamy",
+      "wy": "otrzymacie",
+      "oni": "otrzymają"
+    },
+    "past": {
+      "s1": {
+        "m": "otrzymałem",
+        "f": "otrzymałam",
+        "n": "otrzymałom"
+      },
+      "s2": {
+        "m": "otrzymałeś",
+        "f": "otrzymałaś",
+        "n": "otrzymałoś"
+      },
+      "s3": {
+        "m": "otrzymał",
+        "f": "otrzymała",
+        "n": "otrzymało"
+      },
+      "p1": {
+        "vr": "otrzymaliśmy",
+        "nv": "otrzymałyśmy"
+      },
+      "p2": {
+        "vr": "otrzymaliście",
+        "nv": "otrzymałyście"
+      },
+      "p3": {
+        "vr": "otrzymali",
+        "nv": "otrzymały"
+      },
+      "impers": "otrzymano"
+    },
+    "imperative": {
+      "ty": "otrzymaj",
+      "my": "otrzymajmy",
+      "wy": "otrzymajcie"
+    }
+  },
+  {
+    "id": 380,
+    "verb": "pchać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "push",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "pcham",
+      "ty": "pchasz",
+      "on": "pcha",
+      "my": "pchamy",
+      "wy": "pchacie",
+      "oni": "pchają"
+    },
+    "past": {
+      "s1": {
+        "m": "pchałem",
+        "f": "pchałam",
+        "n": "pchałom"
+      },
+      "s2": {
+        "m": "pchałeś",
+        "f": "pchałaś",
+        "n": "pchałoś"
+      },
+      "s3": {
+        "m": "pchał",
+        "f": "pchała",
+        "n": "pchało"
+      },
+      "p1": {
+        "vr": "pchaliśmy",
+        "nv": "pchałyśmy"
+      },
+      "p2": {
+        "vr": "pchaliście",
+        "nv": "pchałyście"
+      },
+      "p3": {
+        "vr": "pchali",
+        "nv": "pchały"
+      },
+      "impers": "pchano"
+    },
+    "imperative": {
+      "ty": "pchaj",
+      "my": "pchajmy",
+      "wy": "pchajcie"
+    }
+  },
+  {
+    "id": 381,
+    "verb": "powiadamiać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "inform",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "powiadamiam",
+      "ty": "powiadamiasz",
+      "on": "powiadamia",
+      "my": "powiadamiamy",
+      "wy": "powiadamiacie",
+      "oni": "powiadamiają"
+    },
+    "past": {
+      "s1": {
+        "m": "powiadamiałem",
+        "f": "powiadamiałam",
+        "n": "powiadamiałom"
+      },
+      "s2": {
+        "m": "powiadamiałeś",
+        "f": "powiadamiałaś",
+        "n": "powiadamiałoś"
+      },
+      "s3": {
+        "m": "powiadamiał",
+        "f": "powiadamiała",
+        "n": "powiadamiało"
+      },
+      "p1": {
+        "vr": "powiadamialiśmy",
+        "nv": "powiadamiałyśmy"
+      },
+      "p2": {
+        "vr": "powiadamialiście",
+        "nv": "powiadamiałyście"
+      },
+      "p3": {
+        "vr": "powiadamiali",
+        "nv": "powiadamiały"
+      },
+      "impers": "powiadamiano"
+    },
+    "imperative": {
+      "ty": "powiadamiaj",
+      "my": "powiadamiajmy",
+      "wy": "powiadamiajcie"
+    }
+  },
+  {
+    "id": 382,
+    "verb": "powtarzać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "repeat",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "powtarzam",
+      "ty": "powtarzasz",
+      "on": "powtarza",
+      "my": "powtarzamy",
+      "wy": "powtarzacie",
+      "oni": "powtarzają"
+    },
+    "past": {
+      "s1": {
+        "m": "powtarzałem",
+        "f": "powtarzałam",
+        "n": "powtarzałom"
+      },
+      "s2": {
+        "m": "powtarzałeś",
+        "f": "powtarzałaś",
+        "n": "powtarzałoś"
+      },
+      "s3": {
+        "m": "powtarzał",
+        "f": "powtarzała",
+        "n": "powtarzało"
+      },
+      "p1": {
+        "vr": "powtarzaliśmy",
+        "nv": "powtarzałyśmy"
+      },
+      "p2": {
+        "vr": "powtarzaliście",
+        "nv": "powtarzałyście"
+      },
+      "p3": {
+        "vr": "powtarzali",
+        "nv": "powtarzały"
+      },
+      "impers": "powtarzano"
+    },
+    "imperative": {
+      "ty": "powtarzaj",
+      "my": "powtarzajmy",
+      "wy": "powtarzajcie"
+    }
+  },
+  {
+    "id": 383,
+    "verb": "przerywać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "interrupt",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "przerywam",
+      "ty": "przerywasz",
+      "on": "przerywa",
+      "my": "przerywamy",
+      "wy": "przerywacie",
+      "oni": "przerywają"
+    },
+    "past": {
+      "s1": {
+        "m": "przerywałem",
+        "f": "przerywałam",
+        "n": "przerywałom"
+      },
+      "s2": {
+        "m": "przerywałeś",
+        "f": "przerywałaś",
+        "n": "przerywałoś"
+      },
+      "s3": {
+        "m": "przerywał",
+        "f": "przerywała",
+        "n": "przerywało"
+      },
+      "p1": {
+        "vr": "przerywaliśmy",
+        "nv": "przerywałyśmy"
+      },
+      "p2": {
+        "vr": "przerywaliście",
+        "nv": "przerywałyście"
+      },
+      "p3": {
+        "vr": "przerywali",
+        "nv": "przerywały"
+      },
+      "impers": "przerywano"
+    },
+    "imperative": {
+      "ty": "przerywaj",
+      "my": "przerywajmy",
+      "wy": "przerywajcie"
+    }
+  },
+  {
+    "id": 384,
+    "verb": "rozłożyć",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "spread",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "future": {
+      "ja": "rozłożę",
+      "ty": "rozłożysz",
+      "on": "rozłoży",
+      "my": "rozłożymy",
+      "wy": "rozłożycie",
+      "oni": "rozłożą"
+    },
+    "past": {
+      "s1": {
+        "m": "rozłożyłem",
+        "f": "rozłożyłam",
+        "n": "rozłożyłom"
+      },
+      "s2": {
+        "m": "rozłożyłeś",
+        "f": "rozłożyłaś",
+        "n": "rozłożyłoś"
+      },
+      "s3": {
+        "m": "rozłożył",
+        "f": "rozłożyła",
+        "n": "rozłożyło"
+      },
+      "p1": {
+        "vr": "rozłożyliśmy",
+        "nv": "rozłożyłyśmy"
+      },
+      "p2": {
+        "vr": "rozłożyliście",
+        "nv": "rozłożyłyście"
+      },
+      "p3": {
+        "vr": "rozłożyli",
+        "nv": "rozłożyły"
+      },
+      "impers": "rozłożono"
+    },
+    "imperative": {
+      "ty": "rozłóż",
+      "my": "rozłóżmy",
+      "wy": "rozłóżcie"
+    }
+  },
+  {
+    "id": 385,
+    "verb": "topić",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "sink",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "topię",
+      "ty": "topisz",
+      "on": "topi",
+      "my": "topimy",
+      "wy": "topicie",
+      "oni": "topią"
+    },
+    "past": {
+      "s1": {
+        "m": "topiłem",
+        "f": "topiłam",
+        "n": "topiłom"
+      },
+      "s2": {
+        "m": "topiłeś",
+        "f": "topiłaś",
+        "n": "topiłoś"
+      },
+      "s3": {
+        "m": "topił",
+        "f": "topiła",
+        "n": "topiło"
+      },
+      "p1": {
+        "vr": "topiliśmy",
+        "nv": "topiłyśmy"
+      },
+      "p2": {
+        "vr": "topiliście",
+        "nv": "topiłyście"
+      },
+      "p3": {
+        "vr": "topili",
+        "nv": "topiły"
+      },
+      "impers": "topiono"
+    },
+    "imperative": {
+      "ty": "top",
+      "my": "topmy",
+      "wy": "topcie"
+    }
+  },
+  {
+    "id": 386,
+    "verb": "zakazywać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "ban",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "zakazuję",
+      "ty": "zakazujesz",
+      "on": "zakazuje",
+      "my": "zakazujemy",
+      "wy": "zakazujecie",
+      "oni": "zakazują"
+    },
+    "past": {
+      "s1": {
+        "m": "zakazywałem",
+        "f": "zakazywałam",
+        "n": "zakazywałom"
+      },
+      "s2": {
+        "m": "zakazywałeś",
+        "f": "zakazywałaś",
+        "n": "zakazywałoś"
+      },
+      "s3": {
+        "m": "zakazywał",
+        "f": "zakazywała",
+        "n": "zakazywało"
+      },
+      "p1": {
+        "vr": "zakazywaliśmy",
+        "nv": "zakazywałyśmy"
+      },
+      "p2": {
+        "vr": "zakazywaliście",
+        "nv": "zakazywałyście"
+      },
+      "p3": {
+        "vr": "zakazywali",
+        "nv": "zakazywały"
+      },
+      "impers": "zakazywano"
+    },
+    "imperative": {
+      "ty": "zakazuj",
+      "my": "zakazujmy",
+      "wy": "zakazujcie"
+    }
+  },
+  {
+    "id": 387,
+    "verb": "zbadać",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "investigate",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "future": {
+      "ja": "zbadam",
+      "ty": "zbadasz",
+      "on": "zbada",
+      "my": "zbadamy",
+      "wy": "zbadacie",
+      "oni": "zbadają"
+    },
+    "past": {
+      "s1": {
+        "m": "zbadałem",
+        "f": "zbadałam",
+        "n": "zbadałom"
+      },
+      "s2": {
+        "m": "zbadałeś",
+        "f": "zbadałaś",
+        "n": "zbadałoś"
+      },
+      "s3": {
+        "m": "zbadał",
+        "f": "zbadała",
+        "n": "zbadało"
+      },
+      "p1": {
+        "vr": "zbadaliśmy",
+        "nv": "zbadałyśmy"
+      },
+      "p2": {
+        "vr": "zbadaliście",
+        "nv": "zbadałyście"
+      },
+      "p3": {
+        "vr": "zbadali",
+        "nv": "zbadały"
+      },
+      "impers": "zbadano"
+    },
+    "imperative": {
+      "ty": "zbadaj",
+      "my": "zbadajmy",
+      "wy": "zbadajcie"
+    }
+  },
+  {
+    "id": 388,
+    "verb": "zdrowieć",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "recover",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "zdrowieję",
+      "ty": "zdrowiejesz",
+      "on": "zdrowieje",
+      "my": "zdrowiejemy",
+      "wy": "zdrowiejecie",
+      "oni": "zdrowieją"
+    },
+    "past": {
+      "s1": {
+        "m": "zdrowiałem",
+        "f": "zdrowiałam",
+        "n": "zdrowiałom"
+      },
+      "s2": {
+        "m": "zdrowiałeś",
+        "f": "zdrowiałaś",
+        "n": "zdrowiałoś"
+      },
+      "s3": {
+        "m": "zdrowiał",
+        "f": "zdrowiała",
+        "n": "zdrowiało"
+      },
+      "p1": {
+        "vr": "zdrowieliśmy",
+        "nv": "zdrowiałyśmy"
+      },
+      "p2": {
+        "vr": "zdrowieliście",
+        "nv": "zdrowiałyście"
+      },
+      "p3": {
+        "vr": "zdrowieli",
+        "nv": "zdrowiały"
+      },
+      "impers": "zdrowiano"
+    },
+    "imperative": {
+      "ty": "zdrowiej",
+      "my": "zdrowiejmy",
+      "wy": "zdrowiejcie"
+    }
+  },
+  {
+    "id": 389,
+    "verb": "zostawiać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "leave",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "zostawiam",
+      "ty": "zostawiasz",
+      "on": "zostawia",
+      "my": "zostawiamy",
+      "wy": "zostawiacie",
+      "oni": "zostawiają"
+    },
+    "past": {
+      "s1": {
+        "m": "zostawiałem",
+        "f": "zostawiałam",
+        "n": "zostawiałom"
+      },
+      "s2": {
+        "m": "zostawiałeś",
+        "f": "zostawiałaś",
+        "n": "zostawiałoś"
+      },
+      "s3": {
+        "m": "zostawiał",
+        "f": "zostawiała",
+        "n": "zostawiało"
+      },
+      "p1": {
+        "vr": "zostawialiśmy",
+        "nv": "zostawiałyśmy"
+      },
+      "p2": {
+        "vr": "zostawialiście",
+        "nv": "zostawiałyście"
+      },
+      "p3": {
+        "vr": "zostawiali",
+        "nv": "zostawiały"
+      },
+      "impers": "zostawiano"
+    },
+    "imperative": {
+      "ty": "zostawiaj",
+      "my": "zostawiajmy",
+      "wy": "zostawiajcie"
+    }
+  },
+  {
+    "id": 390,
+    "verb": "asystować",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "accompany",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "asystuję",
+      "ty": "asystujesz",
+      "on": "asystuje",
+      "my": "asystujemy",
+      "wy": "asystujecie",
+      "oni": "asystują"
+    },
+    "past": {
+      "s1": {
+        "m": "asystowałem",
+        "f": "asystowałam",
+        "n": "asystowałom"
+      },
+      "s2": {
+        "m": "asystowałeś",
+        "f": "asystowałaś",
+        "n": "asystowałoś"
+      },
+      "s3": {
+        "m": "asystował",
+        "f": "asystowała",
+        "n": "asystowało"
+      },
+      "p1": {
+        "vr": "asystowaliśmy",
+        "nv": "asystowałyśmy"
+      },
+      "p2": {
+        "vr": "asystowaliście",
+        "nv": "asystowałyście"
+      },
+      "p3": {
+        "vr": "asystowali",
+        "nv": "asystowały"
+      },
+      "impers": "asystowano"
+    },
+    "imperative": {
+      "ty": "asystuj",
+      "my": "asystujmy",
+      "wy": "asystujcie"
+    }
+  },
+  {
+    "id": 391,
+    "verb": "awansować",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "promote",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "awansuję",
+      "ty": "awansujesz",
+      "on": "awansuje",
+      "my": "awansujemy",
+      "wy": "awansujecie",
+      "oni": "awansują"
+    },
+    "past": {
+      "s1": {
+        "m": "awansowałem",
+        "f": "awansowałam",
+        "n": "awansowałom"
+      },
+      "s2": {
+        "m": "awansowałeś",
+        "f": "awansowałaś",
+        "n": "awansowałoś"
+      },
+      "s3": {
+        "m": "awansował",
+        "f": "awansowała",
+        "n": "awansowało"
+      },
+      "p1": {
+        "vr": "awansowaliśmy",
+        "nv": "awansowałyśmy"
+      },
+      "p2": {
+        "vr": "awansowaliście",
+        "nv": "awansowałyście"
+      },
+      "p3": {
+        "vr": "awansowali",
+        "nv": "awansowały"
+      },
+      "impers": "awansowano"
+    },
+    "imperative": {
+      "ty": "awansuj",
+      "my": "awansujmy",
+      "wy": "awansujcie"
+    }
+  },
+  {
+    "id": 392,
+    "verb": "bić",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "struggle",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "biję",
+      "ty": "bijesz",
+      "on": "bije",
+      "my": "bijemy",
+      "wy": "bijecie",
+      "oni": "biją"
+    },
+    "past": {
+      "s1": {
+        "m": "biłem",
+        "f": "biłam",
+        "n": "biłom"
+      },
+      "s2": {
+        "m": "biłeś",
+        "f": "biłaś",
+        "n": "biłoś"
+      },
+      "s3": {
+        "m": "bił",
+        "f": "biła",
+        "n": "biło"
+      },
+      "p1": {
+        "vr": "biliśmy",
+        "nv": "biłyśmy"
+      },
+      "p2": {
+        "vr": "biliście",
+        "nv": "biłyście"
+      },
+      "p3": {
+        "vr": "bili",
+        "nv": "biły"
+      },
+      "impers": "bito"
+    },
+    "imperative": {
+      "ty": "bij",
+      "my": "bijmy",
+      "wy": "bijcie"
+    }
+  },
+  {
+    "id": 393,
+    "verb": "bronić",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "defend",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "bronię",
+      "ty": "bronisz",
+      "on": "broni",
+      "my": "bronimy",
+      "wy": "bronicie",
+      "oni": "bronią"
+    },
+    "past": {
+      "s1": {
+        "m": "broniłem",
+        "f": "broniłam",
+        "n": "broniłom"
+      },
+      "s2": {
+        "m": "broniłeś",
+        "f": "broniłaś",
+        "n": "broniłoś"
+      },
+      "s3": {
+        "m": "bronił",
+        "f": "broniła",
+        "n": "broniło"
+      },
+      "p1": {
+        "vr": "broniliśmy",
+        "nv": "broniłyśmy"
+      },
+      "p2": {
+        "vr": "broniliście",
+        "nv": "broniłyście"
+      },
+      "p3": {
+        "vr": "bronili",
+        "nv": "broniły"
+      },
+      "impers": "broniono"
+    },
+    "imperative": {
+      "ty": "broń",
+      "my": "brońmy",
+      "wy": "brońcie"
+    }
+  },
+  {
+    "id": 394,
+    "verb": "doświadczać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "experience",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "doświadczam",
+      "ty": "doświadczasz",
+      "on": "doświadcza",
+      "my": "doświadczamy",
+      "wy": "doświadczacie",
+      "oni": "doświadczają"
+    },
+    "past": {
+      "s1": {
+        "m": "doświadczałem",
+        "f": "doświadczałam",
+        "n": "doświadczałom"
+      },
+      "s2": {
+        "m": "doświadczałeś",
+        "f": "doświadczałaś",
+        "n": "doświadczałoś"
+      },
+      "s3": {
+        "m": "doświadczał",
+        "f": "doświadczała",
+        "n": "doświadczało"
+      },
+      "p1": {
+        "vr": "doświadczaliśmy",
+        "nv": "doświadczałyśmy"
+      },
+      "p2": {
+        "vr": "doświadczaliście",
+        "nv": "doświadczałyście"
+      },
+      "p3": {
+        "vr": "doświadczali",
+        "nv": "doświadczały"
+      },
+      "impers": "doświadczano"
+    },
+    "imperative": {
+      "ty": "doświadczaj",
+      "my": "doświadczajmy",
+      "wy": "doświadczajcie"
+    }
+  },
+  {
+    "id": 395,
+    "verb": "falować",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "wave",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "faluję",
+      "ty": "falujesz",
+      "on": "faluje",
+      "my": "falujemy",
+      "wy": "falujecie",
+      "oni": "falują"
+    },
+    "past": {
+      "s1": {
+        "m": "falowałem",
+        "f": "falowałam",
+        "n": "falowałom"
+      },
+      "s2": {
+        "m": "falowałeś",
+        "f": "falowałaś",
+        "n": "falowałoś"
+      },
+      "s3": {
+        "m": "falował",
+        "f": "falowała",
+        "n": "falowało"
+      },
+      "p1": {
+        "vr": "falowaliśmy",
+        "nv": "falowałyśmy"
+      },
+      "p2": {
+        "vr": "falowaliście",
+        "nv": "falowałyście"
+      },
+      "p3": {
+        "vr": "falowali",
+        "nv": "falowały"
+      },
+      "impers": "falowano"
+    },
+    "imperative": {
+      "ty": "faluj",
+      "my": "falujmy",
+      "wy": "falujcie"
+    }
+  },
+  {
+    "id": 396,
+    "verb": "garować",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "proof",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "garuję",
+      "ty": "garujesz",
+      "on": "garuje",
+      "my": "garujemy",
+      "wy": "garujecie",
+      "oni": "garują"
+    },
+    "past": {
+      "s1": {
+        "m": "garowałem",
+        "f": "garowałam",
+        "n": "garowałom"
+      },
+      "s2": {
+        "m": "garowałeś",
+        "f": "garowałaś",
+        "n": "garowałoś"
+      },
+      "s3": {
+        "m": "garował",
+        "f": "garowała",
+        "n": "garowało"
+      },
+      "p1": {
+        "vr": "garowaliśmy",
+        "nv": "garowałyśmy"
+      },
+      "p2": {
+        "vr": "garowaliście",
+        "nv": "garowałyście"
+      },
+      "p3": {
+        "vr": "garowali",
+        "nv": "garowały"
+      },
+      "impers": "garowano"
+    },
+    "imperative": {
+      "ty": "garuj",
+      "my": "garujmy",
+      "wy": "garujcie"
+    }
+  },
+  {
+    "id": 397,
+    "verb": "graniczyć",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "border",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "graniczę",
+      "ty": "graniczysz",
+      "on": "graniczy",
+      "my": "graniczymy",
+      "wy": "graniczycie",
+      "oni": "graniczą"
+    },
+    "past": {
+      "s1": {
+        "m": "graniczyłem",
+        "f": "graniczyłam",
+        "n": "graniczyłom"
+      },
+      "s2": {
+        "m": "graniczyłeś",
+        "f": "graniczyłaś",
+        "n": "graniczyłoś"
+      },
+      "s3": {
+        "m": "graniczył",
+        "f": "graniczyła",
+        "n": "graniczyło"
+      },
+      "p1": {
+        "vr": "graniczyliśmy",
+        "nv": "graniczyłyśmy"
+      },
+      "p2": {
+        "vr": "graniczyliście",
+        "nv": "graniczyłyście"
+      },
+      "p3": {
+        "vr": "graniczyli",
+        "nv": "graniczyły"
+      },
+      "impers": "graniczono"
+    },
+    "imperative": {
+      "ty": "granicz",
+      "my": "graniczmy",
+      "wy": "graniczcie"
+    }
+  },
+  {
+    "id": 398,
+    "verb": "inwestować",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "invest",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "inwestuję",
+      "ty": "inwestujesz",
+      "on": "inwestuje",
+      "my": "inwestujemy",
+      "wy": "inwestujecie",
+      "oni": "inwestują"
+    },
+    "past": {
+      "s1": {
+        "m": "inwestowałem",
+        "f": "inwestowałam",
+        "n": "inwestowałom"
+      },
+      "s2": {
+        "m": "inwestowałeś",
+        "f": "inwestowałaś",
+        "n": "inwestowałoś"
+      },
+      "s3": {
+        "m": "inwestował",
+        "f": "inwestowała",
+        "n": "inwestowało"
+      },
+      "p1": {
+        "vr": "inwestowaliśmy",
+        "nv": "inwestowałyśmy"
+      },
+      "p2": {
+        "vr": "inwestowaliście",
+        "nv": "inwestowałyście"
+      },
+      "p3": {
+        "vr": "inwestowali",
+        "nv": "inwestowały"
+      },
+      "impers": "inwestowano"
+    },
+    "imperative": {
+      "ty": "inwestuj",
+      "my": "inwestujmy",
+      "wy": "inwestujcie"
+    }
+  },
+  {
+    "id": 399,
+    "verb": "modyfikować",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "modify",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "modyfikuję",
+      "ty": "modyfikujesz",
+      "on": "modyfikuje",
+      "my": "modyfikujemy",
+      "wy": "modyfikujecie",
+      "oni": "modyfikują"
+    },
+    "past": {
+      "s1": {
+        "m": "modyfikowałem",
+        "f": "modyfikowałam",
+        "n": "modyfikowałom"
+      },
+      "s2": {
+        "m": "modyfikowałeś",
+        "f": "modyfikowałaś",
+        "n": "modyfikowałoś"
+      },
+      "s3": {
+        "m": "modyfikował",
+        "f": "modyfikowała",
+        "n": "modyfikowało"
+      },
+      "p1": {
+        "vr": "modyfikowaliśmy",
+        "nv": "modyfikowałyśmy"
+      },
+      "p2": {
+        "vr": "modyfikowaliście",
+        "nv": "modyfikowałyście"
+      },
+      "p3": {
+        "vr": "modyfikowali",
+        "nv": "modyfikowały"
+      },
+      "impers": "modyfikowano"
+    },
+    "imperative": {
+      "ty": "modyfikuj",
+      "my": "modyfikujmy",
+      "wy": "modyfikujcie"
+    }
+  },
+  {
+    "id": 400,
+    "verb": "nabyć",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "acquire",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "future": {
+      "ja": "nabędę",
+      "ty": "nabędziesz",
+      "on": "nabędzie",
+      "my": "nabędziemy",
+      "wy": "nabędziecie",
+      "oni": "nabędą"
+    },
+    "past": {
+      "s1": {
+        "m": "nabyłem",
+        "f": "nabyłam",
+        "n": "nabyłom"
+      },
+      "s2": {
+        "m": "nabyłeś",
+        "f": "nabyłaś",
+        "n": "nabyłoś"
+      },
+      "s3": {
+        "m": "nabył",
+        "f": "nabyła",
+        "n": "nabyło"
+      },
+      "p1": {
+        "vr": "nabyliśmy",
+        "nv": "nabyłyśmy"
+      },
+      "p2": {
+        "vr": "nabyliście",
+        "nv": "nabyłyście"
+      },
+      "p3": {
+        "vr": "nabyli",
+        "nv": "nabyły"
+      },
+      "impers": "nabyto"
+    },
+    "imperative": {
+      "ty": "nabądź",
+      "my": "nabądźmy",
+      "wy": "nabądźcie"
+    }
+  },
+  {
+    "id": 401,
+    "verb": "obserwować",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "observe",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "obserwuję",
+      "ty": "obserwujesz",
+      "on": "obserwuje",
+      "my": "obserwujemy",
+      "wy": "obserwujecie",
+      "oni": "obserwują"
+    },
+    "past": {
+      "s1": {
+        "m": "obserwowałem",
+        "f": "obserwowałam",
+        "n": "obserwowałom"
+      },
+      "s2": {
+        "m": "obserwowałeś",
+        "f": "obserwowałaś",
+        "n": "obserwowałoś"
+      },
+      "s3": {
+        "m": "obserwował",
+        "f": "obserwowała",
+        "n": "obserwowało"
+      },
+      "p1": {
+        "vr": "obserwowaliśmy",
+        "nv": "obserwowałyśmy"
+      },
+      "p2": {
+        "vr": "obserwowaliście",
+        "nv": "obserwowałyście"
+      },
+      "p3": {
+        "vr": "obserwowali",
+        "nv": "obserwowały"
+      },
+      "impers": "obserwowano"
+    },
+    "imperative": {
+      "ty": "obserwuj",
+      "my": "obserwujmy",
+      "wy": "obserwujcie"
+    }
+  },
+  {
+    "id": 402,
+    "verb": "obwiniać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "blame",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "obwiniam",
+      "ty": "obwiniasz",
+      "on": "obwinia",
+      "my": "obwiniamy",
+      "wy": "obwiniacie",
+      "oni": "obwiniają"
+    },
+    "past": {
+      "s1": {
+        "m": "obwiniałem",
+        "f": "obwiniałam",
+        "n": "obwiniałom"
+      },
+      "s2": {
+        "m": "obwiniałeś",
+        "f": "obwiniałaś",
+        "n": "obwiniałoś"
+      },
+      "s3": {
+        "m": "obwiniał",
+        "f": "obwiniała",
+        "n": "obwiniało"
+      },
+      "p1": {
+        "vr": "obwinialiśmy",
+        "nv": "obwiniałyśmy"
+      },
+      "p2": {
+        "vr": "obwinialiście",
+        "nv": "obwiniałyście"
+      },
+      "p3": {
+        "vr": "obwiniali",
+        "nv": "obwiniały"
+      },
+      "impers": "obwiniano"
+    },
+    "imperative": {
+      "ty": "obwiniaj",
+      "my": "obwiniajmy",
+      "wy": "obwiniajcie"
+    }
+  },
+  {
+    "id": 403,
+    "verb": "oceniać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "calculate",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "oceniam",
+      "ty": "oceniasz",
+      "on": "ocenia",
+      "my": "oceniamy",
+      "wy": "oceniacie",
+      "oni": "oceniają"
+    },
+    "past": {
+      "s1": {
+        "m": "oceniałem",
+        "f": "oceniałam",
+        "n": "oceniałom"
+      },
+      "s2": {
+        "m": "oceniałeś",
+        "f": "oceniałaś",
+        "n": "oceniałoś"
+      },
+      "s3": {
+        "m": "oceniał",
+        "f": "oceniała",
+        "n": "oceniało"
+      },
+      "p1": {
+        "vr": "ocenialiśmy",
+        "nv": "oceniałyśmy"
+      },
+      "p2": {
+        "vr": "ocenialiście",
+        "nv": "oceniałyście"
+      },
+      "p3": {
+        "vr": "oceniali",
+        "nv": "oceniały"
+      },
+      "impers": "oceniano"
+    },
+    "imperative": {
+      "ty": "oceniaj",
+      "my": "oceniajmy",
+      "wy": "oceniajcie"
+    }
+  },
+  {
+    "id": 404,
+    "verb": "oddzielać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "separate",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "oddzielam",
+      "ty": "oddzielasz",
+      "on": "oddziela",
+      "my": "oddzielamy",
+      "wy": "oddzielacie",
+      "oni": "oddzielają"
+    },
+    "past": {
+      "s1": {
+        "m": "oddzielałem",
+        "f": "oddzielałam",
+        "n": "oddzielałom"
+      },
+      "s2": {
+        "m": "oddzielałeś",
+        "f": "oddzielałaś",
+        "n": "oddzielałoś"
+      },
+      "s3": {
+        "m": "oddzielał",
+        "f": "oddzielała",
+        "n": "oddzielało"
+      },
+      "p1": {
+        "vr": "oddzielaliśmy",
+        "nv": "oddzielałyśmy"
+      },
+      "p2": {
+        "vr": "oddzielaliście",
+        "nv": "oddzielałyście"
+      },
+      "p3": {
+        "vr": "oddzielali",
+        "nv": "oddzielały"
+      },
+      "impers": "oddzielano"
+    },
+    "imperative": {
+      "ty": "oddzielaj",
+      "my": "oddzielajmy",
+      "wy": "oddzielajcie"
+    }
+  },
+  {
+    "id": 405,
+    "verb": "ogłosić",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "announce",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "future": {
+      "ja": "ogłoszę",
+      "ty": "ogłosisz",
+      "on": "ogłosi",
+      "my": "ogłosimy",
+      "wy": "ogłosicie",
+      "oni": "ogłoszą"
+    },
+    "past": {
+      "s1": {
+        "m": "ogłosiłem",
+        "f": "ogłosiłam",
+        "n": "ogłosiłom"
+      },
+      "s2": {
+        "m": "ogłosiłeś",
+        "f": "ogłosiłaś",
+        "n": "ogłosiłoś"
+      },
+      "s3": {
+        "m": "ogłosił",
+        "f": "ogłosiła",
+        "n": "ogłosiło"
+      },
+      "p1": {
+        "vr": "ogłosiliśmy",
+        "nv": "ogłosiłyśmy"
+      },
+      "p2": {
+        "vr": "ogłosiliście",
+        "nv": "ogłosiłyście"
+      },
+      "p3": {
+        "vr": "ogłosili",
+        "nv": "ogłosiły"
+      },
+      "impers": "ogłoszono"
+    },
+    "imperative": {
+      "ty": "ogłoś",
+      "my": "ogłośmy",
+      "wy": "ogłoście"
+    }
+  },
+  {
+    "id": 406,
+    "verb": "określać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "define",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "określam",
+      "ty": "określasz",
+      "on": "określa",
+      "my": "określamy",
+      "wy": "określacie",
+      "oni": "określają"
+    },
+    "past": {
+      "s1": {
+        "m": "określałem",
+        "f": "określałam",
+        "n": "określałom"
+      },
+      "s2": {
+        "m": "określałeś",
+        "f": "określałaś",
+        "n": "określałoś"
+      },
+      "s3": {
+        "m": "określał",
+        "f": "określała",
+        "n": "określało"
+      },
+      "p1": {
+        "vr": "określaliśmy",
+        "nv": "określałyśmy"
+      },
+      "p2": {
+        "vr": "określaliście",
+        "nv": "określałyście"
+      },
+      "p3": {
+        "vr": "określali",
+        "nv": "określały"
+      },
+      "impers": "określano"
+    },
+    "imperative": {
+      "ty": "określaj",
+      "my": "określajmy",
+      "wy": "określajcie"
+    }
+  },
+  {
+    "id": 407,
+    "verb": "oskarżyć",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "accuse",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "future": {
+      "ja": "oskarżę",
+      "ty": "oskarżysz",
+      "on": "oskarży",
+      "my": "oskarżymy",
+      "wy": "oskarżycie",
+      "oni": "oskarżą"
+    },
+    "past": {
+      "s1": {
+        "m": "oskarżyłem",
+        "f": "oskarżyłam",
+        "n": "oskarżyłom"
+      },
+      "s2": {
+        "m": "oskarżyłeś",
+        "f": "oskarżyłaś",
+        "n": "oskarżyłoś"
+      },
+      "s3": {
+        "m": "oskarżył",
+        "f": "oskarżyła",
+        "n": "oskarżyło"
+      },
+      "p1": {
+        "vr": "oskarżyliśmy",
+        "nv": "oskarżyłyśmy"
+      },
+      "p2": {
+        "vr": "oskarżyliście",
+        "nv": "oskarżyłyście"
+      },
+      "p3": {
+        "vr": "oskarżyli",
+        "nv": "oskarżyły"
+      },
+      "impers": "oskarżono"
+    },
+    "imperative": {
+      "ty": "oskarż",
+      "my": "oskarżmy",
+      "wy": "oskarżcie"
+    }
+  },
+  {
+    "id": 408,
+    "verb": "otaczać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "surround",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "otaczam",
+      "ty": "otaczasz",
+      "on": "otacza",
+      "my": "otaczamy",
+      "wy": "otaczacie",
+      "oni": "otaczają"
+    },
+    "past": {
+      "s1": {
+        "m": "otaczałem",
+        "f": "otaczałam",
+        "n": "otaczałom"
+      },
+      "s2": {
+        "m": "otaczałeś",
+        "f": "otaczałaś",
+        "n": "otaczałoś"
+      },
+      "s3": {
+        "m": "otaczał",
+        "f": "otaczała",
+        "n": "otaczało"
+      },
+      "p1": {
+        "vr": "otaczaliśmy",
+        "nv": "otaczałyśmy"
+      },
+      "p2": {
+        "vr": "otaczaliście",
+        "nv": "otaczałyście"
+      },
+      "p3": {
+        "vr": "otaczali",
+        "nv": "otaczały"
+      },
+      "impers": "otaczano"
+    },
+    "imperative": {
+      "ty": "otaczaj",
+      "my": "otaczajmy",
+      "wy": "otaczajcie"
+    }
+  },
+  {
+    "id": 409,
+    "verb": "pociągać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "attract",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "pociągam",
+      "ty": "pociągasz",
+      "on": "pociąga",
+      "my": "pociągamy",
+      "wy": "pociągacie",
+      "oni": "pociągają"
+    },
+    "past": {
+      "s1": {
+        "m": "pociągałem",
+        "f": "pociągałam",
+        "n": "pociągałom"
+      },
+      "s2": {
+        "m": "pociągałeś",
+        "f": "pociągałaś",
+        "n": "pociągałoś"
+      },
+      "s3": {
+        "m": "pociągał",
+        "f": "pociągała",
+        "n": "pociągało"
+      },
+      "p1": {
+        "vr": "pociągaliśmy",
+        "nv": "pociągałyśmy"
+      },
+      "p2": {
+        "vr": "pociągaliście",
+        "nv": "pociągałyście"
+      },
+      "p3": {
+        "vr": "pociągali",
+        "nv": "pociągały"
+      },
+      "impers": "pociągano"
+    },
+    "imperative": {
+      "ty": "pociągaj",
+      "my": "pociągajmy",
+      "wy": "pociągajcie"
+    }
+  },
+  {
+    "id": 410,
+    "verb": "podarować",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "donate",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "future": {
+      "ja": "podaruję",
+      "ty": "podarujesz",
+      "on": "podaruje",
+      "my": "podarujemy",
+      "wy": "podarujecie",
+      "oni": "podarują"
+    },
+    "past": {
+      "s1": {
+        "m": "podarowałem",
+        "f": "podarowałam",
+        "n": "podarowałom"
+      },
+      "s2": {
+        "m": "podarowałeś",
+        "f": "podarowałaś",
+        "n": "podarowałoś"
+      },
+      "s3": {
+        "m": "podarował",
+        "f": "podarowała",
+        "n": "podarowało"
+      },
+      "p1": {
+        "vr": "podarowaliśmy",
+        "nv": "podarowałyśmy"
+      },
+      "p2": {
+        "vr": "podarowaliście",
+        "nv": "podarowałyście"
+      },
+      "p3": {
+        "vr": "podarowali",
+        "nv": "podarowały"
+      },
+      "impers": "podarowano"
+    },
+    "imperative": {
+      "ty": "podaruj",
+      "my": "podarujmy",
+      "wy": "podarujcie"
+    }
+  },
+  {
+    "id": 411,
+    "verb": "podlewać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "water",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "podlewam",
+      "ty": "podlewasz",
+      "on": "podlewa",
+      "my": "podlewamy",
+      "wy": "podlewacie",
+      "oni": "podlewają"
+    },
+    "past": {
+      "s1": {
+        "m": "podlewałem",
+        "f": "podlewałam",
+        "n": "podlewałom"
+      },
+      "s2": {
+        "m": "podlewałeś",
+        "f": "podlewałaś",
+        "n": "podlewałoś"
+      },
+      "s3": {
+        "m": "podlewał",
+        "f": "podlewała",
+        "n": "podlewało"
+      },
+      "p1": {
+        "vr": "podlewaliśmy",
+        "nv": "podlewałyśmy"
+      },
+      "p2": {
+        "vr": "podlewaliście",
+        "nv": "podlewałyście"
+      },
+      "p3": {
+        "vr": "podlewali",
+        "nv": "podlewały"
+      },
+      "impers": "podlewano"
+    },
+    "imperative": {
+      "ty": "podlewaj",
+      "my": "podlewajmy",
+      "wy": "podlewajcie"
+    }
+  },
+  {
+    "id": 412,
+    "verb": "podsumowywać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "summarize",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "podsumowuję",
+      "ty": "podsumowujesz",
+      "on": "podsumowuje",
+      "my": "podsumowujemy",
+      "wy": "podsumowujecie",
+      "oni": "podsumowują"
+    },
+    "past": {
+      "s1": {
+        "m": "podsumowywałem",
+        "f": "podsumowywałam",
+        "n": "podsumowywałom"
+      },
+      "s2": {
+        "m": "podsumowywałeś",
+        "f": "podsumowywałaś",
+        "n": "podsumowywałoś"
+      },
+      "s3": {
+        "m": "podsumowywał",
+        "f": "podsumowywała",
+        "n": "podsumowywało"
+      },
+      "p1": {
+        "vr": "podsumowywaliśmy",
+        "nv": "podsumowywałyśmy"
+      },
+      "p2": {
+        "vr": "podsumowywaliście",
+        "nv": "podsumowywałyście"
+      },
+      "p3": {
+        "vr": "podsumowywali",
+        "nv": "podsumowywały"
+      },
+      "impers": "podsumowywano"
+    },
+    "imperative": {
+      "ty": "podsumowuj",
+      "my": "podsumowujmy",
+      "wy": "podsumowujcie"
+    }
+  },
+  {
+    "id": 413,
+    "verb": "policzyć",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "count",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "future": {
+      "ja": "policzę",
+      "ty": "policzysz",
+      "on": "policzy",
+      "my": "policzymy",
+      "wy": "policzycie",
+      "oni": "policzą"
+    },
+    "past": {
+      "s1": {
+        "m": "policzyłem",
+        "f": "policzyłam",
+        "n": "policzyłom"
+      },
+      "s2": {
+        "m": "policzyłeś",
+        "f": "policzyłaś",
+        "n": "policzyłoś"
+      },
+      "s3": {
+        "m": "policzył",
+        "f": "policzyła",
+        "n": "policzyło"
+      },
+      "p1": {
+        "vr": "policzyliśmy",
+        "nv": "policzyłyśmy"
+      },
+      "p2": {
+        "vr": "policzyliście",
+        "nv": "policzyłyście"
+      },
+      "p3": {
+        "vr": "policzyli",
+        "nv": "policzyły"
+      },
+      "impers": "policzono"
+    },
+    "imperative": {
+      "ty": "policz",
+      "my": "policzmy",
+      "wy": "policzcie"
+    }
+  },
+  {
+    "id": 414,
+    "verb": "polować",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "hunt",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "poluję",
+      "ty": "polujesz",
+      "on": "poluje",
+      "my": "polujemy",
+      "wy": "polujecie",
+      "oni": "polują"
+    },
+    "past": {
+      "s1": {
+        "m": "polowałem",
+        "f": "polowałam",
+        "n": "polowałom"
+      },
+      "s2": {
+        "m": "polowałeś",
+        "f": "polowałaś",
+        "n": "polowałoś"
+      },
+      "s3": {
+        "m": "polował",
+        "f": "polowała",
+        "n": "polowało"
+      },
+      "p1": {
+        "vr": "polowaliśmy",
+        "nv": "polowałyśmy"
+      },
+      "p2": {
+        "vr": "polowaliście",
+        "nv": "polowałyście"
+      },
+      "p3": {
+        "vr": "polowali",
+        "nv": "polowały"
+      },
+      "impers": "polowano"
+    },
+    "imperative": {
+      "ty": "poluj",
+      "my": "polujmy",
+      "wy": "polujcie"
+    }
+  },
+  {
+    "id": 415,
+    "verb": "pragnąć",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "desire",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "pragnę",
+      "ty": "pragniesz",
+      "on": "pragnie",
+      "my": "pragniemy",
+      "wy": "pragniecie",
+      "oni": "pragną"
+    },
+    "past": {
+      "s1": {
+        "m": "pragnąłem",
+        "f": "pragnęłam",
+        "n": "pragnęłom"
+      },
+      "s2": {
+        "m": "pragnąłeś",
+        "f": "pragnęłaś",
+        "n": "pragnęłoś"
+      },
+      "s3": {
+        "m": "pragnął",
+        "f": "pragnęła",
+        "n": "pragnęło"
+      },
+      "p1": {
+        "vr": "pragnęliśmy",
+        "nv": "pragnęłyśmy"
+      },
+      "p2": {
+        "vr": "pragnęliście",
+        "nv": "pragnęłyście"
+      },
+      "p3": {
+        "vr": "pragnęli",
+        "nv": "pragnęły"
+      },
+      "impers": null
+    },
+    "imperative": {
+      "ty": "pragnij",
+      "my": "pragnijmy",
+      "wy": "pragnijcie"
+    }
+  },
+  {
+    "id": 416,
+    "verb": "protestować",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "protest",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "protestuję",
+      "ty": "protestujesz",
+      "on": "protestuje",
+      "my": "protestujemy",
+      "wy": "protestujecie",
+      "oni": "protestują"
+    },
+    "past": {
+      "s1": {
+        "m": "protestowałem",
+        "f": "protestowałam",
+        "n": "protestowałom"
+      },
+      "s2": {
+        "m": "protestowałeś",
+        "f": "protestowałaś",
+        "n": "protestowałoś"
+      },
+      "s3": {
+        "m": "protestował",
+        "f": "protestowała",
+        "n": "protestowało"
+      },
+      "p1": {
+        "vr": "protestowaliśmy",
+        "nv": "protestowałyśmy"
+      },
+      "p2": {
+        "vr": "protestowaliście",
+        "nv": "protestowałyście"
+      },
+      "p3": {
+        "vr": "protestowali",
+        "nv": "protestowały"
+      },
+      "impers": "protestowano"
+    },
+    "imperative": {
+      "ty": "protestuj",
+      "my": "protestujmy",
+      "wy": "protestujcie"
+    }
+  },
+  {
+    "id": 417,
+    "verb": "przebaczać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "forgive",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "przebaczam",
+      "ty": "przebaczasz",
+      "on": "przebacza",
+      "my": "przebaczamy",
+      "wy": "przebaczacie",
+      "oni": "przebaczają"
+    },
+    "past": {
+      "s1": {
+        "m": "przebaczałem",
+        "f": "przebaczałam",
+        "n": "przebaczałom"
+      },
+      "s2": {
+        "m": "przebaczałeś",
+        "f": "przebaczałaś",
+        "n": "przebaczałoś"
+      },
+      "s3": {
+        "m": "przebaczał",
+        "f": "przebaczała",
+        "n": "przebaczało"
+      },
+      "p1": {
+        "vr": "przebaczaliśmy",
+        "nv": "przebaczałyśmy"
+      },
+      "p2": {
+        "vr": "przebaczaliście",
+        "nv": "przebaczałyście"
+      },
+      "p3": {
+        "vr": "przebaczali",
+        "nv": "przebaczały"
+      },
+      "impers": "przebaczano"
+    },
+    "imperative": {
+      "ty": "przebaczaj",
+      "my": "przebaczajmy",
+      "wy": "przebaczajcie"
+    }
+  },
+  {
+    "id": 418,
+    "verb": "przekonywać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "convince",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "przekonuję",
+      "ty": "przekonujesz",
+      "on": "przekonuje",
+      "my": "przekonujemy",
+      "wy": "przekonujecie",
+      "oni": "przekonują"
+    },
+    "past": {
+      "s1": {
+        "m": "przekonywałem",
+        "f": "przekonywałam",
+        "n": "przekonywałom"
+      },
+      "s2": {
+        "m": "przekonywałeś",
+        "f": "przekonywałaś",
+        "n": "przekonywałoś"
+      },
+      "s3": {
+        "m": "przekonywał",
+        "f": "przekonywała",
+        "n": "przekonywało"
+      },
+      "p1": {
+        "vr": "przekonywaliśmy",
+        "nv": "przekonywałyśmy"
+      },
+      "p2": {
+        "vr": "przekonywaliście",
+        "nv": "przekonywałyście"
+      },
+      "p3": {
+        "vr": "przekonywali",
+        "nv": "przekonywały"
+      },
+      "impers": "przekonywano"
+    },
+    "imperative": {
+      "ty": "przekonuj",
+      "my": "przekonujmy",
+      "wy": "przekonujcie"
+    }
+  },
+  {
+    "id": 419,
+    "verb": "przekształcać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "transform",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "przekształcam",
+      "ty": "przekształcasz",
+      "on": "przekształca",
+      "my": "przekształcamy",
+      "wy": "przekształcacie",
+      "oni": "przekształcają"
+    },
+    "past": {
+      "s1": {
+        "m": "przekształcałem",
+        "f": "przekształcałam",
+        "n": "przekształcałom"
+      },
+      "s2": {
+        "m": "przekształcałeś",
+        "f": "przekształcałaś",
+        "n": "przekształcałoś"
+      },
+      "s3": {
+        "m": "przekształcał",
+        "f": "przekształcała",
+        "n": "przekształcało"
+      },
+      "p1": {
+        "vr": "przekształcaliśmy",
+        "nv": "przekształcałyśmy"
+      },
+      "p2": {
+        "vr": "przekształcaliście",
+        "nv": "przekształcałyście"
+      },
+      "p3": {
+        "vr": "przekształcali",
+        "nv": "przekształcały"
+      },
+      "impers": "przekształcano"
+    },
+    "imperative": {
+      "ty": "przekształcaj",
+      "my": "przekształcajmy",
+      "wy": "przekształcajcie"
+    }
+  },
+  {
+    "id": 420,
+    "verb": "przenieść",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "transfer",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "future": {
+      "ja": "przeniosę",
+      "ty": "przeniesiesz",
+      "on": "przeniesie",
+      "my": "przeniesiemy",
+      "wy": "przeniesiecie",
+      "oni": "przeniosą"
+    },
+    "past": {
+      "s1": {
+        "m": "przeniosłem",
+        "f": "przeniosłam",
+        "n": "przeniosłom"
+      },
+      "s2": {
+        "m": "przeniosłeś",
+        "f": "przeniosłaś",
+        "n": "przeniosłoś"
+      },
+      "s3": {
+        "m": "przeniósł",
+        "f": "przeniosła",
+        "n": "przeniosło"
+      },
+      "p1": {
+        "vr": "przenieśliśmy",
+        "nv": "przeniosłyśmy"
+      },
+      "p2": {
+        "vr": "przenieśliście",
+        "nv": "przeniosłyście"
+      },
+      "p3": {
+        "vr": "przenieśli",
+        "nv": "przeniosły"
+      },
+      "impers": "przeniesiono"
+    },
+    "imperative": {
+      "ty": "przenieś",
+      "my": "przenieśmy",
+      "wy": "przenieście"
+    }
+  },
+  {
+    "id": 421,
+    "verb": "przewodzić",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "leading",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "przewodzę",
+      "ty": "przewodzisz",
+      "on": "przewodzi",
+      "my": "przewodzimy",
+      "wy": "przewodzicie",
+      "oni": "przewodzą"
+    },
+    "past": {
+      "s1": {
+        "m": "przewodziłem",
+        "f": "przewodziłam",
+        "n": "przewodziłom"
+      },
+      "s2": {
+        "m": "przewodziłeś",
+        "f": "przewodziłaś",
+        "n": "przewodziłoś"
+      },
+      "s3": {
+        "m": "przewodził",
+        "f": "przewodziła",
+        "n": "przewodziło"
+      },
+      "p1": {
+        "vr": "przewodziliśmy",
+        "nv": "przewodziłyśmy"
+      },
+      "p2": {
+        "vr": "przewodziliście",
+        "nv": "przewodziłyście"
+      },
+      "p3": {
+        "vr": "przewodzili",
+        "nv": "przewodziły"
+      },
+      "impers": "przewodzono"
+    },
+    "imperative": {
+      "ty": "przewódź",
+      "my": "przewódźmy",
+      "wy": "przewódźcie"
+    }
+  },
+  {
+    "id": 422,
+    "verb": "przypuszczać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "assume",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "przypuszczam",
+      "ty": "przypuszczasz",
+      "on": "przypuszcza",
+      "my": "przypuszczamy",
+      "wy": "przypuszczacie",
+      "oni": "przypuszczają"
+    },
+    "past": {
+      "s1": {
+        "m": "przypuszczałem",
+        "f": "przypuszczałam",
+        "n": "przypuszczałom"
+      },
+      "s2": {
+        "m": "przypuszczałeś",
+        "f": "przypuszczałaś",
+        "n": "przypuszczałoś"
+      },
+      "s3": {
+        "m": "przypuszczał",
+        "f": "przypuszczała",
+        "n": "przypuszczało"
+      },
+      "p1": {
+        "vr": "przypuszczaliśmy",
+        "nv": "przypuszczałyśmy"
+      },
+      "p2": {
+        "vr": "przypuszczaliście",
+        "nv": "przypuszczałyście"
+      },
+      "p3": {
+        "vr": "przypuszczali",
+        "nv": "przypuszczały"
+      },
+      "impers": "przypuszczano"
+    },
+    "imperative": {
+      "ty": "przypuszczaj",
+      "my": "przypuszczajmy",
+      "wy": "przypuszczajcie"
+    }
+  },
+  {
+    "id": 423,
+    "verb": "ratować",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "rescue",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "ratuję",
+      "ty": "ratujesz",
+      "on": "ratuje",
+      "my": "ratujemy",
+      "wy": "ratujecie",
+      "oni": "ratują"
+    },
+    "past": {
+      "s1": {
+        "m": "ratowałem",
+        "f": "ratowałam",
+        "n": "ratowałom"
+      },
+      "s2": {
+        "m": "ratowałeś",
+        "f": "ratowałaś",
+        "n": "ratowałoś"
+      },
+      "s3": {
+        "m": "ratował",
+        "f": "ratowała",
+        "n": "ratowało"
+      },
+      "p1": {
+        "vr": "ratowaliśmy",
+        "nv": "ratowałyśmy"
+      },
+      "p2": {
+        "vr": "ratowaliście",
+        "nv": "ratowałyście"
+      },
+      "p3": {
+        "vr": "ratowali",
+        "nv": "ratowały"
+      },
+      "impers": "ratowano"
+    },
+    "imperative": {
+      "ty": "ratuj",
+      "my": "ratujmy",
+      "wy": "ratujcie"
+    }
+  },
+  {
+    "id": 424,
+    "verb": "rozdzielać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "distribute",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "rozdzielam",
+      "ty": "rozdzielasz",
+      "on": "rozdziela",
+      "my": "rozdzielamy",
+      "wy": "rozdzielacie",
+      "oni": "rozdzielają"
+    },
+    "past": {
+      "s1": {
+        "m": "rozdzielałem",
+        "f": "rozdzielałam",
+        "n": "rozdzielałom"
+      },
+      "s2": {
+        "m": "rozdzielałeś",
+        "f": "rozdzielałaś",
+        "n": "rozdzielałoś"
+      },
+      "s3": {
+        "m": "rozdzielał",
+        "f": "rozdzielała",
+        "n": "rozdzielało"
+      },
+      "p1": {
+        "vr": "rozdzielaliśmy",
+        "nv": "rozdzielałyśmy"
+      },
+      "p2": {
+        "vr": "rozdzielaliście",
+        "nv": "rozdzielałyście"
+      },
+      "p3": {
+        "vr": "rozdzielali",
+        "nv": "rozdzielały"
+      },
+      "impers": "rozdzielano"
+    },
+    "imperative": {
+      "ty": "rozdzielaj",
+      "my": "rozdzielajmy",
+      "wy": "rozdzielajcie"
+    }
+  },
+  {
+    "id": 425,
+    "verb": "skanować",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "scan",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "skanuję",
+      "ty": "skanujesz",
+      "on": "skanuje",
+      "my": "skanujemy",
+      "wy": "skanujecie",
+      "oni": "skanują"
+    },
+    "past": {
+      "s1": {
+        "m": "skanowałem",
+        "f": "skanowałam",
+        "n": "skanowałom"
+      },
+      "s2": {
+        "m": "skanowałeś",
+        "f": "skanowałaś",
+        "n": "skanowałoś"
+      },
+      "s3": {
+        "m": "skanował",
+        "f": "skanowała",
+        "n": "skanowało"
+      },
+      "p1": {
+        "vr": "skanowaliśmy",
+        "nv": "skanowałyśmy"
+      },
+      "p2": {
+        "vr": "skanowaliście",
+        "nv": "skanowałyście"
+      },
+      "p3": {
+        "vr": "skanowali",
+        "nv": "skanowały"
+      },
+      "impers": "skanowano"
+    },
+    "imperative": {
+      "ty": "skanuj",
+      "my": "skanujmy",
+      "wy": "skanujcie"
+    }
+  },
+  {
+    "id": 426,
+    "verb": "smażyć",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "fry",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "smażę",
+      "ty": "smażysz",
+      "on": "smaży",
+      "my": "smażymy",
+      "wy": "smażycie",
+      "oni": "smażą"
+    },
+    "past": {
+      "s1": {
+        "m": "smażyłem",
+        "f": "smażyłam",
+        "n": "smażyłom"
+      },
+      "s2": {
+        "m": "smażyłeś",
+        "f": "smażyłaś",
+        "n": "smażyłoś"
+      },
+      "s3": {
+        "m": "smażył",
+        "f": "smażyła",
+        "n": "smażyło"
+      },
+      "p1": {
+        "vr": "smażyliśmy",
+        "nv": "smażyłyśmy"
+      },
+      "p2": {
+        "vr": "smażyliście",
+        "nv": "smażyłyście"
+      },
+      "p3": {
+        "vr": "smażyli",
+        "nv": "smażyły"
+      },
+      "impers": "smażono"
+    },
+    "imperative": {
+      "ty": "smaż",
+      "my": "smażmy",
+      "wy": "smażcie"
+    }
+  },
+  {
+    "id": 427,
+    "verb": "spróbować",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "attempt",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "future": {
+      "ja": "spróbuję",
+      "ty": "spróbujesz",
+      "on": "spróbuje",
+      "my": "spróbujemy",
+      "wy": "spróbujecie",
+      "oni": "spróbują"
+    },
+    "past": {
+      "s1": {
+        "m": "spróbowałem",
+        "f": "spróbowałam",
+        "n": "spróbowałom"
+      },
+      "s2": {
+        "m": "spróbowałeś",
+        "f": "spróbowałaś",
+        "n": "spróbowałoś"
+      },
+      "s3": {
+        "m": "spróbował",
+        "f": "spróbowała",
+        "n": "spróbowało"
+      },
+      "p1": {
+        "vr": "spróbowaliśmy",
+        "nv": "spróbowałyśmy"
+      },
+      "p2": {
+        "vr": "spróbowaliście",
+        "nv": "spróbowałyście"
+      },
+      "p3": {
+        "vr": "spróbowali",
+        "nv": "spróbowały"
+      },
+      "impers": "spróbowano"
+    },
+    "imperative": {
+      "ty": "spróbuj",
+      "my": "spróbujmy",
+      "wy": "spróbujcie"
+    }
+  },
+  {
+    "id": 428,
+    "verb": "trafiać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "strike",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "trafiam",
+      "ty": "trafiasz",
+      "on": "trafia",
+      "my": "trafiamy",
+      "wy": "trafiacie",
+      "oni": "trafiają"
+    },
+    "past": {
+      "s1": {
+        "m": "trafiałem",
+        "f": "trafiałam",
+        "n": "trafiałom"
+      },
+      "s2": {
+        "m": "trafiałeś",
+        "f": "trafiałaś",
+        "n": "trafiałoś"
+      },
+      "s3": {
+        "m": "trafiał",
+        "f": "trafiała",
+        "n": "trafiało"
+      },
+      "p1": {
+        "vr": "trafialiśmy",
+        "nv": "trafiałyśmy"
+      },
+      "p2": {
+        "vr": "trafialiście",
+        "nv": "trafiałyście"
+      },
+      "p3": {
+        "vr": "trafiali",
+        "nv": "trafiały"
+      },
+      "impers": "trafiano"
+    },
+    "imperative": {
+      "ty": "trafiaj",
+      "my": "trafiajmy",
+      "wy": "trafiajcie"
+    }
+  },
+  {
+    "id": 429,
+    "verb": "ustalać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "determine",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "ustalam",
+      "ty": "ustalasz",
+      "on": "ustala",
+      "my": "ustalamy",
+      "wy": "ustalacie",
+      "oni": "ustalają"
+    },
+    "past": {
+      "s1": {
+        "m": "ustalałem",
+        "f": "ustalałam",
+        "n": "ustalałom"
+      },
+      "s2": {
+        "m": "ustalałeś",
+        "f": "ustalałaś",
+        "n": "ustalałoś"
+      },
+      "s3": {
+        "m": "ustalał",
+        "f": "ustalała",
+        "n": "ustalało"
+      },
+      "p1": {
+        "vr": "ustalaliśmy",
+        "nv": "ustalałyśmy"
+      },
+      "p2": {
+        "vr": "ustalaliście",
+        "nv": "ustalałyście"
+      },
+      "p3": {
+        "vr": "ustalali",
+        "nv": "ustalały"
+      },
+      "impers": "ustalano"
+    },
+    "imperative": {
+      "ty": "ustalaj",
+      "my": "ustalajmy",
+      "wy": "ustalajcie"
+    }
+  },
+  {
+    "id": 430,
+    "verb": "utrzymywać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "maintain",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "utrzymuję",
+      "ty": "utrzymujesz",
+      "on": "utrzymuje",
+      "my": "utrzymujemy",
+      "wy": "utrzymujecie",
+      "oni": "utrzymują"
+    },
+    "past": {
+      "s1": {
+        "m": "utrzymywałem",
+        "f": "utrzymywałam",
+        "n": "utrzymywałom"
+      },
+      "s2": {
+        "m": "utrzymywałeś",
+        "f": "utrzymywałaś",
+        "n": "utrzymywałoś"
+      },
+      "s3": {
+        "m": "utrzymywał",
+        "f": "utrzymywała",
+        "n": "utrzymywało"
+      },
+      "p1": {
+        "vr": "utrzymywaliśmy",
+        "nv": "utrzymywałyśmy"
+      },
+      "p2": {
+        "vr": "utrzymywaliście",
+        "nv": "utrzymywałyście"
+      },
+      "p3": {
+        "vr": "utrzymywali",
+        "nv": "utrzymywały"
+      },
+      "impers": "utrzymywano"
+    },
+    "imperative": {
+      "ty": "utrzymuj",
+      "my": "utrzymujmy",
+      "wy": "utrzymujcie"
+    }
+  },
+  {
+    "id": 431,
+    "verb": "uznawać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "acknowledge",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "uznaję",
+      "ty": "uznajesz",
+      "on": "uznaje",
+      "my": "uznajemy",
+      "wy": "uznajecie",
+      "oni": "uznają"
+    },
+    "past": {
+      "s1": {
+        "m": "uznawałem",
+        "f": "uznawałam",
+        "n": "uznawałom"
+      },
+      "s2": {
+        "m": "uznawałeś",
+        "f": "uznawałaś",
+        "n": "uznawałoś"
+      },
+      "s3": {
+        "m": "uznawał",
+        "f": "uznawała",
+        "n": "uznawało"
+      },
+      "p1": {
+        "vr": "uznawaliśmy",
+        "nv": "uznawałyśmy"
+      },
+      "p2": {
+        "vr": "uznawaliście",
+        "nv": "uznawałyście"
+      },
+      "p3": {
+        "vr": "uznawali",
+        "nv": "uznawały"
+      },
+      "impers": "uznawano"
+    },
+    "imperative": {
+      "ty": "uznawaj",
+      "my": "uznawajmy",
+      "wy": "uznawajcie"
+    }
+  },
+  {
+    "id": 432,
+    "verb": "wisieć",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "hang",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "wiszę",
+      "ty": "wisisz",
+      "on": "wisi",
+      "my": "wisimy",
+      "wy": "wisicie",
+      "oni": "wiszą"
+    },
+    "past": {
+      "s1": {
+        "m": "wisiałem",
+        "f": "wisiałam",
+        "n": "wisiałom"
+      },
+      "s2": {
+        "m": "wisiałeś",
+        "f": "wisiałaś",
+        "n": "wisiałoś"
+      },
+      "s3": {
+        "m": "wisiał",
+        "f": "wisiała",
+        "n": "wisiało"
+      },
+      "p1": {
+        "vr": "wisieliśmy",
+        "nv": "wisiałyśmy"
+      },
+      "p2": {
+        "vr": "wisieliście",
+        "nv": "wisiałyście"
+      },
+      "p3": {
+        "vr": "wisieli",
+        "nv": "wisiały"
+      },
+      "impers": "wisiano"
+    },
+    "imperative": {
+      "ty": "wiś",
+      "my": "wiśmy",
+      "wy": "wiście"
+    }
+  },
+  {
+    "id": 433,
+    "verb": "wybaczać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "excuse",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "wybaczam",
+      "ty": "wybaczasz",
+      "on": "wybacza",
+      "my": "wybaczamy",
+      "wy": "wybaczacie",
+      "oni": "wybaczają"
+    },
+    "past": {
+      "s1": {
+        "m": "wybaczałem",
+        "f": "wybaczałam",
+        "n": "wybaczałom"
+      },
+      "s2": {
+        "m": "wybaczałeś",
+        "f": "wybaczałaś",
+        "n": "wybaczałoś"
+      },
+      "s3": {
+        "m": "wybaczał",
+        "f": "wybaczała",
+        "n": "wybaczało"
+      },
+      "p1": {
+        "vr": "wybaczaliśmy",
+        "nv": "wybaczałyśmy"
+      },
+      "p2": {
+        "vr": "wybaczaliście",
+        "nv": "wybaczałyście"
+      },
+      "p3": {
+        "vr": "wybaczali",
+        "nv": "wybaczały"
+      },
+      "impers": "wybaczano"
+    },
+    "imperative": {
+      "ty": "wybaczaj",
+      "my": "wybaczajmy",
+      "wy": "wybaczajcie"
+    }
+  },
+  {
+    "id": 434,
+    "verb": "wybawić",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "deliver",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "future": {
+      "ja": "wybawię",
+      "ty": "wybawisz",
+      "on": "wybawi",
+      "my": "wybawimy",
+      "wy": "wybawicie",
+      "oni": "wybawią"
+    },
+    "past": {
+      "s1": {
+        "m": "wybawiłem",
+        "f": "wybawiłam",
+        "n": "wybawiłom"
+      },
+      "s2": {
+        "m": "wybawiłeś",
+        "f": "wybawiłaś",
+        "n": "wybawiłoś"
+      },
+      "s3": {
+        "m": "wybawił",
+        "f": "wybawiła",
+        "n": "wybawiło"
+      },
+      "p1": {
+        "vr": "wybawiliśmy",
+        "nv": "wybawiłyśmy"
+      },
+      "p2": {
+        "vr": "wybawiliście",
+        "nv": "wybawiłyście"
+      },
+      "p3": {
+        "vr": "wybawili",
+        "nv": "wybawiły"
+      },
+      "impers": "wybawiono"
+    },
+    "imperative": {
+      "ty": "wybaw",
+      "my": "wybawmy",
+      "wy": "wybawcie"
+    }
+  },
+  {
+    "id": 435,
+    "verb": "wybierać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "select",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "wybieram",
+      "ty": "wybierasz",
+      "on": "wybiera",
+      "my": "wybieramy",
+      "wy": "wybieracie",
+      "oni": "wybierają"
+    },
+    "past": {
+      "s1": {
+        "m": "wybierałem",
+        "f": "wybierałam",
+        "n": "wybierałom"
+      },
+      "s2": {
+        "m": "wybierałeś",
+        "f": "wybierałaś",
+        "n": "wybierałoś"
+      },
+      "s3": {
+        "m": "wybierał",
+        "f": "wybierała",
+        "n": "wybierało"
+      },
+      "p1": {
+        "vr": "wybieraliśmy",
+        "nv": "wybierałyśmy"
+      },
+      "p2": {
+        "vr": "wybieraliście",
+        "nv": "wybierałyście"
+      },
+      "p3": {
+        "vr": "wybierali",
+        "nv": "wybierały"
+      },
+      "impers": "wybierano"
+    },
+    "imperative": {
+      "ty": "wybieraj",
+      "my": "wybierajmy",
+      "wy": "wybierajcie"
+    }
+  },
+  {
+    "id": 436,
+    "verb": "wyrzucić",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "launch",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "future": {
+      "ja": "wyrzucę",
+      "ty": "wyrzucisz",
+      "on": "wyrzuci",
+      "my": "wyrzucimy",
+      "wy": "wyrzucicie",
+      "oni": "wyrzucą"
+    },
+    "past": {
+      "s1": {
+        "m": "wyrzuciłem",
+        "f": "wyrzuciłam",
+        "n": "wyrzuciłom"
+      },
+      "s2": {
+        "m": "wyrzuciłeś",
+        "f": "wyrzuciłaś",
+        "n": "wyrzuciłoś"
+      },
+      "s3": {
+        "m": "wyrzucił",
+        "f": "wyrzuciła",
+        "n": "wyrzuciło"
+      },
+      "p1": {
+        "vr": "wyrzuciliśmy",
+        "nv": "wyrzuciłyśmy"
+      },
+      "p2": {
+        "vr": "wyrzuciliście",
+        "nv": "wyrzuciłyście"
+      },
+      "p3": {
+        "vr": "wyrzucili",
+        "nv": "wyrzuciły"
+      },
+      "impers": "wyrzucono"
+    },
+    "imperative": {
+      "ty": "wyrzuć",
+      "my": "wyrzućmy",
+      "wy": "wyrzućcie"
+    }
+  },
+  {
+    "id": 437,
+    "verb": "zająć",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "capture",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "future": {
+      "ja": "zajmę",
+      "ty": "zajmiesz",
+      "on": "zajmie",
+      "my": "zajmiemy",
+      "wy": "zajmiecie",
+      "oni": "zajmą"
+    },
+    "past": {
+      "s1": {
+        "m": "zająłem",
+        "f": "zajęłam",
+        "n": "zajęłom"
+      },
+      "s2": {
+        "m": "zająłeś",
+        "f": "zajęłaś",
+        "n": "zajęłoś"
+      },
+      "s3": {
+        "m": "zajął",
+        "f": "zajęła",
+        "n": "zajęło"
+      },
+      "p1": {
+        "vr": "zajęliśmy",
+        "nv": "zajęłyśmy"
+      },
+      "p2": {
+        "vr": "zajęliście",
+        "nv": "zajęłyście"
+      },
+      "p3": {
+        "vr": "zajęli",
+        "nv": "zajęły"
+      },
+      "impers": "zajęto"
+    },
+    "imperative": {
+      "ty": "zajmij",
+      "my": "zajmijmy",
+      "wy": "zajmijcie"
+    }
+  },
+  {
+    "id": 438,
+    "verb": "zamierzać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "intend",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "zamierzam",
+      "ty": "zamierzasz",
+      "on": "zamierza",
+      "my": "zamierzamy",
+      "wy": "zamierzacie",
+      "oni": "zamierzają"
+    },
+    "past": {
+      "s1": {
+        "m": "zamierzałem",
+        "f": "zamierzałam",
+        "n": "zamierzałom"
+      },
+      "s2": {
+        "m": "zamierzałeś",
+        "f": "zamierzałaś",
+        "n": "zamierzałoś"
+      },
+      "s3": {
+        "m": "zamierzał",
+        "f": "zamierzała",
+        "n": "zamierzało"
+      },
+      "p1": {
+        "vr": "zamierzaliśmy",
+        "nv": "zamierzałyśmy"
+      },
+      "p2": {
+        "vr": "zamierzaliście",
+        "nv": "zamierzałyście"
+      },
+      "p3": {
+        "vr": "zamierzali",
+        "nv": "zamierzały"
+      },
+      "impers": "zamierzano"
+    },
+    "imperative": {
+      "ty": "zamierzaj",
+      "my": "zamierzajmy",
+      "wy": "zamierzajcie"
+    }
+  },
+  {
+    "id": 439,
+    "verb": "zaopatrywać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "supply",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "zaopatruję",
+      "ty": "zaopatrujesz",
+      "on": "zaopatruje",
+      "my": "zaopatrujemy",
+      "wy": "zaopatrujecie",
+      "oni": "zaopatrują"
+    },
+    "past": {
+      "s1": {
+        "m": "zaopatrywałem",
+        "f": "zaopatrywałam",
+        "n": "zaopatrywałom"
+      },
+      "s2": {
+        "m": "zaopatrywałeś",
+        "f": "zaopatrywałaś",
+        "n": "zaopatrywałoś"
+      },
+      "s3": {
+        "m": "zaopatrywał",
+        "f": "zaopatrywała",
+        "n": "zaopatrywało"
+      },
+      "p1": {
+        "vr": "zaopatrywaliśmy",
+        "nv": "zaopatrywałyśmy"
+      },
+      "p2": {
+        "vr": "zaopatrywaliście",
+        "nv": "zaopatrywałyście"
+      },
+      "p3": {
+        "vr": "zaopatrywali",
+        "nv": "zaopatrywały"
+      },
+      "impers": "zaopatrywano"
+    },
+    "imperative": {
+      "ty": "zaopatruj",
+      "my": "zaopatrujmy",
+      "wy": "zaopatrujcie"
+    }
+  },
+  {
+    "id": 440,
+    "verb": "zapewnić",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "ensure",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "future": {
+      "ja": "zapewnię",
+      "ty": "zapewnisz",
+      "on": "zapewni",
+      "my": "zapewnimy",
+      "wy": "zapewnicie",
+      "oni": "zapewnią"
+    },
+    "past": {
+      "s1": {
+        "m": "zapewniłem",
+        "f": "zapewniłam",
+        "n": "zapewniłom"
+      },
+      "s2": {
+        "m": "zapewniłeś",
+        "f": "zapewniłaś",
+        "n": "zapewniłoś"
+      },
+      "s3": {
+        "m": "zapewnił",
+        "f": "zapewniła",
+        "n": "zapewniło"
+      },
+      "p1": {
+        "vr": "zapewniliśmy",
+        "nv": "zapewniłyśmy"
+      },
+      "p2": {
+        "vr": "zapewniliście",
+        "nv": "zapewniłyście"
+      },
+      "p3": {
+        "vr": "zapewnili",
+        "nv": "zapewniły"
+      },
+      "impers": "zapewniono"
+    },
+    "imperative": {
+      "ty": "zapewnij",
+      "my": "zapewnijmy",
+      "wy": "zapewnijcie"
+    }
+  },
+  {
+    "id": 441,
+    "verb": "zapinać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "fasten",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "zapinam",
+      "ty": "zapinasz",
+      "on": "zapina",
+      "my": "zapinamy",
+      "wy": "zapinacie",
+      "oni": "zapinają"
+    },
+    "past": {
+      "s1": {
+        "m": "zapinałem",
+        "f": "zapinałam",
+        "n": "zapinałom"
+      },
+      "s2": {
+        "m": "zapinałeś",
+        "f": "zapinałaś",
+        "n": "zapinałoś"
+      },
+      "s3": {
+        "m": "zapinał",
+        "f": "zapinała",
+        "n": "zapinało"
+      },
+      "p1": {
+        "vr": "zapinaliśmy",
+        "nv": "zapinałyśmy"
+      },
+      "p2": {
+        "vr": "zapinaliście",
+        "nv": "zapinałyście"
+      },
+      "p3": {
+        "vr": "zapinali",
+        "nv": "zapinały"
+      },
+      "impers": "zapinano"
+    },
+    "imperative": {
+      "ty": "zapinaj",
+      "my": "zapinajmy",
+      "wy": "zapinajcie"
+    }
+  },
+  {
+    "id": 442,
+    "verb": "zdarzać się",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "occur",
+    "class": "regular",
+    "reflexive": "always",
+    "cefr": "B1",
+    "present": {
+      "ja": "zdarzam się",
+      "ty": "zdarzasz się",
+      "on": "zdarza się",
+      "my": "zdarzamy się",
+      "wy": "zdarzacie się",
+      "oni": "zdarzają się"
+    },
+    "past": {
+      "s1": {
+        "m": "zdarzałem się",
+        "f": "zdarzałam się",
+        "n": "zdarzałom się"
+      },
+      "s2": {
+        "m": "zdarzałeś się",
+        "f": "zdarzałaś się",
+        "n": "zdarzałoś się"
+      },
+      "s3": {
+        "m": "zdarzał się",
+        "f": "zdarzała się",
+        "n": "zdarzało się"
+      },
+      "p1": {
+        "vr": "zdarzaliśmy się",
+        "nv": "zdarzałyśmy się"
+      },
+      "p2": {
+        "vr": "zdarzaliście się",
+        "nv": "zdarzałyście się"
+      },
+      "p3": {
+        "vr": "zdarzali się",
+        "nv": "zdarzały się"
+      },
+      "impers": "zdarzano się"
+    },
+    "imperative": {
+      "ty": "zdarzaj się",
+      "my": "zdarzajmy się",
+      "wy": "zdarzajcie się"
+    }
+  },
+  {
+    "id": 443,
+    "verb": "zgiąć",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "bend",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "future": {
+      "ja": "zegnę",
+      "ty": "zegniesz",
+      "on": "zegnie",
+      "my": "zegniemy",
+      "wy": "zegniecie",
+      "oni": "zegną"
+    },
+    "past": {
+      "s1": {
+        "m": "zgiąłem",
+        "f": "zgięłam",
+        "n": "zgięłom"
+      },
+      "s2": {
+        "m": "zgiąłeś",
+        "f": "zgięłaś",
+        "n": "zgięłoś"
+      },
+      "s3": {
+        "m": "zgiął",
+        "f": "zgięła",
+        "n": "zgięło"
+      },
+      "p1": {
+        "vr": "zgięliśmy",
+        "nv": "zgięłyśmy"
+      },
+      "p2": {
+        "vr": "zgięliście",
+        "nv": "zgięłyście"
+      },
+      "p3": {
+        "vr": "zgięli",
+        "nv": "zgięły"
+      },
+      "impers": "zgięto"
+    },
+    "imperative": {
+      "ty": "zegnij",
+      "my": "zegnijmy",
+      "wy": "zegnijcie"
+    }
+  },
+  {
+    "id": 444,
+    "verb": "zmieszać",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "mix",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "future": {
+      "ja": "zmieszam",
+      "ty": "zmieszasz",
+      "on": "zmiesza",
+      "my": "zmieszamy",
+      "wy": "zmieszacie",
+      "oni": "zmieszają"
+    },
+    "past": {
+      "s1": {
+        "m": "zmieszałem",
+        "f": "zmieszałam",
+        "n": "zmieszałom"
+      },
+      "s2": {
+        "m": "zmieszałeś",
+        "f": "zmieszałaś",
+        "n": "zmieszałoś"
+      },
+      "s3": {
+        "m": "zmieszał",
+        "f": "zmieszała",
+        "n": "zmieszało"
+      },
+      "p1": {
+        "vr": "zmieszaliśmy",
+        "nv": "zmieszałyśmy"
+      },
+      "p2": {
+        "vr": "zmieszaliście",
+        "nv": "zmieszałyście"
+      },
+      "p3": {
+        "vr": "zmieszali",
+        "nv": "zmieszały"
+      },
+      "impers": "zmieszano"
+    },
+    "imperative": {
+      "ty": "zmieszaj",
+      "my": "zmieszajmy",
+      "wy": "zmieszajcie"
+    }
+  },
+  {
+    "id": 445,
+    "verb": "zmuszać",
+    "aspect": "imperfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "force",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "present": {
+      "ja": "zmuszam",
+      "ty": "zmuszasz",
+      "on": "zmusza",
+      "my": "zmuszamy",
+      "wy": "zmuszacie",
+      "oni": "zmuszają"
+    },
+    "past": {
+      "s1": {
+        "m": "zmuszałem",
+        "f": "zmuszałam",
+        "n": "zmuszałom"
+      },
+      "s2": {
+        "m": "zmuszałeś",
+        "f": "zmuszałaś",
+        "n": "zmuszałoś"
+      },
+      "s3": {
+        "m": "zmuszał",
+        "f": "zmuszała",
+        "n": "zmuszało"
+      },
+      "p1": {
+        "vr": "zmuszaliśmy",
+        "nv": "zmuszałyśmy"
+      },
+      "p2": {
+        "vr": "zmuszaliście",
+        "nv": "zmuszałyście"
+      },
+      "p3": {
+        "vr": "zmuszali",
+        "nv": "zmuszały"
+      },
+      "impers": "zmuszano"
+    },
+    "imperative": {
+      "ty": "zmuszaj",
+      "my": "zmuszajmy",
+      "wy": "zmuszajcie"
+    }
+  },
+  {
+    "id": 446,
+    "verb": "zwiększyć",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "expand",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "future": {
+      "ja": "zwiększę",
+      "ty": "zwiększysz",
+      "on": "zwiększy",
+      "my": "zwiększymy",
+      "wy": "zwiększycie",
+      "oni": "zwiększą"
+    },
+    "past": {
+      "s1": {
+        "m": "zwiększyłem",
+        "f": "zwiększyłam",
+        "n": "zwiększyłom"
+      },
+      "s2": {
+        "m": "zwiększyłeś",
+        "f": "zwiększyłaś",
+        "n": "zwiększyłoś"
+      },
+      "s3": {
+        "m": "zwiększył",
+        "f": "zwiększyła",
+        "n": "zwiększyło"
+      },
+      "p1": {
+        "vr": "zwiększyliśmy",
+        "nv": "zwiększyłyśmy"
+      },
+      "p2": {
+        "vr": "zwiększyliście",
+        "nv": "zwiększyłyście"
+      },
+      "p3": {
+        "vr": "zwiększyli",
+        "nv": "zwiększyły"
+      },
+      "impers": "zwiększono"
+    },
+    "imperative": {
+      "ty": "zwiększ",
+      "my": "zwiększmy",
+      "wy": "zwiększcie"
+    }
+  },
+  {
+    "id": 447,
+    "verb": "zyskać",
+    "aspect": "perfective",
+    "perfective": null,
+    "imperfective": null,
+    "english": "gain",
+    "class": "regular",
+    "reflexive": "no",
+    "cefr": "B1",
+    "future": {
+      "ja": "zyskam",
+      "ty": "zyskasz",
+      "on": "zyska",
+      "my": "zyskamy",
+      "wy": "zyskacie",
+      "oni": "zyskają"
+    },
+    "past": {
+      "s1": {
+        "m": "zyskałem",
+        "f": "zyskałam",
+        "n": "zyskałom"
+      },
+      "s2": {
+        "m": "zyskałeś",
+        "f": "zyskałaś",
+        "n": "zyskałoś"
+      },
+      "s3": {
+        "m": "zyskał",
+        "f": "zyskała",
+        "n": "zyskało"
+      },
+      "p1": {
+        "vr": "zyskaliśmy",
+        "nv": "zyskałyśmy"
+      },
+      "p2": {
+        "vr": "zyskaliście",
+        "nv": "zyskałyście"
+      },
+      "p3": {
+        "vr": "zyskali",
+        "nv": "zyskały"
+      },
+      "impers": "zyskano"
+    },
+    "imperative": {
+      "ty": "zyskaj",
+      "my": "zyskajmy",
+      "wy": "zyskajcie"
+    }
   }
 ]

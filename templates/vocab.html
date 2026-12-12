@@ -56,7 +56,10 @@ table.decl { border-collapse: collapse; width: 100%; margin: 8px 0 18px; }
      adjectives: new words arrive with their paradigms, reviews ask for them
      from memory — with the full table one click away.</p>
   <div class="chips" id="stats"></div>
-  <div class="chips"><button class="chip chip-btn" id="reviewBtn">review seen words</button></div>
+  <div class="chips">
+    <button class="chip chip-btn" id="reviewBtn">review seen words</button>
+    <button class="chip chip-btn" id="verbReviewBtn">verb review: conjugation blanks</button>
+  </div>
   <div class="progress"><div class="progress-bar" id="bar" style="width:0%"></div></div>
   <p class="hint" id="counter" style="margin:0 0 14px;"></p>
   <div id="stage">Loading…</div>
@@ -114,10 +117,10 @@ function playSentence(text, audio) {
 }
 
 function updateStats(stats, mode) {
-  const rows = mode === "review"
-    ? [["pool", stats.pool]]
-    : [["deck", stats.deck], ["due", stats.due],
-       ["new", stats.new], ["learning", stats.learning]];
+  const rows = mode === "deck"
+    ? [["deck", stats.deck], ["due", stats.due],
+       ["new", stats.new], ["learning", stats.learning]]
+    : [["pool", stats.pool]];
   document.getElementById("stats").innerHTML = rows
     .map(([k, v]) => `<span class="chip">${k}: <b>&nbsp;${v}</b></span>`).join("");
 }
@@ -502,10 +505,10 @@ function startSession(data) {
   ei = 0;
   updateStats(data.stats, mode);
   if (cards.done) {
-    stage.innerHTML = mode === "review"
-      ? `<p class="hint">Nothing to review yet. Start today's session first.</p>`
-      : `<p class="hint">Nothing due right now — come back tomorrow,
-        or raise the level ceiling in <a href="/settings">settings</a>.</p>`;
+    stage.innerHTML = mode === "deck"
+      ? `<p class="hint">Nothing due right now — come back tomorrow,
+        or raise the level ceiling in <a href="/settings">settings</a>.</p>`
+      : `<p class="hint">Nothing to review yet. Start today's session first.</p>`;
     bar.style.width = "100%";
     return;
   }
@@ -513,11 +516,14 @@ function startSession(data) {
 }
 
 // /vocab?mode=review opens the player straight into the review
-// drill (the home page links there); without the param it opens the
-// day's session, as before.
-const initialMode = new URLSearchParams(location.search).get("mode") === "review"
-  ? "review" : "deck";
-fetchSession(initialMode === "review" ? "/api/vocab/review" : "/api/vocab/session")
+// drill (the home page links there); ?mode=verbs opens the verb
+// review (conjugation blanks); without a param it opens the day's
+// session, as before.
+const initialModeParam = new URLSearchParams(location.search).get("mode");
+const initialMode = initialModeParam === "review" ? "review"
+  : initialModeParam === "verbs" ? "verbs" : "deck";
+fetchSession(initialMode === "review" ? "/api/vocab/review"
+  : initialMode === "verbs" ? "/api/vocab/verb-review" : "/api/vocab/session")
   .then(startSession)
   .catch(err => {
     stage.innerHTML = `<p class="feedback bad">Could not load the session: ${err.message}</p>`;
@@ -527,6 +533,13 @@ document.getElementById("reviewBtn").addEventListener("click", () => {
   history.replaceState(null, "", "/vocab?mode=review");
   fetchSession("/api/vocab/review").then(startSession).catch(err => {
     stage.innerHTML = `<p class="feedback bad">Could not load the review: ${err.message}</p>`;
+  });
+});
+
+document.getElementById("verbReviewBtn").addEventListener("click", () => {
+  history.replaceState(null, "", "/vocab?mode=verbs");
+  fetchSession("/api/vocab/verb-review").then(startSession).catch(err => {
+    stage.innerHTML = `<p class="feedback bad">Could not load the verb review: ${err.message}</p>`;
   });
 });
 </script>

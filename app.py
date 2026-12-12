@@ -168,6 +168,7 @@ VOCAB_SESSION_SIZE = 20        # cards per session, due cards first
 VOCAB_NEW_PER_SESSION = 10     # new words introduced per session
 VOCAB_REVIEW_SIZE = 10         # cards per review drill, most overdue first
 VOCAB_PARADIGM_CELLS = 3       # blanked paradigm cells per new card
+VOCAB_VERB_REVIEW_BLANKS = 5   # blanked conjugation cells per verb-review card
 
 # The deck's three parts of speech. SRS state, the session
 # protocol and the SM-2 ladder are identical for all of them; only
@@ -1538,6 +1539,20 @@ def _vocab_verb_plan(verb, is_new, max_diff="A"):
     return _maybe_paradigm(plans, is_new, verb_cells)
 
 
+def _vocab_verb_review_plan(verb):
+    """The verb-review drill: the verb's own conjugation table (its
+    main tense — present for imperfectives, future simple for
+    perfectives) with VOCAB_VERB_REVIEW_BLANKS persons blanked out,
+    one paradigm exercise per blank. Same exercise shape as the
+    new-card paradigm test, just more cells."""
+    tense = "future" if verb["aspect"] == "perfective" else "present"
+    forms = verb[tense]
+    persons = [p for p in PERSONS if forms.get(p)]
+    picked = random.sample(persons, min(VOCAB_VERB_REVIEW_BLANKS, len(persons)))
+    cells = [(p, f"{p} · {tense}", [forms[p]]) for p in picked]
+    return _paradigm_plans(cells, 1)
+
+
 def _vocab_adj_plan(adj, is_new, noun_by_id, max_diff="A"):
     """One adjective card's exercises: agreement with its curated
     nouns — the singular genitive ("Nie mam ___ samochodu.") and
@@ -1559,9 +1574,7 @@ def _vocab_adj_plan(adj, is_new, noun_by_id, max_diff="A"):
         plans += _authored_plans(
             authored, is_new,
             lambda s: s["case"] + " " + s["number"],
-            lambda s: ("type the plural adjective…"
-                       if s["number"] == "plural"
-                       else "type the genitive adjective…"))
+            lambda s: "type the " + s["case"] + "…")
     else:
         pairs = []
         for nid in adj.get("noun_ids", []):
@@ -1837,6 +1850,68 @@ def api_vocab_review():
     return jsonify({
         "session_id": session_id,
         "mode": "review",
+        "cards": cards_payload,
+        "stats": {"pool": len(cards)},
+    })
+
+
+@app.get("/api/vocab/verb-review")
+def api_vocab_verb_review():
+    """Free verb-only review: the seen verbs (the user's vocab_cards
+    rows, kind verb, intersected with the in-deck set — the CEFR
+    ceiling applies, same as the day's session), most overdue first,
+    capped at VOCAB_REVIEW_SIZE. Every card is a conjugation-paradigm
+    drill: the verb's main tense table with VOCAB_VERB_REVIEW_BLANKS
+    cells blanked. Answers go through /api/vocab/answer and schedule
+    the card exactly like the other vocab modes."""
+    user_id = session["user_id"]
+    conn = db.get_db()
+    s = settings.get_settings(conn, user_id)
+    level = s["level"]
+
+    verbs = [v for v in VERBS
+             if (not level or cefr_fits(v.get("cefr"), level))
+             and verb_drillable(v)]
+    verb_by_id = {v["id"]: v for v in verbs}
+    in_deck = {v["id"] for v in verbs}
+
+    rows = conn.execute(
+        "SELECT word_id, due FROM vocab_cards"
+        " WHERE user_id = ? AND kind = 'verb'", (user_id,)).fetchall()
+    cards = {r["word_id"]: r for r in rows if r["word_id"] in in_deck}
+    picked = sorted(cards, key=lambda wid: (cards[wid]["due"], wid))
+    picked = picked[:VOCAB_REVIEW_SIZE]
+
+    cards_payload, registry = [], {}
+    for wid in picked:
+        verb = verb_by_id[wid]
+        tense = "future" if verb["aspect"] == "perfective" else "present"
+        plans = _vocab_verb_review_plan(verb)
+        card = {
+            "kind": "verb", "word_id": wid,
+            "word": verb["verb"], "english": verb["english"],
+            "aspect": verb["aspect"],
+            "partner": verb.get("perfective") or verb.get("imperfective"),
+            "cefr": verb.get("cefr"), "new": False,
+            "tense": tense,
+            "forms": verb[tense],
+            "all_forms": {t: verb[t] for t in VERB_TENSES + ("conditional",)
+                          if isinstance(verb.get(t), dict)},
+            "exercises": [p for p, _ in plans],
+        }
+        entry = {
+            "mode": "verb-review", "new": False,
+            "exercises": {p["idx"]: k for p, k in plans},
+            "answered": {}, "all_correct": True,
+        }
+        cards_payload.append(card)
+        registry[("verb", wid)] = entry
+
+    session_id = uuid.uuid4().hex
+    VOCAB_SESSIONS[session_id] = registry
+    return jsonify({
+        "session_id": session_id,
+        "mode": "verbs",
         "cards": cards_payload,
         "stats": {"pool": len(cards)},
     })
