@@ -49,17 +49,13 @@ table.decl { border-collapse: collapse; width: 100%; margin: 8px 0 18px; }
 </head>
 <body>
 <main class="card" id="app">
-  <p style="margin:0 0 10px;"><a href="/" style="color:var(--accent-text);text-decoration:none;">&larr; Home</a></p>
+  <p style="margin:0 0 10px;"><a href="/?tab=vocab" style="color:var(--accent-text);text-decoration:none;">&larr; Home</a></p>
   <h1>Vocab <span class="tag">słownik</span>
       <span class="chip" id="todayChip" style="cursor: default;">today: —</span></h1>
   <p class="subtitle">Spaced repetition over the whole deck — nouns, verbs and
      adjectives: new words arrive with their paradigms, reviews ask for them
      from memory — with the full table one click away.</p>
   <div class="chips" id="stats"></div>
-  <div class="chips">
-    <button class="chip chip-btn" id="reviewBtn">review seen words</button>
-    <button class="chip chip-btn" id="verbReviewBtn">verb review: conjugation blanks</button>
-  </div>
   <div class="progress"><div class="progress-bar" id="bar" style="width:0%"></div></div>
   <p class="hint" id="counter" style="margin:0 0 14px;"></p>
   <div id="stage">Loading…</div>
@@ -186,6 +182,14 @@ function tableFor(card) {
     if (af.conditional) html += `<p class="hint" style="margin:0;">conditional</p>${genderedTables(af.conditional)}`;
     if (af.imperative) html += `<p class="hint" style="margin:0;">imperative</p>
       <table class="decl"><tr><th></th><th>imperative</th></tr>${impRows(af.imperative)}</table>`;
+    for (const [key, label] of [["participle_active", "active participle"], ["participle_passive", "passive participle"]]) {
+      if (af[key]) html += `<p class="hint" style="margin:0;">${label}</p>
+        <table class="decl"><tr><th></th><th>m</th><th>f</th><th>n</th></tr>
+        <tr><th></th>${["m", "f", "n"].map(g => `<td>${asArr(af[key][g] ?? []).join(" / ") || "—"}</td>`).join("")}</tr></table>`;
+    }
+    for (const [key, label] of [["adverbial_participle", "adverbial participle"], ["adverbial_participle_anterior", "anterior participle"], ["gerund", "gerund"]]) {
+      if (af[key]) html += `<p class="hint" style="margin:0;">${label}: <b>${asArr(af[key]).join(" / ")}</b></p>`;
+    }
     return html;
   }
   if (card.kind === "adjective") {
@@ -282,12 +286,58 @@ function renderParadigm(card, ex) {
   };
   let table;
   if (card.kind === "verb") {
+    // The main conjugation table always renders; further tense tables
+    // (past, conditional, imperative, participles, gerund) render only
+    // when one of their cells is a blank on this card — the blank keys
+    // are "tense:person", "past:s:g"-style, or the bare field name.
+    const tense = card.tense;
+    const tenseName = tense === "future" ? "future simple" : "present tense";
+    const asArr = c => (Array.isArray(c) ? c : [c]);
     const rows = ["ja", "ty", "on", "my", "wy", "oni"].map(p => `
-      <tr><th>${p}</th><td>${cell(p, card.forms[p])}</td></tr>`).join("");
-    const tense = card.tense === "future" ? "future simple" : "present tense";
-    table = `<table class="decl">
-      <tr><th></th><th>${tense}</th></tr>${rows}
+      <tr><th>${p}</th><td>${cell(`${tense}:${p}`, card.forms[p] ?? "—")}</td></tr>`).join("");
+    let tables = `<table class="decl">
+      <tr><th></th><th>${tenseName}</th></tr>${rows}
     </table>`;
+    const af = card.all_forms || {};
+    const hasBlank = prefix =>
+      [...Object.keys(blanks), ...Object.keys(paradigmDone)]
+        .some(k => k === prefix || k.startsWith(prefix + ":"));
+    const personRows = (forms, prefix) => ["ja", "ty", "on", "my", "wy", "oni"].map(p => `
+      <tr><th>${p}</th><td>${cell(`${prefix}:${p}`, forms[p] ?? "—")}</td></tr>`).join("");
+    const impRows = forms => ["ty", "my", "wy"].map(p => `
+      <tr><th>${p}</th><td>${cell(`imperative:${p}`, asArr(forms[p] ?? []).join(" / ") || "—")}</td></tr>`).join("");
+    const genderedTables = (block, prefix) => `
+      <table class="decl"><tr><th></th><th>m</th><th>f</th><th>n</th></tr>${["s1", "s2", "s3"].map(s => `
+        <tr><th>${s}</th>${["m", "f", "n"].map(g => `
+          <td>${cell(`${prefix}:${s}:${g}`, asArr((block[s] || {})[g] ?? []).join(" / ") || "—")}</td>`).join("")}</tr>`).join("")}</table>
+      <table class="decl"><tr><th></th><th>vr</th><th>nv</th></tr>${["p1", "p2", "p3"].map(s => `
+        <tr><th>${s}</th>${["vr", "nv"].map(g => `
+          <td>${cell(`${prefix}:${s}:${g}`, asArr((block[s] || {})[g] ?? []).join(" / ") || "—")}</td>`).join("")}</tr>`).join("")}</table>`;
+    if (af.present && tense !== "present" && hasBlank("present"))
+      tables += `<p class="hint" style="margin:0;">present tense</p>
+        <table class="decl"><tr><th></th><th>present</th></tr>${personRows(af.present, "present")}</table>`;
+    if (af.future && tense !== "future" && hasBlank("future"))
+      tables += `<p class="hint" style="margin:0;">future simple</p>
+        <table class="decl"><tr><th></th><th>future</th></tr>${personRows(af.future, "future")}</table>`;
+    if (af.past && hasBlank("past"))
+      tables += `<p class="hint" style="margin:0;">past tense</p>${genderedTables(af.past, "past")}`;
+    if (af.conditional && hasBlank("conditional"))
+      tables += `<p class="hint" style="margin:0;">conditional</p>${genderedTables(af.conditional, "conditional")}`;
+    if (af.imperative && hasBlank("imperative"))
+      tables += `<p class="hint" style="margin:0;">imperative</p>
+        <table class="decl"><tr><th></th><th>imperative</th></tr>${impRows(af.imperative)}</table>`;
+    for (const [key, label] of [["participle_active", "active participle"], ["participle_passive", "passive participle"]]) {
+      if (af[key] && hasBlank(key))
+        tables += `<p class="hint" style="margin:0;">${label}</p>
+          <table class="decl"><tr><th></th><th>m</th><th>f</th><th>n</th></tr>
+          <tr><th></th>${["m", "f", "n"].map(g => `<td>${cell(`${key}:${g}`, asArr(af[key][g] ?? []).join(" / ") || "—")}</td>`).join("")}</tr></table>`;
+    }
+    for (const [key, label] of [["adverbial_participle", "adverbial participle"], ["adverbial_participle_anterior", "anterior participle"], ["gerund", "gerund"]]) {
+      if (af[key] && hasBlank(key))
+        tables += `<p class="hint" style="margin:0;">${label}</p>
+          <table class="decl"><tr><td>${cell(key, asArr(af[key]).join(" / "))}</td></tr></table>`;
+    }
+    table = tables;
   } else if (card.kind === "adjective") {
     const sgCols = ["masculine", "masculine_inanimate", "feminine", "neuter"];
     const plCols = ["masculine_personal", "nonmasculine_personal"];
@@ -311,11 +361,14 @@ function renderParadigm(card, ex) {
       <tr><th></th><th>singular</th><th>plural</th></tr>${rows}
     </table>`;
   }
+  // For verbs the cell label ("past · oni · vr") is redundant — the
+  // blank sits visibly in the table — so the hint shows the aspect.
+  const paradigmLabel = card.kind === "verb" ? card.aspect : ex.label;
   document.getElementById("counter").textContent =
     `Card ${cards.total - cards.remaining + 1} of ${cards.total}` +
-    (card.repeat ? " · repeat" : card.new ? ` · new word · paradigm: ${ex.label}` : " · review");
+    (card.repeat ? " · repeat" : card.new ? ` · new word · paradigm: ${paradigmLabel}` : " · review");
   stage.innerHTML = `
-    <p class="hint">(${card.english}: <b>${card.word}</b>) · ${ex.label}</p>
+    <p class="hint">(${card.english}: <b>${card.word}</b>) · ${paradigmLabel}</p>
     <p class="peek"><a id="peek">${peekLabel(card)}</a></p>
     <div id="peek-table" hidden></div>
     ${table}
@@ -517,31 +570,23 @@ function startSession(data) {
 
 // /vocab?mode=review opens the player straight into the review
 // drill (the home page links there); ?mode=verbs opens the verb
-// review (conjugation blanks); without a param it opens the day's
-// session, as before.
+// review (conjugation blanks); ?mode=nouns opens the noun review
+// (declension blanks); without a param it opens the day's session,
+// as before.
 const initialModeParam = new URLSearchParams(location.search).get("mode");
 const initialMode = initialModeParam === "review" ? "review"
-  : initialModeParam === "verbs" ? "verbs" : "deck";
+  : initialModeParam === "verbs" ? "verbs"
+  : initialModeParam === "nouns" ? "nouns" : "deck";
 fetchSession(initialMode === "review" ? "/api/vocab/review"
-  : initialMode === "verbs" ? "/api/vocab/verb-review" : "/api/vocab/session")
+  : initialMode === "verbs" ? "/api/vocab/verb-review"
+  : initialMode === "nouns" ? "/api/vocab/noun-review" : "/api/vocab/session")
   .then(startSession)
   .catch(err => {
     stage.innerHTML = `<p class="feedback bad">Could not load the session: ${err.message}</p>`;
   });
 
-document.getElementById("reviewBtn").addEventListener("click", () => {
-  history.replaceState(null, "", "/vocab?mode=review");
-  fetchSession("/api/vocab/review").then(startSession).catch(err => {
-    stage.innerHTML = `<p class="feedback bad">Could not load the review: ${err.message}</p>`;
-  });
-});
-
-document.getElementById("verbReviewBtn").addEventListener("click", () => {
-  history.replaceState(null, "", "/vocab?mode=verbs");
-  fetchSession("/api/vocab/verb-review").then(startSession).catch(err => {
-    stage.innerHTML = `<p class="feedback bad">Could not load the verb review: ${err.message}</p>`;
-  });
-});
+// The mode links live on the home page's vocab tab; this page only
+// plays whatever ?mode= says (deck by default).
 </script>
 </body>
 </html>

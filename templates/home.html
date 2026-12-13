@@ -347,7 +347,8 @@ td { font-size: 1.05rem; }
         <div class="drills">
           <a href="/vocab">Start today's session <small>due cards first, then new words · 20 cards, 10 new</small></a>
           <a href="/vocab?mode=review">Review seen words <small>free drill over the words you have started · 10 cards, most overdue first</small></a>
-          <a href="/vocab?mode=verbs">Verb review <small>the conjugation table with 5 blanks to fill in · 10 verbs, most overdue first</small></a>
+          <a href="/vocab?mode=verbs">Verb review <small>conjugation blanks to fill in — tenses follow your sentence-level setting · 5 verbs, most overdue first</small></a>
+          <a href="/vocab?mode=nouns">Noun review <small>declension blanks to fill in · 5 nouns, most overdue first</small></a>
         </div>
       </section>
     </div>
@@ -356,15 +357,25 @@ td { font-size: 1.05rem; }
 
 <script>
 // Tab switching: one visible pane at a time, driven by the
-// data-pane of the clicked pill.
+// data-pane of the clicked pill. The active tab is remembered
+// (?tab= param wins, then localStorage, then Cases), so the
+// subpages' "← Home" links can land back on the tab they came from.
+function activatePane(name) {
+  if (!document.getElementById("pane-" + name)) name = "grammar";
+  document.querySelectorAll(".tabs button").forEach(b =>
+    b.classList.toggle("active", b.dataset.pane === name));
+  document.querySelectorAll(".pane").forEach(p =>
+    p.classList.toggle("active", p.id === "pane-" + name));
+}
 document.querySelectorAll(".tabs button").forEach(btn => {
   btn.addEventListener("click", () => {
-    document.querySelectorAll(".tabs button").forEach(b =>
-      b.classList.toggle("active", b === btn));
-    document.querySelectorAll(".pane").forEach(p =>
-      p.classList.toggle("active", p.id === "pane-" + btn.dataset.pane));
+    activatePane(btn.dataset.pane);
+    try { localStorage.setItem("homeTab", btn.dataset.pane); } catch (e) {}
   });
 });
+const initialTab = new URLSearchParams(location.search).get("tab")
+  || (() => { try { return localStorage.getItem("homeTab"); } catch (e) { return null; } })();
+activatePane(initialTab || "grammar");
 </script>
 </body>
 </html>

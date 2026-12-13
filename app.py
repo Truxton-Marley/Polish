@@ -169,6 +169,9 @@ VOCAB_NEW_PER_SESSION = 10     # new words introduced per session
 VOCAB_REVIEW_SIZE = 10         # cards per review drill, most overdue first
 VOCAB_PARADIGM_CELLS = 3       # blanked paradigm cells per new card
 VOCAB_VERB_REVIEW_BLANKS = 5   # blanked conjugation cells per verb-review card
+VOCAB_VERB_REVIEW_SIZE = 5     # verbs per verb-review drill
+VOCAB_NOUN_REVIEW_BLANKS = 5   # blanked declension cells per noun-review card
+VOCAB_NOUN_REVIEW_SIZE = 5     # nouns per noun-review drill
 
 # The deck's three parts of speech. SRS state, the session
 # protocol and the SM-2 ladder are identical for all of them; only
@@ -1535,22 +1538,97 @@ def _vocab_verb_plan(verb, is_new, max_diff="A"):
         tense = "future" if verb["aspect"] == "perfective" else "present"
         forms = verb[tense]
         persons = random.sample(PERSONS, min(VOCAB_PARADIGM_CELLS, len(PERSONS)))
-        return [(p, f"{p} · {tense}", [forms[p]]) for p in persons]
+        return [(f"{tense}:{p}", f"{p} · {tense}", [forms[p]]) for p in persons]
     return _maybe_paradigm(plans, is_new, verb_cells)
 
 
-def _vocab_verb_review_plan(verb):
-    """The verb-review drill: the verb's own conjugation table (its
-    main tense — present for imperfectives, future simple for
-    perfectives) with VOCAB_VERB_REVIEW_BLANKS persons blanked out,
-    one paradigm exercise per blank. Same exercise shape as the
-    new-card paradigm test, just more cells."""
+def _vocab_verb_review_plan(verb, max_diff="A"):
+    """The verb-review drill: the verb's own conjugation with
+    VOCAB_VERB_REVIEW_BLANKS cells blanked, one paradigm exercise per
+    blank. Which fields are fair game follows the sentence difficulty
+    ladder: ceiling A blanks the main tense only (present for
+    imperfectives, future simple for perfectives), B adds past and
+    imperative, C adds conditional, adverbial participles and the
+    gerund (always included when present; active/passive participles
+    are not tested for now). Cell keys are
+    "tense:person", "past:s:g"-style, "imperative:ty", or the bare
+    field name; the browser maps them onto the tables."""
     tense = "future" if verb["aspect"] == "perfective" else "present"
     forms = verb[tense]
-    persons = [p for p in PERSONS if forms.get(p)]
-    picked = random.sample(persons, min(VOCAB_VERB_REVIEW_BLANKS, len(persons)))
-    cells = [(p, f"{p} · {tense}", [forms[p]]) for p in picked]
-    return _paradigm_plans(cells, 1)
+    cells = [(f"{tense}:{p}", f"{p} · {tense}", [forms[p]])
+             for p in PERSONS if forms.get(p)]
+    S_LABEL = {"s1": "ja", "s2": "ty", "s3": "on/ona/ono",
+               "p1": "my", "p2": "wy", "p3": "oni"}
+    def gendered(prefix, block):
+        out = []
+        for s in ("s1", "s2", "s3", "p1", "p2", "p3"):
+            for g, cell in (block.get(s) or {}).items():
+                f = cell if isinstance(cell, list) else [cell]
+                if f:
+                    out.append((f"{prefix}:{s}:{g}",
+                                f"{prefix} · {S_LABEL[s]} · {g}", f))
+        return out
+    if diff_fits("B", max_diff):
+        cells += gendered("past", verb.get("past") or {})
+        for p in ("ty", "my", "wy"):
+            cell = (verb.get("imperative") or {}).get(p)
+            f = cell if isinstance(cell, list) else ([cell] if cell else [])
+            if f:
+                cells.append((f"imperative:{p}", f"imperative · {p}", f))
+    if diff_fits("C", max_diff):
+        cells += gendered("conditional", verb.get("conditional") or {})
+        # participles are viewable in the peek but not tested for now;
+        # the gerund is always kept (guaranteed below)
+        for key, label in (("adverbial_participle", "adverbial participle"),
+                           ("adverbial_participle_anterior", "anterior participle"),
+                           ("gerund", "gerund")):
+            f = verb.get(key) or []
+            if f:
+                cells.append((key, label, f))
+    # Sample VOCAB_VERB_REVIEW_BLANKS cells, but guarantee the level's
+    # new fields actually appear: at B at least one past/imperative
+    # cell, at C also one conditional and one non-tense form
+    # (participle/gerund) when the record carries them.
+    picked = []
+    main = [c for c in cells if c[0].startswith(tense + ":")]
+    rest = [c for c in cells if not c[0].startswith(tense + ":")]
+    if diff_fits("B", max_diff):
+        extra = [c for c in rest if c[0].startswith(("past:", "imperative:"))]
+        if extra and len(picked) < VOCAB_VERB_REVIEW_BLANKS:
+            picked.append(random.choice(extra))
+    if diff_fits("C", max_diff):
+        cond = [c for c in rest if c[0].startswith("conditional:")]
+        if cond and len(picked) < VOCAB_VERB_REVIEW_BLANKS:
+            picked.append(random.choice(cond))
+        # the gerund is always one of the blanks when the record has one
+        ger = [c for c in rest if c[0] == "gerund"]
+        if ger and len(picked) < VOCAB_VERB_REVIEW_BLANKS:
+            picked.append(ger[0])
+        else:
+            forms = [c for c in rest
+                     if not c[0].startswith(("past:", "imperative:", "conditional:", "gerund"))]
+            if forms and len(picked) < VOCAB_VERB_REVIEW_BLANKS:
+                picked.append(random.choice(forms))
+    pool = [c for c in cells if c not in picked]
+    picked += random.sample(pool, min(VOCAB_VERB_REVIEW_BLANKS - len(picked), len(pool)))
+    return _paradigm_plans(picked, 1)
+
+
+def _vocab_noun_review_plan(noun, max_diff="A"):
+    """The noun-review drill: the noun's own declension with
+    VOCAB_NOUN_REVIEW_BLANKS cells blanked, one paradigm exercise per
+    blank. All case x number cells the record carries are fair game
+    at every difficulty ceiling — unlike verbs, nouns have no tense
+    ladder, so the sentence-level setting does not gate the cells.
+    Cell keys are "singular:genitive"-style; the browser maps them onto
+    the declension table."""
+    cells = [(f"{number}:{case}", f"{case} {number}",
+              noun["declensions"][number].get(case) or [])
+             for number in ("singular", "plural")
+             for case in VOCAB_CASES]
+    cells = [c for c in cells if c[2]]
+    picked = random.sample(cells, min(VOCAB_NOUN_REVIEW_BLANKS, len(cells)))
+    return _paradigm_plans(picked, 1)
 
 
 def _vocab_adj_plan(adj, is_new, noun_by_id, max_diff="A"):
@@ -1860,14 +1938,18 @@ def api_vocab_verb_review():
     """Free verb-only review: the seen verbs (the user's vocab_cards
     rows, kind verb, intersected with the in-deck set — the CEFR
     ceiling applies, same as the day's session), most overdue first,
-    capped at VOCAB_REVIEW_SIZE. Every card is a conjugation-paradigm
-    drill: the verb's main tense table with VOCAB_VERB_REVIEW_BLANKS
-    cells blanked. Answers go through /api/vocab/answer and schedule
-    the card exactly like the other vocab modes."""
+    capped at VOCAB_VERB_REVIEW_SIZE. Every card is a conjugation-paradigm
+    drill with VOCAB_VERB_REVIEW_BLANKS cells blanked; which fields
+    are blanked follows the sentence-level setting (A: main tense
+    only, B: + past + imperative, C: + conditional + adverbial
+    participles + gerund; the gerund is always included when present).
+    Answers go through /api/vocab/answer and schedule the
+    card exactly like the other vocab modes."""
     user_id = session["user_id"]
     conn = db.get_db()
     s = settings.get_settings(conn, user_id)
     level = s["level"]
+    max_diff = s["sentence_level"]
 
     verbs = [v for v in VERBS
              if (not level or cefr_fits(v.get("cefr"), level))
@@ -1880,13 +1962,21 @@ def api_vocab_verb_review():
         " WHERE user_id = ? AND kind = 'verb'", (user_id,)).fetchall()
     cards = {r["word_id"]: r for r in rows if r["word_id"] in in_deck}
     picked = sorted(cards, key=lambda wid: (cards[wid]["due"], wid))
-    picked = picked[:VOCAB_REVIEW_SIZE]
+    picked = picked[:VOCAB_VERB_REVIEW_SIZE]
 
     cards_payload, registry = [], {}
     for wid in picked:
         verb = verb_by_id[wid]
         tense = "future" if verb["aspect"] == "perfective" else "present"
-        plans = _vocab_verb_review_plan(verb)
+        plans = _vocab_verb_review_plan(verb, max_diff)
+        all_forms = {t: verb[t] for t in VERB_TENSES + ("conditional",)
+                     if isinstance(verb.get(t), dict)}
+        # at ceiling C the drill can blank these too, so ship them
+        for t in ("participle_active", "participle_passive",
+                  "adverbial_participle", "adverbial_participle_anterior",
+                  "gerund"):
+            if verb.get(t):
+                all_forms[t] = verb[t]
         card = {
             "kind": "verb", "word_id": wid,
             "word": verb["verb"], "english": verb["english"],
@@ -1895,8 +1985,7 @@ def api_vocab_verb_review():
             "cefr": verb.get("cefr"), "new": False,
             "tense": tense,
             "forms": verb[tense],
-            "all_forms": {t: verb[t] for t in VERB_TENSES + ("conditional",)
-                          if isinstance(verb.get(t), dict)},
+            "all_forms": all_forms,
             "exercises": [p for p, _ in plans],
         }
         entry = {
@@ -1912,6 +2001,64 @@ def api_vocab_verb_review():
     return jsonify({
         "session_id": session_id,
         "mode": "verbs",
+        "cards": cards_payload,
+        "stats": {"pool": len(cards)},
+    })
+
+
+@app.get("/api/vocab/noun-review")
+def api_vocab_noun_review():
+    """Free noun-only review: the seen nouns (the user's vocab_cards
+    rows, kind noun, intersected with the in-deck set — the CEFR
+    ceiling applies, same as the day's session), most overdue first,
+    capped at VOCAB_NOUN_REVIEW_SIZE. Every card is a declension-paradigm
+    drill with VOCAB_NOUN_REVIEW_BLANKS cells blanked. Answers go
+    through /api/vocab/answer and schedule the card exactly like the
+    other vocab modes."""
+    user_id = session["user_id"]
+    conn = db.get_db()
+    s = settings.get_settings(conn, user_id)
+    level = s["level"]
+    max_diff = s["sentence_level"]
+
+    nouns = [n for n in NOUNS if not level or cefr_fits(n.get("cefr"), level)]
+    noun_by_id = {n["id"]: n for n in nouns}
+    in_deck = {n["id"] for n in nouns}
+
+    rows = conn.execute(
+        "SELECT word_id, due FROM vocab_cards"
+        " WHERE user_id = ? AND kind = 'noun'", (user_id,)).fetchall()
+    cards = {r["word_id"]: r for r in rows if r["word_id"] in in_deck}
+    picked = sorted(cards, key=lambda wid: (cards[wid]["due"], wid))
+    picked = picked[:VOCAB_NOUN_REVIEW_SIZE]
+
+    cards_payload, registry = [], {}
+    for wid in picked:
+        noun = noun_by_id[wid]
+        plans = _vocab_noun_review_plan(noun, max_diff)
+        if not plans:
+            continue
+        card = {
+            "kind": "noun", "word_id": wid,
+            "word": noun["noun"], "english": noun["english"],
+            "gender": noun["gender"],
+            "cefr": noun.get("cefr"), "new": False,
+            "declensions": noun["declensions"],
+            "exercises": [p for p, _ in plans],
+        }
+        entry = {
+            "mode": "noun-review", "new": False,
+            "exercises": {p["idx"]: k for p, k in plans},
+            "answered": {}, "all_correct": True,
+        }
+        cards_payload.append(card)
+        registry[("noun", wid)] = entry
+
+    session_id = uuid.uuid4().hex
+    VOCAB_SESSIONS[session_id] = registry
+    return jsonify({
+        "session_id": session_id,
+        "mode": "nouns",
         "cards": cards_payload,
         "stats": {"pool": len(cards)},
     })
