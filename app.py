@@ -1614,6 +1614,113 @@ def _vocab_verb_review_plan(verb, max_diff="A"):
     return _paradigm_plans(picked, 1)
 
 
+def _flatten_forms(x):
+    """All string forms inside a paradigm block (lists of forms,
+    nested person/gender dicts, ...)."""
+    out = []
+    def walk(v):
+        if isinstance(v, list):
+            out.extend(f for f in v if isinstance(f, str))
+        elif isinstance(v, dict):
+            for sub in v.values():
+                walk(sub)
+    walk(x)
+    return out
+
+
+def _vocab_distractor_pool(kind, word):
+    """Every form the word itself carries, for choice distractors —
+    the options then differ in FORM (case, number, person, tense), not
+    in word, which is what makes them plausible."""
+    if kind in ("noun", "adjective"):
+        return _flatten_forms(word["declensions"])
+    forms = []
+    for t in VERB_TENSES + ("conditional",):
+        if isinstance(word.get(t), dict):
+            forms += _flatten_forms(word[t])
+    for key in ("participle_active", "participle_passive",
+                "adverbial_participle", "adverbial_participle_anterior",
+                "gerund"):
+        if word.get(key):
+            forms += _flatten_forms(word[key])
+    return forms
+
+
+def _vocab_sentence_review_card(kind, wid, noun_by_id, verb_by_id,
+                                adj_by_id, max_diff="A"):
+    """One seen word's sentence-review card: a single authored sentence
+    (weighted pick, exactly like the review drill) rendered as MULTIPLE
+    CHOICE — the answer plus up to three distractors drawn from the
+    word's own paradigm. Words without an eligible authored sentence
+    sit this round out (there is no fallback frame for a sentence
+    review). The registry key is unchanged, so /api/vocab/answer grades
+    the picked option like a typed one and schedules the card the same
+    way."""
+    if kind == "noun":
+        word = noun_by_id[wid]
+        authored = [s for s in VOCAB_BY_NOUN.get(wid, [])
+                    if diff_fits(s.get("difficulty", "A"), max_diff)]
+        label_fn = lambda s: s["case"] + " " + s["number"]
+    elif kind == "verb":
+        word = verb_by_id[wid]
+        authored = [s for s in VOCAB_BY_VERB.get(wid, [])
+                    if diff_fits(s.get("difficulty", "A"), max_diff)]
+        label_fn = lambda s: TENSE_LABELS[s["tense"]]
+    else:
+        word = adj_by_id[wid]
+        authored = [s for s in VOCAB_BY_ADJ.get(wid, [])
+                    if diff_fits(s.get("difficulty", "A"), max_diff)]
+        label_fn = lambda s: s["case"] + " " + s["number"]
+    if not authored:
+        return None
+    s = _pick_review_sentence(authored)
+    payload, key = _sentence_plan(s, label_fn(s), "pick the form…")
+    accepted_norm = {normalize(a) for a in s["answers"]}
+    pool = {}
+    for f in _vocab_distractor_pool(kind, word):
+        n = normalize(f)
+        if n not in accepted_norm and n not in pool:
+            pool[n] = f
+    payload["type"] = "choice"
+    _add_choice_options(payload, s["answers"][0],
+                        _sample_pool(list(pool.values()), 3))
+    if kind == "noun":
+        card = {
+            "kind": "noun", "word_id": wid,
+            "word": word["noun"], "english": word["english"],
+            "gender": word["gender"], "cefr": word.get("cefr"),
+            "new": False, "declensions": word["declensions"],
+            "exercises": [payload],
+        }
+    elif kind == "verb":
+        tense = "future" if word["aspect"] == "perfective" else "present"
+        card = {
+            "kind": "verb", "word_id": wid,
+            "word": word["verb"], "english": word["english"],
+            "aspect": word["aspect"],
+            "partner": word.get("perfective") or word.get("imperfective"),
+            "cefr": word.get("cefr"), "new": False,
+            "tense": tense, "forms": word[tense],
+            "all_forms": {t: word[t] for t in VERB_TENSES + ("conditional",)
+                          if isinstance(word.get(t), dict)},
+            "exercises": [payload],
+        }
+    else:
+        card = {
+            "kind": "adjective", "word_id": wid,
+            "word": word["adjective"], "english": word["english"],
+            "cefr": word.get("cefr"), "new": False,
+            "declensions": word["declensions"],
+            "exercises": [payload],
+        }
+    entry = {
+        "mode": "sentence-review", "new": False,
+        "exercises": {payload["idx"]: key},
+        "answered": {}, "all_correct": True,
+    }
+    return card, entry
+
+
 def _vocab_noun_review_plan(noun, max_diff="A"):
     """The noun-review drill: the noun's own declension with
     VOCAB_NOUN_REVIEW_BLANKS cells blanked, one paradigm exercise per
@@ -2059,6 +2166,68 @@ def api_vocab_noun_review():
     return jsonify({
         "session_id": session_id,
         "mode": "nouns",
+        "cards": cards_payload,
+        "stats": {"pool": len(cards)},
+    })
+
+
+@app.get("/api/vocab/sentence-review")
+def api_vocab_sentence_review():
+    """Sentence review in MULTIPLE-CHOICE form: the seen words (the
+    user's vocab_cards rows intersected with the in-deck set — the
+    CEFR ceiling applies, same as the day's session), most overdue
+    first, capped at VOCAB_REVIEW_SIZE. Each card is one authored
+    sentence (weighted pick, like the review drill) with the answer plus
+    distractors from the word's own paradigm as options; words without
+    an eligible sentence sit out. Answers go through
+    /api/vocab/answer and schedule the card exactly like the other
+    vocab modes."""
+    user_id = session["user_id"]
+    conn = db.get_db()
+    s = settings.get_settings(conn, user_id)
+    level = s["level"]
+    max_diff = s["sentence_level"]
+
+    nouns = [n for n in NOUNS if not level or cefr_fits(n.get("cefr"), level)]
+    verbs = [v for v in VERBS
+             if (not level or cefr_fits(v.get("cefr"), level))
+             and verb_drillable(v)]
+    adjectives = [a for a in ADJECTIVES
+                  if not level or cefr_fits(a.get("cefr"), level)]
+    noun_by_id = {n["id"]: n for n in nouns}
+    verb_by_id = {v["id"]: v for v in verbs}
+    adj_by_id = {a["id"]: a for a in adjectives}
+    in_deck = ({("noun", n["id"]) for n in nouns}
+               | {("verb", v["id"]) for v in verbs}
+               | {("adjective", a["id"]) for a in adjectives})
+
+    rows = conn.execute(
+        "SELECT kind, word_id, due FROM vocab_cards"
+        " WHERE user_id = ?", (user_id,)).fetchall()
+    cards = {(r["kind"], r["word_id"]): r for r in rows
+             if (r["kind"], r["word_id"]) in in_deck}
+    # The cap is on cards SERVED, not on candidates scanned: words
+    # without an eligible authored sentence sit out, so walk the whole
+    # pool most-overdue-first until the drill is full.
+    picked = sorted(cards, key=lambda kw: (cards[kw]["due"], kw[0], kw[1]))
+
+    cards_payload, registry = [], {}
+    for kind, wid in picked:
+        if len(cards_payload) >= VOCAB_REVIEW_SIZE:
+            break
+        built = _vocab_sentence_review_card(kind, wid, noun_by_id,
+                                           verb_by_id, adj_by_id, max_diff)
+        if not built:
+            continue
+        card, entry = built
+        cards_payload.append(card)
+        registry[(kind, wid)] = entry
+
+    session_id = uuid.uuid4().hex
+    VOCAB_SESSIONS[session_id] = registry
+    return jsonify({
+        "session_id": session_id,
+        "mode": "sentences",
         "cards": cards_payload,
         "stats": {"pool": len(cards)},
     })

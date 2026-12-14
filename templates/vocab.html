@@ -43,6 +43,12 @@ table.decl { border-collapse: collapse; width: 100%; margin: 8px 0 18px; }
 .cell-done { font-weight: 600; }
 .cell-done.ok { color: var(--ok); }
 .cell-done.bad { color: var(--accent); }
+.options { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 8px 0 16px; }
+button.option { padding: 12px; font-size: 1.05rem; border: 1px solid var(--border-strong); border-radius: 8px; background: var(--card); cursor: pointer; }
+button.option:hover { background: var(--hover); }
+button.option.correct { background: var(--ok-soft); border-color: var(--ok); }
+button.option.wrong { background: var(--bad-soft); border-color: var(--accent); }
+button.option:disabled { cursor: default; opacity: .9; }
 .result { text-align: center; }
 .result .score { font-size: 3rem; font-weight: 700; }
 </style>
@@ -78,6 +84,7 @@ let sid = null;
 let mode = "deck";   // "deck" (the day's session) or "review" (seen words)
 let cards = null;    // a RepeatQueue (static/js/repeat-queue.js)
 let paradigmDone = {};   // per card: blanked cell key -> {correct, answer}
+let choiceKeyHandler = null;  // active 1..n key handler of the current choice card
 let ei = 0;          // exercise index within the card
 let totalEx = 0;     // exercises answered
 let firstTry = 0;    // of those, correct on the first attempt
@@ -397,6 +404,7 @@ function renderParadigm(card, ex) {
 function renderExercise(card) {
   const ex = card.exercises[ei];
   if (ex.paradigm) return renderParadigm(card, ex);
+  if (ex.options) return renderChoice(card, ex);
   const blank = `<span class="blank" id="blank">___</span>`;
   const prompt = `${ex.before} ${blank}${ex.after ? " " + ex.after : ""}`;
   const hint = `(${card.english}: <b>${card.word}</b>) · ${ex.label}`;
@@ -444,6 +452,72 @@ function renderExercise(card) {
   input.addEventListener("keydown", e => { if (e.key === "Enter") submit(); });
 }
 
+// Multiple-choice sentence review: the same sentence card as the
+// typed review, but the answer is picked from option buttons instead
+// of typed. One click submits (buttons lock immediately, like the
+// drill page's choice questions); repeats check locally.
+function renderChoice(card, ex) {
+  const blank = `<span class="blank" id="blank">___</span>`;
+  const prompt = `${ex.before} ${blank}${ex.after ? " " + ex.after : ""}`;
+  const hint = `(${card.english}: <b>${card.word}</b>) · ${ex.label}`;
+  document.getElementById("counter").textContent =
+    `Card ${cards.total - cards.remaining + 1} of ${cards.total}` +
+    (card.repeat ? " · repeat"
+      : card.new ? ` · new word · exercise ${ei + 1} of ${card.exercises.length}`
+      : " · review");
+  stage.innerHTML = `
+    <p class="prompt">${prompt}</p>
+    ${ex.source ? `<p class="src">${ex.source}</p>` : ""}
+    <p class="hint">${hint}</p>
+    <p class="peek"><a id="peek">${peekLabel(card)}</a></p>
+    <div id="peek-table" hidden></div>
+    ${ex.translation
+      ? `<p class="peek"><a id="tr-peek">translation</a></p>
+         <div id="tr-panel" hidden><p class="hint" style="margin:0;">${ex.translation}</p></div>`
+      : ""}
+    <div class="options">
+      ${ex.options.map((o, i) =>
+        `<button class="option" data-value="${o}">${i + 1}. ${o}</button>`).join("")}
+    </div>
+    <p class="hint" style="margin:0;">press 1–${ex.options.length} or click</p>
+    <p class="feedback" id="feedback"></p>
+    <button class="btn" id="next" disabled>Next</button>`;
+  wirePeek(card);
+  const trPeek = document.getElementById("tr-peek");
+  if (trPeek) trPeek.addEventListener("click", () => {
+    const panel = document.getElementById("tr-panel");
+    panel.hidden = !panel.hidden;
+    trPeek.textContent = panel.hidden ? "translation" : "hide translation";
+  });
+  let inFlight = false;
+  stage.querySelectorAll("button.option").forEach(btn =>
+    btn.addEventListener("click", async () => {
+      if (inFlight || btn.disabled) return;
+      inFlight = true;
+      stage.querySelectorAll("button.option").forEach(b => b.disabled = true);
+      const picked = btn.dataset.value;
+      // Repeats are checked locally (see renderExercise's submit):
+      // the server already recorded this exercise on its first try.
+      const result = card.repeat
+        ? { correct: normalizeAnswer(picked) === normalizeAnswer(ex.answer),
+            answer: ex.answer, sentence: ex.sentence }
+        : await answer(card, ex, picked);
+      reveal(card, ex, result, picked);
+    }));
+  // Number keys 1..n click the matching option. One handler at a time:
+  // replaced on the next choice card; harmless elsewhere because it
+  // ignores keypresses in inputs and disabled (already answered) buttons.
+  if (choiceKeyHandler) document.removeEventListener("keydown", choiceKeyHandler);
+  choiceKeyHandler = (e) => {
+    if (e.target.tagName === "INPUT" || e.target.tagName === "BUTTON") return;
+    const i = parseInt(e.key, 10) - 1;
+    if (Number.isNaN(i) || i < 0 || i >= ex.options.length) return;
+    const btn = stage.querySelectorAll("button.option")[i];
+    if (btn && !btn.disabled) btn.click();
+  };
+  document.addEventListener("keydown", choiceKeyHandler);
+}
+
 function reveal(card, ex, result, picked) {
   const ok = result.correct;
   // Cache the revealed answer/sentence: a repeat of this exercise
@@ -459,7 +533,7 @@ function reveal(card, ex, result, picked) {
   }
 
   const input = document.getElementById("response");
-  input.classList.add(ok ? "correct" : "wrong");
+  if (input) input.classList.add(ok ? "correct" : "wrong");
   const fb = document.getElementById("feedback");
   fb.textContent = ok ? "Dobrze! ✓" : `Not quite — it's “${result.answer}”.`;
   fb.className = "feedback " + (ok ? "ok" : "bad");
@@ -472,6 +546,14 @@ function reveal(card, ex, result, picked) {
     paradigmDone[ex.paradigm.cell] = { correct: ok, answer: result.answer };
     playSentence(result.sentence, ex.audio);
   } else {
+    // A choice exercise also marks its option buttons: the correct
+    // one green, the picked one red if it was wrong.
+    if (ex.options) stage.querySelectorAll("button.option").forEach(b => {
+      if (normalizeAnswer(b.dataset.value) === normalizeAnswer(result.answer))
+        b.classList.add("correct");
+      else if (normalizeAnswer(b.dataset.value) === normalizeAnswer(picked))
+        b.classList.add("wrong");
+    });
     document.getElementById("blank").textContent = result.answer;
     playSentence(result.sentence, ex.audio);
     const replay = document.createElement("button");
@@ -517,7 +599,16 @@ function reveal(card, ex, result, picked) {
     cards.done ? renderSummary() : renderCard();
   };
   next.addEventListener("click", advance);
-  next.focus();
+  // Type-in exercises: do NOT focus the Next button here. On a
+  // repeat the answer is checked locally, so this reveal runs inside
+  // the submitting Enter's keydown — focusing Next would let that
+  // same Enter click it and skip the pause. Focus stays on the body
+  // (the input was just disabled), so a later Enter — after reading
+  // the feedback — advances via enterToAdvance, and Next works by
+  // click. Same rule as drill.html's revealAnswer. Choice exercises
+  // submit by button click, never by Enter, so focusing Next is safe
+  // there and gives keyboard users Enter-to-advance.
+  if (ex.options) next.focus();
   document.addEventListener("keydown", enterToAdvance);
 }
 
@@ -571,15 +662,18 @@ function startSession(data) {
 // /vocab?mode=review opens the player straight into the review
 // drill (the home page links there); ?mode=verbs opens the verb
 // review (conjugation blanks); ?mode=nouns opens the noun review
-// (declension blanks); without a param it opens the day's session,
+// (declension blanks); ?mode=sentences opens the sentence review in
+// multiple-choice form; without a param it opens the day's session,
 // as before.
 const initialModeParam = new URLSearchParams(location.search).get("mode");
 const initialMode = initialModeParam === "review" ? "review"
   : initialModeParam === "verbs" ? "verbs"
-  : initialModeParam === "nouns" ? "nouns" : "deck";
+  : initialModeParam === "nouns" ? "nouns"
+  : initialModeParam === "sentences" ? "sentences" : "deck";
 fetchSession(initialMode === "review" ? "/api/vocab/review"
   : initialMode === "verbs" ? "/api/vocab/verb-review"
-  : initialMode === "nouns" ? "/api/vocab/noun-review" : "/api/vocab/session")
+  : initialMode === "nouns" ? "/api/vocab/noun-review"
+  : initialMode === "sentences" ? "/api/vocab/sentence-review" : "/api/vocab/session")
   .then(startSession)
   .catch(err => {
     stage.innerHTML = `<p class="feedback bad">Could not load the session: ${err.message}</p>`;
