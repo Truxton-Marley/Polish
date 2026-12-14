@@ -72,15 +72,13 @@ button.option:disabled { cursor: default; opacity: .9; }
 <script>
 // ---------------------------------------------------------------
 // 1. SESSION FETCH
-//    Like the drill page, this ships no data and no answers: the
-//    browser asks for the day's session, and only
-//    /api/vocab/answer can say what's right. The server also
+//    The session payload ships the cards WITH their exercises' accepted
+//    forms, so grading is fully client-side and instant. The server
 //    decides the ORDER: due cards first, then new words with the
 //    three kinds interleaved. Here we only walk the list.
 // ---------------------------------------------------------------
 const stage = document.getElementById("stage");
 const bar = document.getElementById("bar");
-let sid = null;
 let mode = "deck";   // "deck" (the day's session) or "review" (seen words)
 let cards = null;    // a RepeatQueue (static/js/repeat-queue.js)
 let paradigmDone = {};   // per card: blanked cell key -> {correct, answer}
@@ -96,15 +94,27 @@ async function fetchSession(url) {
   return res.json();
 }
 
-async function answer(card, ex, response) {
-  const res = await fetch("/api/vocab/answer", {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ session_id: sid, kind: card.kind,
-                           word_id: card.word_id, idx: ex.idx, response }),
-  });
-  if (!res.ok) throw new Error(`answer request failed: ${res.status}`);
-  return res.json();
+// Grade locally against the shipped accepted forms, then report the
+// verdict to the server without waiting — the POST is record-only
+// (keepalive so it lands even on page unload) and never gates the UI.
+// On the card's last exercise it carries final/all_correct so the
+// server writes the SRS row. Repeats never POST: the exercise was
+// already recorded on its first pass.
+function gradeAndRecord(card, ex, response, isLast) {
+  const ok = ex.accepted.some(a => normalizeAnswer(a) === normalizeAnswer(response));
+  if (!card.repeat) {
+    const allCorrect = card.exercises.every(e =>
+      e === ex ? ok : e.firstOk !== false);
+    fetch("/api/vocab/answer", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ kind: card.kind, word_id: card.word_id,
+                             idx: ex.idx, correct: ok,
+                             final: isLast, all_correct: allCorrect }),
+      keepalive: true,
+    }).catch(() => {});
+  }
+  return { correct: ok, answer: ex.answer, sentence: ex.sentence };
 }
 
 // ---------------------------------------------------------------
@@ -385,17 +395,12 @@ function renderParadigm(card, ex) {
   input.focus();
   wirePeek(card);
   let inFlight = false;
-  const submit = async () => {
+  const submit = () => {
     if (input.disabled || inFlight) return;
     inFlight = true;
     input.disabled = true;
-    // Repeats never go back to the server: the exercise was already
-    // answered and scheduled once, and the answer is no longer secret,
-    // so the repeat is checked locally against the cached answer.
-    const result = card.repeat
-      ? { correct: normalizeAnswer(input.value) === normalizeAnswer(ex.answer),
-          answer: ex.answer, sentence: ex.sentence }
-      : await answer(card, ex, input.value);
+    const isLast = ei === card.exercises.length - 1;
+    const result = gradeAndRecord(card, ex, input.value, isLast);
     reveal(card, ex, result, input.value);
   };
   input.addEventListener("keydown", e => { if (e.key === "Enter") submit(); });
@@ -437,16 +442,12 @@ function renderExercise(card) {
     trPeek.textContent = panel.hidden ? "translation" : "hide translation";
   });
   let inFlight = false;
-  const submit = async () => {
+  const submit = () => {
     if (input.disabled || inFlight) return;
     inFlight = true;
     input.disabled = true;
-    // Repeats are checked locally (see renderParadigm's submit):
-    // the server already recorded this exercise on its first try.
-    const result = card.repeat
-      ? { correct: normalizeAnswer(input.value) === normalizeAnswer(ex.answer),
-          answer: ex.answer, sentence: ex.sentence }
-      : await answer(card, ex, input.value);
+    const isLast = ei === card.exercises.length - 1;
+    const result = gradeAndRecord(card, ex, input.value, isLast);
     reveal(card, ex, result, input.value);
   };
   input.addEventListener("keydown", e => { if (e.key === "Enter") submit(); });
@@ -491,17 +492,13 @@ function renderChoice(card, ex) {
   });
   let inFlight = false;
   stage.querySelectorAll("button.option").forEach(btn =>
-    btn.addEventListener("click", async () => {
+    btn.addEventListener("click", () => {
       if (inFlight || btn.disabled) return;
       inFlight = true;
       stage.querySelectorAll("button.option").forEach(b => b.disabled = true);
       const picked = btn.dataset.value;
-      // Repeats are checked locally (see renderExercise's submit):
-      // the server already recorded this exercise on its first try.
-      const result = card.repeat
-        ? { correct: normalizeAnswer(picked) === normalizeAnswer(ex.answer),
-            answer: ex.answer, sentence: ex.sentence }
-        : await answer(card, ex, picked);
+      const isLast = ei === card.exercises.length - 1;
+      const result = gradeAndRecord(card, ex, picked, isLast);
       reveal(card, ex, result, picked);
     }));
   // Number keys 1..n click the matching option. One handler at a time:
@@ -643,7 +640,6 @@ fetch("/api/progress").then(r => r.json()).then(pr => {
 // Both entry points (the day's session and the review drill) play
 // in the same player; they only differ in where the cards come from.
 function startSession(data) {
-  sid = data.session_id;
   mode = data.mode || "deck";
   cards = new RepeatQueue(data.cards);
   ei = 0;

@@ -64,11 +64,11 @@ button.option:disabled { cursor: default; opacity: .9; }
 <script>
 // ---------------------------------------------------------------
 // 1. QUIZ FETCH
-//    The page contains NO data and NO answers. It asks the server
-//    for questions; only /api/answer can tell right from wrong.
-//    The tags come from the URL (?tags=genitive,feminine), so the
-//    same page serves every drill: home just links here with
-//    different tags. No tags in the URL = plain genitive.
+//    The quiz payload ships the questions WITH their accepted forms,
+//    so grading is fully client-side and instant. The tags come from
+//    the URL (?tags=genitive,feminine), so the same page serves every
+//    drill: home just links here with different tags. No tags in the
+//    URL = plain genitive.
 // ---------------------------------------------------------------
 const QUIZ_TAGS = new URLSearchParams(location.search).get("tags") || "genitive";
 
@@ -85,15 +85,19 @@ async function fetchQuiz() {
   return res.json();
 }
 
-// POST an answer, get the verdict — and, only now, the answer itself.
-async function checkAnswer(quizId, questionId, response) {
-  const res = await fetch("/api/answer", {
+// Grade locally against the shipped accepted forms, then report the
+// verdict to the server without waiting — the POST is record-only
+// (keepalive so it lands even if the page unloads) and never gates
+// the UI.
+function gradeAndRecord(q, response) {
+  const ok = q.accepted.some(a => normalizeAnswer(a) === normalizeAnswer(response));
+  fetch("/api/answer", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ quiz_id: quizId, question_id: questionId, response }),
-  });
-  if (!res.ok) throw new Error(`answer request failed: ${res.status}`);
-  return res.json();
+    body: JSON.stringify({ question_id: q.id, correct: ok }),
+    keepalive: true,
+  }).catch(() => {});
+  return { correct: ok, answer: q.answer, sentence: q.sentence };
 }
 
 // ---------------------------------------------------------------
@@ -102,14 +106,13 @@ async function checkAnswer(quizId, questionId, response) {
 // 3. GAME STATE
 //    The round is a QUEUE, not an index. A correct answer leaves
 //    the queue; a wrong answer goes to the back and returns until
-//    you get it right. `q.answer` is UNDEFINED until the server has
-//    revealed it (after your first attempt on this question).
+//    you get it right. `q.answer` ships with the question (grading
+//    is client-side), so the repeat live-check can always be on.
 // ---------------------------------------------------------------
 const stage = document.getElementById("stage");
 const bar = document.getElementById("bar");
 let score = 0;      // answers correct on the FIRST attempt
 let quizLength = 0;
-let quizId = null;
 let queue = null;   // a RepeatQueue (static/js/repeat-queue.js)
 // Today's running total, across ALL drills (primed from
 // /api/progress on load, then incremented locally per answer:
@@ -137,12 +140,11 @@ function renderQuestion() {
       <p class="feedback" id="feedback"></p>
       <button class="btn" id="next" disabled>Next</button>`;
     stage.querySelectorAll("button.option").forEach(btn =>
-      btn.addEventListener("click", async () => {
-        // Lock the buttons immediately so nothing double-submits
-        // while the round-trip to the server is in flight.
+      btn.addEventListener("click", () => {
+        // Lock the buttons immediately so nothing double-submits.
         stage.querySelectorAll("button.option").forEach(b => b.disabled = true);
         const picked = btn.dataset.value;
-        const result = await checkAnswer(quizId, q.id, picked);
+        const result = gradeAndRecord(q, picked);
         revealAnswer(result, picked);
       })
     );
@@ -156,32 +158,26 @@ function renderQuestion() {
     const input = document.getElementById("answer");
     input.focus();
     let inFlight = false;   // guards against Enter + blur double submit
-    const submit = async () => {
+    const submit = () => {
       if (input.disabled || inFlight) return;
       inFlight = true;
       input.disabled = true;
-      const result = await checkAnswer(quizId, q.id, input.value);
+      const result = gradeAndRecord(q, input.value);
       revealAnswer(result, input.value);
     };
     input.addEventListener("keydown", e => { if (e.key === "Enter") submit(); });
     input.addEventListener("blur", submit);
-    // Live check ONLY on repeats: after a first attempt the server
-    // has told us the answer, so this question's answer is no
-    // longer a secret. On first sight of a question we can't do
-    // this — the answer is on the server, not here.
-    if (q.answer !== undefined) {
-      input.addEventListener("input", () => {
-        if (!input.disabled && input.value === q.answer) submit();
-      });
-    }
+    // Live check as you type: the answer ships with the question, so
+    // it is never a secret — this works on first sight too.
+    input.addEventListener("input", () => {
+      if (!input.disabled && normalizeAnswer(input.value) === normalizeAnswer(q.answer)) submit();
+    });
   }
 }
 
-// One function for both formats: apply the server's verdict.
+// One function for both formats: apply the locally computed verdict.
 function revealAnswer(result, picked) {
   const q = queue.current;
-  q.answer = result.answer;       // cache for the repeat's live check
-  q.sentence = result.sentence;
   const ok = result.correct;
   if (ok && !q.attempted) score++;
   todayAnswered++; if (ok) todayCorrect++;
@@ -297,7 +293,6 @@ fetch("/api/progress").then(r => r.json()).then(pr => {
 }).catch(() => {});   // chip just stays "—" if this fails
 
 fetchQuiz().then(data => {
-  quizId = data.quiz_id;
   quizLength = data.questions.length;
   // Show which drill this is, e.g. "genitive, feminine".
   document.querySelector(".subtitle").textContent = CULTURE_MODE

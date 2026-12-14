@@ -73,10 +73,10 @@ ORDINALS_BY_NUM = {o["num"]: o for o in ORDINALS}
 # Dictation entries are the sixth content type: short texts the
 # user never reads — they HEAR the text (the browser's speech
 # synthesis), write out what they heard, then check their writing
-# against the real words one by one. The text still comes from
-# the server, the way a quiz's answers do: the page itself ships
-# without it, and fetches it from /api/dictation/<slug> when the
-# browser needs it to read aloud.
+# against the real words one by one. The page itself ships without
+# the text; it fetches it from /api/dictation/<slug> when the
+# browser needs it to read aloud (dictation has always graded
+# client-side).
 with open("data/dictation_mvp_sample.json", encoding="utf-8") as f:
     DICTATION = json.load(f)
 
@@ -157,13 +157,11 @@ GENDER_TAGS = {
 }
 
 QUIZ_SIZE = 10
-QUIZZES = {}
-
-# Vocab deck sessions: like QUIZZES, the answers live in this
-# server-side registry, keyed by session id — the payload the
-# browser fetches carries the sentences but never the answers,
-# and only /api/vocab/answer can tell right from wrong.
-VOCAB_SESSIONS = {}
+# Grading is client-side: quiz and vocab-session GET payloads ship the
+# accepted forms alongside each question, and the POST endpoints are
+# record-only — they trust the client's verdict and write progress
+# (daily_activity, and vocab_cards when a card finishes). No
+# server-side answer registries.
 VOCAB_SESSION_SIZE = 20        # cards per session, due cards first
 VOCAB_NEW_PER_SESSION = 10     # new words introduced per session
 VOCAB_REVIEW_SIZE = 10         # cards per review drill, most overdue first
@@ -287,8 +285,9 @@ def _make_q(qtype, hint, english, before, after, label):
 
 
 def _make_key(accepted, answer, sentence):
-    """The server-side answer key registered per question id: every
-    accepted form, the primary answer, the full sentence."""
+    """The answer key for a question: every accepted form, the
+    primary answer, the full sentence. It ships with the question —
+    grading is client-side."""
     return {
         "accepted": accepted,
         "answer": answer,
@@ -330,9 +329,11 @@ def _build_questions(items, make, qtype_fn=None):
 
 
 def _register_quiz(questions, key):
-    quiz_id = uuid.uuid4().hex
-    QUIZZES[quiz_id] = key
-    return jsonify({"quiz_id": quiz_id, "questions": questions})
+    # The answers ship with the questions (client-side grading);
+    # /api/answer only records the verdict the browser computed.
+    for q in questions:
+        q.update(key[q["id"]])
+    return jsonify({"questions": questions})
 
 
 def build_question(noun, frame, qtype):
@@ -990,9 +991,7 @@ def api_quiz():
             questions.append(question)
             key[question["id"]] = answer_key
 
-        quiz_id = uuid.uuid4().hex
-        QUIZZES[quiz_id] = key
-        return jsonify({"quiz_id": quiz_id, "questions": questions})
+        return _register_quiz(questions, key)
 
     # The culture quiz is the fourth question shape: reading-based.
     # ?tags=culture,<slug> picks the item; the quiz quotes its text.
@@ -1106,16 +1105,13 @@ def _record_daily(conn, user_id, today, correct):
 
 @app.post("/api/answer")
 def api_answer():
-    """POST /api/answer {quiz_id, question_id, response}"""
-    data = request.get_json(silent=True) or {}
-    quiz_id, question_id = data.get("quiz_id"), data.get("question_id")
-    quiz = QUIZZES.get(quiz_id)
-    if not quiz or question_id not in quiz:
-        return jsonify({"error": "unknown quiz or question"}), 404
+    """POST /api/answer {question_id, correct}
 
-    entry = quiz[question_id]
-    response = data.get("response", "")
-    correct = normalize(response) in (normalize(f) for f in entry["accepted"])
+    Record-only: the quiz payload carried the accepted forms, so the
+    browser grades locally and reports its verdict here. The POST is
+    fire-and-forget from the page — it never gates the UI."""
+    data = request.get_json(silent=True) or {}
+    correct = bool(data.get("correct"))
     user_id = session["user_id"]
     conn = db.get_db()
     today = date.today().isoformat()
@@ -1126,11 +1122,7 @@ def api_answer():
     _record_daily(conn, user_id, today, correct)
 
     conn.commit()
-    return jsonify({
-        "correct": correct,
-        "answer": entry["answer"],
-        "sentence": entry["sentence"],
-    })
+    return jsonify({"correct": correct})
 
 
 def _deck_size():
@@ -1653,9 +1645,9 @@ def _vocab_sentence_review_card(kind, wid, noun_by_id, verb_by_id,
     CHOICE — the answer plus up to three distractors drawn from the
     word's own paradigm. Words without an eligible authored sentence
     sit this round out (there is no fallback frame for a sentence
-    review). The registry key is unchanged, so /api/vocab/answer grades
-    the picked option like a typed one and schedules the card the same
-    way."""
+    review). The exercise ships with its answers; the browser grades
+    the picked option locally and /api/vocab/answer only records the
+    verdict and schedules the card."""
     if kind == "noun":
         word = noun_by_id[wid]
         authored = [s for s in VOCAB_BY_NOUN.get(wid, [])
@@ -1675,6 +1667,7 @@ def _vocab_sentence_review_card(kind, wid, noun_by_id, verb_by_id,
         return None
     s = _pick_review_sentence(authored)
     payload, key = _sentence_plan(s, label_fn(s), "pick the form…")
+    payload.update(key)   # answers ship with the exercise (client-side grading)
     accepted_norm = {normalize(a) for a in s["answers"]}
     pool = {}
     for f in _vocab_distractor_pool(kind, word):
@@ -1713,12 +1706,7 @@ def _vocab_sentence_review_card(kind, wid, noun_by_id, verb_by_id,
             "declensions": word["declensions"],
             "exercises": [payload],
         }
-    entry = {
-        "mode": "sentence-review", "new": False,
-        "exercises": {payload["idx"]: key},
-        "answered": {}, "all_correct": True,
-    }
-    return card, entry
+    return card
 
 
 def _vocab_noun_review_plan(noun, max_diff="A"):
@@ -1819,12 +1807,12 @@ def _vocab_adj_plan(adj, is_new, noun_by_id, max_diff="A"):
 
 def _vocab_build_card(kind, wid, is_new, noun_by_id, verb_by_id,
                       adj_by_id, mode, max_diff="A"):
-    """One picked word's card payload for the browser plus its
-    answer-key entry for the session registry. Returns None when the
-    word has no sensible exercise this round (it sits out). Shared by
-    the day's session and the review drill; mode rides on the
-    registry entry so /api/vocab/answer knows which rules apply.
-    max_diff is the user's sentence difficulty ceiling."""
+    """One picked word's card payload for the browser. Exercises
+    carry their answers (accepted/answer/sentence) merged in —
+    grading is client-side. Returns None when the word has no sensible
+    exercise this round (it sits out). Shared by the day's session and
+    the review drill. max_diff is the user's sentence difficulty
+    ceiling."""
     if kind == "noun":
         word = noun_by_id[wid]
         plans = _vocab_noun_plan(word, is_new, max_diff)
@@ -1841,7 +1829,7 @@ def _vocab_build_card(kind, wid, is_new, noun_by_id, verb_by_id,
             "gender": word["gender"],
             "cefr": word.get("cefr"), "new": is_new,
             "declensions": word["declensions"],
-            "exercises": [p for p, _ in plans],
+            "exercises": [{**p, **k} for p, k in plans],
         }
         if is_new:
             card["tags"] = word["tags"]
@@ -1862,7 +1850,7 @@ def _vocab_build_card(kind, wid, is_new, noun_by_id, verb_by_id,
             # table behind a past/imperative exercise too
             "all_forms": {t: word[t] for t in VERB_TENSES + ("conditional",)
                           if isinstance(word.get(t), dict)},
-            "exercises": [p for p, _ in plans],
+            "exercises": [{**p, **k} for p, k in plans],
         }
     else:
         word = adj_by_id[wid]
@@ -1874,16 +1862,10 @@ def _vocab_build_card(kind, wid, is_new, noun_by_id, verb_by_id,
             "word": word["adjective"], "english": word["english"],
             "cefr": word.get("cefr"), "new": is_new,
             "declensions": word["declensions"],
-            "exercises": [p for p, _ in plans],
+            "exercises": [{**p, **k} for p, k in plans],
         }
-    entry = {
-        "mode": mode,
-        "new": is_new,
-        "exercises": {p["idx"]: k for p, k in plans},
-        "answered": {},
-        "all_correct": True,
-    }
-    return card, entry
+    card["mode"] = mode
+    return card
 
 
 @app.get("/vocab")
@@ -1904,9 +1886,8 @@ def api_vocab_session():
     interleave round-robin, so a session meets all of them. Nouns
     arrive by frequency rank (the language's own order), verbs and
     adjectives by CEFR then id — they carry no rank. The response
-    carries the cards and their exercises but never the answers;
-    those stay in VOCAB_SESSIONS, exactly the way QUIZZES holds a
-    quiz's answers."""
+    carries the cards with their exercises AND answers — grading is
+    client-side; /api/vocab/answer is record-only."""
     user_id = session["user_id"]
     conn = db.get_db()
     s = settings.get_settings(conn, user_id)
@@ -1963,21 +1944,15 @@ def api_vocab_session():
     picked += new_keys[:min(VOCAB_NEW_PER_SESSION,
                             VOCAB_SESSION_SIZE - len(picked))]
 
-    cards_payload, registry = [], {}
+    cards_payload = []
     for kind, wid in picked:
         is_new = (kind, wid) not in cards
-        built = _vocab_build_card(kind, wid, is_new, noun_by_id,
-                                  verb_by_id, adj_by_id, "deck", max_diff)
-        if not built:
-            continue
-        card, entry = built
-        cards_payload.append(card)
-        registry[(kind, wid)] = entry
+        card = _vocab_build_card(kind, wid, is_new, noun_by_id,
+                                 verb_by_id, adj_by_id, "deck", max_diff)
+        if card:
+            cards_payload.append(card)
 
-    session_id = uuid.uuid4().hex
-    VOCAB_SESSIONS[session_id] = registry
     return jsonify({
-        "session_id": session_id,
         "cards": cards_payload,
         "stats": vocab_counts(conn, user_id),
     })
@@ -2020,20 +1995,14 @@ def api_vocab_review():
     picked = sorted(cards, key=lambda kw: (cards[kw]["due"], kw[0], kw[1]))
     picked = picked[:VOCAB_REVIEW_SIZE]
 
-    cards_payload, registry = [], {}
+    cards_payload = []
     for kind, wid in picked:
-        built = _vocab_build_card(kind, wid, False, noun_by_id,
-                                  verb_by_id, adj_by_id, "review", max_diff)
-        if not built:
-            continue
-        card, entry = built
-        cards_payload.append(card)
-        registry[(kind, wid)] = entry
+        card = _vocab_build_card(kind, wid, False, noun_by_id,
+                                 verb_by_id, adj_by_id, "review", max_diff)
+        if card:
+            cards_payload.append(card)
 
-    session_id = uuid.uuid4().hex
-    VOCAB_SESSIONS[session_id] = registry
     return jsonify({
-        "session_id": session_id,
         "mode": "review",
         "cards": cards_payload,
         "stats": {"pool": len(cards)},
@@ -2071,7 +2040,7 @@ def api_vocab_verb_review():
     picked = sorted(cards, key=lambda wid: (cards[wid]["due"], wid))
     picked = picked[:VOCAB_VERB_REVIEW_SIZE]
 
-    cards_payload, registry = [], {}
+    cards_payload = []
     for wid in picked:
         verb = verb_by_id[wid]
         tense = "future" if verb["aspect"] == "perfective" else "present"
@@ -2084,7 +2053,7 @@ def api_vocab_verb_review():
                   "gerund"):
             if verb.get(t):
                 all_forms[t] = verb[t]
-        card = {
+        cards_payload.append({
             "kind": "verb", "word_id": wid,
             "word": verb["verb"], "english": verb["english"],
             "aspect": verb["aspect"],
@@ -2093,20 +2062,11 @@ def api_vocab_verb_review():
             "tense": tense,
             "forms": verb[tense],
             "all_forms": all_forms,
-            "exercises": [p for p, _ in plans],
-        }
-        entry = {
-            "mode": "verb-review", "new": False,
-            "exercises": {p["idx"]: k for p, k in plans},
-            "answered": {}, "all_correct": True,
-        }
-        cards_payload.append(card)
-        registry[("verb", wid)] = entry
+            "exercises": [{**p, **k} for p, k in plans],
+            "mode": "verb-review",
+        })
 
-    session_id = uuid.uuid4().hex
-    VOCAB_SESSIONS[session_id] = registry
     return jsonify({
-        "session_id": session_id,
         "mode": "verbs",
         "cards": cards_payload,
         "stats": {"pool": len(cards)},
@@ -2139,32 +2099,23 @@ def api_vocab_noun_review():
     picked = sorted(cards, key=lambda wid: (cards[wid]["due"], wid))
     picked = picked[:VOCAB_NOUN_REVIEW_SIZE]
 
-    cards_payload, registry = [], {}
+    cards_payload = []
     for wid in picked:
         noun = noun_by_id[wid]
         plans = _vocab_noun_review_plan(noun, max_diff)
         if not plans:
             continue
-        card = {
+        cards_payload.append({
             "kind": "noun", "word_id": wid,
             "word": noun["noun"], "english": noun["english"],
             "gender": noun["gender"],
             "cefr": noun.get("cefr"), "new": False,
             "declensions": noun["declensions"],
-            "exercises": [p for p, _ in plans],
-        }
-        entry = {
-            "mode": "noun-review", "new": False,
-            "exercises": {p["idx"]: k for p, k in plans},
-            "answered": {}, "all_correct": True,
-        }
-        cards_payload.append(card)
-        registry[("noun", wid)] = entry
+            "exercises": [{**p, **k} for p, k in plans],
+            "mode": "noun-review",
+        })
 
-    session_id = uuid.uuid4().hex
-    VOCAB_SESSIONS[session_id] = registry
     return jsonify({
-        "session_id": session_id,
         "mode": "nouns",
         "cards": cards_payload,
         "stats": {"pool": len(cards)},
@@ -2211,22 +2162,16 @@ def api_vocab_sentence_review():
     # pool most-overdue-first until the drill is full.
     picked = sorted(cards, key=lambda kw: (cards[kw]["due"], kw[0], kw[1]))
 
-    cards_payload, registry = [], {}
+    cards_payload = []
     for kind, wid in picked:
         if len(cards_payload) >= VOCAB_REVIEW_SIZE:
             break
-        built = _vocab_sentence_review_card(kind, wid, noun_by_id,
+        card = _vocab_sentence_review_card(kind, wid, noun_by_id,
                                            verb_by_id, adj_by_id, max_diff)
-        if not built:
-            continue
-        card, entry = built
-        cards_payload.append(card)
-        registry[(kind, wid)] = entry
+        if card:
+            cards_payload.append(card)
 
-    session_id = uuid.uuid4().hex
-    VOCAB_SESSIONS[session_id] = registry
     return jsonify({
-        "session_id": session_id,
         "mode": "sentences",
         "cards": cards_payload,
         "stats": {"pool": len(cards)},
@@ -2235,32 +2180,20 @@ def api_vocab_sentence_review():
 
 @app.post("/api/vocab/answer")
 def api_vocab_answer():
-    """POST /api/vocab/answer {session_id, kind, word_id, idx,
-    response}
+    """POST /api/vocab/answer {kind, word_id, idx, correct, final?,
+    all_correct?}
 
-    One exercise of one card. Each exercise is answered exactly
-    once — a miss reveals the answer, and the schedule IS the
-    relearning (tomorrow, on the one-day lapse interval). When the
-    card's last exercise is answered the SRS row is written: the
-    card's outcome is all-correct-first-try or it isn't. Review
+    Record-only: the session payload carried each exercise's accepted
+    forms, so the browser grades locally and reports its verdict
+    here, fire-and-forget. One exercise of one card: every answer
+    counts toward the day, and when the card's last exercise is
+    answered (final=true) the SRS row is written from all_correct
+    — all-correct-first-try or it isn't. A miss sends the card back
+    to a one-day interval (the schedule IS the relearning). Review
     cards schedule exactly the same way, so a review pass moves the
     card out of the most-overdue end of the review pool."""
     data = request.get_json(silent=True) or {}
-    state = VOCAB_SESSIONS.get(data.get("session_id"))
-    card = (state or {}).get((data.get("kind"), data.get("word_id")))
-    if card is None or data.get("idx") not in card["exercises"]:
-        return jsonify({"error": "unknown vocab card or exercise"}), 404
-    idx = data["idx"]
-    if idx in card["answered"]:
-        return jsonify({"error": "this exercise was already answered"}), 400
-
-    key = card["exercises"][idx]
-    response = data.get("response", "")
-    correct = normalize(response) in (normalize(f) for f in key["accepted"])
-    card["answered"][idx] = correct
-    if not correct:
-        card["all_correct"] = False
-
+    correct = bool(data.get("correct"))
     user_id = session["user_id"]
     conn = db.get_db()
     now = datetime.now().isoformat(timespec="seconds")
@@ -2271,22 +2204,18 @@ def api_vocab_answer():
     # answered); every answer, drill or vocab, counts toward the day.
     _record_daily(conn, user_id, today, correct)
 
-    payload = {
-        "correct": correct,
-        "answer": key["answer"],
-        "sentence": key["sentence"],
-    }
-    if len(card["answered"]) == len(card["exercises"]):
+    payload = {"correct": correct}
+    if data.get("final"):
+        all_correct = bool(data.get("all_correct"))
         # the schedule is written when the card's last exercise is
         # answered, in both modes: a review pass advances the card
         # like a deck pass, so the review pool rotates to fresh words
         sched = _vocab_finalize_card(conn, user_id, data["kind"],
-                                     data["word_id"],
-                                     card["all_correct"], now)
+                                     data["word_id"], all_correct, now)
         payload["card_done"] = True
         payload["next_due"] = sched["due"]
         payload["interval"] = sched["interval"]
-        payload["outcome"] = "good" if card["all_correct"] else "again"
+        payload["outcome"] = "good" if all_correct else "again"
     conn.commit()
     return jsonify(payload)
 
