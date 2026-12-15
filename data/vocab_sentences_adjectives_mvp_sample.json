@@ -17152,7 +17152,7 @@
     "answers": [
       "inteligentną"
     ],
-    "case": "accusative",
+    "case": "instrumental",
     "number": "singular",
     "difficulty": "C",
     "translation": "Soon Węgiełek appeared, a young man of twenty-something years with a cheerful and intelligent physiognomy. Having learned from the prince's servant that something could be earned, he put on a grey frock coat with a short waistcoat and tails reaching the ground, and generously greased his hair with lard.",
@@ -21177,6 +21177,2766 @@
     "difficulty": "C",
     "translation": "The man sitting across the table, first of all the \"county demon\", was a small woman, wanting to win over every foreign, unknown person, to please at any price. She moved and smiled like a girl. Her fair hair had turned ashen with grey, and her eyes were trusting, sweet, disarming.",
     "source": "Zofia Nałkowska, Granica",
+    "audio": null
+  },
+  {
+    "adjective_id": 566,
+    "noun_id": 32,
+    "idx": 1,
+    "sentence": "To jest ___ temat naszej rozmowy.",
+    "answers": [
+      "aktualny"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "This is a current topic of our conversation.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 566,
+    "noun_id": 70,
+    "idx": 2,
+    "sentence": "Czytałem ___ wiadomości w internecie.",
+    "answers": [
+      "aktualne"
+    ],
+    "case": "accusative",
+    "number": "plural",
+    "difficulty": "B",
+    "translation": "I was reading the current news on the internet.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 567,
+    "noun_id": 70,
+    "idx": 1,
+    "sentence": "W muzeum widzieliśmy ___ wazy i rzeźby.",
+    "answers": [
+      "antycznych"
+    ],
+    "case": "genitive",
+    "number": "plural",
+    "difficulty": "B",
+    "translation": "In the museum we saw ancient vases and sculptures.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 567,
+    "noun_id": 32,
+    "idx": 2,
+    "sentence": "Ten ___ zegarek należał do dziadka.",
+    "answers": [
+      "antyczny"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "This antique watch belonged to grandpa.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 568,
+    "noun_id": 25,
+    "idx": 1,
+    "sentence": "To był ___ wróg naszego kraju.",
+    "answers": [
+      "arcygroźny"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "He was an arch-enemy of our country.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 568,
+    "noun_id": 70,
+    "idx": 2,
+    "sentence": "Lekarze walczyli z ___ chorobą.",
+    "answers": [
+      "arcygroźną"
+    ],
+    "case": "instrumental",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "Doctors fought an arch-dangerous disease.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 569,
+    "noun_id": 32,
+    "idx": 1,
+    "sentence": "Ma ___ styl pracy i niczego nie znajduje.",
+    "answers": [
+      "bałaganiarskiego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "He has a messy way of working and can't find anything.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 569,
+    "noun_id": 32,
+    "idx": 2,
+    "sentence": "W jego ___ pokoju leżały wszędzie książki.",
+    "answers": [
+      "bałaganiarskim"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "In his messy room books lay everywhere.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 570,
+    "noun_id": 32,
+    "idx": 1,
+    "sentence": "To ___ zadanie nie ma sensu ekonomicznego.",
+    "answers": [
+      "bezcłowy"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "This duty-free task makes no economic sense.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 570,
+    "noun_id": 70,
+    "idx": 2,
+    "sentence": "Kupili ___ towar w sklepie wolnocłowym.",
+    "answers": [
+      "bezcłowe"
+    ],
+    "case": "accusative",
+    "number": "plural",
+    "difficulty": "B",
+    "translation": "They bought duty-free goods at the duty-free shop.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 571,
+    "noun_id": 32,
+    "idx": 1,
+    "sentence": "Sytuacja wydawała się całkowicie ___.",
+    "answers": [
+      "beznadziejny"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "The situation seemed completely hopeless.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 571,
+    "noun_id": 32,
+    "idx": 2,
+    "sentence": "Mieliśmy ___ start w tym meczu.",
+    "answers": [
+      "beznadziejny"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "We had a hopeless start in this match.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 572,
+    "noun_id": 32,
+    "idx": 1,
+    "sentence": "Pracuje w ___ ruchu od rana do nocy.",
+    "answers": [
+      "bezustannym"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "He works non-stop from morning till night.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 572,
+    "noun_id": 70,
+    "idx": 2,
+    "sentence": "___ deszcz padał przez cały tydzień.",
+    "answers": [
+      "bezustanna"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "The incessant rain fell all week.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 573,
+    "noun_id": 86,
+    "idx": 1,
+    "sentence": "Nasze ___ dziecko mówi po polsku i po angielsku.",
+    "answers": [
+      "bilingwalne"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "Our bilingual child speaks Polish and English.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 573,
+    "noun_id": 25,
+    "idx": 2,
+    "sentence": "Szukamy ___ pracowników do biura.",
+    "answers": [
+      "bilingwalnych"
+    ],
+    "case": "genitive",
+    "number": "plural",
+    "difficulty": "B",
+    "translation": "We are looking for bilingual employees for the office.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 574,
+    "noun_id": 32,
+    "idx": 1,
+    "sentence": "Wypisaliśmy wydarzenia w ___ porządku.",
+    "answers": [
+      "chronologicznym"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "We listed the events in chronological order.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 574,
+    "noun_id": 70,
+    "idx": 2,
+    "sentence": "Ta ___ lista pokazuje wszystkie kroki.",
+    "answers": [
+      "chronologiczna"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "This chronological list shows all the steps.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 575,
+    "noun_id": 32,
+    "idx": 1,
+    "sentence": "Odpoczywaliśmy w ___ ogrodzie.",
+    "answers": [
+      "cienistym"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "We rested in the shady garden.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 575,
+    "noun_id": 70,
+    "idx": 2,
+    "sentence": "Te ___ aleje są latem przyjemne.",
+    "answers": [
+      "cieniste"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "difficulty": "B",
+    "translation": "These shady alleys are pleasant in summer.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 576,
+    "noun_id": 32,
+    "idx": 1,
+    "sentence": "To bardzo ___ temat do rozmowy.",
+    "answers": [
+      "delikatny"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "This is a very delicate topic for conversation.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 576,
+    "noun_id": 70,
+    "idx": 2,
+    "sentence": "Miała ___ skórę jak dziecko.",
+    "answers": [
+      "delikatną"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "She had delicate skin like a child.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 577,
+    "noun_id": 32,
+    "idx": 1,
+    "sentence": "Polska to ___ kraj z wolnymi wyborami.",
+    "answers": [
+      "demokratyczny"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "Poland is a democratic country with free elections.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 577,
+    "noun_id": 70,
+    "idx": 2,
+    "sentence": "Wprowadzili ___ reformy w firmie.",
+    "answers": [
+      "demokratyczne"
+    ],
+    "case": "accusative",
+    "number": "plural",
+    "difficulty": "B",
+    "translation": "They introduced democratic reforms in the company.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 578,
+    "noun_id": 32,
+    "idx": 1,
+    "sentence": "To ___ decyzja, nie pochopna.",
+    "answers": [
+      "dojrzały"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "This is a mature decision, not a hasty one.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 578,
+    "noun_id": 768,
+    "idx": 2,
+    "sentence": "Kupiłem dwa ___ owoce na targu.",
+    "answers": [
+      "dojrzałe"
+    ],
+    "case": "accusative",
+    "number": "plural",
+    "difficulty": "B",
+    "translation": "I bought two ripe fruits at the market.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 579,
+    "noun_id": 70,
+    "idx": 1,
+    "sentence": "Podpisali ___ umowę na mieszkanie.",
+    "answers": [
+      "dzierżawczą"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "They signed a lease agreement for the apartment.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 579,
+    "noun_id": 32,
+    "idx": 2,
+    "sentence": "Podpisali ___ czynsz za to mieszkanie.",
+    "answers": [
+      "dzierżawczego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "They signed a lease rent for this apartment.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 580,
+    "noun_id": 25,
+    "idx": 1,
+    "sentence": "Nie bądź ___ , pomyśl o innych!",
+    "answers": [
+      "egoistyczny"
+    ],
+    "case": "vocative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "Don't be selfish, think of others!",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 580,
+    "noun_id": 32,
+    "idx": 2,
+    "sentence": "Jego ___ zachowanie wszystkich denerwowało.",
+    "answers": [
+      "egoistyczny"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "His selfish behavior irritated everyone.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 581,
+    "noun_id": 25,
+    "idx": 1,
+    "sentence": "Nasz ___ sąsiad zna wszystkich w okolicy.",
+    "answers": [
+      "gadatliwy"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "Our talkative neighbor knows everyone in the area.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 581,
+    "noun_id": 25,
+    "idx": 2,
+    "sentence": "Nie lubię zbyt ___ ludzi.",
+    "answers": [
+      "gadatliwych"
+    ],
+    "case": "genitive",
+    "number": "plural",
+    "difficulty": "B",
+    "translation": "I don't like overly talkative people.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 582,
+    "noun_id": 25,
+    "idx": 1,
+    "sentence": "Mój dziadek jest już trochę ___.",
+    "answers": [
+      "głuchy"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "My grandpa is already a bit deaf.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 582,
+    "noun_id": 32,
+    "idx": 2,
+    "sentence": "Telefon miał ___ dźwięk podczas rozmowy.",
+    "answers": [
+      "głuchy"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "The phone had a muffled sound during the call.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 583,
+    "noun_id": 32,
+    "idx": 1,
+    "sentence": "To ___ temat, lepiej o nim nie mówić.",
+    "answers": [
+      "kontrowersyjny"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "This is a controversial topic, better not to talk about it.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 583,
+    "noun_id": 70,
+    "idx": 2,
+    "sentence": "Wydał ___ książkę o polityce.",
+    "answers": [
+      "kontrowersyjną"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "He published a controversial book about politics.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 584,
+    "noun_id": 70,
+    "idx": 1,
+    "sentence": "Te ___ jabłka nie nadają się na szarlotkę.",
+    "answers": [
+      "kwaśne"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "difficulty": "B",
+    "translation": "These sour apples are not good for charlotte.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 584,
+    "noun_id": 32,
+    "idx": 2,
+    "sentence": "Zrobił ___ minę po spróbowaniu cytryny.",
+    "answers": [
+      "kwaśny"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "He made a sour face after tasting the lemon.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 585,
+    "noun_id": 70,
+    "idx": 1,
+    "sentence": "Woda w jeziorze była ___.",
+    "answers": [
+      "lodowata"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "The water in the lake was icy cold.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 585,
+    "noun_id": 32,
+    "idx": 2,
+    "sentence": "Podała mi ___ dłoń na powitanie.",
+    "answers": [
+      "lodowaty"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "She gave me an icy handshake.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 586,
+    "noun_id": 32,
+    "idx": 1,
+    "sentence": "Nie zgadzam się z ___ poglądami.",
+    "answers": [
+      "nacjonalistycznym"
+    ],
+    "case": "instrumental",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "I don't agree with nationalist views.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 586,
+    "noun_id": 70,
+    "idx": 2,
+    "sentence": "Wygłosił ___ przemówienie na wiecu.",
+    "answers": [
+      "nacjonalistyczną"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "He gave a nationalist speech at the rally.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 587,
+    "noun_id": 32,
+    "idx": 1,
+    "sentence": "To ___ wydarzenie zdarza się raz na sto lat.",
+    "answers": [
+      "niebywały"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "This unprecedented event happens once in a hundred years.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 587,
+    "noun_id": 70,
+    "idx": 2,
+    "sentence": "Mieliśmy ___ szczęście tego dnia.",
+    "answers": [
+      "niebywałą"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "We had unprecedented luck that day.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 588,
+    "noun_id": 32,
+    "idx": 1,
+    "sentence": "Dostałem ___ prezent, którego nie mogłem odmówić.",
+    "answers": [
+      "niechciany"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "I got an unwanted gift that I couldn't refuse.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 588,
+    "noun_id": 25,
+    "idx": 2,
+    "sentence": "___ goście siedzieli w kuchni do północy.",
+    "answers": [
+      "niechciani"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "difficulty": "B",
+    "translation": "The unwanted guests sat in the kitchen until midnight.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 589,
+    "noun_id": 32,
+    "idx": 1,
+    "sentence": "Ten ___ film skończył się po godzinie.",
+    "answers": [
+      "nieciekawy"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "This boring film ended after an hour.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 589,
+    "noun_id": 70,
+    "idx": 2,
+    "sentence": "Nie czytaj ___ książek, szkoda czasu.",
+    "answers": [
+      "nieciekawych"
+    ],
+    "case": "genitive",
+    "number": "plural",
+    "difficulty": "B",
+    "translation": "Don't read boring books, it's a waste of time.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 590,
+    "noun_id": 25,
+    "idx": 1,
+    "sentence": "Dał mi ___ instrukcje, więc się zgubiłem.",
+    "answers": [
+      "niejasnych"
+    ],
+    "case": "accusative",
+    "number": "plural",
+    "difficulty": "B",
+    "translation": "He gave me unclear instructions, so I got lost.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 590,
+    "noun_id": 32,
+    "idx": 2,
+    "sentence": "Przepis jest ___ , każdy robi po swojemu.",
+    "answers": [
+      "niejasny"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "The recipe is unclear, everyone does it their own way.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 591,
+    "noun_id": 32,
+    "idx": 1,
+    "sentence": "Wybuchł ___ gniew tłumu.",
+    "answers": [
+      "niekontrolowany"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "The crowd's uncontrolled anger broke out.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 591,
+    "noun_id": 70,
+    "idx": 2,
+    "sentence": "Mieli ___ reakcje na ten bodziec.",
+    "answers": [
+      "niekontrolowane"
+    ],
+    "case": "accusative",
+    "number": "plural",
+    "difficulty": "B",
+    "translation": "They had uncontrolled reactions to this stimulus.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 592,
+    "noun_id": 25,
+    "idx": 1,
+    "sentence": "___ klient nie może podpisać umowy.",
+    "answers": [
+      "niepełnoletni"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "A minor client cannot sign the contract.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 592,
+    "noun_id": 86,
+    "idx": 2,
+    "sentence": "W kinie są bilety dla ___ dzieci.",
+    "answers": [
+      "niepełnoletnich"
+    ],
+    "case": "genitive",
+    "number": "plural",
+    "difficulty": "B",
+    "translation": "The cinema has tickets for minor children.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 593,
+    "noun_id": 70,
+    "idx": 1,
+    "sentence": "Mam ___ pracę, raz w tygodniu, raz w miesiącu.",
+    "answers": [
+      "nieregularną"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "I have an irregular job, once a week, once a month.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 593,
+    "noun_id": 32,
+    "idx": 2,
+    "sentence": "Jego ___ oddech zdradził zdenerwowanie.",
+    "answers": [
+      "nieregularny"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "His irregular breathing betrayed his nervousness.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 594,
+    "noun_id": 32,
+    "idx": 1,
+    "sentence": "To ___ jedzenie źle wpływa na żołądek.",
+    "answers": [
+      "niezdrowy"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "This unhealthy food badly affects the stomach.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 594,
+    "noun_id": 70,
+    "idx": 2,
+    "sentence": "Prowadzi ___ tryb życia od lat.",
+    "answers": [
+      "niezdrową"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "He has led an unhealthy lifestyle for years.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 595,
+    "noun_id": 70,
+    "idx": 1,
+    "sentence": "W parku rosły ___ kwiaty.",
+    "answers": [
+      "niezliczone"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "difficulty": "B",
+    "translation": "Countless flowers grew in the park.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 595,
+    "noun_id": 32,
+    "idx": 2,
+    "sentence": "Mieli ___ problemy finansowe.",
+    "answers": [
+      "niezliczone"
+    ],
+    "case": "accusative",
+    "number": "plural",
+    "difficulty": "B",
+    "translation": "They had countless financial problems.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 596,
+    "noun_id": 86,
+    "idx": 1,
+    "sentence": "___ dziecko płakało całą noc.",
+    "answers": [
+      "nowonarodzone"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "The newborn baby cried all night.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 596,
+    "noun_id": 32,
+    "idx": 2,
+    "sentence": "Kupiliśmy ___ wózek dla dziecka.",
+    "answers": [
+      "nowonarodzony"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "We bought a brand-new stroller for the baby.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 597,
+    "noun_id": 32,
+    "idx": 1,
+    "sentence": "Zjadł ___ obiad i poszedł spać.",
+    "answers": [
+      "obfity"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "He ate a hearty dinner and went to sleep.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 597,
+    "noun_id": 70,
+    "idx": 2,
+    "sentence": "W tym roku były ___ zbiory jabłek.",
+    "answers": [
+      "obfite"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "difficulty": "B",
+    "translation": "This year there was an abundant apple harvest.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 598,
+    "noun_id": 32,
+    "idx": 1,
+    "sentence": "Po biegu miałem ___ mięśnie nóg.",
+    "answers": [
+      "obolałe"
+    ],
+    "case": "accusative",
+    "number": "plural",
+    "difficulty": "B",
+    "translation": "After the run I had sore leg muscles.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 598,
+    "noun_id": 70,
+    "idx": 2,
+    "sentence": "Bolą mnie ___ plecy od siedzenia.",
+    "answers": [
+      "obolałe"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "difficulty": "B",
+    "translation": "My sore back hurts from sitting.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 599,
+    "noun_id": 70,
+    "idx": 1,
+    "sentence": "Kupił ___ farbę do malowania drzwi.",
+    "answers": [
+      "olejową"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "He bought oil paint for painting the door.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 599,
+    "noun_id": 32,
+    "idx": 2,
+    "sentence": "Na patelni był ___ osad.",
+    "answers": [
+      "olejowy"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "There was an oily residue in the pan.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 600,
+    "noun_id": 32,
+    "idx": 1,
+    "sentence": "To ___ rozdział tej książki.",
+    "answers": [
+      "ostatni"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "This is the last chapter of the book.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 600,
+    "noun_id": 70,
+    "idx": 2,
+    "sentence": "W ___ latach mieszkałem w Warszawie.",
+    "answers": [
+      "ostatnich"
+    ],
+    "case": "locative",
+    "number": "plural",
+    "difficulty": "B",
+    "translation": "In recent years I lived in Warsaw.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 601,
+    "noun_id": 32,
+    "idx": 1,
+    "sentence": "Mam ___ spotkanie o dziewiątej.",
+    "answers": [
+      "pilny"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "I have an urgent meeting at nine.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 601,
+    "noun_id": 70,
+    "idx": 2,
+    "sentence": "To ___ sprawa, nie możemy czekać.",
+    "answers": [
+      "pilna"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "This is an urgent matter, we can't wait.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 602,
+    "noun_id": 32,
+    "idx": 1,
+    "sentence": "Mieszkam na ___ piętrze.",
+    "answers": [
+      "piątym"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "I live on the fifth floor.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 602,
+    "noun_id": 32,
+    "idx": 2,
+    "sentence": "To ___ dzień naszego urlopu.",
+    "answers": [
+      "piąty"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "This is the fifth day of our vacation.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 603,
+    "noun_id": 32,
+    "idx": 1,
+    "sentence": "Widzieli ___ świat raf koralowych.",
+    "answers": [
+      "podwodny"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "They saw the underwater world of coral reefs.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 603,
+    "noun_id": 32,
+    "idx": 2,
+    "sentence": "Nie wiedziałem o ___ części kadłuba.",
+    "answers": [
+      "podwodnego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "I didn't know about the underwater part of the hull.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 604,
+    "noun_id": 70,
+    "idx": 1,
+    "sentence": "Zjadł ___ zupę na obiad.",
+    "answers": [
+      "pożywną"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "He ate a nourishing soup for dinner.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 604,
+    "noun_id": 32,
+    "idx": 2,
+    "sentence": "Ta gleba jest bardzo ___.",
+    "answers": [
+      "pożywny"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "This soil is very fertile.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 605,
+    "noun_id": 25,
+    "idx": 1,
+    "sentence": "Jest ___ członkiem naszego kościoła.",
+    "answers": [
+      "prawowiernym"
+    ],
+    "case": "instrumental",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "He is a devout member of our church.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 605,
+    "noun_id": 70,
+    "idx": 2,
+    "sentence": "Mieszka w ___ wiosce na południu.",
+    "answers": [
+      "prawowiernej"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "He lives in a devout village in the south.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 606,
+    "noun_id": 86,
+    "idx": 1,
+    "sentence": "___ dzieci uczą się przez zabawę.",
+    "answers": [
+      "przedszkolne"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "difficulty": "B",
+    "translation": "Preschool children learn through play.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 606,
+    "noun_id": 32,
+    "idx": 2,
+    "sentence": "Syn chodzi do ___ przedszkola.",
+    "answers": [
+      "przedszkolnego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "My son goes to a public preschool.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 607,
+    "noun_id": 32,
+    "idx": 1,
+    "sentence": "To tylko ___ rozwiązanie, znajdziemy lepsze.",
+    "answers": [
+      "przejściowy"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "This is only a temporary solution, we will find a better one.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 607,
+    "noun_id": 70,
+    "idx": 2,
+    "sentence": "Mieli ___ problemy z prądem.",
+    "answers": [
+      "przejściowe"
+    ],
+    "case": "accusative",
+    "number": "plural",
+    "difficulty": "B",
+    "translation": "They had temporary problems with electricity.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 608,
+    "noun_id": 32,
+    "idx": 1,
+    "sentence": "W tym zdaniu jest ___ określenie czasu.",
+    "answers": [
+      "przysłówkowy"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "In this sentence there is an adverbial expression of time.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 608,
+    "noun_id": 70,
+    "idx": 2,
+    "sentence": "Użyj ___ formy zamiast przymiotnika.",
+    "answers": [
+      "przysłówkowych"
+    ],
+    "case": "genitive",
+    "number": "plural",
+    "difficulty": "B",
+    "translation": "Use the adverbial form instead of the adjective.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 609,
+    "noun_id": 32,
+    "idx": 1,
+    "sentence": "Wiatr wieje z ___ kierunku.",
+    "answers": [
+      "północno-wschodniego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "The wind blows from the northeast.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 609,
+    "noun_id": 70,
+    "idx": 2,
+    "sentence": "Mieszkamy w ___ części kraju.",
+    "answers": [
+      "północno-wschodniej"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "We live in the northeastern part of the country.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 610,
+    "noun_id": 32,
+    "idx": 1,
+    "sentence": "___ region kraju słynie z jezior.",
+    "answers": [
+      "północno-zachodni"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "The northwestern region of the country is famous for its lakes.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 610,
+    "noun_id": 70,
+    "idx": 2,
+    "sentence": "Pojechaliśmy w ___ stronę wybrzeża.",
+    "answers": [
+      "północno-zachodnią"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "We went in the northwestern direction of the coast.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 611,
+    "noun_id": 25,
+    "idx": 1,
+    "sentence": "Nie bądź ___ , licz każdą złotówkę!",
+    "answers": [
+      "rozrzutny"
+    ],
+    "case": "vocative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "Don't be extravagant, count every zloty!",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 611,
+    "noun_id": 32,
+    "idx": 2,
+    "sentence": "Ma ___ styl życia mimo niskich dochodów.",
+    "answers": [
+      "rozrzutny"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "He has an extravagant lifestyle despite low income.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 612,
+    "noun_id": 32,
+    "idx": 1,
+    "sentence": "Jego ___ poglądy nie podobają się kolegom.",
+    "answers": [
+      "soczysty"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "His socialist views are not liked by colleagues.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 612,
+    "noun_id": 70,
+    "idx": 2,
+    "sentence": "Partia głosi ___ hasła od lat.",
+    "answers": [
+      "soczyste"
+    ],
+    "case": "accusative",
+    "number": "plural",
+    "difficulty": "B",
+    "translation": "The party has been proclaiming socialist slogans for years.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 613,
+    "noun_id": 25,
+    "idx": 1,
+    "sentence": "Szukamy ___ osoby do pracy.",
+    "answers": [
+      "spolegliwego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "We are looking for a reliable person for the job.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 613,
+    "noun_id": 32,
+    "idx": 2,
+    "sentence": "Mamy ___ zespół ludzi.",
+    "answers": [
+      "spolegliwy"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "We have a reliable team of people.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 614,
+    "noun_id": 32,
+    "idx": 1,
+    "sentence": "Kupił ___ samochód dla syna.",
+    "answers": [
+      "sportowy"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "He bought a sporty car for his son.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 614,
+    "noun_id": 70,
+    "idx": 2,
+    "sentence": "Nosi ___ ubrania na każdy trening.",
+    "answers": [
+      "sportowe"
+    ],
+    "case": "accusative",
+    "number": "plural",
+    "difficulty": "B",
+    "translation": "He wears sports clothes to every training.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 615,
+    "noun_id": 32,
+    "idx": 1,
+    "sentence": "Ma bardzo ___ mieszkanie w centrum.",
+    "answers": [
+      "stylowy"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "He has a very stylish apartment in the center.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 615,
+    "noun_id": 70,
+    "idx": 2,
+    "sentence": "Ubiera się ___ i elegancko.",
+    "answers": [
+      "stylowa"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "She dresses stylishly and elegantly.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 616,
+    "noun_id": 25,
+    "idx": 1,
+    "sentence": "Po obiedzie byłem ___ i szczęśliwy.",
+    "answers": [
+      "syty"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "After dinner I was full and happy.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 616,
+    "noun_id": 32,
+    "idx": 2,
+    "sentence": "Zjadł ___ kolację i poszedł spać.",
+    "answers": [
+      "syty"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "He ate a hearty supper and went to sleep.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 617,
+    "noun_id": 70,
+    "idx": 1,
+    "sentence": "Kupił ___ krem na wysypkę.",
+    "answers": [
+      "uczuleniową"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "He bought an anti-allergy cream for the rash.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 617,
+    "noun_id": 32,
+    "idx": 2,
+    "sentence": "___ skóra wymaga delikatnej pielęgnacji.",
+    "answers": [
+      "uczuleniowy"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "Allergy-prone skin requires gentle care.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 618,
+    "noun_id": 70,
+    "idx": 1,
+    "sentence": "Obiecał mi ___ przyjaźń.",
+    "answers": [
+      "wieczną"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "He promised me eternal friendship.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 618,
+    "noun_id": 32,
+    "idx": 2,
+    "sentence": "To ___ problem, którego nie rozwiążemy.",
+    "answers": [
+      "wieczny"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "This is an eternal problem that we won't solve.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 619,
+    "noun_id": 32,
+    "idx": 1,
+    "sentence": "Mam ___ psa, który czeka na mnie w domu.",
+    "answers": [
+      "wierny"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "I have a loyal dog that waits for me at home.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 619,
+    "noun_id": 70,
+    "idx": 2,
+    "sentence": "Była ___ przyjaciółką przez całe życie.",
+    "answers": [
+      "wierną"
+    ],
+    "case": "instrumental",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "She was a loyal friend all her life.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 620,
+    "noun_id": 32,
+    "idx": 1,
+    "sentence": "Po deszczu powietrze było ___.",
+    "answers": [
+      "wilgotny"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "After the rain the air was humid.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 620,
+    "noun_id": 70,
+    "idx": 2,
+    "sentence": "W ___ piwnicy pachniało pleśnią.",
+    "answers": [
+      "wilgotnej"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "In the damp basement it smelled of mold.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 621,
+    "noun_id": 32,
+    "idx": 1,
+    "sentence": "Jaki ___ zapach dochodzi z kuchni!",
+    "answers": [
+      "wstrętny"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "What a disgusting smell is coming from the kitchen!",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 621,
+    "noun_id": 70,
+    "idx": 2,
+    "sentence": "Oglądał ___ film przez dwie godziny.",
+    "answers": [
+      "wstrętną"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "He watched an awful movie for two hours.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 622,
+    "noun_id": 32,
+    "idx": 1,
+    "sentence": "Mój ___ plecak waży dwadzieścia kilo.",
+    "answers": [
+      "wypchany"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "My stuffed backpack weighs twenty kilos.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 622,
+    "noun_id": 70,
+    "idx": 2,
+    "sentence": "Jadł ___ talerze pełne jedzenia.",
+    "answers": [
+      "wypchane"
+    ],
+    "case": "accusative",
+    "number": "plural",
+    "difficulty": "B",
+    "translation": "He ate plates heaped full of food.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 623,
+    "noun_id": 32,
+    "idx": 1,
+    "sentence": "Palenie w tym ___ miejscu jest zabronione.",
+    "answers": [
+      "zabronionym"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "Smoking in this forbidden place is prohibited.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 623,
+    "noun_id": 70,
+    "idx": 2,
+    "sentence": "To ___ temat, o którym nie rozmawiamy.",
+    "answers": [
+      "zabroniona"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "This is a forbidden topic that we don't talk about.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 624,
+    "noun_id": 32,
+    "idx": 1,
+    "sentence": "Zrobił ___ postęp w nauce języka.",
+    "answers": [
+      "zauważalny"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "He made noticeable progress in learning the language.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 624,
+    "noun_id": 70,
+    "idx": 2,
+    "sentence": "Była ___ różnica między tymi zdjęciami.",
+    "answers": [
+      "zauważalna"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "There was a noticeable difference between these photos.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 625,
+    "noun_id": 25,
+    "idx": 1,
+    "sentence": "Nie bądź ___ o sukcesy kolegów!",
+    "answers": [
+      "zazdrosny"
+    ],
+    "case": "vocative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "Don't be jealous of your colleagues' successes!",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 625,
+    "noun_id": 32,
+    "idx": 2,
+    "sentence": "Jego ___ charakter utrudnia pracę.",
+    "answers": [
+      "zazdrosny"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "His jealous character makes work difficult.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 626,
+    "noun_id": 32,
+    "idx": 1,
+    "sentence": "To ___ odkrycie naukowców!",
+    "answers": [
+      "zdumiewający"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "This is an astonishing discovery by scientists!",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 626,
+    "noun_id": 70,
+    "idx": 2,
+    "sentence": "Mieli ___ wyniki badań.",
+    "answers": [
+      "zdumiewające"
+    ],
+    "case": "accusative",
+    "number": "plural",
+    "difficulty": "B",
+    "translation": "They had astonishing test results.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 627,
+    "noun_id": 32,
+    "idx": 1,
+    "sentence": "Wyrzuć ten ___ owoc do kosza.",
+    "answers": [
+      "zgniły"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "Throw this rotten fruit in the trash.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 627,
+    "noun_id": 70,
+    "idx": 2,
+    "sentence": "Z ___ desek zbudowano płot.",
+    "answers": [
+      "zgniłych"
+    ],
+    "case": "genitive",
+    "number": "plural",
+    "difficulty": "B",
+    "translation": "The fence was built from rotten planks.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 628,
+    "noun_id": 32,
+    "idx": 1,
+    "sentence": "Zrobił ___ postęp w projekcie.",
+    "answers": [
+      "znaczny"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "B",
+    "translation": "He made considerable progress on the project.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 628,
+    "noun_id": 70,
+    "idx": 2,
+    "sentence": "Poniosł ___ straty finansowe.",
+    "answers": [
+      "znaczne"
+    ],
+    "case": "accusative",
+    "number": "plural",
+    "difficulty": "B",
+    "translation": "He suffered considerable financial losses.",
+    "source": null,
+    "audio": null
+  },
+  {
+    "adjective_id": 566,
+    "noun_id": 32,
+    "idx": 3,
+    "sentence": "Każdy ze znaczniejszych starał się stawić i najokazalej, i w jak najliczniejszej asystencji. Wszyscy zbrojni: muszkiet po jednej stronie siedzenia, szabla po drugiej, a u ___ lub byłych towarzyszów chorągwianych jeszcze i kopia stercząca na dwa łokcie za siedzeniem. Gdy wiatr chwilami zwiewał kurzawę z traktu na pola, cała droga odsłaniała się i mieniła jako wąż stubarwny lub jako wstęga misternie ze złota i jedwabiów utkana.",
+    "answers": [
+      "aktualnych"
+    ],
+    "case": "genitive",
+    "number": "plural",
+    "difficulty": "C",
+    "translation": "Each of the more notable men tried to appear as splendidly as possible and with as numerous an escort as possible. All were armed: a musket on one side of the saddle, a saber on the other, and for the current or former companions of the standard-bearer there was also a spear sticking up two ells behind the saddle. When the wind at times blew the dust off the road onto the fields, the whole road opened up and shimmered like a hundred-colored snake or like a ribbon intricately woven of gold and silk.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "adjective_id": 571,
+    "noun_id": 32,
+    "idx": 3,
+    "sentence": "Trzeba było poznawać kobiety nie przez okulary Mickiewiczów, Krasińskich albo Słowackich, ale ze statystyki, która uczy, że każdy biały anioł jest w dziesiątej części prostytutką; no i jeżeli spotkałoby cię rozczarowanie, to choć przyjemne...” W tej chwili rozległ się jakiś ryk: nalewano wody do kotła czy do rezerwuaru. Wy, co spoczywacie tu, pod zimnym śmierci głazem...” Śmiech, płacz, żal, pisk, niesforne okrzyki, wszystko to odzywało się razem, a nad wszystkim unosił się głos potężny, pełen ___ smutku. Byłby przysiągł, że słyszy taką orkiestrę, i znowu uległ halucynacji.",
+    "answers": [
+      "beznadziejnego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "One had to get to know women not through the spectacles of Mickiewicz, Krasiński or Słowacki, but through statistics, which teaches that every white angel is in its tenth part a prostitute; and if disappointment were to meet you, at least it would be a pleasant one. At that moment a roar rang out: water was being poured into a boiler or a reservoir. You who rest here under the cold gravestone of death. Laughter, weeping, regret, shrieks, unruly cries, all sounded together, and above it all floated a mighty voice full of hopeless grief. He would have sworn he heard such an orchestra, and again he succumbed to hallucination.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "adjective_id": 571,
+    "noun_id": 32,
+    "idx": 4,
+    "sentence": "Lwy albańskie i piechota dardanelska, która na polach dawnej Troi dała się Anglikom dobrze we znaki, nie miała po prawdzie wielkiego pola do popisu. Anglicy, broniący śródmieścia z męstwem stałym a ___, zostali osaczeni przeważającą siłą. Ośmiuset zdołało odpłynąć, ośmiuset zostało.",
+    "answers": [
+      "beznadziejnym"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "Albanian lions and Dardanelles infantry, which had given the English a hard time on the fields of ancient Troy, did not really have much to boast about. The English, defending the city center with constant but hopeless bravery, were surrounded by superior force. Eight hundred managed to sail away; eight hundred stayed.",
+    "source": "Stefan Żeromski, Przedwiośnie",
+    "audio": null
+  },
+  {
+    "adjective_id": 572,
+    "noun_id": 70,
+    "idx": 3,
+    "sentence": "A że upodobał sobie w robocie, to się w niej prosto zapamiętał i chodził jak ten koń w kieracie, co i nie popędzany, a w kółko biega, póki go nie zatrzymają. I tak szedł dzień za dniem, tydzień za tygodniem aż do samych Godów w ciężkiej i ___ pracy, aż mu z wolna przycichła dusza i jakby skrzepła na lód, że zgoła niepodobny był do dawnego. Dziwowali się temu ludzie i różnie o tym mówili.",
+    "answers": [
+      "bezustannej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "And because he had taken a liking to the work, he simply lost himself in it and walked like that horse in the treadmill, which runs in circles even when not driven, until someone stops it. And so day followed day, week followed week, right up to Christmas itself, in heavy and unceasing labor, until his soul gradually quieted and, as it were, froze into ice, so that he became quite unlike his former self. People marveled at this and talked about it in different ways.",
+    "source": "Władysław Reymont, Chłopi",
+    "audio": null
+  },
+  {
+    "adjective_id": 575,
+    "noun_id": 70,
+    "idx": 3,
+    "sentence": "Pogięte filary hali targowej, żółta barokowa fasada kościoła, wszystko stało w suchym, oślepiającym świetle nadchodzącego południa. Zenon poszedł przez plac stroną ___ i mijając szereg wystaw sklepowych z lampami, żelastwem, mąką i kaszą albo materiałami piśmiennymi, przedostał się na ulicę Świętojańską. We wspaniałym gmachu, niegdyś zniszczonym i mieszczącym gimnazjum męskie, rezydował teraz Czechliński, od dwóch miesięcy piastujący urząd starosty.",
+    "answers": [
+      "cienistą"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "Bent pillars of the market hall, the yellow baroque facade of the church, everything stood in the dry, blinding light of the approaching noon. Zenon crossed the square on the shady side and, passing a row of shop windows with lamps, hardware, flour and groats or writing materials, made his way onto Świętojańska Street. In the magnificent building, once destroyed and housing the boys' gymnasium, Czechliński now resided, holding the office of starosta for two months.",
+    "source": "Zofia Nałkowska, Granica",
+    "audio": null
+  },
+  {
+    "adjective_id": 575,
+    "noun_id": 32,
+    "idx": 4,
+    "sentence": "Lucy jeszcze nie było. Zaczął spacerować po wąskich alejach, osłoniętych gąszczem drzew i krzewów, ___ i pustych zupełnie. Ptaki sennie ćwierkały w gęstwinach, sennie szemrały liście i senne głosy leciały od miasta.",
+    "answers": [
+      "cienistych"
+    ],
+    "case": "genitive",
+    "number": "plural",
+    "difficulty": "C",
+    "translation": "Lucy was not there yet. He began to stroll along the narrow alleys sheltered by thickets of trees and bushes, shady and completely deserted. Sleepy birds chirped in the thickets, sleepy leaves rustled, and sleepy voices drifted over from the town.",
+    "source": "Władysław Reymont, Ziemia obiecana",
+    "audio": null
+  },
+  {
+    "adjective_id": 576,
+    "noun_id": 70,
+    "idx": 3,
+    "sentence": "Borowiecki stanął z boku i patrzył się spod spuszczonych nieco powiek na jej twarz jeszcze bardzo piękną, ale już poznaczoną pazurami czasu; na skroniach zapadniętych rozwijała się cała sieć drobnych zmarszczek zbiegała pod oczami, pod królewskimi oczami, których czarne źrenice, otoczone błękitnawymi białkami, jak u dziecka, świeciły ostrym blaskiem spod ciężkich, długich powiek, porysowanych siatką sinych i cienkich jak włosy żyłek. Oczy były podkreślone również sinymi plamami, które przebijały się spod ___ warstwy bielidła. Czoło wysokie i bardzo piękne było odsłonięte, bo miała czarne włosy, przeświecające srebrnymi nitkami, zaczesane na uszy, w których wisiały ogromne dwa brylanty.",
+    "answers": [
+      "delikatnej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "Borowiecki stood aside and looked from under slightly lowered eyelids at her face, still very beautiful but already marked by the claws of time; on her sunken temples a whole network of fine wrinkles spread, converging under her eyes, under her royal eyes, whose black pupils, surrounded by bluish whites like a child's, shone with a sharp gleam from under heavy, long eyelids etched with a network of blue veins thin as hairs. Her eyes were also underscored by bluish spots that showed through from under the delicate layer of white lead. Her forehead, high and very beautiful, was uncovered because she had black hair threaded with silver strands, combed back over her ears, in which hung two huge diamonds.",
+    "source": "Władysław Reymont, Ziemia obiecana",
+    "audio": null
+  },
+  {
+    "adjective_id": 576,
+    "noun_id": 25,
+    "idx": 4,
+    "sentence": "Zmieszany był jeszcze i dlatego, że spod kuniego kapturka spojrzały nań takie oczy, jakich jak życie swoje nie widział, czarne, aksamitne, a łzawe, a mieniące się, a ogniste, przy których oczy Anusi Borzobohatej zgasłyby jak świeczki przy pochodniach. Nad tymi oczami jedwabne, ciemne brwi rysowały się dwoma ___ łukami, zarumienione policzki kwitnęły jak kwiat najpiękniejszy, przez malinowe wargi, trochę otwarte, widniały ząbki jak perły, spod kapturka spływały bujne, czarne warkocze. Stał tedy nasz porucznik bez czapki i zapatrzył się jak w cudowny obraz, i tylko oczy mu się świeciły, a za serce chwytało go coś jak ręką.",
+    "answers": [
+      "delikatnymi"
+    ],
+    "case": "instrumental",
+    "number": "plural",
+    "difficulty": "C",
+    "translation": "He was still confused, also because from under his horsehair hood such eyes looked at him as he had never seen in his life: black, velvety, tearful, shifting, and fiery, before which Anusia Borzobohata's eyes would have gone out like candles before torches. Above those eyes, silky dark eyebrows were drawn in two delicate arches; her blushing cheeks bloomed like the most beautiful flower, through her slightly parted raspberry lips little teeth showed like pearls, and from under the hood flowed luxuriant black braids. And so our lieutenant stood without his cap and gazed as at a miraculous image, and only his eyes shone, and something gripped his heart as if with a hand.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "adjective_id": 577,
+    "noun_id": 25,
+    "idx": 3,
+    "sentence": "W dziedzinie badań hist. był twórcą tzw. szkoły lelewelowskiej, stawiającej sobie za cel całościową analizę procesów historycznych (w związku z tym np. w dorobku Lelewela znajdują się ciekawe materiały i opracowania z zakresu geografii czy religio- i kulturoznawstwa). W czasie powstania listopadowego Lelewel był członkiem Rządu Narodowego i zwolennikiem przeprowadzenia głębokich, ___ reform społecznych. Po upadku powstania przebywał na emigracji w Paryżu, a następnie w Brukseli, działał m.in. na rzecz zjednoczenia skłóconych polskich emigrantów.",
+    "answers": [
+      "demokratycznych"
+    ],
+    "case": "genitive",
+    "number": "plural",
+    "difficulty": "C",
+    "translation": "In the field of historical research he was the creator of the so-called Lelewel school, which set itself the goal of a comprehensive analysis of historical processes (in connection with this, Lelewel's output contains interesting materials and studies in geography, religious studies and cultural studies). During the November Uprising Lelewel was a member of the National Government and a supporter of carrying out deep, democratic social reforms. After the fall of the uprising he stayed in exile in Paris and then Brussels, working, among other things, toward the unification of the quarreling Polish émigrés.",
+    "source": "Juliusz Słowacki, Kordian",
+    "audio": null
+  },
+  {
+    "adjective_id": 578,
+    "noun_id": 32,
+    "idx": 3,
+    "sentence": "Słońce zapadło za bory i całe niebo stanęło w zorzach, aż czuby zbóż i sadów jakby się pławiły w czerwieni a złocie. Zawiewał wilgotny, pieściwy wiater, żaby jęły rechotać, odzywały się przepiórki, a granie koników roztrząsało się po polach kiej ten nieustający chrzęst ___ kłosów. Rozjeżdżali się już z odpustu, że jeno wozy turkotały, a kajś niekaj ktosik dobrze napity wyśpiewywał rozgłośnie.",
+    "answers": [
+      "dojrzałych"
+    ],
+    "case": "genitive",
+    "number": "plural",
+    "difficulty": "C",
+    "translation": "The sun had set behind the forests and the whole sky stood in glows, so that the tops of the grain and orchards seemed to bathe in red and gold. A moist, caressing wind blew, frogs began to croak, quails called, and the chirping of grasshoppers spread over the fields like the unceasing rustle of ripe ears of grain. They were already driving away from the fair, only carts rattled, and here and there someone well and truly drunk sang out loudly.",
+    "source": "Władysław Reymont, Chłopi",
+    "audio": null
+  },
+  {
+    "adjective_id": 578,
+    "noun_id": 25,
+    "idx": 4,
+    "sentence": "Nie obejmie świątynia maleńka Całego zgromadzenia: lud na trawie klęka; Patrząc we drzwi kaplicy, odkrywają głowy. Włos litewskiego ludu, biały albo płowy, Pozłacał się jako łan ___ żyta; Gdzieniegdzie kraśna główka dziewicza wykwita, Ubrana w świeże kwiaty albo w pawie oczy I wstęgi rozplecione, ozdoby warkoczy, Śród głów męskich jak w zbożu bławat i kąkole. Klęczący różnobarwny tłum okrywa pole, A na głos dzwonka, niby na wiatru powianie, Chylą się wszystkie głowy jak kłosy na łanie.",
+    "answers": [
+      "dojrzałego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "The little chapel cannot hold the whole congregation: the people kneel on the grass; looking into the chapel doors, they uncover their heads. The hair of the Lithuanian people, white or fair, was gilded like a field of ripe rye; here and there a lovely maiden's head blooms, dressed in fresh flowers or peacock feathers and unbraided ribbons, ornaments of braids, among the men's heads like cornflowers and cockle in the grain. The kneeling, multicolored crowd covers the field, and at the sound of the bell, like under a gust of wind, all the heads bow like ears of grain in the field.",
+    "source": "Adam Mickiewicz, Pan Tadeusz",
+    "audio": null
+  },
+  {
+    "adjective_id": 580,
+    "noun_id": 70,
+    "idx": 3,
+    "sentence": "Zdawało mu się tylko, bo przyszło coś, taka choćby pogarda kobiety kiedyś kochanej, takie jedno nic, które swoją potęgą niewytłumaczoną skojarzeń zbudziło w nim na nowo tak starannie pogrzebane światy. Patrzał teraz z trwogą, że jednak nie zdołał utopić całej duszy w interesach, w fabryce, w takiej ściśle ___ egzystencji, że duszę ma pełną tych mar, które się zbudziły i potężniejsze niż dawniej dopominały się o swoje prawa. Jakby pierwsza młodość się w nim zbudziła spod popiołów tego mechanicznego łódzkiego życia, młodość ze wszystkimi wierzeniami i złudzeniami.",
+    "answers": [
+      "egoistycznej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "It only seemed to him so, because something had come, even if only the contempt of a once-loved woman, such a nothing, which by its inexplicable power of associations rebuilt in him those worlds so carefully buried. He now looked with dread that he had nevertheless failed to drown his whole soul in business, in the factory, in such a strictly selfish existence, that his soul was full of those dreams that had awakened and, more powerful than before, demanded their rights. As if his first youth had awakened in him from the ashes of that mechanical Łódź life, youth with all its beliefs and illusions.",
+    "source": "Władysław Reymont, Ziemia obiecana",
+    "audio": null
+  },
+  {
+    "adjective_id": 580,
+    "noun_id": 32,
+    "idx": 4,
+    "sentence": "Wstyd było mu również tego rozmazgajenia, jakie czuł w tej chwili. Wziął się przecież w garść rozumu i zimnego handlowego rozsądku, popełniał wiele rzeczy złych umyślnie, zasklepiał się w sobie umyślnie i opancerzał serce ___ sofizmatami. Wyrzucał stale z budżetu swojego życia wszystko, co tylko nosiło ślad jakikolwiek uczucia, porywu bezwiednego, interesu ogólniejszej natury — wszystko, co mogło przeszkodzić mu do zrobienia majątku i do spokojnego nasycania się życiem.",
+    "answers": [
+      "egoistycznymi"
+    ],
+    "case": "instrumental",
+    "number": "plural",
+    "difficulty": "C",
+    "translation": "He was also ashamed of the emotional turmoil he felt at that moment. After all, he had braced himself with reason and cold commercial calculation, deliberately did many evil things, deliberately sealed himself up and armored his heart with selfish sophisms. He constantly struck from the budget of his life everything that bore any trace of feeling, of unthinking impulse, of a more general interest, everything that could hinder him from making a fortune and from peacefully sating himself with life.",
+    "source": "Władysław Reymont, Ziemia obiecana",
+    "audio": null
+  },
+  {
+    "adjective_id": 581,
+    "noun_id": 25,
+    "idx": 3,
+    "sentence": "Mnogie były powody milczenia. Myśliwi Powrócili z ostępu dosyć ___, Lecz gdy zapał ochłonął, myśląc nad obławą, Postrzegają, że wyszli z niej z niewielką sławą: Trzebaż było, ażeby jeden kaptur popi, Wyrwawszy się Bóg wie skąd, jak Filip z konopi, Przepisał wszystkich strzelców powiatu? Cóż o tym będą gadać w Oszmianie i Lidzie, Które od wieków walczą z tutejszym powiatem O pierwszeństwo w strzelectwie?",
+    "answers": [
+      "gadatliwi"
+    ],
+    "case": "nominative",
+    "number": "plural",
+    "difficulty": "C",
+    "translation": "There were many reasons for the silence. The hunters returned from the thicket quite talkative, but when the excitement cooled and they thought about the hunt, they perceived that they had come out of it with little glory: was it necessary that one monk's hood, tearing itself God knows where, like Philip from the hemp, should outdo all the county's shooters? What will they say about it in Oszmiana and Lida, which have been fighting with this county for centuries over primacy in shooting?",
+    "source": "Adam Mickiewicz, Pan Tadeusz",
+    "audio": null
+  },
+  {
+    "adjective_id": 582,
+    "noun_id": 86,
+    "idx": 3,
+    "sentence": "Oprzytomniał ją turkot młyna, obok którego przejeżdżali, i szum wody płynącej na koła i spod stawideł otwartych, bo przybór był ogromny. Rzeka z rykiem ___ spadała na dół i rozbita na białą miazgę, kłębiła się i jaśniała w rzece rozlewającej się szeroko. W domu młynarza, stojącym zaraz przy drodze, już się świeciło i przez szyby przysłonięte firankami widać było lampę stojącą na stole. — Mają lampę kiej u dobrodzieja albo i we dworze jakim… — Bo to nie bogacze?…",
+    "answers": [
+      "głuchym"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "The mill's rumble sobered him: the mill past which they were driving, and the sound of water flowing onto the wheels and from under the open sluices, for the flow was immense. The river fell down with a deafening roar and, broken into white foam, swirled and gleamed in the river spreading wide. In the miller's house, standing right by the road, a light was already burning, and through the curtained windows one could see a lamp standing on the table. They have a lamp like a gentleman's, or even in the manor house. But they are not rich, are they?",
+    "source": "Władysław Reymont, Chłopi",
+    "audio": null
+  },
+  {
+    "adjective_id": 582,
+    "noun_id": 25,
+    "idx": 4,
+    "sentence": "Bohun zamiast odpowiedzi wydobył list Skrzetuskiego i zwróciwszy się do Zagłoby, rzekł: — Czytaj. Zagłoba wziął list i począł go czytać wśród ___ milczenia. Gdy skończył, Bohun skrzyżował ręce na piersiach. — Komu tedy dziewkę dajecie? — spytał. — Bohun!",
+    "answers": [
+      "głuchego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "Bohun, instead of answering, produced Skrzetuski's letter and, turning to Zagłoba, said: Read it. Zagłoba took the letter and began to read amid the dead silence. When he finished, Bohun crossed his arms on his chest. Whom, then, will you give the girl to? he asked. Bohun!",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "adjective_id": 584,
+    "noun_id": 86,
+    "idx": 3,
+    "sentence": "Położyła ręce na oczach. Znowu myślała o jedzeniu, o ___ mleku z młodymi kartoflami, którego tego nikt tu nie znał. Gdy z tego zrezygnowała, w myśli jej zjawiła się nagle krajana, na chlebie z masłem ułożona rzodkiewka, posypana grubymi kryształkami soli.",
+    "answers": [
+      "kwaśnym"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "She put her hands over her eyes. Again she thought of food, of sour milk with young potatoes, which nobody here knew. When she gave that up, there suddenly appeared in her mind sliced radish laid on bread with butter, sprinkled with coarse crystals of salt.",
+    "source": "Zofia Nałkowska, Granica",
+    "audio": null
+  },
+  {
+    "adjective_id": 584,
+    "noun_id": 86,
+    "idx": 4,
+    "sentence": "Niesie tam pewno kilka ćwiartek kartofli dla kupy swych dzieci czekających z głodnym utęsknieniem. Niesie tam może dwa duże bochny ___, żytniego chleba, który tak diabelnie smakuje, gdy żołądek jest pusty i kiszki puste. Niesie tam może kradzione jakoweś rzeczy…",
+    "answers": [
+      "kwaśnego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "He is certainly carrying a few quarters of potatoes for the bunch of his children waiting with hungry longing. Maybe he is carrying two large loaves of sour rye bread, which tastes devilishly good when the stomach is empty and the guts are empty. Maybe he is carrying some stolen goods as well.",
+    "source": "Stefan Żeromski, Przedwiośnie",
+    "audio": null
+  },
+  {
+    "adjective_id": 585,
+    "noun_id": 32,
+    "idx": 3,
+    "sentence": "Jeszcze miała w uszach huk wiatru wśród nagich konarów grabowej alei. Jeszcze z ramion jej nie wytchnęło przenikliwe zimno jesienne i zdrętwienie pleców od zetknięcia się z ___ szorstkimi deskami ławki omszałej w czeluści czarnej altany. Jeszcze miała na ustach woń jego ust, na piersiach jego ciężar upragniony, radosny i błogi, a wewnątrz siebie, w cieśniach tajemnych ciała — płomienny, gorący, darzący cichą i tkliwą uciechą owoc potężnej jego rozkoszy.",
+    "answers": [
+      "lodowatymi"
+    ],
+    "case": "instrumental",
+    "number": "plural",
+    "difficulty": "C",
+    "translation": "She still had in her ears the howl of the wind among the bare branches of the hornbeam alley. The penetrating autumn chill still lingered in her shoulders, and the stiffness of her back from touching the icy, rough planks of the mossy bench in the dark recess of the gazebo. She still had on her lips the scent of his mouth, on her chest his desired, joyful and blissful weight, and inside her, in the secret narrow passages of her body, the fiery, hot, quietly joyful fruit of his mighty passion.",
+    "source": "Stefan Żeromski, Przedwiośnie",
+    "audio": null
+  },
+  {
+    "adjective_id": 585,
+    "noun_id": 32,
+    "idx": 4,
+    "sentence": "Po wyjściu z teatru znowu zbierano się w salonach, gdzie służba roznosiła zimne i gorące napoje, najęci artyści śpiewali, młode mężatki słuchały opowiadań porąbanego kapitana o murzyńskiej księżniczce, panny rozmawiały z poetami o powinowactwie dusz, starsi panowie wykładali inżynierom swoje poglądy na inżynierię, a damy w średnim wieku półsłówkami i spojrzeniami walczyły między sobą o podróżnika, który jadł ludzkie mięso. Potem zasiadano do kolacji, gdzie usta jadły, żołądki trawiły, a buciki rozmawiały o uczuciach ___ serc i marzeniach głów niezawrotnych. A potem — rozjeżdżano się, ażeby w śnie rzeczywistym nabrać sił do snu życia.",
+    "answers": [
+      "lodowatych"
+    ],
+    "case": "genitive",
+    "number": "plural",
+    "difficulty": "C",
+    "translation": "After leaving the theater, people gathered again in the salons, where servants carried cold and hot drinks, hired artists sang, young married women listened to the maimed captain's tales of a negro princess, misses talked with poets about the kinship of souls, older gentlemen explained their views on engineering to engineers, and middle-aged ladies fought each other with half-words and glances over the traveler who was said to eat human flesh. Then they sat down to supper, where mouths ate, stomachs digested, and little boots chatted about the feelings of icy hearts and the dreams of heads that never return. And then they dispersed, to gather strength for the sleep of life in the real snow.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "adjective_id": 587,
+    "noun_id": 25,
+    "idx": 3,
+    "sentence": "Tymczasem w Prochorówce uderzyła w niego jak piorun wieść o klęsce korsuńskiej. Już po drodze do Zołotonoszy po wsiach i chutorach chodziły słuchy o wielkiej bitwie, nawet o zwycięstwie Chmiela, ale pan Zagłoba nie dawał im wiary, wiedział bowiem z doświadczenia, że między ludem wieść każda rośnie i rośnie do ___ rozmiarów i że zwłaszcza o przewagach kozackich lud ten chętnie cuda sobie opowiada. Ale w Prochorówce trudno było już dłużej wątpić.",
+    "answers": [
+      "niebywałych"
+    ],
+    "case": "genitive",
+    "number": "plural",
+    "difficulty": "C",
+    "translation": "Meanwhile in Prochorówka the news of the Korsun defeat struck him like a thunderbolt. Already on the way to Zołotonosza, rumors of a great battle circulated through the villages and hamlets, even of Khmelnytsky's victory, but Mr. Zagłoba did not believe them, knowing from experience that among the common people every rumor grows and grows to unprecedented size, and that especially about Cossack superiority these people gladly tell each other marvels. But in Prochorówka it was hard to doubt any longer.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "adjective_id": 587,
+    "noun_id": 70,
+    "idx": 4,
+    "sentence": "A on leżał wyprężony, z czerwonymi, wysadzonymi z orbit oczami w sinej i pokrzywionej twarzy i z szeroko otworzonymi szczękami, z tym ostatnim, śmiertelnym krzykiem — posępny jak te czworoboki towarów, bezwładny, jak te miliony, wśród których skonał, tylko ten wstrząsający, skamieniały na ustach krzyk istności zdławionej zdawał się huczeć w mrocznej sali, pod żelaznym sufitem, w wąskich uliczkach, wskroś gór towaru, wskroś murów przenikał i łączył się z potężną falą życia, jakim wrzało miasto i huczały fabryki. XVI Dwa wypadki zaalarmowały Łódź, śmierć Bucholca i podskoczenie cen bawełny do ___ przedtem ceny. Ta wiadomość rozlała się lotem błyskawicy po Łodzi, wywołując głębokie wrażenie.",
+    "answers": [
+      "niebywałej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "And he lay stretched out, with red eyes bulging from their sockets in his bluish face stung by nettle rash and with his jaws opened wide, with that last, mortal scream: gloomy like those blocks of goods, lifeless like the millions among whom he perished; only that shattering scream, petrified on his lips, of a stifled life seemed to thunder in the dark hall, under the iron ceiling, in the narrow streets, through the mountains of goods, through the walls, merging with the mighty wave of life that boiled in the city and hummed in the factories. XVI Two events alarmed Łódź: the death of Bucholec and the jump of cotton prices to a level unprecedented until then. This news spread through Łódź like lightning, causing deep excitement.",
+    "source": "Władysław Reymont, Ziemia obiecana",
+    "audio": null
+  },
+  {
+    "adjective_id": 590,
+    "noun_id": 70,
+    "idx": 3,
+    "sentence": "Wiedział jednak, że i w niej istnieje już niepokój. Kiedyś, gdy wracali z wizyty u Czechlińskich, miała do niego pretensję, dosyć zresztą ___. Ty jesteś inny ze mną i inny między ludźmi” — powiedziała.",
+    "answers": [
+      "niejasną"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "He knew, however, that unrest existed in her as well. Once, when they were returning from a visit to the Czechlińskis, she had a complaint against him, a rather vague one. You are different with me and different among people, she said.",
+    "source": "Zofia Nałkowska, Granica",
+    "audio": null
+  },
+  {
+    "adjective_id": 590,
+    "noun_id": 70,
+    "idx": 4,
+    "sentence": "Zenon pochmurniał i nic nie odpowiadał. Nie chciał już dociekać tej sprawy tak ___, tak niepokojącej. Bez zgody na to, korzystał jednak z jej dobrych stron.",
+    "answers": [
+      "niejasnej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "Zenon grew gloomy and answered nothing. He no longer wanted to investigate the matter, so unclear and so disturbing. Without consenting to it, however, he made use of its good sides.",
+    "source": "Zofia Nałkowska, Granica",
+    "audio": null
+  },
+  {
+    "adjective_id": 593,
+    "noun_id": 25,
+    "idx": 3,
+    "sentence": "Suzin był to niski olbrzym, z potężną głową, potężnymi plecami i jeszcze potężniejszymi rękoma; robił wrażenie ogniotrwałej szafy odzianej w surdut źle skrojony z bardzo cienkiego sukna. Z całej jego figury przeglądała niezmierna siła, a z czerwonej twarzy o ___ rysach tryskało prawie kompromitujące zdrowie. Nosił długie konopiaste włosy, już gęsto przyprószone siwizną, podcięte przy kołnierzu i rozdzielone nad czołem, tudzież wielką brodę, również konopiastą w białe pasy.",
+    "answers": [
+      "nieregularnych"
+    ],
+    "case": "locative",
+    "number": "plural",
+    "difficulty": "C",
+    "translation": "Suzin was a short giant, with a mighty head, mighty shoulders and even mightier arms; he gave the impression of a fireproof wardrobe dressed in a badly cut frock coat of very thin cloth. From his whole figure immense strength looked out, and from his red face with irregular features almost compromising health gushed. He wore long hemp-colored hair, already thickly sprinkled with grey, cut at the collar and parted in the middle of the forehead, as well as a large beard, likewise hemp-colored with white streaks.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "adjective_id": 594,
+    "noun_id": 25,
+    "idx": 3,
+    "sentence": "Przecież, wynalazł drzwi dwoje; Sam je własnym nakładem naprawił i wstawił, I drzwi tych odmykaniem codziennie się bawił. W jednej z izb pustych, obrał mieszkanie dla siebie; Mogąc żyć u Hrabiego na łaskawym chlebie, Nie chciał, bo wszędzie tęsknił i czuł się ___, Jeżeli nie oddychał powietrzem zamkowym. Skoro ujrzał Hrabiego, czapkę z głowy schwycił, I krewnego swych panów ukłonem zaszczycił, Chyląc łysinę wielką, świecącą z daleka, I naciętą od licznych kordów jak nasieka; Gładził ją ręką, podszedł, i jeszcze raz nisko Skłoniwszy się, rzekł smutnie: «Mopanku, panisko, Daruj mnie, że tak mówię, jaśnie grafie panie, To jest mój zwyczaj, nie zaś nieuszanowanie: »mopanku« powiadali wszyscy Horeszkowie, Ostatni Stolnik, pan mój, miał takie przysłowie…",
+    "answers": [
+      "niezdrowym"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "After all, he had invented a double door; he repaired and installed it at his own expense, and amused himself daily with unlocking it. In one of the empty rooms he set up a dwelling for himself; although he could live at the Count's on gracious bread, he did not want to, because everywhere he yearned and felt unwell whenever he did not breathe the castle air. As soon as he saw the Count, he snatched the cap from his head and honored his lords' kinsman with a bow, bending his great bald pate, shining from afar and scored by numerous cords like a chop; he smoothed it with his hand, approached, and bowing low once more, said sadly: My lord, my young master, forgive me for speaking thus, my illustrious count, it is my custom, not disrespect; my lord, all the Horeszkos used to say, the last Stolnik, my lord, had such a saying.",
+    "source": "Adam Mickiewicz, Pan Tadeusz",
+    "audio": null
+  },
+  {
+    "adjective_id": 595,
+    "noun_id": 32,
+    "idx": 3,
+    "sentence": "Wydał mu się śmiesznym, w palcie na kształt najzwyklejszego worka, z majtkami jasnymi, ostentacyjnie zawiniętymi z ćwierć łokcia nad lakierkami i cylindrem na tyle głowy, i z tą ruchliwą niesłychanie twarzą, podobną do mopsika. Trotuary były literalnie zapchane robotnikami, biegnącymi z pośpiechem do fabryk na głos tych ___ świstawek, które przedzierały powietrze; niektórzy biegnąc, dojadali jeszcze obiadu. Stukot drewnianych podeszew zapełnił całą ulicę klekotem, który się rozpraszał razem z tą falą zakopconych, czarnych, wynędzniałych i obdartych robotników, po bramach i bocznych uliczkach.",
+    "answers": [
+      "niezliczonych"
+    ],
+    "case": "genitive",
+    "number": "plural",
+    "difficulty": "C",
+    "translation": "He seemed funny to him, in a coat shaped like the most ordinary sack, with light breeches ostentatiously rolled up a quarter of an ell above the patent-leather boots and a top hat on the back of his head, and with that extremely lively face resembling a pug dog. The sidewalks were literally packed with workers rushing to the factories at the sound of those countless whistles piercing the air; some were still finishing their dinner as they ran. The clatter of wooden soles filled the whole street with a din that dispersed together with the wave of soot-covered, black, emaciated and ragged workers, through the gates and side streets.",
+    "source": "Władysław Reymont, Ziemia obiecana",
+    "audio": null
+  },
+  {
+    "adjective_id": 595,
+    "noun_id": 86,
+    "idx": 4,
+    "sentence": "Nie zważał na kurz, na słońce, które zalewało wszystkich coraz mocniejszym żarem, na zmęczenie nawet, tylko od świtu razem z robotnikami był już na robocie i razem z nimi schodził o zmroku. Podbudzał go jeszcze do tej pracy Maks, który z wielką przyjemnością pracował przy ustawianiu maszyn z robotnikami i razem z nimi szedł wieczorem do knajpy, wypijał ___ ilości piwa, sypiał tylko parę godzin i rzucił w kąt wszystkie swoje leniwe przyzwyczajenia. Od przyjazdu ze wsi stosunki pomiędzy nimi ochłodły nieco z powodu fabryki, która ich absorbowała zupełnie i z powodu tego odezwania się Borowieckiego, gdy wyjeżdżali z Kurowa.",
+    "answers": [
+      "niezliczone"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "He paid no attention to the dust, to the sun that poured an ever stronger heat on everyone, not even to fatigue; from dawn he was already at work together with the workers, and together with them he left at dusk. Maks encouraged him in this work, who took great pleasure in working with the workers to set up the machines and went with them to the pub in the evening, drank uncountable amounts of beer, slept only a couple of hours, and threw all his lazy habits into a corner. Since the arrival from the village, relations between them had cooled somewhat because of the factory, which absorbed them completely, and because of Borowiecki's parting words when they were leaving Kurov.",
+    "source": "Władysław Reymont, Ziemia obiecana",
+    "audio": null
+  },
+  {
+    "adjective_id": 597,
+    "noun_id": 32,
+    "idx": 3,
+    "sentence": "Stary bondar ściskał z radości kowalichę, parobcy przychodzili do bondarowej i podejmowali ją pod nogi, a niewiasty sławiły ją, że tak ustrzegła córeczki jako oka w głowie, jak hołubki i lilii, po czym puścił się z nią w tany pan Zagłoba. Poczęli więc dreptać naprzeciw siebie, a on w ręce klaskał i w prysiudach przysiadał, i tak podskakiwał, i tak podkowami bił w podłogę, że aż drzazgi z desek leciały i pot ___ spływał mu z czoła. Poszli ich śladem inni: kto mógł — w izbie, kto nie mógł — na podwórcu, mołodycie z mołojcami i z żołnierzami.",
+    "answers": [
+      "obfity"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "The old cooper squeezed the blacksmith's hand with joy, the farmhands came to the cooper's wife and lifted her by the legs, and the women praised her for guarding her daughter as the apple of her eye, like lilies, after which Mr. Zagłoba danced with her. So they began to tread toward each other, and he clapped his hands and squatted in kicks, hopped about and struck the floor with his heels so that splinters flew from the boards and abundant sweat streamed from his forehead. Others followed their lead: whoever could, in the room; whoever could not, in the courtyard; the young fellow with the lackeys and the soldiers.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "adjective_id": 597,
+    "noun_id": 32,
+    "idx": 4,
+    "sentence": "Przed tymi drzwiami pod daszkiem podjazdowym stała sławna kareta, lśniąca z wierzchu i bielejąca wewnątrz od atłasu, zwana w okolicy „karetą miłosną” Kościenieckiego dla żony. Deszcz nieco nacichł, lecz mżył wciąż jeszcze siecią ___ i gęstych kropelek. Pani Laura otworzyła sama drzwiczki karety i jak ptak wionęła do bielejącego wnętrza.",
+    "answers": [
+      "obfitych"
+    ],
+    "case": "genitive",
+    "number": "plural",
+    "difficulty": "C",
+    "translation": "In front of these doors, under the porte-cochère, stood the famous carriage, gleaming outside and white inside from the satin, called in the area the carriage of love of Kościeniecki's wife. The rain had somewhat subsided but still drizzled in a web of plentiful, dense droplets. Mrs. Laura opened the carriage doors herself and fluttered into the whitening interior like a bird.",
+    "source": "Stefan Żeromski, Przedwiośnie",
+    "audio": null
+  },
+  {
+    "adjective_id": 598,
+    "noun_id": 86,
+    "idx": 3,
+    "sentence": "Umiał orientować się w nawale faktów przytoczonych przez młokosa, umiał wyczuć naturę jego uniesień oraz siłę rzeczywistą zwątpień i rozczarowań. W te właśnie miejsca, w te ___ okolice umiał we właściwej chwili pchnąć długim puginałem szyderstwa i zjadliwej drwiny. Baryka znalazł się pod urokiem i niepostrzeżenie, z wolna przechodził pod władzę duchową Lulka.",
+    "answers": [
+      "obolałe"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "He knew how to orient himself in the avalanche of facts presented by the youngster, knew how to sense the nature of his enthusiasms and the real strength of his doubts and disappointments. It was precisely into those sore spots that he knew how, at the right moment, to thrust the long dagger of mockery and biting derision. Baryka, under Lulek's spell and imperceptibly, gradually passed under his spiritual authority.",
+    "source": "Stefan Żeromski, Przedwiośnie",
+    "audio": null
+  },
+  {
+    "adjective_id": 600,
+    "noun_id": 32,
+    "idx": 3,
+    "sentence": "Byłem sam na ogromnej smudze wody, w której odbijały się nikłe gwiazdy. Wówczas przyszło mi na myśl, że tak daleko jestem od domu, że dziś ___ między mną i wami łącznikiem są tylko te gwiazdy, że w tej chwili u was może nikt nie patrzy na nie, nikt o mnie nie pamięta, nikt!... Uczułem jakby wewnętrzne rozdarcie i wtedy dopiero przekonałem się, jak głęboką mam ranę w duszy. — Prawda, że nigdy nie interesowały mnie gwiazdy — szepnął pan Ignacy. — Od tego dnia uległem dziwnej chorobie — mówił Wokulski. — Dopóki rozpisywałem listy, robiłem rachunki, odbierałem towary, rozsyłałem moich ajentów, dopókim bodaj dźwigał i wyładowywał zepsute wozy albo czuwał nad skradającym się grabieżcą, miałem względny spokój.",
+    "answers": [
+      "ostatnim"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "I was alone on a vast expanse of water in which faint stars were reflected. Then it occurred to me that I was so far from home that today the last link between me and you are only these stars, that at this moment perhaps no one on your side is looking at them, no one remembers me, no one! I felt an inner tearing, and only then did I realize how deep a wound I had in my soul. It is true that the stars never interested me, whispered Mr. Ignacy. From that day I fell prey to a strange illness, said Wokulski. As long as I was writing letters, doing accounts, receiving goods, sending out my agents, as long as I carried and unloaded broken carts or kept watch over a prowling thief, I had relative peace.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "adjective_id": 600,
+    "noun_id": 70,
+    "idx": 4,
+    "sentence": "Kucharki i służba klęcząca w mroku pokoju wybuchnęli głośnym płaczem. — Mamo! — jęknął raz jeszcze Maks i duszę tak mu skręciła żałość, że wybuchnął płaczem. Chora jakby oprzytomniała, odwróciła głowę i utkwiła szklany wzrok w jego twarzy, gromnica wypadła jej z ręki, a ona stygnącą dłonią ujęła rękę syna i trzymała, uśmiech jakby radości ___ przewinął się po sinych wargach, poruszyła nimi, ale żaden dźwięk się nie wydobył prócz chrapliwego, rzężącego oddechu. Uśmiech stygnął jej na ustach, odwróciła twarz do okna i została tak zapatrzoną martwiejącymi oczami w mroki wieczoru, w ostatnie odpryski zórz, co jak kawały miedzi pływały po szarości nieba i gasły z wolna.",
+    "answers": [
+      "ostatniej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "The cooks and the servants kneeling in the dark of the room burst into loud weeping. Mama! Maks groaned once more, and grief twisted his soul so that he burst into tears. The sick woman seemed to come to her senses, turned her head and fixed a glassy gaze on his face; the candle tongs fell from her hand, and she took her son's hand in her cooling palm and held it; a smile, as if of joy, a last smile passed over her blue lips, she moved them, but no sound came out except a hoarse, rattling breath. The smile froze on her lips, she turned her face to the window and remained gazing with dying eyes into the dusk of evening, into the last reflections of the aurora, which, like pieces of copper, floated on the grey of the sky and slowly faded.",
+    "source": "Władysław Reymont, Ziemia obiecana",
+    "audio": null
+  },
+  {
+    "adjective_id": 601,
+    "noun_id": 86,
+    "idx": 3,
+    "sentence": "Knoll mówił panu o wszystkim? — O bankructwach ostatnich. — Tak, tak… Wyjechał za ___ interesem i właśnie proszę pana o zastąpienie go na cały czas nieobecności. Morrys zastąpi pana w drukarni. — Dobrze, a co do Morrysa, to bardzo zdolny człowiek. — I głupi.",
+    "answers": [
+      "pilnym"
+    ],
+    "case": "instrumental",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "Did Knoll tell you everything? About the final bankruptcies. Yes, yes. He left on urgent business, and that is why I ask you to replace him for the whole time of his absence. Morrys will replace you in the printing house. All right, and as for Morrys, he is a very capable man. And foolish.",
+    "source": "Władysław Reymont, Ziemia obiecana",
+    "audio": null
+  },
+  {
+    "adjective_id": 601,
+    "noun_id": 25,
+    "idx": 4,
+    "sentence": "Widzieli, że długo z nią na drodze o czymś rozprawiał. Naród zaś babski, ugwarzywszy się ździebko i naużalawszy nad pokrzywdzoną, jął się rozchodzić dość śpiesznie, przypominając sobie z nagła o śniadaniach i ___ robotach. Przy rumowisku ostała jeno sama rodzina i właśnie medytowali, jak by tu co niebądź wydobyć z zawalonej izby, gdy powróciła zadyszana Sikorzyna. — A to do mnie się przenieście, na drugą stronę, kaj Rocho dzieci nauczał…",
+    "answers": [
+      "pilnych"
+    ],
+    "case": "genitive",
+    "number": "plural",
+    "difficulty": "C",
+    "translation": "They saw that he had been talking with her on the road about something for a long time. The womenfolk, having chattered a bit and complained over the injured woman, began to disperse rather quickly, suddenly remembering their breakfasts and urgent chores. At the commotion only the family remained, and they were just deliberating how to get something out of the collapsed room, when the breathless Sikorzyna returned. Just move over to my place, to the other side, where Roch taught the children.",
+    "source": "Władysław Reymont, Chłopi",
+    "audio": null
+  },
+  {
+    "adjective_id": 602,
+    "noun_id": 25,
+    "idx": 3,
+    "sentence": "Noce szczególniej były nieznośne dla niezmiernej ilości robactwa i zbyt silnego zapachu żywicy, którą z powodu upałów drzewa roniły obficiej niż zwykle. Wleczono się tak cztery dni, na koniec ___ upał stał się nadnaturalny. Gdy przyszła noc, konie zaczęły chrapać, a bydło ryczeć żałośnie, jakoby przewidując jakieś niebezpieczeństwo, którego ludzie nie mogli się jeszcze domyślić. — Krew wietrzą! — mówiono z taboru między tłumami uciekających rodzin szlacheckich. — Kozacy gonią nas!",
+    "answers": [
+      "piątego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "The nights were especially unbearable because of the immense number of vermin and the too-strong smell of resin, which the trees shed more abundantly than usual because of the heat. They dragged on like this for four days; on the fifth day the heat became supernatural. When night came, the horses began to snort and the cattle to low mournfully, as if foreseeing some danger that people could not yet guess. They smell blood! it was said in the camp among the crowds of fleeing noble families. The Cossacks are chasing us!",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "adjective_id": 602,
+    "noun_id": 32,
+    "idx": 4,
+    "sentence": "Ale Płut, Tadeusza widząc przed swym frontem, Naradzał się po cichu z gifrejterem Gontem, Który w rocie uchodził za pierwszego strzelca. «Gonto — rzekł Major — widzisz ty tego wisielca? Jeśli mu wsadzisz kulę, tam pod ___ żebrem, To dostaniesz ode mnie cztery ruble srebrem». Gont odwodzi karabin, do zamka się chyli, Wierni go towarzysze płaszczami okryli; Mierzy, nie w żebro, ale w głowę Tadeusza: Strzelił i trafił… blisko, w środek kapelusza.",
+    "answers": [
+      "piątym"
+    ],
+    "case": "instrumental",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "But Pluto, seeing Tadeusz before his front, consulted in a whisper with Gont, the corporal, who was considered the first marksman in the company. Gont, said the Major, do you see that gallows? If you put a bullet in him there under the fifth rib, you will get four silver rubles from me. Gont drew back the carbine, bent to the lock; his faithful comrades covered him with their coats; he aimed not at the rib but at Tadeusz's head: he fired and hit, close, right in the middle of his hat.",
+    "source": "Adam Mickiewicz, Pan Tadeusz",
+    "audio": null
+  },
+  {
+    "adjective_id": 605,
+    "noun_id": 70,
+    "idx": 3,
+    "sentence": "Trzy rzeczy mnie upewniają: pierwsza, iż lubo od wieków wojsko Dnieprowe sławy i wolności swoich przestrzega, ale wiary swojej zawsze królom, panom i Rzplitej dotrzymywa. Druga, że naród ruski nasz w wierze swej ___ tak stateczny, że woli każdy z nas zdrowie swoje pokładać niźli tę wiarę czymkolwiek naruszyć. Trzecia, że lubo różne bywają (jako i teraz się stało, żal się Boże) wnętrzne krwie rozlania, przecie jednak ojczyzna nam wszystkim jest jedna, w której się rodzimy, wolności naszych zażywamy, i nie masz prawie we wszystkim świecie inszego państwa i drugiego podobnego ojczyźnie naszej w prawach i swobodach.",
+    "answers": [
+      "prawowiernej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "Three things assure me: first, that although the Dnieper army has for centuries guarded the glory and freedom of its own, it has always kept faith with kings, lords and the Commonwealth. Second, that our Ruthenian nation is so steadfast in its Orthodox faith that each of us would rather lay down his life than violate that faith in any way. Third, that although internal blood has sometimes been spilled, as has now happened, God forbid, our fatherland is still one for us all, in which we are born and in which we enjoy our freedoms, and there is hardly another state in the whole world like our fatherland in rights and liberties.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "adjective_id": 611,
+    "noun_id": 70,
+    "idx": 3,
+    "sentence": "Matkę do trumny się kładło, siostry i rodzinę całą; ksiądz pokropił i poświęcił, grabarze gruz przywalili; epigonów co zostało, na stypie się weselili wesołością, co przeklina; w pijaństwie duszę zabili, a nie mogli zabić serca. Zostało serce, co woła, spłakane u bram kościoła, skrwawione u wrót świątyni i jeszcze w męce okrutnej, w czułej litości ___ samo siebie wini. Czarodziejska dłoń ogrodła nasze pola.",
+    "answers": [
+      "rozrzutnej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "The mother was laid in the coffin, the whole family of sisters and kin; the priest sprinkled and blessed, the gravediggers heaped the rubble; the epigones who remained feasted at the funeral with a joy that curses; they killed the soul in drunkenness, but could not kill the heart. The heart remained, which calls out, wept at the church gates, bloodied at the temple doors, and still, in cruel torment, in tender pity, the extravagant one blames itself. A magical hand enclosed our fields.",
+    "source": "Stanisław Wyspiański, Wesele",
+    "audio": null
+  },
+  {
+    "adjective_id": 614,
+    "noun_id": 32,
+    "idx": 3,
+    "sentence": "Poznała po tej obawie, że w głębi duszy marzy sobie, iż to Zenon ich oczaruje. Dla Elżbiety było zaproszenie na raut, który miał odbyć się tegoż wieczoru z powodu jakiegoś ___ zjazdu. Matka zapytała Zenona, czy nie wybrałby się z nimi.",
+    "answers": [
+      "sportowego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "She recognized from this fear that deep in her soul she dreams that Zenon will enchant them. For Elżbieta there was an invitation to a raout that was to take place that very evening on the occasion of some sporting meet. The mother asked Zenon whether he would go with them.",
+    "source": "Zofia Nałkowska, Granica",
+    "audio": null
+  },
+  {
+    "adjective_id": 614,
+    "noun_id": 32,
+    "idx": 4,
+    "sentence": "Nie wyglądał na młodego panicza, który wrócił pod dach rodzinny ze stolicy uciech i wykwintu. Jego garnitur „___” odznaczał się proletariackim egzotyzmem, pochmurną twarz golił rzadko, a włosy, których kolor ciemnozłoty podobał się kiedyś „zmysłowo” Elżbiecie Bieckiej, także domagały się ostrzyżenia. Pani Żanci nie raziły dziwactwa jedynaka, nazywało się to, że „Zenio ma zawsze swoje chimery”.",
+    "answers": [
+      "sportowy"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "He did not look like a young dandy who had returned to the family roof from the capital of pleasures and elegance. His sporty suit stood out with proletarian exoticism; he rarely shaved his gloomy face, and his hair, whose dark-golden color had once pleased Elżbieta Biecka sensually, also demanded a trimming. Mrs. Żancia was not bothered by the only son's oddities; it was said that Zenio always has his whims.",
+    "source": "Zofia Nałkowska, Granica",
+    "audio": null
+  },
+  {
+    "adjective_id": 615,
+    "noun_id": 32,
+    "idx": 3,
+    "sentence": "Jest w nim i krąży całą swą istotą wewnątrz tamtego niczym jakowaś planeta ciemna dokoła świetlistego słońca. Na wyprawie wojennej, w obcowaniu z osobami wysoko postawionymi Jędrek nauczył się używania wyrazów ozdobnych, paradnych, niejako krasomówczych i wysoko ___. Mówił, wciąż wtykając tu i tam, a nie zawsze we właściwe miejsce — „ewentualnie”, „naturalnie”, „faktycznie”, „względnie” — a zwłaszcza „absolutnie”.",
+    "answers": [
+      "stylowych"
+    ],
+    "case": "genitive",
+    "number": "plural",
+    "difficulty": "C",
+    "translation": "There is in him, and circulating through his whole being inside that nothing, like some dark planet around a luminous sun. On the war expedition, in the company of high-placed persons, Jędrek learned to use ornate, ceremonious, quasi-rhetorical and highly stylish words. He said, constantly inserting here and there, and not always in the right place, possibly, naturally, actually, relatively, and especially absolutely.",
+    "source": "Stefan Żeromski, Przedwiośnie",
+    "audio": null
+  },
+  {
+    "adjective_id": 618,
+    "noun_id": 70,
+    "idx": 3,
+    "sentence": "Chciała go widzieć i mówić z nim, bo na dnie jej dumnego serca, pod rumowiskami cierpień i zawodów, tlił się ostatni płomyk nadziei, że on ją kocha jeszcze, że tylko jakieś niewytłumaczone przyczyny rozdzieliły ich chwilowo, po których wyjaśnieniu i usunięciu… A teraz wracała jak grób, w którym ostatnie ślady życia zgniły i rozpadły się w strzępy pokryte wielką, martwą cichością nocy ___. Borowiecki poszedł pomiędzy ludzi do bufetu, aby się orzeźwić, bo połknął jej słowa ostatnie, jak wilk połykając zamrożoną w tłuszczu sprężynę, która teraz rozprężała się z wolna i darła mu wnętrzności ostrym, przenikliwym bólem.",
+    "answers": [
+      "wiecznej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "She wanted to see him and speak with him, because at the bottom of her proud heart, under the rubble of suffering and disappointments, the last flicker of hope still smoldered that he still loved her, that only some inexplicable reasons had temporarily parted them, which, once explained and removed... And now she returned like a grave in which the last traces of life had rotted and disintegrated into shreds covered with the great dead silence of the eternal night. Borowiecki went among the people to the buffet to refresh himself, for he had swallowed her last words like a wolf swallowing a spring frozen in fat, which now slowly uncoiled and tore his insides with sharp, piercing pain.",
+    "source": "Władysław Reymont, Ziemia obiecana",
+    "audio": null
+  },
+  {
+    "adjective_id": 618,
+    "noun_id": 70,
+    "idx": 4,
+    "sentence": "Znowu nie mogła być sama. Życie Elżbiety od razu obstąpiło ją zewsząd, z mnóstwem twarzy ludzkich i spraw, z ___ niemożliwością zgody. Gieraccy, Chąśbowie, Gołąbscy, cały ten dom tętniący i huczący, którego Elżbieta wobec niej była rzeczniczką.",
+    "answers": [
+      "wieczną"
+    ],
+    "case": "instrumental",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "Again she could not be alone. Elżbieta's life immediately surrounded her from all sides, with a multitude of human faces and matters, with the eternal impossibility of agreement. The Gieraccy, the Chąśbowie, the Gołąbscy, this whole house throbbing and humming, of which Elżbieta was the spokeswoman in her regard.",
+    "source": "Zofia Nałkowska, Granica",
+    "audio": null
+  },
+  {
+    "adjective_id": 619,
+    "noun_id": 32,
+    "idx": 3,
+    "sentence": "Ale w nocy parę razy płakała. Żal jej było tego nadzwyczajnego parweniusza, tego ___ niewolnika, który swoje zbrodnie względem niej odpokutował śmiercią dla niej. Zasnęła dopiero o siódmej rano i spała jak drewno do południa.",
+    "answers": [
+      "wiernego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "But at night she wept a couple of times. She was sorry for that extraordinary parvenu, that loyal slave who had atoned for his crimes against her by dying for her. She only fell asleep at seven in the morning and slept like a log until noon.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "adjective_id": 619,
+    "noun_id": 32,
+    "idx": 4,
+    "sentence": "Bóg jeden wie, co się w nim dzieje. — I doświadcza go też ciężko. Czuwajże wasze nad nim, bo widzę, żeś mu ___ przyjacielem. Pan Wołodyjowski skłonił się nisko i wyszedł, bo w tej chwili wszedł do księcia wojewoda kijowski z panem starostą stobnickim, z panem Denhofem, starostą sokalskim, i z kilku innymi dygnitarzami wojskowymi. — I cóż? — spytał go Skrzetuski. — Jadę z tobą, jeno wpierw muszę pójść do swojej chorągwi, bo mam kilku ludzi gdzieś wysłać. — Chodźmy razem.",
+    "answers": [
+      "wiernym"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "God alone knows what is happening in him. And He also tests him heavily. Watch over him, for I see that you have been a loyal friend to him. Mr. Wołodyjowski bowed low and left, because at that moment the Kyiv voivode entered with the Stobnica starosta, with Mr. Denhof, the Sokal starosta, and with several other military dignitaries. Well? Skrzetuski asked him. I am going with you, but first I must go to my banner company, because I have to send some men somewhere. Let us go together.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "adjective_id": 620,
+    "noun_id": 25,
+    "idx": 3,
+    "sentence": "Wrzask gęsi podniósł się przed oknami, wpadł zadyszany Witek. — Że to nawet gęsiorom spokoju nie dajesz! — Szczypać me chciały, tom się ino obraniał! Rzucił na skrzynię cały pęk, ___ jeszcze od rosy, złotakowych rózeg osypanych baźkami. Józka jęła je układać, zwięzując czerwoną wełną. — Bociek to kujnął cię w czoło? — spytała go po cichu. — Juści, że nie kto drugi, nie wydaj me ino… — Obejrzał się na gospodynię, wybierającą ze skrzyni świąteczne szmaty. — A to ci powiem, jak było…",
+    "answers": [
+      "wilgotnych"
+    ],
+    "case": "genitive",
+    "number": "plural",
+    "difficulty": "C",
+    "translation": "The screech of geese rose before the windows; Witek burst in breathless. You will not even give the geese any peace! They wanted to peck me, so I just defended myself! He threw a whole bunch onto the chest, still damp from the dew, of golden goslings covered with warts. Józka began arranging them, tying them with red wool. Did the bociek really peck you on the forehead? she asked him quietly. Surely it was no one else, do not betray me... He looked around at the housewife choosing festive rags from the chest. And I will tell you how it was.",
+    "source": "Władysław Reymont, Chłopi",
+    "audio": null
+  },
+  {
+    "adjective_id": 620,
+    "noun_id": 25,
+    "idx": 4,
+    "sentence": "Mostek z okrąglaków nad tymi pogródkami ułatwiał przejście z drogi wjazdowej na groblę zarosłą wysoką trawą. Skoro panna Karolina i Cezary minęli ten mostek, uderzył ich powonienie zapach zwiędłej olszyny i zapach wodnych ziół rosnących poza groblą w ___ wądołach. Stanęli na najwyższym miejscu grobli i przypatrywali się stawowi.",
+    "answers": [
+      "wilgotnych"
+    ],
+    "case": "locative",
+    "number": "plural",
+    "difficulty": "C",
+    "translation": "The little bridge of logs over these little gardens made it easier to cross from the entrance road onto the burial mound overgrown with tall grass. As soon as Miss Karolina and Cezary crossed this bridge, they were struck by the scent of withered alder and the smell of water herbs growing beyond the mound in the damp gullies. They stood at the highest point of the embankment and looked at the pond.",
+    "source": "Stefan Żeromski, Przedwiośnie",
+    "audio": null
+  },
+  {
+    "adjective_id": 621,
+    "noun_id": 25,
+    "idx": 3,
+    "sentence": "Wnętrza domów, podwórza są odarte nie tylko z olejnej czy klejowej powłoki, lecz obłupione z tynku, który kawałami i płatami poodpadał. Świeci nagi, ceglany mur, lecz i on jest oślizgły od brudu, pełen wyrw, plam, zmaz, zacieków i ___ zapaprań, które nikogo z mieszkańców nie rażą. Jakże potworne są tam kloaki, śmietniki, ścieki, zlewy, rynsztoki i same bruki!",
+    "answers": [
+      "wstrętnych"
+    ],
+    "case": "genitive",
+    "number": "plural",
+    "difficulty": "C",
+    "translation": "The interiors of the houses and the courtyards are stripped not only of the oil or glue coating but peeled of plaster, which fell off in pieces and patches. The naked brick wall gleams, but it too is slimy with dirt, full of gaps, stains, smears, streaks and foul blotches, which bother none of the residents. How monstrous the cesspools, garbage heaps, sewage, drains, gutters and the very cobblestones are there!",
+    "source": "Stefan Żeromski, Przedwiośnie",
+    "audio": null
+  },
+  {
+    "adjective_id": 621,
+    "noun_id": 70,
+    "idx": 4,
+    "sentence": "Od wielu już dni spełniał pod przymusem obowiązek karawaniarza i grabarza. Przywykł do tego zajęcia, przyzwyczaił się nawet do ___ woni rozłożonych trupów. Nastawiał nozdrza pod wiatr lecący z wolnych górskich pustyń i obojętnie spełniał swe obowiązki, myśląc o rzeczach i sprawach weselszych od widoku, który wciąż miał przed oczyma.",
+    "answers": [
+      "wstrętnej"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "For many days now he had been performing under compulsion the duties of caravan driver and gravedigger. He had grown accustomed to this occupation, had even grown used to the disgusting stench of decaying corpses. He turned his nostrils into the wind blowing from the free mountain deserts and indifferently performed his duties, thinking of things and matters more cheerful than the sight that was constantly before his eyes.",
+    "source": "Stefan Żeromski, Przedwiośnie",
+    "audio": null
+  },
+  {
+    "adjective_id": 622,
+    "noun_id": 86,
+    "idx": 3,
+    "sentence": "Tylko głupiec chce pieniędzy i dla zrobienia milionów poświęca wszystko, życie i miłość, i prawdę, i filozofię, i wszystkie skarby człowieczeństwa, a gdy się już tak nasyci, że może pluć milionami, cóż wtedy? Zdycha na materacu ___ tytułami własności. Wielka pociecha, zupełnie tej samej wartości, jak gdyby zdychał na gołej ziemi.",
+    "answers": [
+      "wypchanym"
+    ],
+    "case": "locative",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "Only a fool wants money and sacrifices everything for making millions: life and love, and truth, and philosophy, and all the treasures of humanity; and when he has sated himself so much that he can spit out millions, what then? He dies on a mattress stuffed with deeds of ownership. A great comfort, of exactly the same value as if he died on bare ground.",
+    "source": "Władysław Reymont, Ziemia obiecana",
+    "audio": null
+  },
+  {
+    "adjective_id": 622,
+    "noun_id": 32,
+    "idx": 4,
+    "sentence": "Spojrzałem na sklep — prawie taki jak na Podwalu; na drzwiach blaszany pałasz i bęben (może ten sam, który widziałem w dzieciństwie!) — w oknie talerze, koń i skaczący kozak... Ktoś uchylił drzwi i zobaczyłem w głębi zawieszone u sufitu: farby w pęcherzach, korki w siatce, nawet ___ krokodyla. Za kontuarem, blisko okna, siedział na starym fotelu Jan Mincel i ciągnął za sznurek kozaka...",
+    "answers": [
+      "wypchanego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "I looked at the shop, almost the same as the one on Podwale; on the door a tin sword and a drum (maybe the same one I had seen in childhood!) in the window plates, a horse and a jumping Cossack... Someone pushed the door open and I saw in the depths, suspended from the ceiling: paints in bladders, corks in a net, even a stuffed crocodile. Behind the counter, near the window, Jan Mincel sat on an old armchair and pulled the Cossack's string...",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "adjective_id": 625,
+    "noun_id": 32,
+    "idx": 3,
+    "sentence": "Któż to pisuje recenzje teatralne sygnowane przez małe „x”? Tutaj z jednej strony brak poparcia w prasie, z drugiej faworyzowanie pewnych ___ starszych aktorek, role drugorzędne, niedające naprawdę zabłysnąć. A obca firma kinematograficzna, oczywiście żydowska, kusi propozycjami.",
+    "answers": [
+      "zazdrosnych"
+    ],
+    "case": "genitive",
+    "number": "plural",
+    "difficulty": "C",
+    "translation": "Who is it that writes the theater reviews signed with a small x? Here on one hand there is a lack of support in the press, on the other favoritism toward certain jealous older actresses, secondary roles that do not really allow one to shine. And a foreign film company, obviously Jewish, tempts with offers.",
+    "source": "Zofia Nałkowska, Granica",
+    "audio": null
+  },
+  {
+    "adjective_id": 625,
+    "noun_id": 70,
+    "idx": 4,
+    "sentence": "To w przykry sposób dotknęło pannę Izabelę i pomyślała: „Zawsze kokietka z niej, choć już ma lat trzydzieści!...” Gdy baron nazwał Wokulskiego znakomitym gościem, panna Izabela uczuła jakby dumę, ale było to bardzo przelotne uczucie. Gdy zaś panna Felicja w niedwuznaczny sposób zdradziła się, że jest o Wokulskiego ___, pannę Izabelę ogarnął jakby niepokój, ale tylko na chwilę. Naiwna jest ta Felcia” — rzekła do siebie.",
+    "answers": [
+      "zazdrosną"
+    ],
+    "case": "accusative",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "It touched Miss Izabela in an unpleasant way and she thought: She is always a coquette, although she is already thirty! When the baron called Wokulski an excellent guest, Miss Izabela felt a kind of pride, but it was a very fleeting feeling. But when Miss Felicja in an unambiguous way revealed that she was jealous of Wokulski, a kind of anxiety seized Miss Izabela, but only for a moment. Felcia is naive, she said to herself.",
+    "source": "Bolesław Prus, Lalka",
+    "audio": null
+  },
+  {
+    "adjective_id": 627,
+    "noun_id": 32,
+    "idx": 3,
+    "sentence": "Mój Boże, Borynowa chałupa dworem się widziała przy tej ruderze; co chałupa, nawet obora ojcowa sposobniejszą była la ludzi. Chlew to przegniły, nie dom; kupa zmurszałych bali, nawozu i śmiecia ___. Ni jednej deski na ziemi, gliniany tok pełen wybojów, błota przymarzłego i śmieci wdeptanych, że niech ino odgrzało od komina, to smród bił gorszy niźli z gnojówki, a z tego trzęsawiska dźwigały się ściany spaczone, struchlałe, przegniłe, że wilgoć lała się po nich, a w kątach mróz trząsł siwą brodą; ściany pełne dziur, pozapychanych gliną, a miejscami słomą z nawozem!",
+    "answers": [
+      "zgniłego"
+    ],
+    "case": "genitive",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "My God, Boryna's hut seemed a manor compared to this hovel; what hut, even father's cowshed was more decent for people. The pigsty was rotten, not a house; a pile of rotten logs, manure and filthy garbage. Not a single board on the ground, a clay threshing floor full of potholes, frozen mud and trampled garbage, so that as soon as it thawed a little from the chimney, the stench was worse than from a dung heap; and from this quagmire rose walls warped, crumbling, rotten, with damp pouring down them, and in the corners frost shook its grey beard; walls full of holes, patched with clay and in places with straw and manure!",
+    "source": "Władysław Reymont, Chłopi",
+    "audio": null
+  },
+  {
+    "adjective_id": 627,
+    "noun_id": 86,
+    "idx": 4,
+    "sentence": "Mnie się zdało, Że tam nad głową morze wiszące szalało. Na dole jak ruiny miast: tu wywrót dębu Wysterka z ziemi na kształt ogromnego zrębu; Na nim oparte, jak ścian i kolumn obłamy, Tam gałęziste kłody, tu wpół ___ tramy Ogrodzone parkanem traw. W środek tarasu Zajrzeć straszno, tam siedzą gospodarze lasu, Dziki, niedźwiedzie, wilki; u wrót leżą kości Na pół zgryzione jakichś nieostrożnych gości.",
+    "answers": [
+      "zgniłe"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "It seemed to me that up above a hanging sea was raging. Below, like the ruins of cities: here an oak uprooted from the ground in the shape of a huge timber frame; resting on it, like broken walls and columns, there branching logs, here half-rotten beams fenced in with a grass fence. To peek into the middle of the terrace is frightening: there sit the lords of the forest, wild boars, bears, wolves; at the gate lie the half-gnawed bones of some careless guests.",
+    "source": "Adam Mickiewicz, Pan Tadeusz",
+    "audio": null
+  },
+  {
+    "adjective_id": 628,
+    "noun_id": 86,
+    "idx": 3,
+    "sentence": "A tymczasem książę ogłosił swemu wojsku tyle pożądany wypoczynek. W ostatniej bitwie poniosło też i ono ___ straty, zwłaszcza przy szturmach jazdy na tabor, zza którego bronili się Kozacy równie zacięcie, jak zręcznie. Poległo wówczas do pięciuset żołnierza.",
+    "answers": [
+      "znaczne"
+    ],
+    "case": "nominative",
+    "number": "singular",
+    "difficulty": "C",
+    "translation": "Meanwhile the prince proclaimed the long-desired rest to his army. In the last battle it too suffered considerable losses, especially in the cavalry charges on the camp, behind which the Cossacks defended themselves just as fiercely and skillfully. Up to five hundred soldiers fell then.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
+    "audio": null
+  },
+  {
+    "adjective_id": 628,
+    "noun_id": 25,
+    "idx": 4,
+    "sentence": "Palono nawet zboża na pniu, lasy i sady, a książę tymczasem prowadził na swoją rękę zniszczenie. Po wycięciu Pohrebyszcz i krwawym chrzcie, jaki pan Baranowski Niemirowowi sprawił, wygniotły jeszcze wojska kilkanaście ___ watah i stanęły obozem pod Rajgrodem, gdyż miesiąc to już upływał, jak nie zsiadały z konia, i trud je nadwątlił, i śmierć je znacznie umniejszyła. Wahał się nawet książę i rozmyślał, czyby nie pójść na czas jakiś do spokojniejszego kraju dla odpoczynku i pomnożenia wojsk, a zwłaszcza koni, które podobniejsze były do szkieletów zwierzęcych niż do żywych stworzeń, gdyż od miesiąca ziarna nie zaznały, stratowaną trawą tylko żyjąc.",
+    "answers": [
+      "znacznych"
+    ],
+    "case": "genitive",
+    "number": "plural",
+    "difficulty": "C",
+    "translation": "They even burned grain standing in the field, forests and orchards, and meanwhile the prince carried out destruction on his own account. After the cutting down of Pohrebyszczy and the bloody baptism that Mr. Baranowski gave Niemirów, the troops of a dozen or so considerable bands pressed on and made camp at Rajgród, for a month had already passed since they had dismounted, and hardship had weakened them and death had greatly diminished them. The prince himself hesitated and wondered whether he should not go for a time to a quieter country to rest and multiply his troops, and especially his horses, which resembled animal skeletons more than living creatures, for they had not tasted grain for a month, living only on trampled grass.",
+    "source": "Henryk Sienkiewicz, Ogniem i mieczem",
     "audio": null
   }
 ]

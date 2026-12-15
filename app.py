@@ -82,9 +82,9 @@ with open("data/dictation_mvp_sample.json", encoding="utf-8") as f:
 
 # Vocab sentences are the seventh content type and the vocab
 # builder's authored layer: one blank per sentence, typed with the
-# properly declined form. A word WITH sentences always serves them
-# (every one of them on the introduction round, one random pick on
-# a review); a word WITHOUT any falls back to the drill engine —
+# properly declined form. A word WITH sentences serves VOCAB_NEW_SENTENCES
+# of them on the introduction round (one weighted pick on a review);
+# a word WITHOUT any falls back to the drill engine —
 # a random frame the engine itself says fits the word, so the case
 # and number come from a real sentence, never from a coin flip
 # over cells the word might not even have (singular-only words
@@ -166,6 +166,7 @@ VOCAB_SESSION_SIZE = 20        # cards per session, due cards first
 VOCAB_NEW_PER_SESSION = 10     # new words introduced per session
 VOCAB_REVIEW_SIZE = 10         # cards per review drill, most overdue first
 VOCAB_PARADIGM_CELLS = 3       # blanked paradigm cells per new card
+VOCAB_NEW_SENTENCES = 2        # authored sentences served on a new card's intro round
 VOCAB_VERB_REVIEW_BLANKS = 5   # blanked conjugation cells per verb-review card
 VOCAB_VERB_REVIEW_SIZE = 5     # verbs per verb-review drill
 VOCAB_NOUN_REVIEW_BLANKS = 5   # blanked declension cells per noun-review card
@@ -1427,9 +1428,13 @@ def _sentence_plan(s, label, placeholder):
 
 
 def _authored_plans(authored, is_new, label_fn, placeholder_fn):
-    """All of a word's authored sentences on a new card, one weighted
-    random pick on a review."""
-    chosen = authored if is_new else [_pick_review_sentence(authored)]
+    """A new card's intro round serves VOCAB_NEW_SENTENCES distinct random
+    sentences; a review serves one difficulty-weighted pick. The rest
+    of the word's sentences stay reserved for review drills."""
+    if is_new:
+        chosen = random.sample(authored, min(VOCAB_NEW_SENTENCES, len(authored)))
+    else:
+        chosen = [_pick_review_sentence(authored)]
     return [_sentence_plan(s, label_fn(s), placeholder_fn(s)) for s in chosen]
 
 
@@ -1446,8 +1451,8 @@ def _maybe_paradigm(plans, is_new, cells_fn):
 
 def _vocab_noun_plan(noun, is_new, max_diff="A"):
     """One noun card's exercises: payloads for the browser, answer
-    keys for the session registry. A word with authored sentences
-    serves them — all of them on the introduction round, one
+    keys merged in at card build. A word with authored sentences
+    serves VOCAB_NEW_SENTENCES of them on the introduction round, one
     random pick on a review, filtered to the user's difficulty
     ceiling; a word without (eligible) sentences falls back to the
     drill engine, a random frame that fits it, so the case and
@@ -1497,8 +1502,8 @@ def _vocab_verb_plan(verb, is_new, max_diff="A"):
     perfectives. Past / imperative / conditional sentences join at
     higher difficulty ceilings (see the ladder in add_vocab_sentences).
     Authored sentences come first, under the same protocol the
-    nouns follow (all on the introduction round, one random pick
-    on a review, filtered to the user's difficulty ceiling); a verb
+    nouns follow (VOCAB_NEW_SENTENCES on the introduction round, one
+    random pick on a review, filtered to the user's difficulty ceiling); a verb
     without any eligible falls back to the conjugation drill, TWO
     different persons for a new card, one for a review.
     The hint always shows the tested verb alone (the single-verb
@@ -1731,8 +1736,8 @@ def _vocab_adj_plan(adj, is_new, noun_by_id, max_diff="A"):
     nouns — the singular genitive ("Nie mam ___ samochodu.") and
     the nominative plural ("Samochody są ___."), the two shapes
     the adjective drills already teach. Authored sentences come
-    first, under the same protocol the nouns follow (all on the
-    introduction round, one random pick on a review); an adjective
+    first, under the same protocol the nouns follow (VOCAB_NEW_SENTENCES
+    on the introduction round, one random pick on a review); an adjective
     without any falls back to the agreement drill: a new card gets
     one of each shape when both sides have a fitting pair (the
     same differ-within-a-card pedagogy the nouns follow), otherwise
