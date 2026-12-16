@@ -128582,5 +128582,129 @@
     "frequency_form": null,
     "frequency_band": "unlisted",
     "cefr": "B1"
+  },
+  {
+    "id": 2088,
+    "noun": "prosię",
+    "gender": "neuter",
+    "english": "piglet",
+    "genitive_sg": "prosięcia",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "prosię"
+        ],
+        "genitive": [
+          "prosięcia"
+        ],
+        "dative": [
+          "prosięciu"
+        ],
+        "accusative": [
+          "prosię"
+        ],
+        "instrumental": [
+          "prosięciem"
+        ],
+        "locative": [
+          "prosięciu"
+        ],
+        "vocative": [
+          "prosię"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "prosięta"
+        ],
+        "genitive": [
+          "prosiąt"
+        ],
+        "dative": [
+          "prosiętom"
+        ],
+        "accusative": [
+          "prosięta"
+        ],
+        "instrumental": [
+          "prosiętami"
+        ],
+        "locative": [
+          "prosiętach"
+        ],
+        "vocative": [
+          "prosięta"
+        ]
+      }
+    },
+    "tags": [
+      "animal"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
+  },
+  {
+    "id": 2089,
+    "noun": "źrebie",
+    "gender": "neuter",
+    "english": "foal",
+    "genitive_sg": "źrebięcia",
+    "declensions": {
+      "singular": {
+        "nominative": [
+          "źrebię"
+        ],
+        "genitive": [
+          "źrebięcia"
+        ],
+        "dative": [
+          "źrebięciu"
+        ],
+        "accusative": [
+          "źrebię"
+        ],
+        "instrumental": [
+          "źrebięciem"
+        ],
+        "locative": [
+          "źrebięciu"
+        ],
+        "vocative": [
+          "źrebię"
+        ]
+      },
+      "plural": {
+        "nominative": [
+          "źrebięta"
+        ],
+        "genitive": [
+          "źrebiąt"
+        ],
+        "dative": [
+          "źrebiętom"
+        ],
+        "accusative": [
+          "źrebięta"
+        ],
+        "instrumental": [
+          "źrebiętami"
+        ],
+        "locative": [
+          "źrebiętach"
+        ],
+        "vocative": [
+          "źrebięta"
+        ]
+      }
+    },
+    "tags": [
+      "animal"
+    ],
+    "frequency_rank": null,
+    "frequency_form": null,
+    "frequency_band": "unlisted",
+    "cefr": "A2"
   }
 ]

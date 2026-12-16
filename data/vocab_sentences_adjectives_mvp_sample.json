@@ -42,7 +42,7 @@
     "difficulty": "C",
     "translation": "But what a new thing!",
     "source": "Henryk Sienkiewicz, Ogniem i mieczem",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/to_zas_cos_a1i3.mp3"
   },
   {
     "adjective_id": 2,
@@ -82,12 +82,12 @@
     "answers": [
       "dobrego"
     ],
-    "case": "accusative",
+    "case": "genitive",
     "number": "singular",
     "difficulty": "C",
     "translation": "I'll gladly eat whatever is good, as long as there's plenty.",
     "source": "Henryk Sienkiewicz, Ogniem i mieczem",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/zjem_chetnie_co_byle_duzo_a2i3.mp3"
   },
   {
     "adjective_id": 3,
@@ -132,7 +132,7 @@
     "difficulty": "C",
     "translation": "My Sister bore small little Jankiel... today I'm treating everyone, and the music is grand!",
     "source": "Adam Mickiewicz, Pan Tadeusz",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/moja_siora_powila_jankielka_ja_dzis_traktuje_wszystkich_a_mu_a3i3.mp3"
   },
   {
     "adjective_id": 4,
@@ -142,7 +142,7 @@
     "answers": [
       "dużej"
     ],
-    "case": "locative",
+    "case": "genitive",
     "number": "singular",
     "audio": null,
     "difficulty": "A",
@@ -177,7 +177,7 @@
     "difficulty": "C",
     "translation": "Thanks even to those stories, she developed a great big to marriage and a slight contempt for men.",
     "source": "Bolesław Prus, Lalka",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/dzieki_nawet_tym_opowiadaniom_nabrala_wstretu_do_malzenstwa__a4i3.mp3"
   },
   {
     "adjective_id": 5,
@@ -217,12 +217,12 @@
     "answers": [
       "starego"
     ],
-    "case": "genitive",
+    "case": "accusative",
     "number": "singular",
     "difficulty": "C",
     "translation": "The dispatched Zaporozhian announced that the hetman wishes to see the old Zaćwilichowski.",
     "source": "Henryk Sienkiewicz, Ogniem i mieczem",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/wyslany_zaporozec_oznajmil_iz_hetman_zyczy_sobie_widziec_zac_a5i3.mp3"
   },
   {
     "adjective_id": 6,
@@ -267,7 +267,7 @@
     "difficulty": "C",
     "translation": "But even Mr. Abdanek's very person greatly puzzled the young governor.",
     "source": "Henryk Sienkiewicz, Ogniem i mieczem",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/ale_zarowno_i_sama_osoba_pana_abdanka_zastanawiala_wielce_na_a6i3.mp3"
   },
   {
     "adjective_id": 7,
@@ -307,12 +307,12 @@
     "answers": [
       "ładne"
     ],
-    "case": "accusative",
+    "case": "nominative",
     "number": "plural",
     "difficulty": "C",
     "translation": "Simple, but tasty, and maybe that's why pretty...",
     "source": "Bolesław Prus, Lalka",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/proste_to_ale_smaczne_i_moze_dlatego_a7i3.mp3"
   },
   {
     "adjective_id": 9,
@@ -357,7 +357,7 @@
     "difficulty": "C",
     "translation": "The widely spread waters rippled into fine wrinkles from the light and warm breeze.",
     "source": "Henryk Sienkiewicz, Ogniem i mieczem",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/szeroko_rozlane_wody_marszczyly_sie_w_drobne_zmarszczki_od_l_a9i3.mp3"
   },
   {
     "adjective_id": 10,
@@ -397,12 +397,12 @@
     "answers": [
       "zimnej"
     ],
-    "case": "locative",
+    "case": "genitive",
     "number": "singular",
     "difficulty": "C",
     "translation": "I was petrified at his cold blood.",
     "source": "Bolesław Prus, Lalka",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/skamienialem_wobec_jego_krwi_a10i3.mp3"
   },
   {
     "adjective_id": 11,
@@ -447,7 +447,7 @@
     "difficulty": "C",
     "translation": "I'll give him to you for ninety thousand, or maybe even cheap...",
     "source": "Bolesław Prus, Lalka",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/oddam_go_panu_za_dziewiecdziesiat_tysiecy_a_nawet_moze_a11i3.mp3"
   },
   {
     "adjective_id": 12,
@@ -492,7 +492,7 @@
     "difficulty": "C",
     "translation": "The name was very dear to him.",
     "source": "Bolesław Prus, Lalka",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/imie_to_bylo_mu_bardzo_a12i3.mp3"
   },
   {
     "adjective_id": 13,
@@ -537,7 +537,7 @@
     "difficulty": "C",
     "translation": "For a while I found myself in a difficult situation... I need twenty thousand francs...",
     "source": "Bolesław Prus, Lalka",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/chwilowo_znalazlam_sie_w_polozeniu_potrzebuje_dwudziestu_tys_a13i3.mp3"
   },
   {
     "adjective_id": 14,
@@ -582,7 +582,7 @@
     "difficulty": "C",
     "translation": "If our duties were easy to fulfill, there would be no merit.",
     "source": "Bolesław Prus, Lalka",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/gdyby_nasze_obowiazki_byly_do_spelnienia_nie_istnialaby_zasl_a14i3.mp3"
   },
   {
     "adjective_id": 15,
@@ -627,7 +627,7 @@
     "difficulty": "C",
     "translation": "Isn't it interesting glass?...",
     "source": "Bolesław Prus, Lalka",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/prawda_ze_szklo_a15i3.mp3"
   },
   {
     "adjective_id": 16,
@@ -672,7 +672,7 @@
     "difficulty": "C",
     "translation": "Behind the countess's chair stood a servant in a black livery.",
     "source": "Bolesław Prus, Lalka",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/za_krzeslem_hrabiny_stal_sluzacy_w_liberii_a16i3.mp3"
   },
   {
     "adjective_id": 17,
@@ -717,7 +717,7 @@
     "difficulty": "C",
     "translation": "Barely did Mr. Wołodyjowski hold out — so wounded was he in his feelings for the white sex.",
     "source": "Henryk Sienkiewicz, Ogniem i mieczem",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/tu_ledwie_wytrzymal_pan_wolodyjowski_tak_byl_w_swoim_sentyme_a17i3.mp3"
   },
   {
     "adjective_id": 18,
@@ -762,7 +762,7 @@
     "difficulty": "C",
     "translation": "In the red glow of the fire the whole chase was perfectly visible.",
     "source": "Henryk Sienkiewicz, Ogniem i mieczem",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/przy_lunie_pozaru_widac_bylo_cala_gonitwe_doskonale_a18i3.mp3"
   },
   {
     "adjective_id": 19,
@@ -807,7 +807,7 @@
     "difficulty": "C",
     "translation": "People thought the blue vault had suddenly collapsed onto the Commonwealth.",
     "source": "Henryk Sienkiewicz, Ogniem i mieczem",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/ludziom_zdawalo_sie_ze_sklepienie_runelo_nagle_na_rzeczpospo_a19i3.mp3"
   },
   {
     "adjective_id": 20,
@@ -852,7 +852,7 @@
     "difficulty": "C",
     "translation": "The black-haired page lay down to sleep on the green grass, and the old man kept watch.",
     "source": "Henryk Sienkiewicz, Ogniem i mieczem",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/czarnowlose_pachole_ukladalo_sie_do_snu_na_murawie_a_dziad_c_a20i3.mp3"
   },
   {
     "adjective_id": 21,
@@ -897,7 +897,7 @@
     "difficulty": "C",
     "translation": "Ask for whatever you want: yellow gold, shining robes, bright jewels, humble slaves.",
     "source": "Henryk Sienkiewicz, Ogniem i mieczem",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/pros_czego_chcesz_zlota_szat_swiecacych_klejnotow_jasnych_ra_a21i3.mp3"
   },
   {
     "adjective_id": 22,
@@ -942,7 +942,7 @@
     "difficulty": "C",
     "translation": "The boot hit the wall and nearly knocked over the brown statue of Sobieski.",
     "source": "Bolesław Prus, Lalka",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/kamasz_trafil_w_sciane_i_o_malo_nie_zwalil_posazka_sobieskie_a22i3.mp3"
   },
   {
     "adjective_id": 23,
@@ -987,7 +987,7 @@
     "difficulty": "C",
     "translation": "gray days and bloody hours, III.",
     "source": "Bolesław Prus, Lalka",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/dnie_i_krwawe_godziny_iii_a23i3.mp3"
   },
   {
     "adjective_id": 24,
@@ -1062,7 +1062,7 @@
     "difficulty": "C",
     "translation": "Night was just falling, and across the milky sky, pink, the first sunbeams ran.",
     "source": "Adam Mickiewicz, Pan Tadeusz",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/wlasnie_juz_noc_schodzila_i_przez_niebo_mleczne_biega_pierws_a25i3.mp3"
   },
   {
     "adjective_id": 26,
@@ -1107,7 +1107,7 @@
     "difficulty": "C",
     "translation": "Mr. Łęcki is becoming very purple.",
     "source": "Bolesław Prus, Lalka",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/pan_lecki_robi_sie_bardzo_a26i3.mp3"
   },
   {
     "adjective_id": 27,
@@ -1152,7 +1152,7 @@
     "difficulty": "C",
     "translation": "But what a gold heart!",
     "source": "Bolesław Prus, Lalka",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/ale_coz_to_za_serce_a27i3.mp3"
   },
   {
     "adjective_id": 28,
@@ -1197,7 +1197,7 @@
     "difficulty": "C",
     "translation": "But Wokulski was cloudy and silent.",
     "source": "Bolesław Prus, Lalka",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/ale_wokulski_byl_i_milczal_a28i3.mp3"
   },
   {
     "adjective_id": 29,
@@ -1242,7 +1242,7 @@
     "difficulty": "C",
     "translation": "He wanted to get her out of that foggy cloud and couldn't.",
     "source": "Henryk Sienkiewicz, Ogniem i mieczem",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/on_ja_chcial_z_tego_obloku_wydostac_i_nie_mogl_a29i3.mp3"
   },
   {
     "adjective_id": 30,
@@ -1347,7 +1347,7 @@
     "difficulty": "C",
     "translation": "Night was just falling, and across the milky, pink sky the first sunny rays ran.",
     "source": "Adam Mickiewicz, Pan Tadeusz",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/wlasnie_juz_noc_schodzila_i_przez_niebo_mleczne_rozowe_biega_a32i3.mp3"
   },
   {
     "adjective_id": 33,
@@ -1392,7 +1392,7 @@
     "difficulty": "C",
     "translation": "They are bathed in hot water.",
     "source": "Henryk Sienkiewicz, Ogniem i mieczem",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/to_w_wodzie_kapani_a33i3.mp3"
   },
   {
     "adjective_id": 34,
@@ -1497,7 +1497,7 @@
     "difficulty": "C",
     "translation": "After a short discussion the regimental commanders agreed to the proposal and the old man left the trenches.",
     "source": "Henryk Sienkiewicz, Ogniem i mieczem",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/po_naradzie_regimentarze_zgodzili_sie_na_propozycje_i_starze_a35i3.mp3"
   },
   {
     "adjective_id": 36,
@@ -1542,7 +1542,7 @@
     "difficulty": "C",
     "translation": "Your guts are too long for this; not easy to pour them.",
     "source": "Henryk Sienkiewicz, Ogniem i mieczem",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/za_masz_kiszki_nielatwo_je_nalejesz_a36i3.mp3"
   },
   {
     "adjective_id": 37,
@@ -1647,7 +1647,7 @@
     "difficulty": "C",
     "translation": "But I've never seen anything so thin and yellow...",
     "source": "Bolesław Prus, Lalka",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/ale_tez_nie_zdarzylo_mi_sie_widziec_nic_rownie_i_zoltego_a38i3.mp3"
   },
   {
     "adjective_id": 39,
@@ -1692,7 +1692,7 @@
     "difficulty": "C",
     "translation": "The horses began to collapse too, especially in heavy riding.",
     "source": "Henryk Sienkiewicz, Ogniem i mieczem",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/zaczely_tez_i_konie_padac_zwlaszcza_w_jezdzie_a39i3.mp3"
   },
   {
     "adjective_id": 40,
@@ -1737,7 +1737,7 @@
     "difficulty": "C",
     "translation": "Thanks even to those stories, she developed a great aversion to marriage and a light contempt for men.",
     "source": "Bolesław Prus, Lalka",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/dzieki_nawet_tym_opowiadaniom_nabrala_wstretu_do_malzenstwa__a4i3.mp3"
   },
   {
     "adjective_id": 41,
@@ -1782,7 +1782,7 @@
     "difficulty": "C",
     "translation": "How impressive were the lofty bearing, the elevated speech and the name of the Commonwealth — what a strong impression they made.",
     "source": "Henryk Sienkiewicz, Ogniem i mieczem",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/jakoz_wyniosla_postawa_wznioslosc_mowy_i_imie_rzeczypospolit_a41i3.mp3"
   },
   {
     "adjective_id": 42,
@@ -1977,7 +1977,7 @@
     "difficulty": "C",
     "translation": "Mr. Tomasz Łęcki was a man of sixty-odd years, not tall, full of build, ruddy.",
     "source": "Bolesław Prus, Lalka",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/pan_tomasz_lecki_byl_to_szesdziesieciokilkoletni_czlowiek_ni_a45i3.mp3"
   },
   {
     "adjective_id": 46,
@@ -2022,7 +2022,7 @@
     "difficulty": "C",
     "translation": "Suddenly he stopped, noticing a streak of clean water running across.",
     "source": "Henryk Sienkiewicz, Ogniem i mieczem",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/nagle_zatrzymal_sie_spostrzeglszy_pas_wody_lecacej_w_poprzek_a46i3.mp3"
   },
   {
     "adjective_id": 47,
@@ -2067,7 +2067,7 @@
     "difficulty": "C",
     "translation": "Saying this, he pulled from his pocket a piece of dirty substance smelling faintly of tobacco.",
     "source": "Bolesław Prus, Lalka",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/to_mowiac_wydobyl_z_kieszeni_kawalek_substancji_nieco_zalatu_a47i3.mp3"
   },
   {
     "adjective_id": 48,
@@ -2112,7 +2112,7 @@
     "difficulty": "C",
     "translation": "Meanwhile, at Wojski's command, heather bushes, dry crackling branches and stumps were thrown on the pyre.",
     "source": "Adam Mickiewicz, Pan Tadeusz",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/tymczasem_na_wojskiego_rozkaz_peki_wrzosu_chrusty_i_pniaki_r_a48i3.mp3"
   },
   {
     "adjective_id": 8,
@@ -2187,7 +2187,7 @@
     "difficulty": "C",
     "translation": "Almost all the windows were open.",
     "source": "Bolesław Prus, Lalka",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/prawie_wszystkie_okna_byly_a49i3.mp3"
   },
   {
     "adjective_id": 50,
@@ -2512,7 +2512,7 @@
     "answers": [
       "złej"
     ],
-    "case": "dative",
+    "case": "genitive",
     "number": "singular",
     "audio": null,
     "difficulty": "A",
@@ -2523,11 +2523,11 @@
     "adjective_id": 59,
     "noun_id": 61,
     "idx": 1,
-    "sentence": "Znam ___ kobiety.",
+    "sentence": "Znam ___ kobietę.",
     "answers": [
-      "pięknej"
+      "piękną"
     ],
-    "case": "genitive",
+    "case": "accusative",
     "number": "singular",
     "audio": null,
     "difficulty": "A",
@@ -13947,7 +13947,7 @@
     "difficulty": "C",
     "translation": "Don't stoop anywhere for anything, just fly. Just don't lose it, for the golden horn — for the bright God sent it. Who lost it? — It must be hidden.",
     "source": "Stanisław Wyspiański, Wesele",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/nie_chylaj_sie_nigdzie_po_nic_ino_lec_ino_nie_zgub_bo_rog_zl_a53i3.mp3"
   },
   {
     "adjective_id": 53,
@@ -13962,7 +13962,7 @@
     "difficulty": "C",
     "translation": "He led the army out into the field, not into the field but into the sands; level as a table, open on all sides wherever the eye turned. The eye, running over the sands, looks for God in heaven. The commander arranged the ranks in five squares as needed, and cast, as it were, five bright stars onto the desert. Me, shining in one of them, four were visible.",
     "source": "Juliusz Słowacki, Kordian",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/wywiodl_wojsko_w_pole_nie_w_pole_w_piaski_raczej_rowno_jak_p_a53i4.mp3"
   },
   {
     "adjective_id": 53,
@@ -13977,7 +13977,7 @@
     "difficulty": "C",
     "translation": "Oh yes, oh yes, onward, onward, let it burn in the open air. Whoever of you wanders a windy path, who has not flown through the blue gates — we summon and bewitch him with a light, bright sign. Here, two children with golden feathers flutter.",
     "source": "Adam Mickiewicz, Dziady",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/o_tak_o_tak_dal_j_dal_j_niech_sie_na_powietrzu_spali_kto_z_w_a53i5.mp3"
   },
   {
     "adjective_id": 84,
@@ -14022,7 +14022,7 @@
     "difficulty": "C",
     "translation": "You will yet cry your fill before his love softens toward you. Console yourself, heart, console yourself, dear one — not yet one tear, a grave, that this love walls you in. For whose fault, for whose punishment do the old Fates want to tear...?",
     "source": "Stanisław Wyspiański, Wesele",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/jeszcze_sie_dosyc_dosc_naplacze_nim_go_kochanie_ulagodzi_poc_a55i3.mp3"
   },
   {
     "adjective_id": 55,
@@ -14037,7 +14037,7 @@
     "difficulty": "C",
     "translation": "The governor and his growing daughter graced that ball with their presence. After the waltz, Mrs. Barykowa was lucky enough to find a place by chance next to the governor's daughter; she longed to strike up a pleasant conversation with the heiress of the Trans-Ural might. She longed to use the moment and do something for her husband by winning the favor of the governor's daughter.",
     "source": "Stefan Żeromski, Przedwiośnie",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/bal_ow_zaszczycil_swa_obecnoscia_miejscowy_gubernator_oraz_j_a55i4.mp3"
   },
   {
     "adjective_id": 55,
@@ -14052,7 +14052,7 @@
     "difficulty": "C",
     "translation": "The whole company gathered around him. Tossing the monocle in and out of his eye socket, full of darkness, Mr. Storzan greeted everyone with an old, elegant gesture and a pleasant smile. He moved his arms, and it seemed his legs were frozen stiff. \"I am glad,\" he said to the ladies surrounding him, \"that at today's gathering I can serve at least as his emblem, as a symbol.\" \"What kind?\"",
     "source": "Stefan Żeromski, Przedwiośnie",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/cale_towarzystwo_skupilo_sie_obok_niego_wrzucajac_wciaz_i_wy_a55i5.mp3"
   },
   {
     "adjective_id": 128,
@@ -14112,7 +14112,7 @@
     "difficulty": "C",
     "translation": "I sit on the ground weeping; in the pre-dawn frost someone approaches, supporting his step with a stick. A woman in the remains of her dress, sick, pale, more like a ghost from purgatory; when she saw the terrible specter in the empty building, saying farewell and screaming, she tottered with fright. God be with us! someone, my dear?",
     "source": "Adam Mickiewicz, Dziady",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/siadam_na_ziemi_placzac_w_przedporannym_mroku_ktos_nasuwa_si_a54i3.mp3"
   },
   {
     "adjective_id": 54,
@@ -14127,7 +14127,7 @@
     "difficulty": "C",
     "translation": "The command deafened them with drum and order: \"To arms — march!\" — they set off, and down the middle of the street a kibitka sped like lightning. I looked into the empty church and saw the priest's hand, raised, holding the body and blood of the Lord, and I said: Lord! You who in Pilate's courts shed innocent blood for the salvation of the world, accept this childish sacrifice from the tsar's courts — not so holy nor great, but equally innocent.",
     "source": "Adam Mickiewicz, Dziady",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/komenda_je_zgluszyla_bebnem_i_rozkazem_do_broni_marsz_ruszon_a54i4.mp3"
   },
   {
     "adjective_id": 54,
@@ -14142,7 +14142,7 @@
     "difficulty": "C",
     "translation": "Cezary understood that the young lady Szarłatowiczówna was meeting a second indecently funny misfortune that day. In a concerted reflex she simply slid down, with the priest, from the balancing seat into the empty rear of the bryczka. They waved all four black-and-white limbs, unable to get out of the crush.",
     "source": "Stefan Żeromski, Przedwiośnie",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/cezary_zrozumial_ze_panne_szarlatowiczowne_spotyka_tego_dnia_a54i5.mp3"
   },
   {
     "adjective_id": 73,
@@ -14292,7 +14292,7 @@
     "difficulty": "C",
     "translation": "Until you say: \"Importunate spirit! You weigh upon my soul with your quiet soul, like the moon, raising darkly with the eyes of the seas. You are everywhere — around me, above me and in me...\" My dear, I am beside you and with you and in you...",
     "source": "Juliusz Słowacki, Kordian",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/az_powiesz_natretny_duchu_ciezysz_na_duszy_mojej_twoja_cicha_n91i3.mp3"
   },
   {
     "adjective_id": 105,
@@ -14307,7 +14307,7 @@
     "difficulty": "C",
     "translation": "\"I won't be with them! — O dead Poles, I go to you!... I am that hired hand to whom Christ did not refuse pay, though he came last to plant the vine; and this pay is a quiet, dark grave; so you were paid... God will punish them on earth!\"",
     "source": "Juliusz Słowacki, Kordian",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/nie_bede_z_nimi_o_zmarli_polacy_ja_ide_do_was_jam_jest_ow_na_a52i3.mp3"
   },
   {
     "adjective_id": 105,
@@ -14322,7 +14322,7 @@
     "difficulty": "C",
     "translation": "The child will answer with laughter by the flowery stream... And among the dark walls, somewhere in the quiet monastery, my Rose will bloom... The priest in a black habit will say the Lord's Prayer over her...",
     "source": "Juliusz Słowacki, Kordian",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/dziecie_smiechem_odpowie_nad_kwiecista_struga_a_posrod_murow_a52i5.mp3"
   },
   {
     "adjective_id": 59,
@@ -14337,7 +14337,7 @@
     "difficulty": "C",
     "translation": "\"O! if I had known that I was bidding the earth farewell without return; a moment before departure I would have looked at the world with other eyes — longer! more curiously, and perhaps with tears... For there among the garden's flowers there is surely a beautiful flower... and I do not know it!... Maybe a string will give some new sound...\"",
     "source": "Juliusz Słowacki, Kordian",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/o_gdybym_wiedzial_ze_tak_bez_powrotu_ziemie_zegnalem_przed_c_a59i3.mp3"
   },
   {
     "adjective_id": 59,
@@ -14352,7 +14352,7 @@
     "difficulty": "C",
     "translation": "\"You killed me! — you taught me to read! To read in beautiful books and in beautiful nature! You made the earth hell for me with sorrow and a smile — and paradise! more strongly, and with contempt — and that is only the earth!\"",
     "source": "Adam Mickiewicz, Dziady",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/ty_mnie_zabiles_ty_mnie_nauczyles_czytac_w_ksiegach_i_piekny_a59i4.mp3"
   },
   {
     "adjective_id": 59,
@@ -14367,7 +14367,7 @@
     "difficulty": "C",
     "translation": "\"You killed me! — you taught me to read! To read in beautiful books and in beautiful nature! You made the earth hell for me with sorrow and a smile — and paradise! more strongly, and with contempt — and that is only the earth!\"",
     "source": "Adam Mickiewicz, Dziady",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/ty_mnie_zabiles_ty_mnie_nauczyles_czytac_w_ksiegach_i_piekny_a59i4.mp3"
   },
   {
     "adjective_id": 58,
@@ -14382,7 +14382,7 @@
     "difficulty": "C",
     "translation": "It is about something more than stupid spite toward mother. I wanted once to grind to dust that vile, that black thing that is here the soul of evil deeds in these walls. I wanted once to take up cudgels with that elusive something and...",
     "source": "Gabriela Zapolska, Moralność pani Dulskiej",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/tu_sie_rozchodzi_o_cos_wiecej_jak_o_glupie_na_zlosc_matce_ja_a58i5.mp3"
   },
   {
     "adjective_id": 58,
@@ -14397,7 +14397,7 @@
     "difficulty": "C",
     "translation": "Let us penetrate his heart, run over his head — he will be ours — ah, if only he would sleep long! Will the evil thought win, or the good one prevail? Tomorrow it will show in words and deeds; and one moment of this battle will decide a man's fate for his whole life. The rogues will only remove the shackles from my hands and feet, but they will press them onto my soul — I will be an outcast!",
     "source": "Adam Mickiewicz, Dziady",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/wpadnijmy_mu_w_serce_biegajmy_po_glowie_nasz_bedzie_ach_gdyb_a58i6.mp3"
   },
   {
     "adjective_id": 58,
@@ -14412,7 +14412,7 @@
     "difficulty": "C",
     "translation": "\"Ah, too heavy is the divine hand! I am in the power of an evil spirit; I suffer terrible torments. I am prey to eternal hungers; and who will feed me?...\"",
     "source": "Adam Mickiewicz, Dziady",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/ach_zbyt_ciezka_reka_boska_jestem_w_ducha_mocy_okropne_cierp_a58i7.mp3"
   },
   {
     "adjective_id": 126,
@@ -14607,7 +14607,7 @@
     "difficulty": "C",
     "translation": "\"Please don't trouble yourself, madam. She is very pale and sad. She evidently went through some serious illness and moral distress.\"",
     "source": "Gabriela Zapolska, Moralność pani Dulskiej",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/niech_sie_pani_gospodyni_nie_krepuje_jest_bardzo_blada_i_wid_a57i3.mp3"
   },
   {
     "adjective_id": 57,
@@ -14622,7 +14622,7 @@
     "difficulty": "C",
     "translation": "\"I need new wings, I need new roads. Like Columbus I sail onto unknown oceans with a sad thought and a broken heart... I am shut in the circle of the mystery's magic; I will not get out of it...\"",
     "source": "Juliusz Słowacki, Kordian",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/trzeba_mi_nowych_skrzydel_nowych_drog_potrzeba_jak_kolumb_na_a57i4.mp3"
   },
   {
     "adjective_id": 57,
@@ -14637,7 +14637,7 @@
     "difficulty": "C",
     "translation": "\"Ah, I suspect — some despised lover, some mighty lord, or a jealous guardian keeps you in this castle's park like an enchanted one! Worthy that knights should fight to defend you, that you become the heroine of sad novels! Reveal to me, beautiful one, secretly the cruelty of your fate!\"",
     "source": "Adam Mickiewicz, Pan Tadeusz",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/ach_domyslam_sie_pewnie_wzgardzony_milosnik_jaki_pan_mozny_a_a57i5.mp3"
   },
   {
     "adjective_id": 52,
@@ -14652,7 +14652,7 @@
     "difficulty": "C",
     "translation": "\"I won't be with them! — O dead Poles, I go to you!... I am that hired hand to whom Christ did not refuse pay, though he came last to plant the vine; and this pay is a quiet, dark grave; so you were paid... God will punish them on earth!\"",
     "source": "Juliusz Słowacki, Kordian",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/nie_bede_z_nimi_o_zmarli_polacy_ja_ide_do_was_jam_jest_ow_na_a52i3.mp3"
   },
   {
     "adjective_id": 52,
@@ -14667,7 +14667,7 @@
     "difficulty": "C",
     "translation": "The old man kindles a spark of spirit in me. Often with a demolished thought I go into dark forests; I hurl the clash of weapons into the roar of the swaying pines; I see myself among the magic lights of glory. Among the radiant ranks; the ranks rise from the earth.",
     "source": "Juliusz Słowacki, Kordian",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/starzec_zapala_we_mnie_iskre_ducha_nieraz_z_mysla_zburzona_w_a52i4.mp3"
   },
   {
     "adjective_id": 52,
@@ -14682,7 +14682,7 @@
     "difficulty": "C",
     "translation": "The child will answer with laughter by the flowery stream... And among the dark walls, somewhere in the quiet monastery, my Rose will bloom... The priest in a black habit will say the Lord's Prayer over her...",
     "source": "Juliusz Słowacki, Kordian",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/dziecie_smiechem_odpowie_nad_kwiecista_struga_a_posrod_murow_a52i5.mp3"
   },
   {
     "adjective_id": 62,
@@ -14697,7 +14697,7 @@
     "difficulty": "C",
     "translation": "Can you imagine, you little sneak, that Zbyszko will really marry you? I promise to be even a bridesmaid and lead a charming bride to the altar. Look, Mela, how my legs have grown since yesterday.",
     "source": "Gabriela Zapolska, Moralność pani Dulskiej",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/czy_ty_sobie_wyobrazasz_ciucmo_jedna_ze_sie_zbyszko_z_toba_n_a62i5.mp3"
   },
   {
     "adjective_id": 62,
@@ -14712,7 +14712,7 @@
     "difficulty": "C",
     "translation": "And those answers, so rustic, so common! \"Why deceive oneself,\" he shouted, \"I guess too late: my secret nymph is secretly herding geese!\" With the nymph's disappearance the whole enchanting mirage changed. Those ribbons, those charming bars — Golden, silver: alas! so it was straw? The Count, with broken hands, looked at the bundle of couch-grass tied with grasses, which he had taken for a bunch of ostrich feathers in the girl's hand.",
     "source": "Adam Mickiewicz, Pan Tadeusz",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/i_owe_odpowiedzi_tak_wiejskie_tak_gminne_po_coz_sie_ludzic_k_a62i6.mp3"
   },
   {
     "adjective_id": 115,
@@ -14772,7 +14772,7 @@
     "difficulty": "C",
     "translation": "Listen, the great trees rustle and crackle like crossbows: there my best man sings, a thousand horse-heaps beat the ground with golden horseshoes! Your Lordship, have a happy hand: I give Your Lordship the golden horn. I give the horn into your hands.",
     "source": "Stanisław Wyspiański, Wesele",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/slyszysz_chrzeszcza_wielkie_drzewa_i_jako_trzaskaja_kuszcze__a56i5.mp3"
   },
   {
     "adjective_id": 56,
@@ -14787,7 +14787,7 @@
     "difficulty": "C",
     "translation": "I'm still so affected by yesterday's thing that... oh... [wipes nose] Oh Jesus!... You'll see, you'll still be very happy with Zbyszko. You'll dress differently — I'll rub glycerin on your hands — I'll teach you to write nicely — you won't have to do anything.",
     "source": "Gabriela Zapolska, Moralność pani Dulskiej",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/mnie_tak_od_tego_wczorajszego_ze_az_no_ha_obciera_nos_o_jezu_a56i6.mp3"
   },
   {
     "adjective_id": 56,
@@ -14802,7 +14802,7 @@
     "difficulty": "C",
     "translation": "If only I would judge myself, once I have judged the world... Who knows? maybe He will call me into a happy group... Kordian gives a shilling and does not accept change. My master pays like a lord, but does not know how to sit like one!",
     "source": "Juliusz Słowacki, Kordian",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/obym_sie_sam_ocenil_skoro_swiat_ocenie_kto_wie_moze_w_grono__a56i7.mp3"
   },
   {
     "adjective_id": 60,
@@ -14817,7 +14817,7 @@
     "difficulty": "C",
     "translation": "Is it an aloe with long palms like a conductor's baton? Or a lemon, a little golden dwarf with golden knobs, with a lacquered leaf, short and plump, like a small, ugly but rich woman? Or the praised cypress, long, thin, gaunt, which seems to be a tree not of sadness but of boredom?",
     "source": "Adam Mickiewicz, Pan Tadeusz",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/czy_aloes_z_dlugimi_jak_konduktor_palki_czy_cytryna_karlica__a60i3.mp3"
   },
   {
     "adjective_id": 60,
@@ -14832,7 +14832,7 @@
     "difficulty": "C",
     "translation": "So he embraced her around the shoulders and hugged her to himself. He took the ugly little cap off her head and kissed her hair, and then her forehead and her wet face. Then she calmed down and began again to tell how she was leaving Boleborza, how good Mrs. Ziembiewicz was, how sorry they all were — she herself came to say goodbye to her.",
     "source": "Zofia Nałkowska, Granica",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/wiec_objal_ja_przez_ramiona_i_przytulil_do_siebie_zdjal_jej__a60i4.mp3"
   },
   {
     "adjective_id": 60,
@@ -14847,7 +14847,7 @@
     "difficulty": "C",
     "translation": "Leaning on both canes and brusquely warding off the help of stout Michalina, she slowly made her way to the dining room. She was now alone among her dark oak furniture, gloomy and ugly. Even looking, she did not see the coarsely carved wooden pears, apples and partridges decorating it; for so long all that had seemed to her only a possible background of life.",
     "source": "Zofia Nałkowska, Granica",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/opierajac_sie_na_obu_laskach_i_burkliwie_opedzajac_od_pomocy_a60i5.mp3"
   },
   {
     "adjective_id": 82,
@@ -14877,7 +14877,7 @@
     "difficulty": "C",
     "translation": "Is it an aloe with long palms like a conductor's baton? Or a lemon, a little golden dwarf with golden knobs, with a lacquered leaf, short and plump, like a small, ugly but rich woman? Or the praised cypress, long, thin, gaunt, which seems to be a tree not of sadness but of boredom?",
     "source": "Adam Mickiewicz, Pan Tadeusz",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/czy_aloes_z_dlugimi_jak_konduktor_palki_czy_cytryna_karlica__a60i3.mp3"
   },
   {
     "adjective_id": 82,
@@ -15087,7 +15087,7 @@
     "difficulty": "C",
     "translation": "They keep seeing you on the street. Where did you see an honest woman with red hair? Really — the aunt has taken it into her head to irritate me.",
     "source": "Gabriela Zapolska, Moralność pani Dulskiej",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/ciagle_cie_widza_na_ulicy_gdzie_widzialas_uczciwa_kobiete_z__n313i3.mp3"
   },
   {
     "adjective_id": 116,
@@ -15177,7 +15177,7 @@
     "difficulty": "C",
     "translation": "But the moon gleamed two-horned, it was time to get to work... What? Is it not broken? The clock strikes, the devils count out: light! light! light!",
     "source": "Juliusz Słowacki, Kordian",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/lecz_ksiezyc_zablysnal_dwurozny_czas_przystapic_do_dziela_co_a51i3.mp3"
   },
   {
     "adjective_id": 51,
@@ -15192,7 +15192,7 @@
     "difficulty": "C",
     "translation": "Again he reads a novel — the chapter where, during a starry night, Mr. Rambaud was repairing little Joasia's broken doll. Miss Izabela feels this regret, and who knows whether, had the stars appeared in the sky at that moment instead of clouds, she would not have burst into tears like Helen.",
     "source": "Bolesław Prus, Lalka",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/znowu_czyta_powiesc_ten_rozdzial_kiedy_podczas_gwiazdzistej__a51i4.mp3"
   },
   {
     "adjective_id": 119,
@@ -15237,7 +15237,7 @@
     "difficulty": "C",
     "translation": "The raid of Bolshevik troops, bringing with the slogans of revolution new massacres, punishments, executions and rapes no less cruel and enormous than all previous ones, nullified it. At that time, in that late autumn, before the movements of the Soviet troops to the south began, Seweryn and Cezary Baryka were preparing to leave Baku. After the Turks departed, they lived together — or rather eked out a living together — preparing for departure.",
     "source": "Stefan Żeromski, Przedwiośnie",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/zniweczylo_ja_najscie_wojsk_bolszewickich_niosacych_wraz_z_h_v67i3.mp3"
   },
   {
     "adjective_id": 110,
@@ -15432,7 +15432,7 @@
     "difficulty": "C",
     "translation": "I remember it to this day: a few hours earlier the rains had poured out and the whole earth glistened with dewy dew. The fog clothed the valleys as if with a sea of snow; on this side a dense cloud drove avalanches, and on that side the moon peered through, pale; the stars drowned in blue after the night's circuit. I look down... at the hedge... look, there by the arbor, I saw her unexpectedly!",
     "source": "Adam Mickiewicz, Dziady",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/pamietam_dzis_jeszcze_na_kilka_godzin_pierwej_wylaly_sie_des_a37i5.mp3"
   },
   {
     "adjective_id": 37,
@@ -15447,7 +15447,7 @@
     "difficulty": "C",
     "translation": "Waving his arms in the air and groping around in the dark, he stumbled upon a spit with which blows were being dealt him. Baryka seized and tugged at that spit, tore it from the enemy's hand, and in the blink of an eye took hold of the thinner end by the loop and began to beat the darkness with the thick knob of the handle. He hit the adversary and struck him, apparently in the head, for the man collapsed to the ground with a groan.",
     "source": "Stefan Żeromski, Przedwiośnie",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/a_wywijajac_rekami_w_powietrzu_macajac_naokol_w_ciemnosci_tr_a37i6.mp3"
   },
   {
     "adjective_id": 37,
@@ -15462,7 +15462,7 @@
     "difficulty": "C",
     "translation": "No sooner had Buławnik slammed the door, making the windows rattle throughout the tenement, than Lulek squeaked: \"Hey you!\" Before Baryka could hear anything at all, as promised, he had to get acquainted with a series of fat and thin coughs. When that calmed down somewhat, Lulek said: \"I'm doing this for you alone, to shed a little light on you...\" \"A superfluity of grace, my good sir.\" \"To enlighten you from the side.\"",
     "source": "Stefan Żeromski, Przedwiośnie",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/skoro_tylko_bulawnik_trzasnal_drzwiami_az_szyby_zabrzeczaly__a37i7.mp3"
   },
   {
     "adjective_id": 142,
@@ -15672,7 +15672,7 @@
     "difficulty": "C",
     "translation": "Like Columbus I sail onto unknown oceans with a sad thought and a broken heart... I am shut in the circle of the mystery's magic; I will not get out of it... I could have been something... I will be nothing...",
     "source": "Juliusz Słowacki, Kordian",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/jak_kolumb_na_nieznane_wplywam_oceany_z_mysla_smutna_i_z_ser_a50i3.mp3"
   },
   {
     "adjective_id": 50,
@@ -15687,7 +15687,7 @@
     "difficulty": "C",
     "translation": "\"May the Lord God lead you in health and happiness, and may He quickly and happily bring you back to us.\" She fell silent and lowered her head; her blue eyes barely closed, and copious tears ran from her lashes; and Zosia, standing with closed eyelids, was silent, shedding tears like diamonds. Tadeusz, taking the gifts and kissing her hand, said: \"Madam! I must now bid farewell to the young lady...\"",
     "source": "Adam Mickiewicz, Pan Tadeusz",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/niech_pana_pan_bog_w_zdrowiu_i_szczesciu_prowadzi_i_niech_pr_a50i4.mp3"
   },
   {
     "adjective_id": 50,
@@ -15702,7 +15702,7 @@
     "difficulty": "C",
     "translation": "What is he dreaming about — what flows there beneath the enchanting mantle of his sloping forehead? What is visible in those eyes, dully shut, under their shady lids? Some passionate cry breaks from his pulsating throat!",
     "source": "Stefan Żeromski, Przedwiośnie",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/co_mu_sie_tez_sni_co_tam_przeplywa_pod_czarujaca_plaszczyzna_a50i5.mp3"
   },
   {
     "adjective_id": 99,
@@ -16032,7 +16032,7 @@
     "difficulty": "C",
     "translation": "Ah, mother, for your little children the road to heaven is closed! Do you ask for God's glory, or for a sweet tidbit? Here are paczki, cakes, milk, and fruit, and berries. What do you need, little soul, to get into heaven?",
     "source": "Adam Mickiewicz, Dziady",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/ach_mamo_dla_twoich_dziatek_zamknieta_do_nieba_droga_czy_pro_n98i3.mp3"
   },
   {
     "adjective_id": 106,
@@ -16077,7 +16077,7 @@
     "difficulty": "C",
     "translation": "Poland is all rabble — they only want gold; one had to go to the Empress's bastards and lick their boots: that was the virtue in me. Don't pity Poland for me, Your Lordship — you are a nobleman, so kiss us; you are free! Golden lord, wedding lord, come into the dance, come into the dance!",
     "source": "Stanisław Wyspiański, Wesele",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/polska_to_wszystko_holota_tylko_im_zlota_trza_bylo_do_bekart_a43i5.mp3"
   },
   {
     "adjective_id": 43,
@@ -16092,7 +16092,7 @@
     "difficulty": "C",
     "translation": "He had grown accustomed to this occupation, even grown used to the vile stench of decomposing corpses. He turned his nostrils to the wind flying from the free mountain deserts and indifferently carried out his duties, thinking of things and matters more cheerful than the sight always before his eyes. Foremost among them was the thought of the food which the victors granted sparingly, but in reliable, steady portions and at set times.",
     "source": "Stefan Żeromski, Przedwiośnie",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/przywykl_do_tego_zajecia_przyzwyczail_sie_nawet_do_wstretnej_a43i6.mp3"
   },
   {
     "adjective_id": 43,
@@ -16107,7 +16107,7 @@
     "difficulty": "C",
     "translation": "One would have to lie in wait again, play the saint, the polite one, the worker who thinks of nothing but school and extracurricular learning. No murmuring then about one's own will, about roaming at will wherever one's eyes lead, and about that insatiable intoxication with the free air that youthful dissolution gives. Often, moreover, that dissolution took strangely common forms.",
     "source": "Stefan Żeromski, Przedwiośnie",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/trzeba_by_znowu_przyczaic_sie_udawac_swietoszka_grzeczniusia_a43i7.mp3"
   },
   {
     "adjective_id": 104,
@@ -16182,7 +16182,7 @@
     "difficulty": "C",
     "translation": "She was dressed in a short sable fur and a not-long dress. On her head a lovely hat with a black feather, on her feet high white gaiters. She was truly the most beautiful of women!",
     "source": "Stefan Żeromski, Przedwiośnie",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/ubrana_byla_w_krotkie_futro_sobolowe_i_niedluga_suknie_miala_a34i5.mp3"
   },
   {
     "adjective_id": 34,
@@ -16197,7 +16197,7 @@
     "difficulty": "C",
     "translation": "From the dining room (or rather the tipple-room) came a less aristocratic chaos of voices. Someone there was already singing in a high baritone, reminiscent of the screech of tram wheels on a curve on a frosty morning. One could even hear the shrill quarrels of drunken individuals.",
     "source": "Stefan Żeromski, Przedwiośnie",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/z_jadalni_a_raczej_pijalni_dochodzil_mniej_arystokratyczny_c_a34i6.mp3"
   },
   {
     "adjective_id": 34,
@@ -16212,7 +16212,7 @@
     "difficulty": "C",
     "translation": "Sometimes hard words, mostly Russian, crunched in her teeth when he told of his father's misfortunes and death. They sat at the far end of the embankment, where it grew into the high fields. They had beneath them the reflections of their figures.",
     "source": "Stefan Żeromski, Przedwiośnie",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/czasami_wyrazy_twarde_przewaznie_rosyjskie_chrzescialy_w_jej_a34i7.mp3"
   },
   {
     "adjective_id": 61,
@@ -16227,7 +16227,7 @@
     "difficulty": "C",
     "translation": "In Rozłogi she also settled for good and began to consider them her own and her sons' property. She loved these sons like a she-wolf loves her young, but being a simple woman, she did not think of a proper upbringing for them. A monk of the Greek rite, brought from Kiev, taught them to read and write — and that was where their education ended.",
     "source": "Henryk Sienkiewicz, Ogniem i mieczem",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/w_rozlogach_tez_usadowila_sie_na_dobre_i_poczela_je_uwazac_z_a61i3.mp3"
   },
   {
     "adjective_id": 61,
@@ -16242,7 +16242,7 @@
     "difficulty": "C",
     "translation": "The governor, no longer troubling himself about the stifled husband, unbuckled his belt and stretched out on the rug by the fire. He was still a very young man, lean, swarthy, very handsome, with a narrow face and a prominent aquiline nose. A fairly abundant moustache and a beard visibly unshaven for a long time added gravity to him beyond his years.",
     "source": "Henryk Sienkiewicz, Ogniem i mieczem",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/pan_namiestnik_nie_troszczac_sie_wiecej_o_zduszonego_meza_od_a61i4.mp3"
   },
   {
     "adjective_id": 95,
@@ -16317,7 +16317,7 @@
     "difficulty": "C",
     "translation": "But the face seemed to know nothing of this, dwelling in a lofty, sweet and pensive sphere of holiness. That face was motionless, completely constrained by tight skin, stretched from the nose across the bony forehead and faint brows drawn tightly toward the temples. Every movement here was an effort.",
     "source": "Zofia Nałkowska, Granica",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/ale_twarz_zdawala_sie_nic_o_tym_nie_wiedziec_przebywajac_w_s_a44i3.mp3"
   },
   {
     "adjective_id": 44,
@@ -16332,7 +16332,7 @@
     "difficulty": "C",
     "translation": "They advised urgently, but as the shouting grew ever louder and the crush greater, they moved to the Jewish station, since the hosts occupied the side room with their guests. The room was cramped, stuffed with unmade beds in which the Jewish children slept, so that they could barely fit around the table. A tallow candle smoked in a brass candlestick hanging from the ceiling.",
     "source": "Władysław Reymont, Chłopi",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/radzili_pilno_ale_ze_wrzask_sie_robil_coraz_wiekszy_i_ciasno_a44i4.mp3"
   },
   {
     "adjective_id": 67,
@@ -16347,7 +16347,7 @@
     "difficulty": "C",
     "translation": "Then he began to question Rzędzian about everything. The clever servant gave him an exact account of the whole journey. The old princess questioned him about the governor, and learning that he was an eminent knight and the prince's confidant, and at the same time a wealthy man, she was pleased. \"She also asked me,\" said Rzędzian, \"whether his lordship, whenever he promises something, always keeps his word — and I told her: 'My lady!...'\"",
     "source": "Henryk Sienkiewicz, Ogniem i mieczem",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/potem_zas_poczal_wypytywac_o_wszystko_rzedziana_pacholek_zda_a67i3.mp3"
   },
   {
     "adjective_id": 65,
@@ -16362,7 +16362,7 @@
     "difficulty": "C",
     "translation": "The countess and Miss Izabela went ahead, behind them Mr. Tomasz with Wokulski. Mr. Tomasz felt in himself so much bitterness, acid and heaviness at the sight of the white top hat that, not wanting to be rude, he forced himself to smile. And finally, wishing to amuse Wokulski somehow, he began again to tell him about his tenement house, from which he hopes to receive forty or even fifty thousand of pure profit.",
     "source": "Bolesław Prus, Lalka",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/hrabina_z_panna_izabela_poszly_na_przod_za_nimi_pan_tomasz_z_a65i3.mp3"
   },
   {
     "adjective_id": 65,
@@ -16377,7 +16377,7 @@
     "difficulty": "C",
     "translation": "I arrest you and take you with me. I will even be so rude as to quarter myself in your lordship's carriage, for I did not take mine today. However, I am sure you will forgive me all this in view of the excellent news. — Will the prince rest?... — For a moment.",
     "source": "Bolesław Prus, Lalka",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/aresztuje_pana_i_zabieram_do_siebie_bede_nawet_tak_ze_zakwat_a65i4.mp3"
   },
   {
     "adjective_id": 135,
@@ -16482,7 +16482,7 @@
     "difficulty": "C",
     "translation": "In the park were long hornbeam alleys stretching into the fields and distant thickets. In one such alley stood dilapidated wooden benches, covered with withered leaves and drenched with rainwater. All the alleys and lanes were shrouded in damp fog, which had some special charm for Cezary.",
     "source": "Stefan Żeromski, Przedwiośnie",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/w_parku_byly_dlugie_aleje_grabowe_wynoszace_sie_w_pola_i_dal_a30i3.mp3"
   },
   {
     "adjective_id": 30,
@@ -16497,7 +16497,7 @@
     "difficulty": "C",
     "translation": "The men were stupid, the crowd vulgar, the music shrill. Coming up to the gallery he laughed at its creaking stairs and old walls, on which traces of rainy streaks were visible. Acquaintances bowed to him, women smiled at him, here and there someone whispered: \"Look! look...\" But he paid no attention.",
     "source": "Bolesław Prus, Lalka",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/mezczyzni_byli_glupi_tlum_ordynaryjny_muzyka_wrzaskliwa_wcho_a30i4.mp3"
   },
   {
     "adjective_id": 102,
@@ -16572,7 +16572,7 @@
     "difficulty": "C",
     "translation": "What was that couple talking about? About profits and quick earnings too? Cezary walked a long time behind them as they bumped into walls and lampposts and dragged themselves toward some goal which, truly, was not worth their trouble.",
     "source": "Stefan Żeromski, Przedwiośnie",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/o_czymze_to_mowilo_tych_dwoje_czy_rowniez_o_zyskach_i_zarobk_a42i5.mp3"
   },
   {
     "adjective_id": 42,
@@ -16587,7 +16587,7 @@
     "difficulty": "C",
     "translation": "The lawyer quickly paid the companion-chaise driver a sum so large that the latter did not start a quarrel over the price of oats and the amount of taxes. Both conspirators set off at a quick pace. Cezary could not make out what street he was on, although it was the city center and the shops presented themselves quite splendidly.",
     "source": "Stefan Żeromski, Przedwiośnie",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/prawnik_zaplacil_co_predzej_towarzyszowi_dryndziarzowi_sume__a42i6.mp3"
   },
   {
     "adjective_id": 42,
@@ -16602,7 +16602,7 @@
     "difficulty": "C",
     "translation": "He had completely forgotten her. For a short time, measured by her quick steps, he looked at what she was like. She was completely changed — she was tall and thin, she had already become someone else.",
     "source": "Zofia Nałkowska, Granica",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/zupelnie_o_niej_nie_pamietal_przez_krotki_czas_mierzony_jej__a42i7.mp3"
   },
   {
     "adjective_id": 121,
@@ -16767,7 +16767,7 @@
     "difficulty": "C",
     "translation": "Sometimes a sign on a tin plate: a name and surname written in black paint with funny spelling mistakes, and a begging request for prayer that no one ever fulfills. Here tiny, squat graves, and among them, in the very center, marble monuments with gilded inscriptions, broken granite columns, and white angels with blackened faces and rotten eyes.",
     "source": "Stefan Żeromski, Przedwiośnie",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/czasem_napis_na_tabliczce_z_blachy_imie_i_nazwisko_wypisane__a63i3.mp3"
   },
   {
     "adjective_id": 63,
@@ -16782,7 +16782,7 @@
     "difficulty": "C",
     "translation": "Looking at his half-smiling face and squinting eyes, I could hardly believe that this jovial old man had such a reach in his arm. And only now did I notice that that Cossack, seen from inside the shop, seemed less funny than from the street. Our shop was a colonial-haberdashery-soap one.",
     "source": "Bolesław Prus, Lalka",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/patrzac_na_jego_polusmiechnieta_twarz_i_przymruzone_oczy_pra_a63i4.mp3"
   },
   {
     "adjective_id": 122,
@@ -16842,7 +16842,7 @@
     "difficulty": "C",
     "translation": "\"What time was it, Wanda, when Miss Szarłatowiczówna was here — where are you?\" From the other room could be heard the voice of shy Miss Wanda Okszyńska. First the usual clearing of the throat, and then the voice: \"It was four.\"",
     "source": "Stefan Żeromski, Przedwiośnie",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/ktora_to_byla_godzina_jak_tu_u_nas_byla_panna_szarlatowiczow_a69i3.mp3"
   },
   {
     "adjective_id": 83,
@@ -16992,7 +16992,7 @@
     "difficulty": "C",
     "translation": "\"You pray all night, sigh without ceasing, and mutter litanies to the Most Holy Virgin.\" I understood, and for the night I bolted the doors, but now I cannot be equally careful. I have no home; wherever I come, there is my bed, and often in my sleep I talk... in my thoughts as if on a wave!",
     "source": "Adam Mickiewicz, Dziady",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/modlisz_sie_przez_noc_cala_wzdychasz_nieustannie_i_litanija__a66i3.mp3"
   },
   {
     "adjective_id": 66,
@@ -17007,7 +17007,7 @@
     "difficulty": "C",
     "translation": "He counted this as crimes greater than open leaps toward reaction. Those \"improvers\", the cautious \"fixers\", the cautious temporizers — he hated them with all his soul. He called all of it \"Gajowszczyzna\" — and to that Gajowszczyzna he assigned entire red and pinkish parties.",
     "source": "Stefan Żeromski, Przedwiośnie",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/poczytywal_to_za_zbrodnie_wieksze_od_jawnych_skokow_ku_reakc_a66i4.mp3"
   },
   {
     "adjective_id": 66,
@@ -17022,7 +17022,7 @@
     "difficulty": "C",
     "translation": "Moryca, for his part, was afraid. In this struggle undertaken in the name of \"who can fool whom first\", he had to be extraordinarily cautious. The mention of Müller somewhat agitated Borowiecki.",
     "source": "Władysław Reymont, Ziemia obiecana",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/moryca_zas_sie_obawial_w_tej_walce_podjetej_w_imie_kto_kogo__a66i5.mp3"
   },
   {
     "adjective_id": 134,
@@ -17142,7 +17142,7 @@
     "difficulty": "C",
     "translation": "So Mr. Gajowiec sought the help of Cezary Baryka. That intelligent and hard-working young man, otherwise so close to him, proved extremely useful for this very work. Mr. Gajowiec did not want to \"rob\" the treasure or do his work through the officials subordinate to him.",
     "source": "Stefan Żeromski, Przedwiośnie",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/totez_pan_gajowiec_szukal_pomocy_cezarego_baryki_ten_i_praco_a68i3.mp3"
   },
   {
     "adjective_id": 68,
@@ -17157,7 +17157,7 @@
     "difficulty": "C",
     "translation": "Soon Węgiełek appeared, a young man of twenty-something years with a cheerful and intelligent physiognomy. Having learned from the prince's servant that something could be earned, he put on a grey frock coat with a short waistcoat and tails reaching the ground, and generously greased his hair with lard.",
     "source": "Bolesław Prus, Lalka",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/zaraz_ja_po_niego_poszle_w_ciagu_nastepnego_kwadransa_zjawil_a68i4.mp3"
   },
   {
     "adjective_id": 111,
@@ -17487,7 +17487,7 @@
     "difficulty": "C",
     "translation": "Her lovely face expressed robust health, and her comely bosom breathed in the spasms of movement, freely drawing in and expelling air that had not yet passed through anyone else's lungs. There was in this lady some trait of openness that inclined one toward friendly feelings. But her beauty, and the evident, as it were, ponderability of her grace on horseback, squeezed the hearts of the young men watching her.",
     "source": "Stefan Żeromski, Przedwiośnie",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/przesliczna_jej_twarz_wyrazala_czerstwe_zdrowie_a_nadobna_pi_a64i3.mp3"
   },
   {
     "adjective_id": 112,
@@ -17547,7 +17547,7 @@
     "difficulty": "C",
     "translation": "It is hard for me, an Azerbaijani, to explain this riddle to you. Those three deserved special distinction in my room because they were my teachers. It was on them, in my deaf province, that I learned the ideal — I, the son of an official under Russian rule.",
     "source": "Stefan Żeromski, Przedwiośnie",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/trudno_mi_o_azerbejdzaninie_wytlumaczyc_ci_te_zagadke_ci_trz_n11i3.mp3"
   },
   {
     "adjective_id": 109,
@@ -17607,7 +17607,7 @@
     "difficulty": "C",
     "translation": "From behind the fence came the near voices of people. The edge of the little terrace was bordered with a band of orange nasturtiums. When they went from the sun into the shade of the house, she said: \"When you left last time, it was cold and wet — it was raining.\"",
     "source": "Zofia Nałkowska, Granica",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/zza_parkanu_dochodzily_bliskie_glosy_ludzkie_brzeg_malego_ta_a24i3.mp3"
   },
   {
     "adjective_id": 24,
@@ -17622,7 +17622,7 @@
     "difficulty": "C",
     "translation": "\"How can Grünspan refuse, if I want it?\" \"Tomorrow I will be at his place about this business, and by the second Saturday we will already be smelling the orange blossom.\" Rosa already knew Italy — she had been there with her brother and sister-in-law — but now she wanted to go in order to show it to her friend.",
     "source": "Władysław Reymont, Ziemia obiecana",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/jak_ja_chce_to_gr_nspan_sie_nie_zgodzi_jutro_bede_u_niego_w__a24i4.mp3"
   },
   {
     "adjective_id": 31,
@@ -17637,7 +17637,7 @@
     "difficulty": "C",
     "translation": "He opened the window and stuck his head out into the frosty cold of the night. A cold, piercing wind, flying in from the snowy fields, beat against his flushed face, and the dark spaces gleaming with snow circled his soul with greyness and sadness. The train kept running like a lightning bolt full of thunder.",
     "source": "Władysław Reymont, Ziemia obiecana",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/otworzyl_okno_i_wysunal_glowe_na_mrozny_chlod_nocy_zimny_prz_a31i3.mp3"
   },
   {
     "adjective_id": 117,
@@ -21087,7 +21087,7 @@
     "difficulty": "C",
     "translation": "That means completely without regard for the recipient. A conversation with him was not a mutual exchange; it was always listening to a monologue or a radio lecture. The letters looked like articles.",
     "source": "Zofia Nałkowska, Granica",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/to_znaczy_calkowicie_bez_uwagi_na_odbiorce_rozmowa_z_nim_nie_n184i1.mp3"
   },
   {
     "adjective_id": 562,
@@ -23322,7 +23322,7 @@
     "difficulty": "C",
     "translation": "She put her hands over her eyes. Again she thought of food, of sour milk with young potatoes, which nobody here knew. When she gave that up, there suddenly appeared in her mind sliced radish laid on bread with butter, sprinkled with coarse crystals of salt.",
     "source": "Zofia Nałkowska, Granica",
-    "audio": null
+    "audio": "/static/audio/sample_sentences/polozyla_rece_na_oczach_znowu_myslala_o_o_kwasnym_mleku_z_ml_n416i3.mp3"
   },
   {
     "adjective_id": 584,
