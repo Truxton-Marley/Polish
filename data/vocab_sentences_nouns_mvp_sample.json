@@ -1491,7 +1491,7 @@
     "answers": [
       "porządek"
     ],
-    "case": "nominative",
+    "case": "accusative",
     "number": "singular",
     "audio": null,
     "difficulty": "A",
@@ -1641,14 +1641,14 @@
   {
     "noun_id": 437,
     "idx": 2,
-    "sentence": "Idę do kina ___ z mamą.",
+    "sentence": "Tym ___ postanowiłem, że wrócę do domu wcześniej.",
     "answers": [
       "razem"
     ],
     "case": "instrumental",
     "number": "singular",
     "audio": null,
-    "difficulty": "A",
+    "difficulty": "B",
     "translation": null,
     "source": null
   },
@@ -1855,7 +1855,7 @@
     "answers": [
       "sposób"
     ],
-    "case": "nominative",
+    "case": "accusative",
     "number": "singular",
     "audio": null,
     "difficulty": "A",
@@ -10593,10 +10593,10 @@
     "answers": [
       "rzeczy"
     ],
-    "case": "nominative",
+    "case": "genitive",
     "number": "plural",
     "difficulty": "C",
-    "translation": "Misiewicz and a multitude of similar thing.",
+    "translation": "Misiewicz and a multitude of similar things.",
     "source": "Bolesław Prus, Lalka",
     "audio": "/static/audio/sample_sentences/misiewicza_i_mnostwie_tym_podobnych_n446i3.mp3"
   },
@@ -29507,7 +29507,7 @@
     "answers": [
       "włosy"
     ],
-    "case": "nominative",
+    "case": "accusative",
     "number": "plural",
     "difficulty": "C",
     "translation": "\"As if I were surprised that so much honor meets me; the editor of a big newspaper eyes me and closes his eyes over me, as over a little picture. Push the hair off your forehead. Let the young lady dance it off.\"",
@@ -34147,7 +34147,7 @@
     "answers": [
       "ulice"
     ],
-    "case": "nominative",
+    "case": "accusative",
     "number": "plural",
     "difficulty": "C",
     "translation": "\"At dawn a mounted messenger appeared in Dobrzyń; he runs from hut to hut, wakes people as for corvée. The noble brothers rise, the hamlet's lanes fill with a crowd, one hears shouting in the inn, candles are visible in the rectory. He runs; one asks the other what it means, the old men hold council, the young saddle their horses, the women stop them, the boys jostle, they rush to run, to fight, but do not know with whom, about what?\"",
@@ -36528,7 +36528,7 @@
     "answers": [
       "odpowiedzi"
     ],
-    "case": "nominative",
+    "case": "accusative",
     "number": "plural",
     "difficulty": "C",
     "translation": "The priest puffed and sighed, and finally stopped on the road. To Miss Karolina's restless questions he gave answers strangely unwilling and gruff, and finally gave none at all. Only his panting, growing louder, and an ominous rustling in the darkness could be heard.",

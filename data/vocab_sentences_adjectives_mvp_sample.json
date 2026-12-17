@@ -442,10 +442,10 @@
     "answers": [
       "taniej"
     ],
-    "case": "locative",
-    "number": "singular",
+    "case": "comparative",
+    "number": "",
     "difficulty": "C",
-    "translation": "I'll give him to you for ninety thousand, or maybe even cheap...",
+    "translation": "I'll give him to you for ninety thousand, or maybe even cheaper...",
     "source": "Bolesław Prus, Lalka",
     "audio": "/static/audio/sample_sentences/oddam_go_panu_za_dziewiecdziesiat_tysiecy_a_nawet_moze_a11i3.mp3"
   },
